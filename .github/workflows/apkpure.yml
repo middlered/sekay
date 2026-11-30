@@ -173,7 +173,7 @@ jobs:
 
       - name: Commit new version changes
         if: inputs.update_version && env.VERSION_UPDATED == 'true'
-        uses: iarekylew00t/verified-bot-commit@v2
+        uses: iarekylew00t/verified-bot-commit@3a1e72c2443cce5574f76a9b2bb36e355d667743 # v2.3.7
         with:
           workspace: work_repo
           message: ${{ env.COMMIT_MESSAGE }}
