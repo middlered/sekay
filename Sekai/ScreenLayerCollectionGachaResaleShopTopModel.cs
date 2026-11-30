@@ -5,7 +5,7 @@ class ScreenLayerCollectionGachaResaleShopTopModel
 {
     public ScreenLayerCollectionGachaResaleShopTopModel()
     {
-        // Generated implementations: 3, 280 bytes total.
+        // Generated implementations: 3, 284 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

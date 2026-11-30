@@ -556,7 +556,7 @@ class LiveOutUIController
     public void ShowMusicVideoPauseDialog(MusicVideoFromEnter musicVideoFromEnter, Action onClickOK, Action onClickCancel, Action onClickClose)
     {
         // Generated implementations: 3, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -583,9 +583,9 @@ class LiveOutUIController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LiveOutUIController.<>c__DisplayClass20_0>(/* … */);
         if (x20 == 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();

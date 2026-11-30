@@ -277,8 +277,8 @@ class EventRankingRewardData
 
     private List<EventRankingRewardData.Setting> GetRankingRewardSettingData(int rank)
     {
-        // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 88 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -286,9 +286,9 @@ class EventRankingRewardData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventRanking.Data.EventRankingRewardData.<>c__DisplayClass7_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

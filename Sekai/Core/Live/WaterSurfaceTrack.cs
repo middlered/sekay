@@ -33,21 +33,21 @@ class WaterSurfaceTrack
 
     B2:
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B4:
+    B16:
         UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B18;
         // cmp w11, w10
-        if (ArmCondition.HS) goto B13;
+        if (ArmCondition.HS) goto B20;
 
-    B8:
-        if (x21 == 0) goto B14;
+    B18:
+        if (x20 == 0) goto B14;
 
     B9:
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
@@ -61,9 +61,9 @@ class WaterSurfaceTrack
         UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
         return Result();
 
-    B13:
+    B20:
         // cmp x9, x8
-        if (x21 != 0) goto B9;
+        if (x20 != 0) goto B9;
 
     B14:
         UnresolvedCall();

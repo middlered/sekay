@@ -29,10 +29,10 @@ class CustomInputFieldTextMesh
 
     B2:
         UnityEngine.UI.Selectable.Awake(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         UI.CustomSelectableDefine.SetDefalutValue(/* … */);
         UnresolvedCall();
         CallConstructor<TMPro.TMP_InputField.OnValidateInput>(/* … */);
@@ -155,10 +155,10 @@ class CustomInputFieldTextMesh
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
         InputManager.ReleaseTouchControl(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
         UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
         if (w0 == 0) goto B10;
         TailCall(TMPro.TMP_InputField.OnPointerClick);

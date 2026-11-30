@@ -80,10 +80,10 @@ class SceneMysekai
 
     private UniTask<bool> CreatePlayerAsync(CancellationToken ct)
     {
-        // Async MoveNext: 672 bytes, 26 blocks, 8 conditional branches.
+        // Async MoveNext: 676 bytes, 26 blocks, 8 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.MysekaiMultiplayController.CreatePlayerAsync x1
-        // Generated implementations: 2, 764 bytes total.
+        // Generated implementations: 2, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -353,8 +353,8 @@ class SceneMysekai
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B8;
-        if (x8 == 0) goto B8;
-        if (x19 == 0) goto B8;
+        _ = Mysekai.MysekaiMultiplayController.SubmitEntryData;
+        if (x0 == 0) goto B8;
         _ = Mysekai.MysekaiHousingCompetition.SubmitEntryData.ShouldReview;
         if (w0 == 0) goto B8;
         UnresolvedCall();
@@ -512,12 +512,11 @@ class SceneMysekai
 
     private UniTask OnLoadEnvironment(CancellationToken ct)
     {
-        // Async MoveNext: 1188 bytes, 77 blocks, 33 conditional branches.
+        // Async MoveNext: 1320 bytes, 79 blocks, 34 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
         // Async call: Sekai.Mysekai.MysekaiTalkDataStore.SetTalkList x1
-        // Async call: Sekai.Mysekai.SceneMysekai.CreateNPCs x1
-        // Generated implementations: 2, 1200 bytes total.
+        // Generated implementations: 2, 1332 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -688,7 +687,7 @@ class SceneMysekai
 
     private UniTask SetupAsync(CancellationToken ct)
     {
-        // Async MoveNext: 9428 bytes, 599 blocks, 231 conditional branches.
+        // Async MoveNext: 9664 bytes, 607 blocks, 235 conditional branches.
         // Async call: CP.LogUtility.WriteLog x10
         // Async call: CP.SingletonMonoBehaviour<object>.SetupInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x14
@@ -717,16 +716,12 @@ class SceneMysekai
         // Async call: Sekai.Mysekai.MysekaiRoadDrawManager.Setup x1
         // Async call: Sekai.Mysekai.NPCAloneAction.NPCAloneActionController.InitializeEnv x1
         // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.StartChangeSiteLoop x1
-        // Async call: Sekai.Mysekai.SceneMysekai.CreateAvatarRoot x1
         // Async call: Sekai.Mysekai.SceneMysekai.CreateCutSceneRoot x1
         // Async call: Sekai.Mysekai.SceneMysekai.CreatePlayerAsync x1
-        // Async call: Sekai.Mysekai.SceneMysekai.ExecuteAppealReadAPI x1
         // Async call: Sekai.Mysekai.SceneMysekai.LoadCommonSe x1
         // Async call: Sekai.Mysekai.SceneMysekai.OnDataMismatchError x5
         // Async call: Sekai.Mysekai.SceneMysekai.SetupHeader x1
         // Async call: Sekai.Mysekai.SceneMysekai.SetupSiteRootAsync x1
-        // Async call: Sekai.Mysekai.SceneMysekai.WaitCharacterSpawnedAsync x1
-        // Async call: Sekai.Mysekai.SceneMysekai.<>c__DisplayClass13_0..ctor x1
         // Async call: Sekai.Mysekai.Site.SiteManager.Initialize x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.Mysekai.SomeCharacterCommunication.NPCAvatarSomeCharacterCommunicationLuaController.InitializeEnv x1
@@ -740,9 +735,12 @@ class SceneMysekai
         // Async call: Sekai.UserDataManager.UpdateCurrentJoinSceneTimeStamp x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 4, 9780 bytes total.
+        // Async call: UnityEngine.GameObject..ctor x1
+        // Async call: UnityEngine.Object.set_name x1
+        // Generated implementations: 4, 10016 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -757,7 +755,7 @@ class SceneMysekai
 
     private UniTask SetupForTutorialAsync(CancellationToken ct)
     {
-        // Async MoveNext: 6128 bytes, 383 blocks, 152 conditional branches.
+        // Async MoveNext: 6180 bytes, 387 blocks, 154 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.SetupInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x14
         // Async call: CP.SystemUtility.GCCollect x1
@@ -779,7 +777,6 @@ class SceneMysekai
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.ExecuteProcess x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SetupMysekai x1
         // Async call: Sekai.Mysekai.NPCAloneAction.NPCAloneActionController.InitializeEnv x1
-        // Async call: Sekai.Mysekai.SceneMysekai.CreateAvatarRoot x1
         // Async call: Sekai.Mysekai.SceneMysekai.CreateCutSceneRoot x1
         // Async call: Sekai.Mysekai.SceneMysekai.CreatePlayerAsync x1
         // Async call: Sekai.Mysekai.SceneMysekai.LoadCommonSe x1
@@ -800,7 +797,9 @@ class SceneMysekai
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 3, 6268 bytes total.
+        // Async call: UnityEngine.GameObject..ctor x1
+        // Async call: UnityEngine.Object.set_name x1
+        // Generated implementations: 3, 6320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1119,9 +1118,7 @@ class SceneMysekai
         Rendering.Mysekai.MysekaiRenderSettings.PostProcess.Reset(/* … */);
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B54;
-        if (x8 == 0) goto B54;
-        Mysekai.MysekaiQualitySettings.SetImageQuality(/* … */);
-        Mysekai.MysekaiQualitySettings.SetFpsQuality(/* … */);
+        Mysekai.MysekaiQualitySettings.SetQuality(/* … */);
         Mysekai.SceneMysekai.SetupVolume(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B54;

@@ -654,13 +654,13 @@ class Bloom
         UnresolvedCall();
         if (w0 == 0) goto B6;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B97;
         System.Array.Clear(/* … */);
-        goto B7;
+        goto B97;
 
     B6:
 
-    B7:
+    B97:
         if (w8 != 0) goto B9;
 
     B8:
@@ -670,9 +670,10 @@ class Bloom
         // cmp w22, w8
         if (ArmCondition.GE) goto B13;
         UnresolvedCall();
-        if (x0 == 0) goto B96;
         // fcmp s1, s2
         // fcmp s0, s2
+        CallConstructor<Core.Graphics.Bloom.Size>(/* … */);
+        if (x20 == 0) goto B96;
         UnresolvedCall();
         if (w8 != 0) goto B9;
         goto B8;
@@ -680,10 +681,10 @@ class Bloom
     B13:
         if (x0 == 0) goto B96;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B101;
         UnresolvedCall();
 
-    B16:
+    B101:
         if (x8 == 0) goto B96;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B96;

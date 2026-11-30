@@ -5,18 +5,7 @@ class LiveRoom
 {
     public LiveRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        UnresolvedCall();
-        if (w8 == 0) goto B4;
-        TailCall(CP.Realtime.Room..ctor);
-
-    B4:
-        UnresolvedCall();
-        TailCall(CP.Realtime.Room..ctor);
+        TailCall(Sekai.SuperVirtualLive.LiveRoomBase..ctor);
     }
 
     public override void Initialize()

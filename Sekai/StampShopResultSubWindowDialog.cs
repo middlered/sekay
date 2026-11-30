@@ -5,7 +5,7 @@ class StampShopResultSubWindowDialog
 {
     public StampShopResultSubWindowDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.SubWindowDialog..ctor);
     }
 
     private void OnClick()

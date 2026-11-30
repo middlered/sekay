@@ -43,7 +43,7 @@ class CharacterModelRenderStudio
 
     public IEnumerator ChangeModelCore(LiveCharacterModelData modelData, Action onFinished, bool immediateAssetBundle = true)
     {
-        // Generated implementations: 7, 1720 bytes total.
+        // Generated implementations: 7, 1728 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

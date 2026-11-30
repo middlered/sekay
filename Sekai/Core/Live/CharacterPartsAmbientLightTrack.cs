@@ -5,10 +5,10 @@ class CharacterPartsAmbientLightTrack
 {
     public CharacterPartsAmbientLightTrack()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Sekai.Core.Live.CharacterTrackAsset<__Il2CppFullySharedGenericType>..ctor);
     }
 
@@ -114,29 +114,6 @@ class CharacterPartsAmbientLightTrack
         CallConstructor<System.ArgumentNullException>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-    }
-
-    protected override void OnBeforeTrackSerialize()
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        UnityEngine.Timeline.TrackAsset.OnBeforeTrackSerialize(/* … */);
-        if (w8 == 0) goto B4;
-        Timeline.Common.TrackAssetExtensions.FindIndex(/* … */);
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        UnityEngine.Object.set_name(/* … */);
-
-    B4:
-        return;
-    }
-
-    private void OnValidate()
-    {
-        return;
     }
 
 }

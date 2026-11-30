@@ -41,10 +41,10 @@ class CustomButton
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B6;
         _ = UnityEngine.Transform.localScale;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B8;
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
 
-    B5:
+    B8:
         UnresolvedCall();
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
 
@@ -291,10 +291,10 @@ class CustomButton
 
     B2:
         if (w8 == 0) goto B6;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B5:
+    B7:
         UI.CustomSelectableDefine.PlaySE(/* … */);
         TailCall(CP.SystemUtility.SafeCallback);
 
@@ -343,12 +343,12 @@ class CustomButton
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         InputManager.ReleaseTouchControl(/* … */);
-        if (w8 == 0) goto B15;
+        if (w8 == 0) goto B22;
         if (w8 != 0) goto B13;
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B11:
+    B21:
         UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
         if (w0 == 0) goto B13;
         UnityEngine.UI.Button.OnPointerClick(/* … */);
@@ -358,18 +358,14 @@ class CustomButton
         if (x0 == 0) goto B20;
         TailCall(Sekai.InputManager.CancelLongPressCheck);
 
-    B15:
-        if (w8 == 0) goto B18;
+    B22:
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
         UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
         if (w0 == 0) goto B19;
-
-    B17:
         TailCall(UnityEngine.UI.Button.OnPointerClick);
-
-    B18:
-        UnresolvedCall();
-        UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
-        if (w0 != 0) goto B17;
 
     B19:
         return;

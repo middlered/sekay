@@ -38,7 +38,8 @@ class AvatarBase
 
     public bool ChangeMotion(MasterAvatarMotion motion, float fadeTime = 0.25, PlayableAnimatorLoopType loopType = (PlayableAnimatorLoopType)0)
     {
-        CallConstructor<Avatar.AvatarMotionData>(/* … */);
+        if (x1 == 0) goto B4;
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

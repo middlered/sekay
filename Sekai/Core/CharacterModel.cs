@@ -1815,6 +1815,57 @@ class CharacterModel
         UnresolvedCall();
     }
 
+    public void SetupOriginalSpringParams(bool useSpringBoneController)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w19 == 0) goto B17;
+        if (x0 == 0) goto B18;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B18;
+        if (x21 == 0) goto B18;
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B17;
+        goto B9;
+
+    B8:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B17;
+
+    B9:
+        if (w8 == 0) goto B12;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+        goto B13;
+
+    B12:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B13:
+        if (x20 == 0) goto B18;
+        if (x8 == 0) goto B18;
+        // cmp x23, x9
+        if (ArmCondition.HS) goto B19;
+        goto B8;
+
+    B17:
+        return;
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+    }
+
     private void SetupRenderQueueAndStencil(CharacterModel.RendererBufferCacheTable bufferCacheTable, int formationId)
     {
         if (x1 == 0) goto B26;
@@ -3718,6 +3769,11 @@ class CharacterModel
         return Result();
     }
 
+    public OriginalSpringParams[] get_originalSpringParams()
+    {
+        return Result();
+    }
+
     private void set_Acc(GameObject value)
     {
         TailCall(Unresolved);
@@ -3829,6 +3885,11 @@ class CharacterModel
     public void set_UnitType(UnitType value)
     {
         return;
+    }
+
+    private void set_originalSpringParams(OriginalSpringParams[] value)
+    {
+        TailCall(Unresolved);
     }
 
     // Generated implementations without a unique parent method: 1.

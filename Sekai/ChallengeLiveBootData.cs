@@ -3,15 +3,15 @@ namespace Sekai;
 
 class ChallengeLiveBootData
 {
-    public ChallengeLiveBootData(int musicId, string difficulty, int vocalId, int characterId, int[] deckCardIds)
+    public ChallengeLiveBootData(int musicId, string difficulty, int vocalId, int characterId, int[] deckCardIds, LiveMusicData.CollaborationModeState collaboModeState)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         CallConstructor<LiveBootDataBase>(/* … */);
         UnresolvedCall();
         CallConstructor<LiveDeckData>(/* … */);

@@ -116,7 +116,7 @@ class MatchingRoom
     private UserMultiLiveClearScoreRequest ConvertInGameDataToResultData(long userId, string difficulty, LiveResultDataBase inGameData)
     {
         // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -130,9 +130,9 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B37:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MultiLive.MatchingRoom.<>c__DisplayClass77_0>(/* … */);
         if (x21 == 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
@@ -1510,7 +1510,7 @@ class MatchingRoom
 
     B9:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.EQ) goto B21;
         if (x0 == 0) goto B20;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1518,21 +1518,19 @@ class MatchingRoom
         MasterDataManager.GetMasterMultiLiveLobby(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B20;
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B21;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         CallIndirect(x9);
         if (x8 != 0) goto B18;
         goto B19;
 
-    B17:
+    B21:
         _ = CP.Realtime.Room.MyPlayer;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<MultiLive.MyPlayerStatusHandler>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B19;
 
@@ -1989,7 +1987,7 @@ class MatchingRoom
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B54;
         if (x0 == 0) goto B99;
-        MultiLive.MyPlayerStatusHandler.SetPlayerStatus(/* … */);
+        MultiLive.MyPlayerStatusHandler.SetPlayerStatusToInGameLiveReady(/* … */);
 
     B54:
         if (x0 == 0) goto B99;
@@ -2865,7 +2863,7 @@ class MatchingRoom
         // cmp w8, #8
         if (ArmCondition.EQ) goto B13;
         if (x0 == 0) goto B14;
-        MultiLive.MyPlayerStatusHandler.SetPlayerStatus(/* … */);
+        MultiLive.MyPlayerStatusHandler.SetPlayerStatusToLoadComplete(/* … */);
 
     B13:
         return;
@@ -3128,7 +3126,7 @@ class MatchingRoom
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         CallIndirect(x9);
         if (x0 == 0) goto B20;
-        TailCall(Sekai.MultiLive.MyPlayerStatusHandler.SetPlayerStatus);
+        TailCall(Sekai.MultiLive.MyPlayerStatusHandler.SetPlayerStatusToPrepareAPIFinished);
 
     B8:
         if (x8 == 0) goto B16;
@@ -3187,9 +3185,7 @@ class MatchingRoom
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<MultiLive.MyPlayerStatusHandler>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CP.Realtime.Room.set_RoomId(/* … */);

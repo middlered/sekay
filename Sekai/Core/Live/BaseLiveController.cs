@@ -84,13 +84,13 @@ class BaseLiveController
         AssetBundleNames.GetLiveSEBundleName(/* … */);
         if (x20 == 0) goto B57;
         SoundManager.LoadSoundBundle(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B7;
+        if (x8 == 0) goto B57;
+        if (x8 == 0) goto B57;
         UnresolvedCall();
-
-    B7:
-        AssetBundleNames.GetLiveNoteSeAssetPathName(/* … */);
+        CallConstructor<Live.Model.LiveSEAssetBundleModel>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B57;
+        if (x0 == 0) goto B57;
         SoundManager.LoadSoundBundle(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B57;
@@ -203,7 +203,7 @@ class BaseLiveController
 
     protected IEnumerator MultiLivePrepareToStart(Action OnStart)
     {
-        // Generated implementations: 6, 656 bytes total.
+        // Generated implementations: 6, 760 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

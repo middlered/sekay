@@ -37,7 +37,7 @@ class HideSiteObstacleBehaviour
 
     private void SetDitherObstacle(float rate)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         _ = Mysekai.Site.SiteManager.Instance;
         if (w8 == 0) goto B5;
 
@@ -46,7 +46,7 @@ class HideSiteObstacleBehaviour
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B11;
 
-    B4:
+    B19:
         UnresolvedCall();
         UnresolvedCall();
         _ = Mysekai.Site.SiteManager.Instance;

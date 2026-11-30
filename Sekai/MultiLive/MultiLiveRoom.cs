@@ -5,26 +5,14 @@ class MultiLiveRoom
 {
     public MultiLiveRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MultiLive.MultiLiveInGameAdapter>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
-
-    B4:
-        TailCall(CP.Realtime.Room..ctor);
-
-    B5:
-        UnresolvedCall();
-        if (w8 != 0) goto B4;
-
-    B6:
-        UnresolvedCall();
-        TailCall(CP.Realtime.Room..ctor);
+        TailCall(Sekai.MultiLive.MultiLiveRoomBase..ctor);
     }
 
     private bool CheckAllPlayerStatus(PlayerStatus status)
@@ -110,10 +98,8 @@ class MultiLiveRoom
     public override void ClearEvents()
     {
         MultiLive.MultiLiveRoomBase.ClearEvents(/* … */);
-        if (x19 == 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        TailCall(Unresolved);
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.MultiLive.MultiLiveInGameAdapter.ClearEventAll);
 
     B2:
         UnresolvedCall();
@@ -151,7 +137,7 @@ class MultiLiveRoom
 
     private void HandleInvokeMessageStartLive()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -162,20 +148,11 @@ class MultiLiveRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B20;
+    B21:
+        if (x0 == 0) goto B17;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        if (x0 == 0) goto B20;
-        // cmp x8, #1
-        if (ArmCondition.LT) goto B16;
-        _ = CP.Realtime.ServerTimestamp.CurrentTime;
+        MultiLive.MultiLiveRoomBase.GetTimestamp(/* … */);
         if (w8 != 0) goto B9;
-
-    B8:
         UnresolvedCall();
 
     B9:
@@ -186,7 +163,7 @@ class MultiLiveRoom
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Int64.ToString(/* … */);
-        if (x20 == 0) goto B20;
+        if (x20 == 0) goto B17;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         System.Int64.ToString(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -194,29 +171,20 @@ class MultiLiveRoom
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B12:
-        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B17;
         if (x8 == 0) goto B15;
         CallIndirect(x9);
 
     B15:
         return;
 
-    B16:
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        TimeUtility.GetCurrentTimestamp(/* … */);
-        if (w8 != 0) goto B9;
-        goto B8;
-
-    B20:
+    B17:
         UnresolvedCall();
     }
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -247,7 +215,7 @@ class MultiLiveRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         MultiLive.MultiLiveRoomBase.Initialize(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -323,12 +291,12 @@ class MultiLiveRoom
 
     public UniTask LiveReadyAsync()
     {
-        // Async MoveNext: 788 bytes, 50 blocks, 18 conditional branches.
+        // Async MoveNext: 784 bytes, 50 blocks, 18 conditional branches.
         // Async call: CP.Realtime.Room.RequestTimestamp x2
         // Async call: CP.Realtime.ServerTimestamp.get_IsValid x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.MultiLive.MultiLiveRoom.SetPlayerStatus x1
-        // Generated implementations: 2, 800 bytes total.
+        // Generated implementations: 2, 796 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -356,12 +324,12 @@ class MultiLiveRoom
 
     protected override void OnPlayerPropertyChanged(Player target, HashSet<string> changeProps)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         MultiLive.MultiLiveRoomBase.OnPlayerPropertyChanged(/* … */);
         if (x21 == 0) goto B8;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
@@ -492,12 +460,12 @@ class MultiLiveRoom
 
     protected override void OnRoomPropertyChanged(HashSet<string> changeProps)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         MultiLive.MultiLiveRoomBase.OnRoomPropertyChanged(/* … */);
         if (x20 == 0) goto B7;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
@@ -540,7 +508,7 @@ class MultiLiveRoom
 
     B2:
         CP.Realtime.Room.IsValid(/* … */);
-        if (w0 != 0) goto B6;
+        if (w0 != 0) goto B24;
         goto B9;
 
     B4:
@@ -555,10 +523,9 @@ class MultiLiveRoom
         CP.Realtime.Room.IsValid(/* … */);
         if (w0 == 0) goto B9;
 
-    B6:
-        _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B23;
-        if (w8 == 0) goto B9;
+    B24:
+        _ = MultiLive.MultiLiveRoomBase.IsMasterClient;
+        if (w0 == 0) goto B9;
         if (w8 == 0) goto B10;
 
     B9:
@@ -569,26 +536,8 @@ class MultiLiveRoom
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         if (x0 == 0) goto B23;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (x0 == 0) goto B23;
-        // cmp x8, #1
-        if (ArmCondition.LT) goto B18;
-        _ = CP.Realtime.ServerTimestamp.CurrentTime;
-        if (x20 != 0) goto B21;
-        goto B23;
-
-    B18:
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        TimeUtility.GetCurrentTimestamp(/* … */);
+        MultiLive.MultiLiveRoomBase.GetTimestamp(/* … */);
         if (x20 == 0) goto B23;
-
-    B21:
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         if (x0 == 0) goto B23;
         CP.Realtime.SyncProperty.AddSendData(/* … */);

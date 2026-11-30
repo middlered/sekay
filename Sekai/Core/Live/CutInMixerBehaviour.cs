@@ -118,10 +118,8 @@ class CutInMixerBehaviour
 
     B18:
         if (x21 == 0) goto B24;
-        // fcmp d0, d8
-        if (ArmCondition.LT) goto B4;
-        // fcmp d0, d8
-        if (ArmCondition.HI) goto B4;
+        Core.Live.CutInClip.ContainsCutInOffScreenSimulate(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
         goto B23;
 
     B22:
@@ -181,10 +179,8 @@ class CutInMixerBehaviour
 
     B18:
         if (x21 == 0) goto B24;
-        // fcmp d0, d8
-        if (ArmCondition.LT) goto B4;
-        // fcmp d0, d8
-        if (ArmCondition.HI) goto B4;
+        Core.Live.CutInClip.ContainsMainOffScreenSimulate(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
         goto B23;
 
     B22:
@@ -242,7 +238,7 @@ class CutInMixerBehaviour
 
     private void SwitchCutIn(double time)
     {
-        // Generated implementations: 1, 72 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -267,7 +263,7 @@ class CutInMixerBehaviour
 
     B8:
         if (x8 == 0) goto B19;
-        // cmp w21, w9
+        // cmp w20, w9
         if (ArmCondition.HS) goto B20;
         if (w8 == 0) goto B16;
         Core.Live.CutInFlags.IsCutInActive(/* … */);
@@ -301,7 +297,7 @@ class CutInMixerBehaviour
 
     private void TransitionCutIn(double time)
     {
-        // Generated implementations: 1, 96 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -338,14 +334,14 @@ class CutInMixerBehaviour
         Core.Live.CutInFlags.IsCutInActive(/* … */);
         if (w0 == 0) goto B17;
 
-    B14:
-        if (x0 == 0) goto B18;
+    B21:
+        if (x8 == 0) goto B18;
         TailCall(Sekai.Core.Live.Component.CutInController.OnUpdateCutIn);
 
     B16:
         UnresolvedCall();
         Core.Live.CutInFlags.IsCutInActive(/* … */);
-        if (w0 != 0) goto B14;
+        if (w0 != 0) goto B21;
 
     B17:
         return;

@@ -258,20 +258,22 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
 
-    B8:
+    B16:
+        Multiplay.MultiLiveUtility.HideLoadScreen(/* … */);
         if (x8 != 0) goto B14;
         goto B3;
 
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B16;
 
     B11:
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
         CheerfulCarnival.MultiplayControllerBase<object>.Destroy(/* … */);
+        Multiplay.MultiLiveUtility.HideLoadScreen(/* … */);
         if (x8 == 0) goto B3;
 
     B14:
@@ -323,7 +325,7 @@ class ScreenLayerCheerfulCarnivalLiveLoading
     B2:
         if (x20 == 0) goto B16;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B17;
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
@@ -333,6 +335,12 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         return;
+
+    B17:
+        if (x8 == 0) goto B16;
+        MusicCollaborationUtility.IsCollaborationMusicOutOfTermError(/* … */);
+        if (w0 == 0) goto B7;
+        TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveLoading.OnErrorDisconnect);
 
     B7:
         if (w8 != 0) goto B9;
@@ -472,7 +480,7 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         System.Int64.ToString(/* … */);
         CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveLoading.UpdateProgress(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B23;
         if (x8 == 0) goto B25;
         if (x8 == 0) goto B26;
         CheerfulCarnival.CarnivalRoomBase.GetLiveId(/* … */);
@@ -494,14 +502,12 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B36;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        MusicCollaborationUtility.CreateCollaborationMusicOutOfTermErrorHandler(/* … */);
+        CP.API.APIUtility.SetErrorHandlingMessageChangeHandler(/* … */);
         return;
 
     B23:
         UnresolvedCall();
-
-    B24:
-        UnresolvedCall();
-        goto B61;
 
     B25:
         UnresolvedCall();
@@ -644,6 +650,9 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -653,51 +662,73 @@ class ScreenLayerCheerfulCarnivalLiveLoading
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B24;
-        if (x0 == 0) goto B24;
+        if (x8 == 0) goto B35;
+        if (x0 == 0) goto B35;
         CheerfulCarnival.CarnivalRoomBase.GetMusicId(/* … */);
-        if (x20 == 0) goto B24;
+        if (x20 == 0) goto B35;
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B24;
-        if (x20 == 0) goto B24;
+        if (x8 == 0) goto B35;
+        if (x20 == 0) goto B35;
         _ = CheerfulCarnival.CarnivalRoomBase.UniqueTeamId;
         CheerfulCarnival.CarnivalRoomBase.GetVersusRoomMembers(/* … */);
-        if (x8 == 0) goto B24;
-        if (x21 == 0) goto B24;
+        if (x8 == 0) goto B35;
+        if (x21 == 0) goto B35;
         _ = CheerfulCarnival.CarnivalRoomBase.UniqueVsTeamId;
         CheerfulCarnival.CarnivalRoomBase.GetVersusRoomMembers(/* … */);
-        if (x8 == 0) goto B24;
-        if (x22 == 0) goto B24;
+        if (x8 == 0) goto B35;
+        if (x22 == 0) goto B35;
         _ = CheerfulCarnival.CarnivalRoomBase.UniqueTeamId;
         CheerfulCarnival.CarnivalRoomBase.GetVerususRoomPartyMeta(/* … */);
-        if (x8 == 0) goto B24;
-        if (x23 == 0) goto B24;
+        if (x8 == 0) goto B35;
+        if (x23 == 0) goto B35;
         _ = CheerfulCarnival.CarnivalRoomBase.UniqueVsTeamId;
         CheerfulCarnival.CarnivalRoomBase.GetVerususRoomPartyMeta(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B24;
-        if (x8 == 0) goto B24;
-        if (x0 == 0) goto B24;
+        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B35;
+        if (x0 == 0) goto B35;
         MasterDataManager.GetMasterEvent(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x25 == 0) goto B24;
+        if (x25 == 0) goto B35;
         if (w8 != 0) goto B19;
         UnresolvedCall();
 
     B19:
         AssetBundleNames.GetCheerfulEventTeamImageBundleName(/* … */);
-        if (x24 == 0) goto B24;
+        if (x24 == 0) goto B35;
         AssetManager.LoadAssetBundle(/* … */);
         UnresolvedCall();
         CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveLoading.CreatePartyData(/* … */);
-        if (x8 == 0) goto B24;
-        if (x8 == 0) goto B24;
-        if (x0 == 0) goto B24;
+        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B35;
+        if (x0 == 0) goto B35;
         ScreenLayerCheerfulLiveCellPhone.SetupLoadingContent(/* … */);
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B35;
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        if (w8 == 0) goto B31;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B32;
+        goto B34;
+
+    B31:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B34;
+
+    B32:
+        if (x19 == 0) goto B35;
+        ScreenLayerHeader.HideScreen(/* … */);
+
+    B34:
         return;
 
-    B24:
+    B35:
         UnresolvedCall();
     }
 

@@ -203,17 +203,20 @@ class MoveSiteUseCannonActionState
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B33;
-        _ = Mysekai.MysekaiSiteModel.SiteCategory;
-        if (w0 == 0) goto B10;
+        if (x20 == 0) goto B53;
+        if (x8 == 0) goto B53;
+        if (x8 == 0) goto B53;
+        if (w8 == 0) goto B10;
         _ = Mysekai.Site.SiteManager.Instance;
-        _ = Mysekai.MysekaiSiteModel.SiteType;
-        if (x19 == 0) goto B33;
+        if (x8 == 0) goto B53;
+        if (x8 == 0) goto B53;
+        if (x0 == 0) goto B53;
         Mysekai.Site.SiteManager.GetSite(/* … */);
-        _ = Mysekai.MysekaiSiteModel.SiteCategory;
-        // cmp w0, #3
+        if (x8 == 0) goto B53;
+        if (x8 == 0) goto B53;
+        // cmp w9, #3
         if (ArmCondition.NE) goto B14;
-        if (x19 == 0) goto B22;
+        if (x19 == 0) goto B49;
         // cmp w11, w10
         if (ArmCondition.LO) goto B16;
         // cmp x10, x9
@@ -223,35 +226,31 @@ class MoveSiteUseCannonActionState
 
     B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B53;
         Mysekai.FixtureManager.GetHouseView(/* … */);
-        if (x0 == 0) goto B33;
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B53;
         _ = UnityEngine.Transform.position;
         return Result();
 
     B14:
-        if (x19 == 0) goto B22;
+        if (x19 == 0) goto B49;
 
     B16:
-        if (x9 == 0) goto B20;
+        if (x9 == 0) goto B47;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.EQ) goto B50;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B47:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B33;
+        if (x0 != 0) goto B51;
+        goto B53;
 
-    B21:
-        _ = Mysekai.MysekaiSiteModel.SitePosition;
-        return Result();
-
-    B22:
-        _ = Mysekai.MysekaiSiteModel.SiteType;
+    B49:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B34;
@@ -278,12 +277,13 @@ class MoveSiteUseCannonActionState
     B31:
         return Result();
 
-    B32:
+    B50:
         CallIndirect(x8);
-        if (x0 != 0) goto B21;
+        if (x0 == 0) goto B53;
 
-    B33:
-        UnresolvedCall();
+    B51:
+        if (x8 == 0) goto B53;
+        return Result();
 
     B34:
         UnresolvedCall();
@@ -297,6 +297,9 @@ class MoveSiteUseCannonActionState
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B26;
         goto B27;
+
+    B53:
+        UnresolvedCall();
     }
 
     private PlayerActionState GetEnterSiteCharacterState(MysekaiSiteModel nextSiteModel)
@@ -306,8 +309,9 @@ class MoveSiteUseCannonActionState
         Mysekai.Site.SiteManager.IsInHarvestSite(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
         if (x19 == 0) goto B11;
-        _ = Mysekai.MysekaiSiteModel.SiteCategory;
-        // cmp w0, #2
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        // cmp w8, #2
         if (ArmCondition.NE) goto B5;
         return Result();
 
@@ -317,8 +321,9 @@ class MoveSiteUseCannonActionState
         Mysekai.Site.SiteManager.IsDeliverySite(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B10;
         if (x19 == 0) goto B11;
-        _ = Mysekai.MysekaiSiteModel.SiteCategory;
-        // cmp w0, #3
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        // cmp w8, #3
         if (ArmCondition.NE) goto B10;
         return Result();
 
@@ -336,8 +341,9 @@ class MoveSiteUseCannonActionState
         Mysekai.Site.SiteManager.IsInHarvestSite(/* … */);
         if (w0 == 0) goto B4;
         if (x19 == 0) goto B11;
-        _ = Mysekai.MysekaiSiteModel.SiteCategory;
-        // cmp w0, #2
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        // cmp w8, #2
         if (ArmCondition.NE) goto B9;
 
     B4:
@@ -346,8 +352,9 @@ class MoveSiteUseCannonActionState
         Mysekai.Site.SiteManager.IsDeliverySite(/* … */);
         if (w0 == 0) goto B8;
         if (x19 == 0) goto B11;
-        _ = Mysekai.MysekaiSiteModel.SiteCategory;
-        // cmp w0, #3
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        // cmp w8, #3
         if (ArmCondition.NE) goto B10;
 
     B8:
@@ -381,8 +388,8 @@ class MoveSiteUseCannonActionState
 
     public UniTask OnMoveActionCore(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 7516 bytes, 498 blocks, 149 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x12
+        // Async MoveNext: 7612 bytes, 507 blocks, 152 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x13
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x7
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x7
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -391,6 +398,7 @@ class MoveSiteUseCannonActionState
         // Async call: Sekai.Mysekai.EffectManager.Emit x2
         // Async call: Sekai.Mysekai.FieldCamera.ChangeState x2
         // Async call: Sekai.Mysekai.FieldCameraEffectController.SetConcentrationLineActive x2
+        // Async call: Sekai.Mysekai.FixtureManager.HideAllTransparentBlock x1
         // Async call: Sekai.Mysekai.MoveSiteUseCannonActionState.ChangeEnvironment x1
         // Async call: Sekai.Mysekai.MoveSiteUseCannonActionState.CreateCannon x1
         // Async call: Sekai.Mysekai.MoveSiteUseCannonActionState.GetArrivePosition x1
@@ -399,7 +407,6 @@ class MoveSiteUseCannonActionState
         // Async call: Sekai.Mysekai.MoveSiteUseCannonActionState.SetRenderingEnabled x2
         // Async call: Sekai.Mysekai.MysekaiBGMManager.PlayBGMAsync x1
         // Async call: Sekai.Mysekai.MysekaiPlayerHUD.SetNameTextVisible x2
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SitePosition x1
         // Async call: Sekai.Mysekai.MysekaiTutorialUtility.FileterNavigateIcon x1
         // Async call: Sekai.Mysekai.MysekaiUtility.HideMysekaiMultiplayUI x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeAnimation x4
@@ -422,7 +429,7 @@ class MoveSiteUseCannonActionState
         // Async call: UnityEngine.Random.Range x1
         // Async call: UnityEngine.Transform.get_position x5
         // Async call: UnityEngine.Transform.set_position x1
-        // Generated implementations: 3, 7608 bytes total.
+        // Generated implementations: 3, 7704 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -438,11 +445,10 @@ class MoveSiteUseCannonActionState
 
     public UniTask OnSiteMoveEndAction(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 4172 bytes, 278 blocks, 115 conditional branches.
+        // Async MoveNext: 4192 bytes, 281 blocks, 117 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Sekai.Mysekai.HarvestUtility.ShowHarvestPointSummary x1
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteCategory x1
         // Async call: Sekai.Mysekai.Site.SiteManager.CanRemoveSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.ChangeCurrentSiteOnlyData x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetCurrentSite x1
@@ -451,7 +457,7 @@ class MoveSiteUseCannonActionState
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x6
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 4184 bytes total.
+        // Generated implementations: 2, 4204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -466,23 +472,21 @@ class MoveSiteUseCannonActionState
 
     public UniTask OnSiteMovePreAction(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 3332 bytes, 240 blocks, 101 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
+        // Async MoveNext: 3292 bytes, 239 blocks, 103 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.EffectManager.Stop x1
-        // Async call: Sekai.Mysekai.FixtureManager.HideAllTransparentBlock x1
         // Async call: Sekai.Mysekai.HarvestUtility.GetCurrentEventPoint x1
         // Async call: Sekai.Mysekai.HarvestUtility.SaveHarvestPoint x1
         // Async call: Sekai.Mysekai.MysekaiDropItemManager.AllCollectCollisionDropItemAsync x1
         // Async call: Sekai.Mysekai.MysekaiDropItemManager.get_Instance x1
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteCategory x2
         // Async call: Sekai.Mysekai.MysekaiTutorialUtility.HideNavigationIcon x1
         // Async call: Sekai.Mysekai.Site.SiteManager.AddSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetCurrentSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x3
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
-        // Generated implementations: 2, 3344 bytes total.
+        // Generated implementations: 2, 3304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

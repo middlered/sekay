@@ -215,27 +215,27 @@ class StageManager
         Core.Streaming.StreamingLivePerformanceController.BindShortTimeline<object>(/* … */);
         if (x0 == 0) goto B66;
         Core.Streaming.StreamingLivePerformanceController.BindShortTimeline(/* … */);
-        if (x0 == 0) goto B66;
-        _ = Core.Streaming.StreamingLiveController.MobAvatarManager;
-        if (x0 == 0) goto B35;
-        if (x20 != 0) goto B36;
+        if (x8 == 0) goto B66;
+        if (x8 == 0) goto B66;
+        if (x8 == 0) goto B72;
+        if (x0 != 0) goto B73;
         goto B66;
 
-    B35:
-        if (x20 == 0) goto B66;
+    B72:
+        if (x0 == 0) goto B66;
 
-    B36:
+    B73:
         Core.Streaming.StreamingLivePerformanceController.BindShortTimeline<object>(/* … */);
-        if (x0 == 0) goto B66;
-        _ = Core.Streaming.StreamingLiveController.MobAvatarManager;
-        if (x0 == 0) goto B40;
-        if (x20 != 0) goto B41;
+        if (x8 == 0) goto B66;
+        if (x8 == 0) goto B66;
+        if (x8 == 0) goto B77;
+        if (x0 != 0) goto B78;
         goto B66;
 
-    B40:
-        if (x20 == 0) goto B66;
+    B77:
+        if (x0 == 0) goto B66;
 
-    B41:
+    B78:
         Core.Streaming.StreamingLivePerformanceController.BindShortTimeline<object>(/* … */);
         Core.Streaming.StageManager.BindCommonComponentsToShortTimeline(/* … */);
         if (x8 == 0) goto B66;
@@ -450,11 +450,11 @@ class StageManager
         goto B73;
 
     B55:
-        if (x8 == 0) goto B61;
+        if (x8 == 0) goto B75;
 
     B57:
         // cmp x23, x9
-        if (ArmCondition.GE) goto B61;
+        if (ArmCondition.GE) goto B75;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x21 == 0) goto B73;
@@ -462,9 +462,9 @@ class StageManager
         if (x8 != 0) goto B57;
         goto B73;
 
-    B61:
-        if (x0 == 0) goto B73;
-        _ = Core.Streaming.StreamingLiveController.CharacterManager;
+    B75:
+        if (x8 == 0) goto B73;
+        if (x8 == 0) goto B73;
         if (x0 == 0) goto B73;
         Core.Streaming.CharacterManager.BindTimeline(/* … */);
         UnresolvedCall();
@@ -600,7 +600,7 @@ class StageManager
     B11:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 != 0) goto B15;
+        if (x0 != 0) goto B25;
         goto B23;
 
     B13:
@@ -610,7 +610,7 @@ class StageManager
         CallIndirect(x8);
         if (x0 == 0) goto B23;
 
-    B15:
+    B25:
         _ = Core.Streaming.StreamingLiveController.MusicManipulator;
         if (x0 == 0) goto B23;
         if (x9 == 0) goto B20;
@@ -823,17 +823,13 @@ class StageManager
         CallIndirect(x8);
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StageManager.<UnloadUnusedAssetsAndGcCollectCoroutine>d__99>(/* … */);
-        if (x20 == 0) goto B6;
+        CallConstructor<System.Object>(/* … */);
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B6:
-        UnresolvedCall();
     }
 
     private string PathResolveFunc(string videoName, MovieType movieType)
@@ -1103,25 +1099,21 @@ class StageManager
     private IEnumerator PreLoadMovieMaterialManager(StreamingLiveData data)
     {
         // Generated implementations: 6, 568 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StageManager.<PreLoadMovieMaterialManager>d__60>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public void PreLoadMusic(int musicSetListIndex, Action onStop, Action onPause, Action onResume)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 152 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1129,9 +1121,9 @@ class StageManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StageManager.<>c__DisplayClass78_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
@@ -1399,8 +1391,8 @@ class StageManager
     B2:
         if (x0 == 0) goto B24;
         Core.Rendering.RenderLightingInterface.Reset(/* … */);
-        if (x0 == 0) goto B24;
-        _ = Core.Streaming.StreamingLiveController.CharacterManager;
+        if (x8 == 0) goto B24;
+        if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
         Core.Streaming.CharacterManager.BindTimeline(/* … */);
         if (x0 == 0) goto B24;
@@ -1578,7 +1570,7 @@ class StageManager
         // cmp x22, x8
         if (ArmCondition.GE) goto B34;
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StageManager.<>c__DisplayClass54_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B39;
         // cmp x22, x9
         if (ArmCondition.HS) goto B40;
@@ -1923,13 +1915,12 @@ class StageManager
         Core.Streaming.MovieMaterialManager.Setup(/* … */);
         if (x0 == 0) goto B14;
         Core.Streaming.MovieMaterialManager.Setup(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B12:
+    B15:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StageManager.<PreLoadMovieMaterialManager>d__60>(/* … */);
-        if (x21 == 0) goto B14;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -2120,9 +2111,9 @@ class StageManager
         Core.Streaming.StreamingLivePerformanceController.ResetTimeline(/* … */);
         if (x0 == 0) goto B39;
         Core.Streaming.StreamingLivePerformanceController.UnbindTimeline(/* … */);
-        if (x0 == 0) goto B39;
-        _ = Core.Streaming.StreamingLiveController.CharacterManager;
-        if (x0 == 0) goto B39;
+        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B39;
         if (x22 == 0) goto B39;
         // cmp w8, #1
         if (ArmCondition.LT) goto B18;
@@ -2399,33 +2390,25 @@ class StageManager
 
     public void UnloadUnusedAssets(bool isUnloadAssets = true, bool isGcCollect = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StageManager.<UnloadUnusedAssetsAndGcCollectCoroutine>d__99>(/* … */);
-        if (x22 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B4:
-        UnresolvedCall();
     }
 
     private IEnumerator UnloadUnusedAssetsAndGcCollectCoroutine(bool isUnloadAssets, bool isGcCollect)
     {
         // Generated implementations: 6, 440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StageManager.<UnloadUnusedAssetsAndGcCollectCoroutine>d__99>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     private void UnloadUnusedAssetsFromStageIntensity(float intensity)
@@ -2442,17 +2425,13 @@ class StageManager
         return;
 
     B5:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StageManager.<UnloadUnusedAssetsAndGcCollectCoroutine>d__99>(/* … */);
-        if (x20 == 0) goto B9;
+        CallConstructor<System.Object>(/* … */);
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B9:
-        UnresolvedCall();
     }
 
     public void UpdateCharacterSpotlight(int index, float intensity)
@@ -2575,13 +2554,12 @@ class StageManager
         if (ArmCondition.EQ) goto B13;
         // fcmp s0, s1
         if (ArmCondition.LT) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StageManager.<UnloadUnusedAssetsAndGcCollectCoroutine>d__99>(/* … */);
-        if (x20 == 0) goto B14;
+        CallConstructor<System.Object>(/* … */);
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B13:
@@ -2629,13 +2607,12 @@ class StageManager
         return;
 
     B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StageManager.<UnloadUnusedAssetsAndGcCollectCoroutine>d__99>(/* … */);
-        if (x20 == 0) goto B11;
+        CallConstructor<System.Object>(/* … */);
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B11:

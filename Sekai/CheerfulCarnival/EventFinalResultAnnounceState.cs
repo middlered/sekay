@@ -5,7 +5,8 @@ class EventFinalResultAnnounceState
 {
     public EventFinalResultAnnounceState(ScreenLayerCheerfulCarnivalTop owner, EventMainState parent)
     {
-        CallConstructor<CheerfulCarnival.EventTopBase>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         TailCall(Unresolved);
     }
 
@@ -21,8 +22,12 @@ class EventFinalResultAnnounceState
         if (x0 == 0) goto B17;
         _ = CheerfulCarnival.MasterCheerfulCarnivalResultReward.TermType;
         if (x8 == 0) goto B17;
+        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B17;
+        // cmp w0, w9
+        if (ArmCondition.HS) goto B24;
         if (x0 == 0) goto B17;
-        CheerfulCarnival.TopController.ShowResult(/* … */);
+        CheerfulCarnival.ResultScheduleUnit.ShowResult(/* … */);
         if (x8 == 0) goto B13;
         if ((w8 & (1UL << 0)) == 0) goto B14;
 
@@ -35,7 +40,7 @@ class EventFinalResultAnnounceState
     B11:
         if (x19 == 0) goto B17;
 
-    B12:
+    B23:
         TailCall(Sekai.CheerfulCarnival.EventMainState.ChangeStateTo);
 
     B13:
@@ -52,15 +57,18 @@ class EventFinalResultAnnounceState
 
     B16:
         UnresolvedCall();
-        if (x19 != 0) goto B12;
+        if (x19 != 0) goto B23;
 
     B17:
+        UnresolvedCall();
+
+    B24:
         UnresolvedCall();
     }
 
     public override void OnEnterd(object[] args)
     {
-        // Generated implementations: 2, 1140 bytes total.
+        // Generated implementations: 2, 1128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -74,7 +82,6 @@ class EventFinalResultAnnounceState
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
-        CheerfulCarnival.EventTopBase.OnEnterd(/* … */);
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -92,15 +99,15 @@ class EventFinalResultAnnounceState
         if (x0 == 0) goto B18;
         CheerfulCarnival.TeamResultController.PlayAnimation(/* … */);
         if (x8 == 0) goto B18;
-        if (x0 == 0) goto B18;
-        _ = CheerfulCarnival.TeamResultController.OnSelectedScreenButton;
+        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B18;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         if (x21 == 0) goto B18;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x8 == 0) goto B18;
-        if (x0 == 0) goto B18;
-        _ = CheerfulCarnival.TeamResultController.OnSelectedSkipButton;
+        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B18;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         if (x19 == 0) goto B18;
@@ -112,18 +119,18 @@ class EventFinalResultAnnounceState
 
     public override void OnExit()
     {
-        CheerfulCarnival.EventTopBase.OnExit(/* … */);
         if (x8 == 0) goto B9;
-        if (x0 == 0) goto B9;
-        CheerfulCarnival.TeamResultController.ClearRegisteredData(/* … */);
+        if (x20 == 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
         if (x8 == 0) goto B9;
-        if (x0 == 0) goto B9;
-        _ = CheerfulCarnival.TeamResultController.OnSelectedScreenButton;
+        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         if (x8 == 0) goto B9;
-        if (x0 == 0) goto B9;
-        _ = CheerfulCarnival.TeamResultController.OnSelectedSkipButton;
+        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         TailCall(UnityEngine.Events.UnityEventBase.RemoveAllListeners);
 

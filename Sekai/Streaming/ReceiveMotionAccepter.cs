@@ -66,34 +66,29 @@ class ReceiveMotionAccepter
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B15;
-        // cmp w25, #1
-        if (ArmCondition.LT) goto B15;
+        if (x19 == 0) goto B24;
+        // cmp w24, #1
+        if (ArmCondition.LT) goto B24;
 
-    B5:
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
+    B20:
+        Streaming.MotionCaptureData.get_Item(/* … */);
         if (x0 == 0) goto B16;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B16;
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
     B11:
         Streaming.ReceiveUtility.UpdateTimeStamp(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B13:
+    B22:
         Streaming.CharacterCaptureDataCache.GetCache(/* … */);
-        if (x24 == 0) goto B16;
+        if (x23 == 0) goto B16;
         Streaming.ThreadSafeCacheQueue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
-        // cmp w25, w21
-        if (ArmCondition.NE) goto B5;
+        // cmp w24, w21
+        if (ArmCondition.NE) goto B20;
 
-    B15:
+    B24:
         // cmp x19, #0
         return Result();
 
@@ -540,12 +535,12 @@ class ReceiveMotionAccepter
         if (x0 == 0) goto B31;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         if (w0 == 0) goto B10;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B33;
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (w8 != 0) goto B9;
         goto B11;
 
-    B8:
+    B33:
         UnresolvedCall();
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (w8 == 0) goto B11;

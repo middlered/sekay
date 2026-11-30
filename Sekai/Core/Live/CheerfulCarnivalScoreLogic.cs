@@ -5,7 +5,7 @@ class CheerfulCarnivalScoreLogic
 {
     public CheerfulCarnivalScoreLogic(LiveBundleBuildData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13,7 +13,7 @@ class CheerfulCarnivalScoreLogic
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -29,8 +29,7 @@ class CheerfulCarnivalScoreLogic
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<Core.Live.ScoreLogic>(/* … */);
         TailCall(Sekai.Multiplay.MultiLiveUtility.GetFeverModeParameter);
     }
 
@@ -211,32 +210,8 @@ class CheerfulCarnivalScoreLogic
 
     public override void LifeRecovery(int recoveryValue)
     {
-        if (x8 == 0) goto B12;
-        if (w8 == 0) goto B3;
-
-    B2:
+        Core.Live.ScoreLogic.LifeRecovery(/* … */);
         TailCall(Sekai.Core.Live.CheerfulCarnivalScoreLogic.UpdateLiveScore);
-
-    B3:
-        // cmp w20, #1
-        if (ArmCondition.LT) goto B6;
-        if (x8 == 0) goto B12;
-        // cmp w9, w8
-
-    B6:
-        if (x21 == 0) goto B2;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B2;
-
-    B9:
-        if (x0 == 0) goto B12;
-        CallIndirect(x9);
-        // cmp x22, x8
-        if (ArmCondition.LT) goto B9;
-        goto B2;
-
-    B12:
-        UnresolvedCall();
     }
 
     public void LotteryPraiseTarget(float time, Action<string, int, int, float> callback)
@@ -418,7 +393,7 @@ class CheerfulCarnivalScoreLogic
         if (x8 == 0) goto B64;
         System.Int64.ToString(/* … */);
         UnresolvedCall();
-        if (x24 == 0) goto B10;
+        if (x27 == 0) goto B10;
         // cmp w11, w9
         if (ArmCondition.HS) goto B12;
         // cmp w11, w9
@@ -514,7 +489,7 @@ class CheerfulCarnivalScoreLogic
         UnresolvedCall();
 
     B45:
-        if (x27 != 0) goto B49;
+        if (x27 != 0) goto B67;
         if (w9 != 0) goto B48;
         UnresolvedCall();
 
@@ -523,17 +498,17 @@ class CheerfulCarnivalScoreLogic
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B49:
+    B67:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.LastOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         Multiplay.MultiLiveUtility.CalcComboCountWhileFeverBegin(/* … */);
-        if (w8 != 0) goto B51;
+        if (w8 != 0) goto B68;
         UnresolvedCall();
 
-    B51:
-        if (x26 != 0) goto B55;
+    B68:
+        if (x27 != 0) goto B55;
         if (w9 != 0) goto B54;
         UnresolvedCall();
 
@@ -546,11 +521,11 @@ class CheerfulCarnivalScoreLogic
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B57;
+        if (w8 != 0) goto B69;
         UnresolvedCall();
 
-    B57:
-        if (x24 != 0) goto B61;
+    B69:
+        if (x25 != 0) goto B61;
         if (w9 != 0) goto B60;
         UnresolvedCall();
 
@@ -563,10 +538,10 @@ class CheerfulCarnivalScoreLogic
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Max(/* … */);
         System.Linq.Enumerable.Min(/* … */);
-        if (w8 != 0) goto B63;
+        if (w8 != 0) goto B70;
         UnresolvedCall();
 
-    B63:
+    B70:
         Core.Live.ScoreLogic.Setup(/* … */);
         Core.Live.CheerfulCarnivalScoreLogic.UpdateLiveScore(/* … */);
         return;
@@ -582,12 +557,12 @@ class CheerfulCarnivalScoreLogic
     {
         if (x1 == 0) goto B5;
         CallIndirect(x9);
-        if (w0 == 0) goto B4;
+        if (w0 == 0) goto B6;
         _ = Live.NoteBase.Result;
         // cmp w0, #6
-        if (ArmCondition.LT) goto B4;
+        if (ArmCondition.LT) goto B6;
 
-    B4:
+    B6:
         Core.Live.ScoreLogic.UpdateCombo(/* … */);
         TailCall(Sekai.Core.Live.CheerfulCarnivalScoreLogic.UpdateLiveScore);
 

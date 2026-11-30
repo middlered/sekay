@@ -5,15 +5,15 @@ class MultiSkillLogic
 {
     public MultiSkillLogic(string liveId, bool isTournamentScoreCalculate)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Live.SkillLogic>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
     }
 
@@ -31,14 +31,14 @@ class MultiSkillLogic
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B49;
         if (x0 == 0) goto B42;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B39;
+        if (w0 == 0) goto B49;
         if (x0 == 0) goto B42;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B22;
-        if (x21 == 0) goto B42;
+        if (w0 == 0) goto B24;
+        if (x2 == 0) goto B42;
         if (w8 != 0) goto B10;
         UnresolvedCall();
 
@@ -55,56 +55,39 @@ class MultiSkillLogic
     B14:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B24;
-        if (x21 == 0) goto B42;
+        if (x2 == 0) goto B42;
         if (x9 == 0) goto B42;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B40;
+        if (ArmCondition.LT) goto B50;
 
     B19:
         if (x10 == 0) goto B42;
         if (ArmCondition.NE) goto B19;
-        goto B25;
-
-    B22:
-        if (x23 != 0) goto B26;
-        goto B31;
+        goto B46;
 
     B24:
 
-    B25:
-        if (x23 == 0) goto B31;
-
-    B26:
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B31;
-
-    B28:
-        if (x0 == 0) goto B42;
-        CallIndirect(x9);
-        // cmp x24, x8
-        if (ArmCondition.LT) goto B28;
-
-    B31:
-        if (x21 == 0) goto B42;
+    B46:
+        Core.Live.LiveViewExt.UpdateMultiLiveSkill(/* … */);
+        if (x8 == 0) goto B42;
 
     B33:
         if (x8 == 0) goto B42;
-        // cmp x22, x9
+        // cmp x21, x9
         if (ArmCondition.GE) goto B37;
         CallIndirect(x9);
-        if (x21 != 0) goto B33;
+        if (x8 != 0) goto B33;
         goto B42;
 
     B37:
         if (x0 == 0) goto B42;
         UnresolvedCall();
 
-    B39:
+    B49:
         return;
 
-    B40:
-        if (x23 != 0) goto B26;
-        goto B31;
+    B50:
+        goto B46;
 
     B42:
         UnresolvedCall();
@@ -214,12 +197,12 @@ class MultiSkillLogic
     B7:
         UnresolvedCall();
         if (w8 == 0) goto B10;
-        if (x22 != 0) goto B14;
+        if (x22 != 0) goto B32;
         goto B11;
 
     B10:
         UnresolvedCall();
-        if (x22 != 0) goto B14;
+        if (x22 != 0) goto B32;
 
     B11:
         if (w9 != 0) goto B13;
@@ -230,7 +213,7 @@ class MultiSkillLogic
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B14:
+    B32:
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
         Core.Live.SkillLogic.ConvertUserLiveIdToSkillSeed(/* … */);
         if (x27 == 0) goto B31;

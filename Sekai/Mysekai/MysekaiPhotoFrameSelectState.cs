@@ -37,11 +37,8 @@ class MysekaiPhotoFrameSelectState
 
     public void Dispose()
     {
-        if (x19 == 0) goto B3;
-        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
-        if (x8 == 0) goto B3;
-        Extensions.TransformExtensions.DestroyAllChildren(/* … */);
-        TailCall(Unresolved);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Mysekai.MysekaiSelectFrameView.Dispose);
 
     B3:
         UnresolvedCall();
@@ -61,26 +58,13 @@ class MysekaiPhotoFrameSelectState
         Mysekai.MysekaiUtility.EnableGestureLayer(/* … */);
         if (x0 == 0) goto B14;
         Mysekai.MysekaiSelectFrameView.Refresh(/* … */);
-        if (x20 == 0) goto B14;
         if (x0 == 0) goto B14;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        Mysekai.MysekaiSelectFrameView.Show(/* … */);
         if (x0 == 0) goto B14;
-        UnityEngine.CanvasGroup.set_interactable(/* … */);
+        Mysekai.MysekaiSelectFrameView.InitToken(/* … */);
         if (x0 == 0) goto B14;
-        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        if (x8 == 0) goto B14;
-        Extensions.CancellationTokenSourceExtensions.SafeCreate(/* … */);
-        if (x19 == 0) goto B14;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        return;
+        Mysekai.MysekaiSelectFrameView.PlayPhotoShotAnimation(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
 
     B14:
         UnresolvedCall();
@@ -88,13 +72,8 @@ class MysekaiPhotoFrameSelectState
 
     public void OnExit()
     {
-        if (x19 == 0) goto B5;
         if (x0 == 0) goto B5;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B5;
-        UnityEngine.CanvasGroup.set_interactable(/* … */);
-        if (x0 == 0) goto B5;
-        TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
+        TailCall(Sekai.Mysekai.MysekaiSelectFrameView.Hide);
 
     B5:
         UnresolvedCall();

@@ -197,14 +197,41 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     private bool IsShowPrivateRoomContent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
 
-    B2:
-        _ = SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.IsPrivateRoom;
-        if (w0 == 0) goto B13;
+    B21:
+        if (w8 == 0) goto B15;
+
+    B22:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B26;
+
+    B12:
+
+    B23:
+        return Result();
+
+    B24:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+
+    B25:
+        UnresolvedCall();
+        if (w8 != 0) goto B22;
+
+    B15:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B12;
+
+    B26:
+        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B23;
+        _ = SuperVirtualLive.RoomBase.MyPlayerIsPurePrivateRoomMember;
+        if (w0 == 0) goto B23;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -213,7 +240,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         if (x0 == 0) goto B18;
         ScreenManager.GetCurrentUIScreenType(/* … */);
         // cmp w0, #0xca
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B32;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -221,30 +248,28 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B18;
         ScreenManager.GetLayerComponent<object>(/* … */);
-        if (w8 == 0) goto B15;
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
-
-    B12:
-
-    B13:
         return Result();
 
-    B14:
-        // cmn w8, #2
-        // cmp w0, #0x59
-        // ccmp w0, w9, #4, ne
+    B32:
         // cmp w0, #0x5f
+        if (ArmCondition.LE) goto B35;
+        // cmn w8, #2
         return Result();
-
-    B15:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B12;
 
     B16:
         if (x19 == 0) goto B18;
         TailCall(Sekai.ScreenLayerCollectionGachaSpinAnimation.IsShowPrivateRoomContent);
+
+    B35:
+        // cmp w0, #0x59
+        // ccmp w0, w8, #4, ne
+        return Result();
 
     B18:
         UnresolvedCall();
@@ -1160,8 +1185,8 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        goto B18;
 
     B4:
         UnresolvedCall();
@@ -1170,15 +1195,38 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
 
-    B6:
-        if (x8 == 0) goto B12;
-        if (x8 == 0) goto B11;
+    B13:
+        if (x20 == 0) goto B12;
+        if (x8 == 0) goto B18;
         if (x8 == 0) goto B12;
         // cmp w8, #3
-        if (ArmCondition.NE) goto B11;
-        _ = SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.IsPrivateRoom;
+        if (ArmCondition.NE) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+        if (w8 == 0) goto B20;
+
+    B16:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B21;
+        goto B11;
+
+    B18:
+        return Result();
+
+    B19:
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
+
+    B20:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B11;
+
+    B21:
+        if (x8 == 0) goto B12;
+        if (x0 == 0) goto B11;
+        _ = SuperVirtualLive.RoomBase.MyPlayerIsPurePrivateRoomMember;
         return Result();
 
     B11:
@@ -1196,7 +1244,7 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B13;
+        goto B17;
 
     B4:
         UnresolvedCall();
@@ -1205,25 +1253,14 @@ class ScreenLayerSuperVirtualLiveLobbyHeader
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B17;
 
     B6:
         if (x8 == 0) goto B14;
-        if (x19 == 0) goto B13;
-        _ = CP.Realtime.Room.MyPlayer;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-        UnresolvedCall();
+        if (x0 == 0) goto B17;
+        TailCall(Sekai.SuperVirtualLive.RoomBase.get_MyPlayerIsPurePrivateRoomMember);
 
-    B10:
-        if (x20 == 0) goto B13;
-        if (x0 == 0) goto B14;
-        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        // cmp w9, #1
-        // ccmp w8, #1, #0, eq
-        return Result();
-
-    B13:
+    B17:
         return Result();
 
     B14:

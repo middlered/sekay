@@ -5,15 +5,7 @@ class MysekaiAreaToneView
 {
     public MysekaiAreaToneView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Mysekai.HarvestBaseView..ctor);
     }
 
     public void BoostOrEnhanceStaminaDamageEffect()
@@ -49,7 +41,8 @@ class MysekaiAreaToneView
     public override void Dispose()
     {
         Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
-        TailCall(Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose);
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        TailCall(Sekai.Mysekai.HarvestBaseView.Dispose);
     }
 
     public override void ForceChangeAfterObject()
@@ -149,15 +142,25 @@ class MysekaiAreaToneView
 
     public override void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         Mysekai.HarvestBaseView.Setup(/* … */);
-        _ = Mysekai.HarvestObjectDataManager.Instance;
-        if (x0 == 0) goto B6;
-        Mysekai.HarvestObjectDataManager.GetHarvestObjectModel(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (x21 != 0) goto B11;
+        UnresolvedCall();
+        CallConstructor<Mysekai.HarvestObjectDataManager>(/* … */);
+        UnresolvedCall();
+        if (x21 == 0) goto B6;
+
+    B11:
+        Mysekai.HarvestObjectDataManager.GetHarvestObjectPresenter(/* … */);
         if (x0 == 0) goto B5;
+        if (x8 == 0) goto B5;
         System.String.Concat(/* … */);
         UnresolvedCall();
 

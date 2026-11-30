@@ -77,8 +77,6 @@ class CutInTrack
         if (x0 == 0) goto B55;
         goto B19;
 
-    B17:
-
     B18:
         if (x19 == 0) goto B55;
 
@@ -121,22 +119,22 @@ class CutInTrack
         if (ArmCondition.HS) goto B38;
 
     B36:
-        if (w8 != 0) goto B40;
+        if (w8 != 0) goto B74;
         goto B39;
 
     B38:
         // cmp x10, x9
-        if (w8 != 0) goto B40;
+        if (w8 != 0) goto B74;
 
     B39:
         UnresolvedCall();
 
-    B40:
+    B74:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B18;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
         if (x20 == 0) goto B58;
-        _ = UnityEngine.Timeline.TimelineClip.end;
-        goto B17;
+        Core.Live.CutInClip.Setup(/* … */);
+        goto B18;
 
     B43:
         if (x20 == 0) goto B51;

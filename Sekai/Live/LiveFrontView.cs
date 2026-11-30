@@ -173,16 +173,24 @@ class LiveFrontView
 
     public override void MusicStart(float time)
     {
-        // Generated implementations: 1, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 336 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B7;
+        UnresolvedCall();
         Live.LiveFrontView.UpdateSpriteAlpha(/* … */);
         UnresolvedCall();
         CallConstructor<CP.Tween.Callback>(/* … */);
         TailCall(CP.DelayCall.Reserve);
+
+    B7:
+        UnresolvedCall();
     }
 
     private void OnConsecutiveAutoLiveFinish()
@@ -284,15 +292,8 @@ class LiveFrontView
         Live.LiveFrontView.UpdateSpriteAlpha(/* … */);
         if (x0 == 0) goto B6;
         Core.Live.CutinManager.Load(/* … */);
-        if (x19 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        Live.SkillView.LoadSkillParticle(/* … */);
-        UnresolvedCall();
         if (x0 == 0) goto B6;
-        TailCall(UnityEngine.ParticleSystem.Stop);
+        TailCall(Sekai.Live.SkillView.Load);
 
     B6:
         UnresolvedCall();
@@ -322,27 +323,8 @@ class LiveFrontView
 
     public override void OnUnload()
     {
-        if (x8 == 0) goto B16;
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B6;
-
-    B3:
-        if (x20 != 0) goto B7;
-        goto B16;
-
-    B5:
-        UnresolvedCall();
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B3;
-
-    B6:
-        UnresolvedCall();
-        if (x20 == 0) goto B16;
-
-    B7:
-        AssetManager.Dispose(/* … */);
+        if (x0 == 0) goto B16;
+        TapEffectView.Dispose(/* … */);
         if (x8 == 0) goto B16;
         if ((w8 & (1UL << 0)) == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -364,6 +346,8 @@ class LiveFrontView
 
     B14:
         AssetManager.Dispose(/* … */);
+        if (x0 == 0) goto B16;
+        Live.SkillView.Unload(/* … */);
         if (x0 == 0) goto B16;
         TailCall(Sekai.Core.Live.CutinManager.Unload);
 
@@ -391,6 +375,41 @@ class LiveFrontView
 
     B10:
         UnresolvedCall();
+    }
+
+    private void PlayStartVoice(int durationScale)
+    {
+        // Generated implementations: 1, 176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        if (w8 == 0) goto B7;
+        if (x20 != 0) goto B11;
+        goto B8;
+
+    B6:
+        return;
+
+    B7:
+        UnresolvedCall();
+        if (x20 != 0) goto B11;
+
+    B8:
+        if (w9 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        UnresolvedCall();
+
+    B11:
+        TailCall(DG.Tweening.DOVirtual.DelayedCall);
     }
 
     public override void Result(LiveResultAnimationType animationType)
@@ -488,11 +507,8 @@ class LiveFrontView
         if (x8 == 0) goto B61;
         if (x0 == 0) goto B61;
         ScoreView.Setup(/* … */);
-        if (x21 == 0) goto B61;
         if (x0 == 0) goto B61;
-        UnityEngine.Renderer.set_enabled(/* … */);
-        if (x0 == 0) goto B61;
-        UnityEngine.Renderer.set_enabled(/* … */);
+        Live.SkillView.Setup(/* … */);
         if (x20 == 0) goto B61;
         if (x8 == 0) goto B61;
         if (x0 == 0) goto B61;
@@ -576,7 +592,7 @@ class LiveFrontView
         if (w8 == 0) goto B53;
 
     B47:
-        if (x23 != 0) goto B57;
+        if (x23 != 0) goto B65;
         goto B54;
 
     B49:
@@ -595,7 +611,7 @@ class LiveFrontView
 
     B53:
         UnresolvedCall();
-        if (x23 != 0) goto B57;
+        if (x23 != 0) goto B65;
 
     B54:
         if (w9 != 0) goto B56;
@@ -606,19 +622,24 @@ class LiveFrontView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B57:
+    B65:
         System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         Live.LiveFrontView.UpdateSpriteAlpha(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B59;
-        goto B60;
-
-    B59:
-
-    B60:
+        if (x20 == 0) goto B69;
         AnotherCutInUtility.IsCutInEnable(/* … */);
+        if (x8 == 0) goto B61;
+        // cmp w9, #0
+        // ccmp w8, #1, #0, eq
+        if (x9 == 0) goto B61;
+
+    B68:
         return;
+
+    B69:
+        AnotherCutInUtility.IsCutInEnable(/* … */);
+        if (x9 != 0) goto B68;
 
     B61:
         UnresolvedCall();
@@ -827,24 +848,14 @@ class LiveFrontView
 
     public override void UpdateSkill(SkillData skillData, float time, LiveScore score, bool isEncore)
     {
-        if (x23 == 0) goto B6;
-        if (x1 == 0) goto B6;
-        if (x8 == 0) goto B6;
-
-    B4:
-        // cmp x24, x9
-        if (ArmCondition.GE) goto B7;
-        CallConstructor<Core.Live.ActiveSkill>(/* … */);
-        Live.SkillView.AddSkill(/* … */);
-        if (x8 != 0) goto B4;
-
-    B6:
-        UnresolvedCall();
-
-    B7:
+        if (x0 == 0) goto B6;
+        Live.SkillView.UpdateSkill(/* … */);
         if (x0 == 0) goto B6;
         Core.Live.CutinManager.PlaySkill(/* … */);
         return;
+
+    B6:
+        UnresolvedCall();
     }
 
     private void UpdateSpriteAlpha(float alpha)

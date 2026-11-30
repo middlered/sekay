@@ -311,8 +311,8 @@ class StreamingLiveMessageBalloon
 
     private void PlayTween(Vector3 stageCenterPosition, Vector3 displayPosition, float displaySec, Action onFinished)
     {
-        // Generated implementations: 2, 236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 240 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -321,9 +321,9 @@ class StreamingLiveMessageBalloon
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveMessageBalloon.<>c__DisplayClass52_0>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
@@ -374,8 +374,8 @@ class StreamingLiveMessageBalloon
 
     private void PlayTweenOtherPlayer(Vector3 displayPosition, float displaySec, CancellationToken ct)
     {
-        // Generated implementations: 2, 248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 260 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -384,9 +384,9 @@ class StreamingLiveMessageBalloon
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.StreamingLiveMessageBalloon.<>c__DisplayClass53_0>(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
@@ -494,12 +494,14 @@ class StreamingLiveMessageBalloon
 
     private UniTask SetupAsOtherPlayerMessageAsync(MasterVirtualLiveCheerMessage master, string userName, string userId, VirtualLiveCurrencyType currencyType, int quantity, string message, StreamingLiveBalloonGrid balloonGrid, Transform playerTransform, float worldPositionScale, Vector3 stagePositionOffset, Vector3 displayPositionOffset, float displayDelayTime, Func<float> balloonZoomScaleFunc, Func<float> playerDistanceFunc, CancellationToken ct)
     {
-        // Async MoveNext: 2680 bytes, 196 blocks, 70 conditional branches.
+        // Async MoveNext: 2616 bytes, 189 blocks, 66 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.AssetBundleNames.GetVirtualLiveCheerMessageBalloonBundleName x1
         // Async call: Sekai.AssetBundleUtility.LoadAsset<object> x1
-        // Async call: Sekai.AtlasImage.set_SpriteName x1
+        // Async call: Sekai.Core.Streaming.StreamingLiveBalloonGrid.SetReserve x2
+        // Async call: Sekai.Core.Streaming.StreamingLiveBalloonGrid.Use x1
         // Async call: Sekai.Core.Streaming.StreamingLiveMessageBalloon.PlayTweenOtherPlayer x1
+        // Async call: Sekai.Core.Streaming.StreamingLiveMessageBalloon.SetCurrencyImage x1
         // Async call: System.Int32.ToString x2
         // Async call: System.String.Concat x1
         // Async call: System.String.IsNullOrEmpty x1
@@ -517,7 +519,7 @@ class StreamingLiveMessageBalloon
         // Async call: UnityEngine.Transform.SetAsLastSibling x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Async call: UnityEngine.UI.Image.set_sprite x1
-        // Generated implementations: 2, 2692 bytes total.
+        // Generated implementations: 2, 2628 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

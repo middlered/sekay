@@ -1086,7 +1086,6 @@ class ScreenLayerLiveArchiveShop
         if (w9 == 0) goto B40;
         if (x0 == 0) goto B39;
         _ = MasterPaidVirtualLive.PaidVirtualLiveType;
-        // cmp w0, #0
         if (x22 == 0) goto B39;
         TailCall(Sekai.PaidVirtualLiveBuyConfirmDialog.Setup);
 

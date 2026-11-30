@@ -5,12 +5,12 @@ class RenderColorLUTClip
 {
     public RenderColorLUTClip()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<LivePerformance.RenderColorLUTBehaviour>(/* … */);
+        CallConstructor<UnityEngine.Playables.PlayableBehaviour>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.Playables.PlayableAsset..ctor);
     }

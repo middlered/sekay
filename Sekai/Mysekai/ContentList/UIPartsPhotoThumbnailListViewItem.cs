@@ -146,14 +146,14 @@ class UIPartsPhotoThumbnailListViewItem
     public void Setup(UIPartsPhotoThumbnail.ViewData viewData, Action<UIPartsPhotoThumbnail.ViewData> onClick, Action<AssetManager.BundleElement> onSuccess, Action<AssetManager.BundleElement> onError)
     {
         // Generated implementations: 1, 44 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.UIPartsPhotoThumbnailListViewItem.<>c__DisplayClass7_0>(/* … */);
         if (x20 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();

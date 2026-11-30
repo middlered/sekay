@@ -88,6 +88,15 @@ class ScreenLayerRankLiveCellPhone
         UnresolvedCall();
     }
 
+    protected override void OnExited()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CollaborationModeToggle.Dispose);
+
+    B2:
+        UnresolvedCall();
+    }
+
     public void ResetToInitPosition(bool deactivateAllContent)
     {
         ScreenLayerLiveCellPhoneBase.WarpToTargetPosition(/* … */);
@@ -133,7 +142,7 @@ class ScreenLayerRankLiveCellPhone
         JacketContent.SetupMusicSelect(/* … */);
         if (x0 == 0) goto B25;
         UIPartsGroupMusicDifficultyClearStatus.Setup(/* … */);
-        if (x20 == 0) goto B25;
+        if (x19 == 0) goto B25;
         if (x22 == 0) goto B25;
         if (x0 == 0) goto B25;
         MusicInfoContent.Setup(/* … */);
@@ -152,7 +161,9 @@ class ScreenLayerRankLiveCellPhone
         UnresolvedCall();
         CallConstructor<CommonButtonContent.EnableButtonInfo>(/* … */);
         if (x0 == 0) goto B25;
-        TailCall(Sekai.CommonButtonContent.Setup);
+        CommonButtonContent.Setup(/* … */);
+        if (x0 == 0) goto B25;
+        TailCall(Sekai.CollaborationModeToggle.Setup);
 
     B25:
         UnresolvedCall();
@@ -275,6 +286,15 @@ class ScreenLayerRankLiveCellPhone
     {
         if (x0 == 0) goto B2;
         TailCall(Sekai.MultiFinalConfirmButtonContent.SwitchButtonState);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void SwitchCollaborationToggleContent(bool isTouchable)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CollaborationModeToggle.SwitchIsTouchable);
 
     B2:
         UnresolvedCall();

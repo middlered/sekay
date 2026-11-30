@@ -52,8 +52,8 @@ class WallTileGridController
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B6;
-        goto B10;
+        if (w0 != 0) goto B13;
+        goto B17;
 
     B4:
         UnresolvedCall();
@@ -62,16 +62,19 @@ class WallTileGridController
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B17;
 
-    B6:
+    B13:
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
         if (x0 == 0) goto B11;
         if (x8 == 0) goto B11;
         if (x23 == 0) goto B11;
-        Mysekai.HUD.Grid2DFaceUber.Setup(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        Mysekai.HUD.Grid2DFaceUber.SetupRenderer(/* … */);
 
-    B10:
+    B17:
         TailCall(Sekai.Mysekai.HUD.WallTileGridController.RefreshFloatingGrid);
 
     B11:
@@ -80,16 +83,15 @@ class WallTileGridController
 
     public void Refresh(Grid2DModel model)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
-        if (x8 == 0) goto B5;
-        if (x0 == 0) goto B17;
-        Mysekai.HUD.TileGridViewModel.RefreshViewModel(/* … */);
+        if (x1 == 0) goto B5;
+        if (x2 == 0) goto B17;
         TailCall(Sekai.Mysekai.HUD.WallTileGridController.RebuildMesh);
 
     B5:
@@ -131,38 +133,43 @@ class WallTileGridController
 
     private void RefreshFloatingGrid(Grid2DModel model, TileGridViewModel viewModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B32;
+    B40:
+        if (x28 == 0) goto B32;
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
-        if (w21 == 0) goto B21;
+        if (w20 == 0) goto B21;
         if (x0 == 0) goto B32;
         if (x8 == 0) goto B32;
         if (x9 == 0) goto B24;
 
-    B7:
-        // cmp w21, #1
+    B42:
+        // cmp w20, #1
         if (ArmCondition.LT) goto B25;
-        if (x22 == 0) goto B34;
 
-    B10:
-        if (x25 == 0) goto B32;
+    B44:
+        if (x27 == 0) goto B32;
         // cmp x23, x8
         if (ArmCondition.LT) goto B13;
         _ = UnityEngine.Component.transform;
-        Mysekai.HUD.GridFactory.CreateFloatingGridFace(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
-        if (x25 == 0) goto B32;
+        UnresolvedCall();
+
+    B47:
+        Mysekai.HUD.GridFactory.Create<object>(/* … */);
+        UnresolvedCall();
+        if (x27 == 0) goto B32;
 
     B13:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B32;
         // cmp x23, x9
         if (ArmCondition.HS) goto B39;
+        if (x21 == 0) goto B32;
         if (x0 == 0) goto B32;
         Mysekai.HUD.FloatingGridFace.Refresh(/* … */);
         if (x0 == 0) goto B32;
@@ -171,51 +178,37 @@ class WallTileGridController
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B32;
         UnityEngine.GameObject.SetActive(/* … */);
-        // cmp x26, x23
-        if (ArmCondition.NE) goto B10;
+        // cmp x25, x23
+        if (ArmCondition.NE) goto B44;
         goto B25;
 
     B21:
         if (x0 == 0) goto B32;
         if (x8 == 0) goto B32;
-        if (x9 != 0) goto B7;
+        if (x9 != 0) goto B42;
 
     B24:
 
     B25:
         if (x0 == 0) goto B32;
-        // cmp w8, w21
+        // cmp w8, w20
         if (ArmCondition.LE) goto B33;
 
-    B28:
-        // cmp w21, w8
+    B52:
+        // cmp w20, w8
         if (ArmCondition.GE) goto B33;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B32;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B32;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B28;
+        if (x0 != 0) goto B52;
 
     B32:
         UnresolvedCall();
 
     B33:
         return;
-
-    B34:
-        if (x21 == 0) goto B32;
-        // cmp w8, #0
-        if (ArmCondition.GT) goto B37;
-        _ = UnityEngine.Component.transform;
-        Mysekai.HUD.GridFactory.CreateFloatingGridFace(/* … */);
-        UnresolvedCall();
-        if (x21 == 0) goto B32;
-
-    B37:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B32;
-        if (w8 != 0) goto B32;
 
     B39:
         UnresolvedCall();
@@ -244,7 +237,7 @@ class WallTileGridController
     public void Setup(GridBound bound, Grid2DModel model, GridType gridType)
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (x24 == 0) goto B6;
+        if (x24 == 0) goto B33;
 
     B2:
         if (w8 == 0) goto B7;
@@ -263,9 +256,14 @@ class WallTileGridController
         UnresolvedCall();
         if (x24 != 0) goto B2;
 
-    B6:
+    B33:
         _ = UnityEngine.Component.transform;
-        Mysekai.HUD.GridFactory.CreateGrid2DFaceUber(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B35:
+        Mysekai.HUD.GridFactory.Create<object>(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B3;
 
@@ -292,7 +290,7 @@ class WallTileGridController
         UnresolvedCall();
         if (x8 == 0) goto B18;
         UnresolvedCall();
-        CallConstructor<Mysekai.HUD.TileGridViewModel>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B17;
         Mysekai.MysekaiGraphicsConfigLoader.LoadFromResource(/* … */);
@@ -302,7 +300,7 @@ class WallTileGridController
 
     B17:
         Mysekai.HUD.WallTileGridController.RebuildMesh(/* … */);
-        goto B26;
+        goto B37;
 
     B18:
         if (x8 == 0) goto B27;
@@ -324,7 +322,7 @@ class WallTileGridController
     B25:
         CP.LogUtility.LogError(/* … */);
 
-    B26:
+    B37:
         return;
 
     B27:

@@ -172,19 +172,16 @@ class StreamingLiveTicketShopUtility
 
     B25:
         TimeUtility.IsWithinCurrentTime(/* … */);
-        goto B27;
+        goto B29;
 
     B26:
 
-    B27:
+    B29:
         // cmp w26, #7
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<StreamingLive.ExchangeButtonView.ViewModel>(/* … */);
         return Result();
 
     B28:
@@ -877,11 +874,12 @@ class StreamingLiveTicketShopUtility
 
     private static UniTask GoToTitleScene()
     {
-        // Async MoveNext: 1416 bytes, 89 blocks, 40 conditional branches.
+        // Async MoveNext: 1268 bytes, 81 blocks, 35 conditional branches.
+        // Async call: Sekai.StreamingLive.LobbyMultiplayController.get_Instance x1
         // Async call: Sekai.SuperVirtualLive.LobbyControllerBase.TitleExit x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.ExitRoom x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1428 bytes total.
+        // Generated implementations: 2, 1280 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -3,7 +3,7 @@ namespace Sekai.Extensions;
 
 class IReadOnlyListExtensions
 {
-    int32_t Sekai_Extensions_IReadOnlyListExtensions__IndexOf___Il2CppFullySharedGenericType_ (System_Collections_Generic_IReadOnlyList_T__o* list, System_Func_T__bool__o* isMatch, const MethodInfo_1C4BFFC* method) // Native signature
+    int32_t Sekai_Extensions_IReadOnlyListExtensions__IndexOf___Il2CppFullySharedGenericType_ (System_Collections_Generic_IReadOnlyList_T__o* list, System_Func_T__bool__o* isMatch, const MethodInfo_1C68D38* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -79,7 +79,7 @@ class IReadOnlyListExtensions
         UnresolvedCall();
     }
 
-    int32_t Sekai_Extensions_IReadOnlyListExtensions__IndexOf___Il2CppFullySharedGenericType_ (System_Collections_Generic_IReadOnlyList_T__o* list, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o value, const MethodInfo_1C4BD7C* method) // Native signature
+    int32_t Sekai_Extensions_IReadOnlyListExtensions__IndexOf___Il2CppFullySharedGenericType_ (System_Collections_Generic_IReadOnlyList_T__o* list, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o value, const MethodInfo_1C68AB8* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();

@@ -5,11 +5,11 @@ class CharacterInfo
 {
     public CharacterInfo(int id = 1)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -81,6 +81,11 @@ class CharacterInfo
     }
 
     public bool get_IsLoadInActive()
+    {
+        return Result();
+    }
+
+    public bool get_IsUseSpringBoneController()
     {
         return Result();
     }

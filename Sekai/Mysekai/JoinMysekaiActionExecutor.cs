@@ -30,35 +30,43 @@ class JoinMysekaiActionExecutor
     private static IJoinMysekaiActionState GetActionState()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B13;
 
-    B2:
+    B11:
         Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if (w0 == 0) goto B14;
 
-    B3:
-        goto B9;
+    B12:
+        UnresolvedCall();
+        CallConstructor<Mysekai.JoinOtherMysekaiActionState>(/* … */);
+        return Result();
 
     B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B11;
 
-    B5:
+    B13:
         UnresolvedCall();
         Mysekai.MysekaiMultiplayController.IsVisiting(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if (w0 != 0) goto B12;
 
-    B6:
-        if (w8 != 0) goto B8;
+    B14:
+        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B18;
+
+    B16:
         UnresolvedCall();
+        CallConstructor<Mysekai.JoinMysekaiTutorialActionState>(/* … */);
+        return Result();
 
-    B8:
-        // cmp w8, #0
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
 
-    B9:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         return Result();

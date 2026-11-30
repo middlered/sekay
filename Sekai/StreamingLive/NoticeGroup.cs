@@ -1396,14 +1396,14 @@ class NoticeGroup
         if (ArmCondition.NE) goto B6;
 
     B4:
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B10;
         StreamingLive.Utility.StreamingLiveUtility.HasLiveTicket(/* … */);
         if (w0 == 0) goto B8;
 
     B6:
         return Result();
 
-    B7:
+    B10:
         UnresolvedCall();
         StreamingLive.Utility.StreamingLiveUtility.HasLiveTicket(/* … */);
         if (w0 != 0) goto B6;

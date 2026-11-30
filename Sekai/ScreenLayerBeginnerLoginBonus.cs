@@ -58,7 +58,7 @@ class ScreenLayerBeginnerLoginBonus
     B2:
         if (x0 == 0) goto B4;
         UI.UITextureLoader.LoadSync(/* … */);
-        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+        return;
 
     B4:
         UnresolvedCall();
@@ -134,7 +134,7 @@ class ScreenLayerBeginnerLoginBonus
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        return;
     }
 
     public void Setup(UserLoginBonus userLoginBonus)

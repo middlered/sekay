@@ -23,6 +23,16 @@ class LiveResultView
         // cmp w20, #5
         if (ArmCondition.HI) goto B7;
         TailJumpIndirect(x10);
+        if (w8 == 0) goto B4;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w8 != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
+        if (x20 == 0) goto B40;
+        SoundManager.PlayIngameVoiceOneShot(/* … */);
+
+    B4:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -51,6 +61,16 @@ class LiveResultView
     B14:
         CP.LogUtility.LogError(/* … */);
         return;
+        if (w8 == 0) goto B15;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w8 != 0) goto B49;
+        UnresolvedCall();
+
+    B49:
+        if (x20 == 0) goto B40;
+        SoundManager.PlayIngameVoiceOneShot(/* … */);
+
+    B15:
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
@@ -63,6 +83,16 @@ class LiveResultView
     B20:
         if (x20 == 0) goto B40;
         SoundManager.PlayIngameSE(/* … */);
+        if (w8 == 0) goto B56;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w8 != 0) goto B54;
+        UnresolvedCall();
+
+    B54:
+        if (x20 == 0) goto B40;
+        SoundManager.PlayIngameVoiceOneShot(/* … */);
+
+    B56:
         if (w8 != 0) goto B23;
         UnresolvedCall();
 
@@ -75,6 +105,16 @@ class LiveResultView
     B26:
         if (x20 == 0) goto B40;
         SoundManager.PlayIngameSE(/* … */);
+        if (w8 == 0) goto B62;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w8 != 0) goto B60;
+        UnresolvedCall();
+
+    B60:
+        if (x20 == 0) goto B40;
+        SoundManager.PlayIngameVoiceOneShot(/* … */);
+
+    B62:
         if (w8 != 0) goto B29;
         UnresolvedCall();
 
@@ -87,6 +127,16 @@ class LiveResultView
     B32:
         if (x20 == 0) goto B40;
         SoundManager.PlayIngameSE(/* … */);
+        if (w8 == 0) goto B68;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w8 != 0) goto B66;
+        UnresolvedCall();
+
+    B66:
+        if (x20 == 0) goto B40;
+        SoundManager.PlayIngameVoiceOneShot(/* … */);
+
+    B68:
         if (w8 != 0) goto B35;
         UnresolvedCall();
 
@@ -137,6 +187,11 @@ class LiveResultView
 
     B6:
         UnresolvedCall();
+    }
+
+    public void Setup(bool shouldPlayVoiceSE)
+    {
+        return;
     }
 
     public void Unload()

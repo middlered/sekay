@@ -25,25 +25,25 @@ class LiveCategoryVoicePageController
 
     B2:
         if (x20 == 0) goto B9;
-        System.String.IsNullOrEmpty(/* … */);
+        _ = CharacterArchive.Voice.Live.VoicePageLiveCellViewData.IsPairVoice;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w21 == 0) goto B6;
+        if ((w21 & (1UL << 0)) == 0) goto B4;
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         goto B8;
 
-    B6:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+    B4:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;

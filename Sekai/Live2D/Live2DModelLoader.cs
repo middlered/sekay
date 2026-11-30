@@ -5,8 +5,7 @@ class Live2DModelLoader
 {
     public Live2DModelLoader(string keyCode)
     {
-        CallConstructor<System.Object>(/* … */);
-        TailCall(Unresolved);
+        TailCall(Sekai.Live2D.Live2DLoaderBase..ctor);
     }
 
     public void Destroy()

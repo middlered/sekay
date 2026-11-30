@@ -46,7 +46,7 @@ class CraftContentList
     private bool CheckFilterCraftFixture(MasterMysekaiBlueprint sort)
     {
         // Generated implementations: 2, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -60,9 +60,9 @@ class CraftContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B47:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.CraftContentList.<>c__DisplayClass54_0>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -206,7 +206,7 @@ class CraftContentList
     private bool CheckFilterItem(MasterMysekaiBlueprint sort)
     {
         // Generated implementations: 2, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -215,9 +215,9 @@ class CraftContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.CraftContentList.<>c__DisplayClass31_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B18;
         if (x0 == 0) goto B18;
@@ -349,7 +349,7 @@ class CraftContentList
     private bool CheckFilterTool(MasterMysekaiBlueprint sort)
     {
         // Generated implementations: 2, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -358,9 +358,9 @@ class CraftContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.CraftContentList.<>c__DisplayClass30_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B18;
         if (x0 == 0) goto B18;
@@ -410,15 +410,15 @@ class CraftContentList
     private bool CheckParentCategoryFilter(List<int> selectCellIds, int id)
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.CraftContentList.<>c__DisplayClass57_0>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -450,7 +450,7 @@ class CraftContentList
     private ValueTuple<int, bool> GetCraftViewData(MasterMysekaiBlueprint blueprint)
     {
         // Generated implementations: 5, 200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -472,9 +472,9 @@ class CraftContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.CraftContentList.<>c__DisplayClass46_0>(/* … */);
         if (x20 == 0) goto B31;
         UnresolvedCall();
         if (x0 == 0) goto B31;
@@ -705,7 +705,7 @@ class CraftContentList
     private int GetSortTypeCountOrderValue(MasterMysekaiBlueprint blueprint)
     {
         // Generated implementations: 7, 296 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -731,9 +731,9 @@ class CraftContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B38:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.CraftContentList.<>c__DisplayClass38_0>(/* … */);
         if (x19 == 0) goto B36;
         UnresolvedCall();
         if (x8 == 0) goto B7;
@@ -871,16 +871,16 @@ class CraftContentList
     private long GetSortTypeGetOrderValue(MasterMysekaiBlueprint sort)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.CraftContentList.<>c__DisplayClass37_0>(/* … */);
         if (x21 == 0) goto B8;
         UnresolvedCall();
         if (x8 == 0) goto B7;
@@ -1135,8 +1135,8 @@ class CraftContentList
 
     protected override void OnCreateCell(ListViewItem item, int listIndex)
     {
-        // Generated implementations: 1, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 92 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1144,9 +1144,9 @@ class CraftContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.CraftContentList.<>c__DisplayClass42_0>(/* … */);
         if (x21 == 0) goto B21;
         UnresolvedCall();
         if (x23 == 0) goto B10;
@@ -1182,10 +1182,9 @@ class CraftContentList
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x26 == 0) goto B21;
         Mysekai.ContentList.CraftThumbnailViewItem.Setup(/* … */);
-        if (x8 == 0) goto B18;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B18;
         // cmp w8, w9
-        UnityEngine.GameObject.SetActive(/* … */);
+        Mysekai.ContentList.CraftThumbnailViewItem.SetSelected(/* … */);
 
     B18:
         if (x8 == 0) goto B20;
@@ -1669,13 +1668,13 @@ class CraftContentList
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B20:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.CraftContentListGetSortComparer>(/* … */);
         if (x21 == 0) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         if (w20 != 0) goto B16;
@@ -1797,13 +1796,13 @@ class CraftContentList
 
     private IEnumerable<MasterMysekaiBlueprint> SortCellDataListSortTypeGet(List<MasterMysekaiBlueprint> sortList)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.CraftContentListGetSortComparer>(/* … */);
         if (x19 == 0) goto B4;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         return Result();

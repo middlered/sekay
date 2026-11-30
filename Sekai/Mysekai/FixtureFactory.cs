@@ -879,7 +879,7 @@ class FixtureFactory
 
     B43:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B54;
+        if (x0 != 0) goto B65;
         goto B64;
 
     B45:
@@ -911,7 +911,7 @@ class FixtureFactory
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B64;
 
-    B54:
+    B65:
         Mysekai.MysekaiFenceDrawManager.RegisterColorData(/* … */);
         if (w8 != 0) goto B37;
 

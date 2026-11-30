@@ -71,9 +71,8 @@ class MysekaiPhotoShotState
 
     private void HidePlayerHUD()
     {
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailJumpIndirect(x2);
+        TailCall(Sekai.Mysekai.MysekaiPhotoShotView.SwitchPlayerHeadUpDisplay);
 
     B3:
         UnresolvedCall();
@@ -82,35 +81,12 @@ class MysekaiPhotoShotState
     public void OnEnter()
     {
         Mysekai.MysekaiPhotoShotState.RefreshPhotoShotEditState(/* … */);
-        if (x20 == 0) goto B13;
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
-
-    B3:
-        _ = Rendering.Mysekai.MysekaiCameraCaptureBridge.DofIntensity;
-        if (x20 != 0) goto B7;
-        goto B13;
-
-    B5:
-        UnresolvedCall();
-        if (w8 != 0) goto B3;
-
-    B6:
-        UnresolvedCall();
-        _ = Rendering.Mysekai.MysekaiCameraCaptureBridge.DofIntensity;
-        if (x20 == 0) goto B13;
-
-    B7:
-        CallIndirect(x9);
+        if (x0 == 0) goto B13;
+        Mysekai.MysekaiPhotoShotView.RefreshDofAdjustSlider(/* … */);
         if (x0 == 0) goto B13;
         Mysekai.MysekaiPhotoShotView.UpdateRemainFilmCount(/* … */);
-        if (x19 == 0) goto B13;
         if (x0 == 0) goto B13;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B13;
-        UnityEngine.CanvasGroup.set_interactable(/* … */);
-        if (x0 == 0) goto B13;
-        TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
+        TailCall(Sekai.Mysekai.MysekaiPhotoShotView.Show);
 
     B13:
         UnresolvedCall();
@@ -118,13 +94,8 @@ class MysekaiPhotoShotState
 
     public void OnExit()
     {
-        if (x19 == 0) goto B5;
         if (x0 == 0) goto B5;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B5;
-        UnityEngine.CanvasGroup.set_interactable(/* … */);
-        if (x0 == 0) goto B5;
-        TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
+        TailCall(Sekai.Mysekai.MysekaiPhotoShotView.Hide);
 
     B5:
         UnresolvedCall();
@@ -139,24 +110,22 @@ class MysekaiPhotoShotState
         if (w19 == 0) goto B5;
         if (w8 == 0) goto B9;
         Mysekai.MysekaiPhotoShotUtility.IsValidToTripodMode(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B7;
 
     B5:
         if (x20 == 0) goto B15;
         Mysekai.MysekaiPhotoShotState.RefreshPhotoShotEditState(/* … */);
-        if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
-        TailCall(UnityEngine.Behaviour.set_enabled);
+        TailCall(Sekai.Mysekai.MysekaiPhotoShotView.SwitchEditMode);
 
     B9:
         UnresolvedCall();
         Mysekai.MysekaiPhotoShotUtility.IsValidToTripodMode(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
 
-    B10:
-        if (x8 == 0) goto B15;
+    B7:
         if (x0 == 0) goto B15;
-        CallIndirect(x9);
+        Mysekai.MysekaiPhotoShotView.RefreshSwitchEditModeToggle(/* … */);
         if (w8 == 0) goto B14;
         TailCall(Sekai.Mysekai.MysekaiPhotoShotUtility.ShowInvalidToTripodModeDialog);
 
@@ -278,9 +247,8 @@ class MysekaiPhotoShotState
 
     private void ShowPlayerHUD()
     {
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailJumpIndirect(x2);
+        TailCall(Sekai.Mysekai.MysekaiPhotoShotView.SwitchPlayerHeadUpDisplay);
 
     B3:
         UnresolvedCall();

@@ -5,7 +5,7 @@ class MusicVideoLiveBootData
 {
     public MusicVideoLiveBootData(int musicId, int vocalId, MasterEpisodeMusicVideoCostume episodeMaster, MusicVideoFromEnter fromEnter)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,7 +15,7 @@ class MusicVideoLiveBootData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         CallConstructor<LiveBootDataBase>(/* … */);
         LiveSettingData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B12;
@@ -55,7 +55,7 @@ class MusicVideoLiveBootData
 
     public MusicVideoLiveBootData(int musicId, int vocalId, int[] characterIds, MusicVideoFromEnter fromEnter)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -65,7 +65,7 @@ class MusicVideoLiveBootData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         CallConstructor<LiveBootDataBase>(/* … */);
         LiveSettingData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B15;
@@ -112,7 +112,7 @@ class MusicVideoLiveBootData
 
     public MusicVideoLiveBootData(int musicId, string difficulty, int vocalId, bool isOriginalMember = false, bool is6MemberMv = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,7 +126,7 @@ class MusicVideoLiveBootData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B58:
         CallConstructor<LiveBootDataBase>(/* … */);
         LiveSettingData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B56;
@@ -239,10 +239,10 @@ class MusicVideoLiveBootData
 
     public MusicVideoLiveBootData(int musicId, string difficulty, int vocalId, int deckId, int[] formationIndexes, MusicVideoFromEnter fromEnter, bool isOriginalMember = false, bool is6MemberMv = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
+    B10:
         CallConstructor<LiveBootDataBase>(/* … */);
         LiveSettingData.LoadFromStorage(/* … */);
         if (x0 == 0) goto B8;
@@ -251,13 +251,13 @@ class MusicVideoLiveBootData
         if (w20 == 0) goto B6;
         UnresolvedCall();
         CallConstructor<LiveModelData>(/* … */);
-        goto B7;
+        goto B11;
 
     B6:
         UnresolvedCall();
         CallConstructor<LiveModelData>(/* … */);
 
-    B7:
+    B11:
         TailCall(Unresolved);
 
     B8:

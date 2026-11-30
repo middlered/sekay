@@ -153,10 +153,10 @@ class StreamingDataCoupler.SplitData
         if (ArmCondition.LO) goto B8;
 
     B12:
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B14:
+    B17:
         Streaming.StreamingCommon.SetSplit(/* … */);
         Streaming.StreamingCommon.SetEncodedLength(/* … */);
         return Result();

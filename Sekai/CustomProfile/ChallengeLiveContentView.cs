@@ -5,7 +5,7 @@ class ChallengeLiveContentView
 {
     public ChallengeLiveContentView()
     {
-        TailCall(Sekai.CustomProfile.GeneralContentViewBase..ctor);
+        TailCall(Sekai.CustomProfile.ProfileContentViewBase..ctor);
     }
 
     public override void Release()

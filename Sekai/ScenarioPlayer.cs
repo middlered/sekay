@@ -420,45 +420,52 @@ class ScenarioPlayer
 
     public void AttachModelEffect(ScenarioModelView.ModelEffectType effectType, int character2dId, float intensity = 1)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
+        if (x22 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
         if (x0 == 0) goto B20;
-        ScenarioLive2dResourceManager.IsLoadedCharacterFromAssetBundle(/* … */);
-        if (w0 == 0) goto B17;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B32;
         if (x0 == 0) goto B20;
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
         if (w19 == 0) goto B11;
         // cmn w8, #3
         if (ArmCondition.HI) goto B18;
         // cmp w19, #7
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B32;
         if (x0 == 0) goto B20;
         Live2D.ScenarioModelView.AttachEffect<object>(/* … */);
         if (x0 == 0) goto B20;
-        TailCall(Sekai.Live2D.Live2DBlurController.SetBlurIntensity);
+        Live2D.Live2DBlurController.SetBlurIntensity(/* … */);
+        goto B32;
 
     B11:
         if (x0 == 0) goto B20;
         ScenarioLive2dResourceManager.GetAllCharacters(/* … */);
         if (x0 == 0) goto B20;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B17;
+        if (ArmCondition.LT) goto B32;
 
     B15:
         if (x0 == 0) goto B20;
         Live2D.ScenarioModelView.DetachEffect(/* … */);
         // cmp x20, x8
         if (ArmCondition.LT) goto B15;
-
-    B17:
-        return;
+        goto B32;
 
     B18:
         if (x0 == 0) goto B20;
-        TailCall(Sekai.Live2D.ScenarioModelView.AttachEffect<object>);
+        Live2D.ScenarioModelView.AttachEffect<object>(/* … */);
+
+    B32:
+        return;
 
     B20:
         UnresolvedCall();
@@ -466,16 +473,25 @@ class ScenarioPlayer
 
     private void AttachScenarioEffectToCharacter(int character2dId, string assetBundleName, ScenarioSnippet snippet, ScenarioSnippetSpecialEffect specialEff)
     {
+        if (x24 == 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
         if (x0 == 0) goto B6;
-        ScenarioLive2dResourceManager.IsLoadedCharacterFromAssetBundle(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B5;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B27;
         if (x0 == 0) goto B7;
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
         if (x0 == 0) goto B8;
         Live2D.ScenarioModelView.AttachModelScenarioEffect(/* … */);
 
-    B5:
+    B27:
         return;
+
+    B28:
+        UnresolvedCall();
+        goto B19;
 
     B6:
         UnresolvedCall();
@@ -502,11 +518,12 @@ class ScenarioPlayer
         if (w0 == 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B17:
-        TailCall(CP.LogUtility.LogException);
+    B29:
+        CP.LogUtility.LogException(/* … */);
+        goto B27;
 
     B18:
         UnresolvedCall();
@@ -528,7 +545,7 @@ class ScenarioPlayer
 
     private void Awake()
     {
-        // Generated implementations: 1, 56 bytes total.
+        // Generated implementations: 1, 52 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -744,8 +761,9 @@ class ScenarioPlayer
         if (x8 == 0) goto B9;
         if (w9 == 0) goto B4;
         ScenarioPlayer.SetHideUI(/* … */);
-        if (x1 == 0) goto B9;
-        ScenarioPlayer.RefreshUIAll(/* … */);
+        if (x20 == 0) goto B9;
+        ScenarioPlayer.RefreshTalkWindow(/* … */);
+        ScenarioPlayer.RefreshMenu(/* … */);
         if (x8 == 0) goto B9;
 
     B4:
@@ -862,7 +880,7 @@ class ScenarioPlayer
 
     private IEnumerator CharacterMoveToCoroutine(int characterId, ScenarioCharacterLayout.Side targetSide, float offsetX, float duration, Action onFinished)
     {
-        // Generated implementations: 6, 540 bytes total.
+        // Generated implementations: 6, 536 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -877,39 +895,51 @@ class ScenarioPlayer
     private void CheckAndChangeCostume(int characterId, string costumeType)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
+        if (x23 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
         if (x0 == 0) goto B15;
-        ScenarioLive2dResourceManager.IsLoadedCharacterFromAssetBundle(/* … */);
-        if (w0 == 0) goto B14;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B29;
         if (x0 == 0) goto B15;
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
         if (x22 == 0) goto B15;
         UnresolvedCall();
         if (x8 == 0) goto B15;
         System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B29;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B29;
         ScenarioCharacterResourceSet.GetResourceKey(/* … */);
         if (x0 == 0) goto B15;
         ScenarioLive2dResourceManager.IsLoadedAndInstantiateCharacter(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B29;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x23 == 0) goto B15;
         Live2D.Live2DModelView<object>.FadeOpacity(/* … */);
-        if (x0 == 0) goto B15;
-        TailCall(Sekai.ScenarioLive2dResourceManager.ChangeCostume);
+        if (x20 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
+        UnresolvedCall();
 
-    B14:
+    B27:
+        ScenarioLive2dResourceManager.Unload(/* … */);
+        if (x0 == 0) goto B15;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        ScenarioLive2dResourceManager.LoadCharacter(/* … */);
+
+    B29:
         return;
 
     B15:
@@ -1271,8 +1301,12 @@ class ScenarioPlayer
 
     public void CloseWithoutAnimation()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.ScenarioMenu.CloseWithoutAnimation);
+        if (x19 == 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        TailCall(Sekai.Extensions.AnimatorExtensions.Skip);
 
     B2:
         UnresolvedCall();
@@ -1376,7 +1410,7 @@ class ScenarioPlayer
 
     private IEnumerator CreateFirstLayoutCoroutine(Action onFinished)
     {
-        // Generated implementations: 7, 2120 bytes total.
+        // Generated implementations: 7, 2168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1565,16 +1599,25 @@ class ScenarioPlayer
 
     private void DetachScenarioEffectToCharacter(int character2dId)
     {
+        if (x21 == 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
         if (x0 == 0) goto B6;
-        ScenarioLive2dResourceManager.IsLoadedCharacterFromAssetBundle(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B5;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B26;
         if (x0 == 0) goto B7;
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
         if (x0 == 0) goto B8;
         Live2D.ScenarioModelView.DetachEffectAll(/* … */);
 
-    B5:
+    B26:
         return;
+
+    B27:
+        UnresolvedCall();
+        goto B18;
 
     B6:
         UnresolvedCall();
@@ -1600,11 +1643,12 @@ class ScenarioPlayer
         if (w0 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B16:
-        TailCall(CP.LogUtility.LogException);
+    B28:
+        CP.LogUtility.LogException(/* … */);
+        return;
 
     B17:
         UnresolvedCall();
@@ -1789,7 +1833,7 @@ class ScenarioPlayer
         if (ArmCondition.EQ) goto B17;
         if (w9 != 0) goto B20;
         if (x0 == 0) goto B21;
-        goto B19;
+        goto B23;
 
     B12:
         UnresolvedCall();
@@ -1802,12 +1846,12 @@ class ScenarioPlayer
 
     B15:
         if (x0 == 0) goto B21;
-        goto B19;
+        goto B23;
 
     B17:
         if (x0 == 0) goto B21;
 
-    B19:
+    B23:
         ScenarioLive2dResourceManager.SetAmbientColor(/* … */);
         if (x8 == 0) goto B21;
 
@@ -2042,13 +2086,18 @@ class ScenarioPlayer
     private void HideMenuAndMenuButton(bool immediately = false)
     {
         ScenarioPlayer.HideMenuButton(/* … */);
+        if (x21 == 0) goto B5;
         if (x0 == 0) goto B5;
-        _ = ScenarioMenu.IsOpen;
-        if (w0 == 0) goto B4;
+        _ = UnityEngine.Behaviour.isActiveAndEnabled;
+        if (w0 == 0) goto B11;
+        if (x0 == 0) goto B5;
+        _ = UnityEngine.RectTransform.rect;
+        // fcmp s3, #0.0
+        if (ArmCondition.LE) goto B11;
         if (x0 == 0) goto B5;
         TailCall(Sekai.ScenarioMenu.Close);
 
-    B4:
+    B11:
         return;
 
     B5:
@@ -2058,13 +2107,18 @@ class ScenarioPlayer
     public void HideMenuAndShowMenuButton(bool immediately = false)
     {
         ScenarioPlayer.ShowMenuButton(/* … */);
+        if (x21 == 0) goto B5;
         if (x0 == 0) goto B5;
-        _ = ScenarioMenu.IsOpen;
-        if (w0 == 0) goto B4;
+        _ = UnityEngine.Behaviour.isActiveAndEnabled;
+        if (w0 == 0) goto B11;
+        if (x0 == 0) goto B5;
+        _ = UnityEngine.RectTransform.rect;
+        // fcmp s3, #0.0
+        if (ArmCondition.LE) goto B11;
         if (x0 == 0) goto B5;
         TailCall(Sekai.ScenarioMenu.Close);
 
-    B4:
+    B11:
         return;
 
     B5:
@@ -2493,13 +2547,13 @@ class ScenarioPlayer
 
     private void InitializeMenu()
     {
-        // Generated implementations: 1, 88 bytes total.
+        // Generated implementations: 1, 8 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B10;
 
     B3:
         return;
@@ -2523,7 +2577,7 @@ class ScenarioPlayer
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
+    B10:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
@@ -2551,10 +2605,18 @@ class ScenarioPlayer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B9;
-        ScenarioMenu.Setup(/* … */);
-        if (x0 == 0) goto B9;
-        TailCall(Sekai.ScenarioMenu.Close);
+        if (x20 == 0) goto B9;
+        UnresolvedCall();
+        ScenarioMenu.SetCallback(/* … */);
+        ScenarioMenu.SetView(/* … */);
+        if (x19 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B14:
+        TailCall(Sekai.Extensions.AnimatorExtensions.Skip);
 
     B9:
         UnresolvedCall();
@@ -2672,13 +2734,13 @@ class ScenarioPlayer
 
     private UniTask JumpBookMark(UserStoryEpisodeBookmark userStoryEpisodeBookmark)
     {
-        // Async MoveNext: 1740 bytes, 116 blocks, 39 conditional branches.
+        // Async MoveNext: 1756 bytes, 117 blocks, 40 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x1
         // Async call: Sekai.ApplicationLocalSettings.SaveToStorage x1
         // Async call: Sekai.MasterDataManager.GetMasterEventStoryEpisode x1
         // Async call: Sekai.MasterDataManager.GetMasterUnitStoryEpisode x1
-        // Async call: Sekai.ScenarioMenu.Refresh x1
+        // Async call: Sekai.ScenarioMenu.SetView x1
         // Async call: Sekai.ScenarioPlayer.ExecuteAllSkip x1
         // Async call: Sekai.ScenarioUtility.CanPlayNextStory x1
         // Async call: Sekai.ScenarioUtility.GetBookMarkEpisodeInfo x1
@@ -2686,7 +2748,7 @@ class ScenarioPlayer
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.StoryReadConfirmDialog.SetupAsync x1
-        // Generated implementations: 2, 1752 bytes total.
+        // Generated implementations: 2, 1768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -2701,7 +2763,7 @@ class ScenarioPlayer
 
     private void LoadLayoutBackGround(ScenarioCueData cueData)
     {
-        // Generated implementations: 1, 244 bytes total.
+        // Generated implementations: 1, 240 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2746,7 +2808,7 @@ class ScenarioPlayer
     private List<ScenarioModelView> LoadLayoutCharacter(ScenarioCueData cueData)
     {
         // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B223;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2776,7 +2838,7 @@ class ScenarioPlayer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B223:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B16;
@@ -2824,12 +2886,12 @@ class ScenarioPlayer
     B18:
         CallIndirect(x8);
         if (x0 == 0) goto B166;
-        goto B21;
+        goto B226;
 
-    B20:
-        if (x23 == 0) goto B166;
+    B225:
+        if (x25 == 0) goto B166;
 
-    B21:
+    B226:
         if (x9 == 0) goto B25;
 
     B23:
@@ -2846,7 +2908,7 @@ class ScenarioPlayer
     B27:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B211;
-        if (x23 == 0) goto B170;
+        if (x25 == 0) goto B170;
         if (x9 == 0) goto B33;
 
     B31:
@@ -2866,57 +2928,62 @@ class ScenarioPlayer
         if (x8 == 0) goto B168;
         if (x0 == 0) goto B167;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (w8 == 0) goto B41;
-        if (x26 != 0) goto B45;
+        if (w8 == 0) goto B231;
+        if (x28 != 0) goto B234;
         goto B42;
 
-    B41:
+    B231:
         UnresolvedCall();
-        if (x26 != 0) goto B45;
+        if (x28 != 0) goto B234;
 
     B42:
-        if (w9 != 0) goto B44;
+        if (w9 != 0) goto B233;
         UnresolvedCall();
 
-    B44:
+    B233:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B45:
+    B234:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B20;
-        if (x25 == 0) goto B172;
+        if ((w0 & (1UL << 0)) != 0) goto B225;
+        if (x27 == 0) goto B173;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B171;
-        if (x26 == 0) goto B173;
-        ScenarioLive2dResourceManager.SetupFirstCostume(/* … */);
+        if (x8 == 0) goto B172;
+        if (x21 == 0) goto B171;
+        if ((w8 & (1UL << 0)) != 0) goto B239;
+        UnresolvedCall();
+
+    B239:
+        if (x0 == 0) goto B171;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B51;
+        goto B241;
 
     B50:
         ScenarioPlayer.AttachModelEffect(/* … */);
 
-    B51:
+    B241:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B98;
         if ((w9 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B56;
-        goto B57;
+        goto B243;
 
     B55:
-        if ((w9 & (1UL << 0)) != 0) goto B57;
+        if ((w9 & (1UL << 0)) != 0) goto B243;
 
     B56:
         UnresolvedCall();
 
-    B57:
+    B243:
         UnresolvedCall();
         UnresolvedCall();
-        if (x26 == 0) goto B112;
+        if (x21 == 0) goto B112;
         ScenarioPlayer.CheckAndChangeCostume(/* … */);
         if (x0 == 0) goto B113;
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
@@ -2936,16 +3003,21 @@ class ScenarioPlayer
 
     B67:
         if (x8 == 0) goto B116;
-        if (x8 == 0) goto B51;
+        if (x8 == 0) goto B241;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B83;
-        if ((w8 & (1UL << 0)) != 0) goto B72;
+        if ((w8 & (1UL << 0)) != 0) goto B245;
         UnresolvedCall();
         UnresolvedCall();
 
-    B72:
+    B245:
+        if (x27 == 0) goto B117;
+        if ((w8 & (1UL << 0)) != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
         if (x0 == 0) goto B117;
-        ScenarioLive2dResourceManager.IsLoadedCharacterFromAssetBundle(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B77;
         if (x0 == 0) goto B117;
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
@@ -2953,31 +3025,36 @@ class ScenarioPlayer
         Live2D.ScenarioModelView.AttachEffect<object>(/* … */);
 
     B77:
-        if (x8 == 0) goto B120;
-        if (x4 == 0) goto B121;
-        if (x9 == 0) goto B122;
+        if (x8 == 0) goto B121;
+        if (x4 == 0) goto B122;
         if (x9 == 0) goto B123;
+        if (x9 == 0) goto B124;
         // cmp w8, w10
-        if (ArmCondition.HS) goto B124;
+        if (ArmCondition.HS) goto B125;
         ScenarioPlayer.AttachScenarioEffectToCharacter(/* … */);
-        goto B51;
+        goto B241;
 
     B83:
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B91;
-        if ((w8 & (1UL << 0)) != 0) goto B86;
+        if ((w8 & (1UL << 0)) != 0) goto B251;
         UnresolvedCall();
         UnresolvedCall();
 
-    B86:
-        if (x0 == 0) goto B125;
-        ScenarioLive2dResourceManager.IsLoadedCharacterFromAssetBundle(/* … */);
-        if (w0 == 0) goto B51;
-        if (x0 == 0) goto B125;
+    B251:
+        if (x21 == 0) goto B120;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
+        UnresolvedCall();
+
+    B88:
+        if (x0 == 0) goto B120;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B241;
+        if (x0 == 0) goto B120;
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
-        if (x0 == 0) goto B125;
+        if (x0 == 0) goto B120;
         Live2D.ScenarioModelView.AttachEffect<object>(/* … */);
-        goto B51;
+        goto B241;
 
     B91:
         System.String.op_Equality(/* … */);
@@ -2987,49 +3064,49 @@ class ScenarioPlayer
         System.Single.TryParse(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B50;
         ScenarioPlayer.AttachModelEffect(/* … */);
-        goto B51;
+        goto B241;
 
     B96:
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B51;
+        if ((w0 & (1UL << 0)) == 0) goto B241;
         ScenarioPlayer.AttachModelEffect(/* … */);
         ScenarioPlayer.DetachScenarioEffectToCharacter(/* … */);
-        goto B51;
+        goto B241;
 
     B98:
 
-    B99:
+    B257:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x25 != 0) goto B174;
-        // cmp w26, #0xf
+        if (x27 != 0) goto B174;
+        // cmp w21, #0xf
         if (ArmCondition.EQ) goto B102;
-        if (w26 != 0) goto B211;
+        if (w21 != 0) goto B211;
 
     B102:
         if (x0 == 0) goto B175;
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
         // cmp w8, #2
-        if (ArmCondition.HS) goto B105;
+        if (ArmCondition.HS) goto B261;
         ScenarioPlayer.LockCharacterDepth(/* … */);
         ScenarioPlayer.SetCharacterDepth(/* … */);
         goto B107;
 
-    B105:
-        // cmp w26, #3
+    B261:
+        // cmp w28, #3
         if (ArmCondition.NE) goto B107;
         ScenarioPlayer.ResetCharacterDepth(/* … */);
 
     B107:
         // cmp w8, #2
         if (ArmCondition.NE) goto B110;
-        if (x8 == 0) goto B177;
+        if (x8 == 0) goto B176;
         ScenarioPlayer.AppearCharacter(/* … */);
-        goto B20;
+        goto B225;
 
     B110:
-        if (x0 == 0) goto B176;
+        if (x0 == 0) goto B177;
         UnresolvedCall();
-        goto B20;
+        goto B225;
 
     B112:
         UnresolvedCall();
@@ -3094,49 +3171,49 @@ class ScenarioPlayer
     B127:
         UnresolvedCall();
         goto B178;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
-        goto B164;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
+        goto B262;
 
-    B164:
-        // cmp w25, #1
+    B262:
+        // cmp w27, #1
         if (ArmCondition.NE) goto B179;
         UnresolvedCall();
         UnresolvedCall();
-        goto B99;
+        goto B257;
 
     B166:
         UnresolvedCall();
@@ -3189,7 +3266,7 @@ class ScenarioPlayer
 
     B179:
         UnresolvedCall();
-        goto B209;
+        goto B263;
         goto B208;
         goto B208;
         goto B208;
@@ -3221,8 +3298,8 @@ class ScenarioPlayer
 
     B208:
 
-    B209:
-        // cmp w25, #1
+    B263:
+        // cmp w27, #1
         if (ArmCondition.NE) goto B222;
         UnresolvedCall();
         UnresolvedCall();
@@ -3483,16 +3560,20 @@ class ScenarioPlayer
 
     private IEnumerator LoadLayoutFrom(ScenarioCueData cueData)
     {
-        // Generated implementations: 6, 1236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 1256 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioPlayer.<LoadLayoutFrom>d__340>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void LoadLayoutSound(ScenarioCueData cueData)
@@ -3672,14 +3753,18 @@ class ScenarioPlayer
     public IEnumerator LoadMovie()
     {
         // Generated implementations: 6, 824 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioPlayer.<LoadMovie>d__184>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private bool LoadSimpleBg(AssetBundleLoader loader, float duration)
@@ -3862,15 +3947,19 @@ class ScenarioPlayer
     private IEnumerator MonitoringMovieTexture(UIMovieTexture movieTexture)
     {
         // Generated implementations: 6, 496 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioPlayer.<MonitoringMovieTexture>d__259>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private ScenarioSnippet NextSnippet(int index)
@@ -4162,12 +4251,12 @@ class ScenarioPlayer
         if (w0 != 0) goto B9;
 
     B5:
-        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B20;
 
-    B6:
+    B19:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B13;
-        goto B16;
+        if (w0 != 0) goto B21;
+        goto B22;
 
     B8:
         UnresolvedCall();
@@ -4178,20 +4267,22 @@ class ScenarioPlayer
         if (x8 == 0) goto B18;
         if (x0 == 0) goto B18;
         TalkWindow.SetAutoMode(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B19;
 
-    B12:
+    B20:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B22;
 
-    B13:
+    B21:
+        if (x1 == 0) goto B18;
         if (x8 == 0) goto B18;
-        if (x9 == 0) goto B18;
 
-    B16:
+    B22:
+        if (x19 == 0) goto B18;
         if (x0 == 0) goto B18;
-        TailCall(Sekai.ScenarioMenu.Refresh);
+        UnresolvedCall();
+        TailCall(Sekai.ScenarioMenu.SetView);
 
     B18:
         UnresolvedCall();
@@ -4199,7 +4290,7 @@ class ScenarioPlayer
 
     private void OnClickBookMark()
     {
-        // Generated implementations: 3, 624 bytes total.
+        // Generated implementations: 3, 684 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -4239,31 +4330,24 @@ class ScenarioPlayer
 
     B12:
         if (w8 == 0) goto B15;
+        if (x21 == 0) goto B28;
         if (x0 == 0) goto B28;
-        ScenarioMenu.Refresh(/* … */);
+        UnresolvedCall();
+        ScenarioMenu.SetView(/* … */);
 
     B15:
-        if (x8 == 0) goto B22;
+        if (x8 == 0) goto B33;
         if (x9 == 0) goto B28;
         if (x9 == 0) goto B28;
         // cmp w8, w10
         if (ArmCondition.HS) goto B29;
         if (x8 == 0) goto B28;
-        ScenarioPlayer.ShowMenuButton(/* … */);
-        if (x0 != 0) goto B23;
-        goto B28;
+        goto B34;
 
-    B22:
-        ScenarioPlayer.ShowMenuButton(/* … */);
-        if (x0 == 0) goto B28;
+    B33:
 
-    B23:
-        _ = ScenarioMenu.IsOpen;
-        if (w0 == 0) goto B26;
-        if (x0 == 0) goto B28;
-        ScenarioMenu.Close(/* … */);
-
-    B26:
+    B34:
+        ScenarioPlayer.HideMenuAndShowMenuButton(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -4285,8 +4369,10 @@ class ScenarioPlayer
     private void OnClickConsecutivePlay()
     {
         if (x1 == 0) goto B3;
+        if (x19 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.ScenarioMenu.Refresh);
+        UnresolvedCall();
+        TailCall(Sekai.ScenarioMenu.SetView);
 
     B3:
         UnresolvedCall();
@@ -4294,23 +4380,17 @@ class ScenarioPlayer
 
     private void OnClickLog()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B2:
-        if (x1 == 0) goto B13;
-        ScenarioPlayer.RefreshUIAll(/* … */);
-        ScenarioPlayer.HideMenuButton(/* … */);
-        if (x0 == 0) goto B13;
-        _ = ScenarioMenu.IsOpen;
-        if (w0 == 0) goto B7;
-        if (x0 == 0) goto B13;
-        ScenarioMenu.Close(/* … */);
-
-    B7:
+    B15:
+        if (x20 == 0) goto B13;
+        ScenarioPlayer.RefreshTalkWindow(/* … */);
+        ScenarioPlayer.RefreshMenu(/* … */);
+        ScenarioPlayer.HideMenuAndMenuButton(/* … */);
         if (w8 == 0) goto B11;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B18;
 
     B9:
         if (x0 == 0) goto B13;
@@ -4321,7 +4401,7 @@ class ScenarioPlayer
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B9;
 
-    B12:
+    B18:
         return;
 
     B13:
@@ -4361,21 +4441,23 @@ class ScenarioPlayer
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B16;
-        goto B19;
+        goto B22;
 
     B15:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B19;
+        if (w0 == 0) goto B22;
 
     B16:
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
         ScenarioTelopPlayer.set_IsSkip(/* … */);
 
-    B19:
+    B22:
+        if (x20 == 0) goto B21;
         if (x0 == 0) goto B21;
-        TailCall(Sekai.ScenarioMenu.Refresh);
+        UnresolvedCall();
+        TailCall(Sekai.ScenarioMenu.SetView);
 
     B21:
         UnresolvedCall();
@@ -5164,31 +5246,31 @@ class ScenarioPlayer
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B65;
+        if (x8 == 0) goto B85;
         if (x9 == 0) goto B66;
         if (x9 == 0) goto B66;
         // cmp w8, w10
         if (ArmCondition.HS) goto B67;
-        if (x23 == 0) goto B66;
         if (x24 == 0) goto B66;
+        if (x25 == 0) goto B66;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B65;
+        if (ArmCondition.LT) goto B85;
         goto B12;
 
     B10:
         Live2D.Live2DVoice.Reset(/* … */);
 
-    B11:
-        // cmp x25, x8
-        if (ArmCondition.GE) goto B65;
+    B71:
+        // cmp x26, x8
+        if (ArmCondition.GE) goto B85;
 
     B12:
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.EQ) goto B71;
         if (x21 == 0) goto B66;
-        // cmp w1, w26
-        if (ArmCondition.NE) goto B29;
-        if (x0 == 0) goto B66;
+        // cmp w23, w27
+        if (ArmCondition.NE) goto B75;
+        if (x22 == 0) goto B66;
         ScenarioLive2dResourceManager.GetAllCharacters(/* … */);
         if (x0 == 0) goto B66;
         // cmp w8, #1
@@ -5199,8 +5281,8 @@ class ScenarioPlayer
     B20:
         Live2D.Live2DVoice.Reset(/* … */);
 
-    B21:
-        // cmp w22, w8
+    B74:
+        // cmp w21, w8
         if (ArmCondition.GE) goto B61;
 
     B22:
@@ -5208,24 +5290,29 @@ class ScenarioPlayer
         if (x9 == 0) goto B66;
         if (x0 == 0) goto B66;
         // cmp w9, #1
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B74;
         if (w9 == 0) goto B20;
-        if (w9 != 0) goto B21;
+        if (w9 != 0) goto B74;
         goto B20;
 
-    B29:
+    B75:
+        if (x22 == 0) goto B66;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
         if (x0 == 0) goto B66;
-        ScenarioLive2dResourceManager.IsLoadedCharacterFromAssetBundle(/* … */);
-        if (w0 == 0) goto B11;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B71;
         if (x0 == 0) goto B66;
         ScenarioLive2dResourceManager.LoadCharacter(/* … */);
         if (x0 == 0) goto B66;
         if (x8 == 0) goto B66;
         if (x0 == 0) goto B66;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B71;
         if (w8 == 0) goto B38;
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B71;
 
     B38:
         if (w19 != 0) goto B10;
@@ -5239,27 +5326,24 @@ class ScenarioPlayer
         if (ArmCondition.HS) goto B67;
         if (x0 == 0) goto B66;
         Live2D.Live2DVoice.SetValue(/* … */);
-        goto B11;
+        goto B71;
 
     B46:
         if (ArmCondition.LT) goto B61;
         goto B50;
 
-    B48:
-        Live2D.Live2DVoice.SetValue(/* … */);
-
-    B49:
-        // cmp w28, w8
+    B81:
+        // cmp w21, w8
         if (ArmCondition.GE) goto B61;
 
     B50:
         if (x9 == 0) goto B66;
         if (x9 == 0) goto B66;
-        if (x22 == 0) goto B66;
+        if (x23 == 0) goto B66;
         // cmp w9, #1
-        if (ArmCondition.NE) goto B49;
+        if (ArmCondition.NE) goto B81;
         if (w9 == 0) goto B56;
-        if (w9 != 0) goto B49;
+        if (w9 != 0) goto B81;
 
     B56:
         if (w8 != 0) goto B58;
@@ -5268,8 +5352,9 @@ class ScenarioPlayer
     B58:
         if (x8 == 0) goto B66;
         // cmp w9, w10
-        if (ArmCondition.LO) goto B48;
-        goto B67;
+        if (ArmCondition.HS) goto B67;
+        Live2D.Live2DVoice.SetValue(/* … */);
+        goto B81;
 
     B61:
         if (w8 != 0) goto B63;
@@ -5277,9 +5362,9 @@ class ScenarioPlayer
 
     B63:
         if (x8 == 0) goto B66;
-        goto B11;
+        goto B71;
 
-    B65:
+    B85:
         return;
 
     B66:
@@ -5347,12 +5432,13 @@ class ScenarioPlayer
         UnresolvedCall();
 
     B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioPlayer.<PlayCore>d__346>(/* … */);
+        if (x22 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5398,38 +5484,40 @@ class ScenarioPlayer
 
     private IEnumerator PlayCore(Action onFinished)
     {
-        // Generated implementations: 6, 1836 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 1596 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioPlayer.<PlayCore>d__346>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private UniTask PlayFullScreenText(ScenarioSnippet snippet, ScenarioSnippetSpecialEffect sEff)
     {
-        // Async MoveNext: 2452 bytes, 188 blocks, 75 conditional branches.
+        // Async MoveNext: 2420 bytes, 183 blocks, 72 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.ScenarioFullScreenTextDialog.Play x1
-        // Async call: Sekai.ScenarioMenu.Close x1
-        // Async call: Sekai.ScenarioMenu.get_IsOpen x1
         // Async call: Sekai.ScenarioPlayer.FinishSnippet x1
+        // Async call: Sekai.ScenarioPlayer.HideMenuAndShowMenuButton x1
         // Async call: Sekai.ScenarioPlayer.NextSnippet x1
         // Async call: Sekai.ScenarioPlayer.PrevSnippet x1
-        // Async call: Sekai.ScenarioPlayer.ShowMenuButton x1
+        // Async call: Sekai.ScenarioPlayer.<>c__DisplayClass246_0..ctor x1
         // Async call: Sekai.ScreenManager.GetLayerObject x1
         // Async call: Sekai.ScreenManager.ShowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: Sekai.UI.CustomButton.SetActive x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 4, 2712 bytes total.
+        // Generated implementations: 4, 2680 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -5445,28 +5533,24 @@ class ScenarioPlayer
 
     private UniTask PlayMovie(bool fadeOutStart, ScenarioSnippet snippet, ScenarioSnippetSpecialEffect specialEff)
     {
-        // Async MoveNext: 3328 bytes, 216 blocks, 90 conditional branches.
+        // Async MoveNext: 3164 bytes, 205 blocks, 83 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AssetBundleNames.GetScenarioMovieName x1
         // Async call: Sekai.ColorFader.Play x2
         // Async call: Sekai.ColorFader.Set x1
-        // Async call: Sekai.ScenarioMenu.Close x1
-        // Async call: Sekai.ScenarioMenu.get_IsOpen x1
         // Async call: Sekai.ScenarioPlayer.FinishSnippet x1
-        // Async call: Sekai.ScenarioPlayer.HideMenuButton x1
-        // Async call: Sekai.ScenarioPlayer.SetHideUI x1
-        // Async call: Sekai.ScenarioPlayer.ShowMenuButton x1
+        // Async call: Sekai.ScenarioPlayer.HideMenuAndMenuButton x1
+        // Async call: Sekai.ScenarioPlayer.MonitoringMovieTexture x1
+        // Async call: Sekai.ScenarioPlayer.SetHideUI x2
         // Async call: Sekai.TutorialManager.get_IsTutorial x1
-        // Async call: Sekai.UI.CustomButton.SetActive x1
         // Async call: System.Action..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
-        // Generated implementations: 3, 3380 bytes total.
+        // Generated implementations: 3, 3216 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -5707,31 +5791,39 @@ class ScenarioPlayer
 
     private IEnumerator PlaySnippetUntil(int startSequenceId, Action onFinished)
     {
-        // Generated implementations: 6, 704 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 636 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioPlayer.<PlaySnippetUntil>d__339>(/* … */);
+        if (x22 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private IEnumerator PlayTalkEffect(ScenarioSnippet snippet, ScenarioSnippetSpecialEffect specialEff)
     {
-        // Generated implementations: 6, 360 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 364 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioPlayer.<PlayTalkEffect>d__221>(/* … */);
+        if (x22 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void PlayTalkSnippetMotion(ScenarioModelView motionChara, ScenarioSnippetTalkMotion tm)
@@ -5774,12 +5866,13 @@ class ScenarioPlayer
 
     public void PlayUntil(int startSequenceId, Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioPlayer.<PlaySnippetUntil>d__339>(/* … */);
+        if (x23 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         if (x19 == 0) goto B4;
@@ -5873,9 +5966,11 @@ class ScenarioPlayer
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
-    B3:
+    B9:
+        if (x20 == 0) goto B8;
         if (x0 == 0) goto B8;
-        TailCall(Sekai.ScenarioMenu.Refresh);
+        UnresolvedCall();
+        TailCall(Sekai.ScenarioMenu.SetView);
 
     B5:
         UnresolvedCall();
@@ -5884,7 +5979,7 @@ class ScenarioPlayer
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
+        if (w0 != 0) goto B9;
 
     B7:
         return;
@@ -5933,31 +6028,7 @@ class ScenarioPlayer
     private void RefreshUIAll(ScenarioPlayerData playerData)
     {
         ScenarioPlayer.RefreshTalkWindow(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        if (w8 == 0) goto B6;
-
-    B2:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B7;
-
-    B3:
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.ScenarioMenu.Refresh);
-
-    B5:
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B6:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B3;
-
-    B7:
-        return;
-
-    B8:
-        UnresolvedCall();
+        TailCall(Sekai.ScenarioPlayer.RefreshMenu);
     }
 
     private ScenarioPlayer.WaitSkipCallBackParam RegisterWaitSkipCallBack(ScenarioSnippet snippet, Action<ScenarioPlayer.WaitSkipCallBackParam> callback)
@@ -6343,12 +6414,7 @@ class ScenarioPlayer
     {
         if (x8 == 0) goto B10;
         if (w1 == 0) goto B6;
-        ScenarioPlayer.HideMenuButton(/* … */);
-        if (x0 == 0) goto B10;
-        _ = ScenarioMenu.IsOpen;
-        if (w0 == 0) goto B7;
-        if (x0 == 0) goto B10;
-        ScenarioMenu.Close(/* … */);
+        ScenarioPlayer.HideMenuAndMenuButton(/* … */);
         goto B7;
 
     B6:
@@ -6676,14 +6742,7 @@ class ScenarioPlayer
         if (x20 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
-        ScenarioPlayer.ShowMenuButton(/* … */);
-        if (x0 == 0) goto B17;
-        _ = ScenarioMenu.IsOpen;
-        if (w0 == 0) goto B7;
-        if (x0 == 0) goto B17;
-        ScenarioMenu.Close(/* … */);
-
-    B7:
+        ScenarioPlayer.HideMenuAndShowMenuButton(/* … */);
         if (x21 == 0) goto B17;
         if (x0 == 0) goto B17;
         System.String.Split(/* … */);
@@ -6814,8 +6873,9 @@ class ScenarioPlayer
         if (x8 == 0) goto B16;
         // cmp w8, #0
         ScenarioPlayer.SetHideUI(/* … */);
-        if (x1 == 0) goto B16;
-        TailCall(Sekai.ScenarioPlayer.RefreshUIAll);
+        if (x20 == 0) goto B16;
+        ScenarioPlayer.RefreshTalkWindow(/* … */);
+        TailCall(Sekai.ScenarioPlayer.RefreshMenu);
 
     B16:
         UnresolvedCall();
@@ -7673,8 +7733,9 @@ class ScenarioPlayer
         if (x8 == 0) goto B3;
         // cmp w8, #0
         ScenarioPlayer.SetHideUI(/* … */);
-        if (x1 == 0) goto B3;
-        TailCall(Sekai.ScenarioPlayer.RefreshUIAll);
+        if (x20 == 0) goto B3;
+        ScenarioPlayer.RefreshTalkWindow(/* … */);
+        TailCall(Sekai.ScenarioPlayer.RefreshMenu);
 
     B3:
         UnresolvedCall();

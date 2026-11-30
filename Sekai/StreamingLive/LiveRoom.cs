@@ -5,12 +5,12 @@ class LiveRoom
 {
     public LiveRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<StreamingLive.Live.PenlightTalk.PenlightTalkRoomProgress>(/* … */);
         UnresolvedCall();
         TailCall(Sekai.SuperVirtualLive.LiveRoomBase..ctor);
     }

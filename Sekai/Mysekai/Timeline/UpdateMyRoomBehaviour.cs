@@ -24,10 +24,10 @@ class UpdateMyRoomBehaviour
 
     private UniTask UpdateRoomView()
     {
-        // Async MoveNext: 4180 bytes, 253 blocks, 106 conditional branches.
+        // Async MoveNext: 4176 bytes, 253 blocks, 106 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Sekai.Mysekai.MyRoomSiteController.UpdateRoomView x2
-        // Async call: Sekai.Mysekai.Site.SiteManager.GetCurrentSite x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.ScreenManager.FadeIn x1
         // Async call: Sekai.ScreenManager.FadeOut x1
@@ -39,7 +39,7 @@ class UpdateMyRoomBehaviour
         // Async call: UnityEngine.Playables.PlayableExtensions.GetGraph<__Il2CppFullySharedGenericStructType> x2
         // Async call: UnityEngine.Playables.PlayableExtensions.SetSpeed<__Il2CppFullySharedGenericStructType> x2
         // Async call: UnityEngine.Playables.PlayableGraph.GetRootPlayable x2
-        // Generated implementations: 6, 4232 bytes total.
+        // Generated implementations: 6, 4228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

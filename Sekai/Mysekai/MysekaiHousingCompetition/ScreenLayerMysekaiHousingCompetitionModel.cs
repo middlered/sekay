@@ -19,9 +19,7 @@ class ScreenLayerMysekaiHousingCompetitionModel
         if (x8 == 0) goto B4;
         Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionModel.CreateTabViewDataArray(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionViewData>(/* … */);
         TailCall(Unresolved);
 
     B4:
@@ -40,7 +38,7 @@ class ScreenLayerMysekaiHousingCompetitionModel
 
     private UIPartsSelectorCell.ViewData[] CreateTabViewDataArray()
     {
-        // Generated implementations: 1, 204 bytes total.
+        // Generated implementations: 1, 148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -126,7 +124,7 @@ class ScreenLayerMysekaiHousingCompetitionModel
     private int[] GetCurrentMysekaiHousingCompetitionIdArray()
     {
         // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.GetCurrentMysekaiHousingCompetitions(/* … */);
         if (w8 == 0) goto B5;
 
@@ -134,7 +132,7 @@ class ScreenLayerMysekaiHousingCompetitionModel
         if (x20 != 0) goto B9;
         goto B6;
 
-    B4:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -212,9 +210,9 @@ class ScreenLayerMysekaiHousingCompetitionModel
         UnresolvedCall();
         Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionModel.CreateTabViewDataArray(/* … */);
         if (x20 == 0) goto B3;
-        UnresolvedCall();
-        if (x8 == 0) goto B3;
-        return;
+        Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionViewData.SetTabViewDataArray(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionViewData.SetSelectedLotteryResultIndex);
 
     B3:
         UnresolvedCall();
@@ -262,16 +260,17 @@ class ScreenLayerMysekaiHousingCompetitionModel
 
     public UniTask<SubmissionEntryRequestResultData> TryEntrySubmissionAsync(MysekaiHousingCompetitionSubmitData submitData)
     {
-        // Async MoveNext: 940 bytes, 36 blocks, 10 conditional branches.
+        // Async MoveNext: 952 bytes, 37 blocks, 10 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.LoadOrCreate x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.SaveToStorage x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.UpdateElementByEnteredSubmitOwnerId x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmissionEntryRequestResultData.get_IsSuccess x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetitionSubmitData.get_MysekaiHousingCompetitionId x2
         // Async call: Sekai.Mysekai.MysekaiHousingCompetitionSubmitData.get_MysekaiOwnerUserId x2
         // Async call: Sekai.Service.MysekaiHousingCompetitionEntryService..ctor x1
         // Async call: Sekai.Service.MysekaiHousingCompetitionEntryService.ExecuteAsync x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
-        // Generated implementations: 2, 1032 bytes total.
+        // Generated implementations: 2, 1044 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -292,11 +291,10 @@ class ScreenLayerMysekaiHousingCompetitionModel
 
     public UniTask<LotteryResultRefreshResultType> TryRefreshAsync()
     {
-        // Async MoveNext: 712 bytes, 31 blocks, 10 conditional branches.
+        // Async MoveNext: 792 bytes, 38 blocks, 14 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.TryRefreshAsync x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionViewData.SetSelectedLotteryResultIndex x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.ScreenLayerMysekaiHousingCompetitionModel.get_SelectedMysekaiHousingCompetitionId x1
-        // Generated implementations: 2, 804 bytes total.
+        // Generated implementations: 2, 884 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -317,8 +315,9 @@ class ScreenLayerMysekaiHousingCompetitionModel
 
     public UniTask WaitUntilForceLotteryCooldownIsOverAsync()
     {
-        // Async MoveNext: 1116 bytes, 65 blocks, 29 conditional branches.
-        // Generated implementations: 2, 1128 bytes total.
+        // Async MoveNext: 1000 bytes, 63 blocks, 28 conditional branches.
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.WaitUntilForceLotteryCooldownIsOverAsync x1
+        // Generated implementations: 2, 1012 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -98,7 +98,7 @@ class SelectFixtureHeadUpDisplayView
     public void ChangeSelectNPC(MysekaiUniqueID uid, MysekaiUniqueID prevUID, bool isSwitch, Action onClickHUD)
     {
         // Generated implementations: 2, 188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -113,9 +113,9 @@ class SelectFixtureHeadUpDisplayView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B37:
         UnresolvedCall();
-        CallConstructor<Mysekai.SelectFixtureHeadUpDisplayView.<>c__DisplayClass7_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();

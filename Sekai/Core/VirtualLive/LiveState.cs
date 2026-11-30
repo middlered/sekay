@@ -19,16 +19,16 @@ class LiveState
 
     public LiveState(LiveData liveData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.StateBase>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B5;
         if (x8 == 0) goto B5;
@@ -3913,7 +3913,7 @@ class LiveState
 
     public override void PreLoad(int index, LivePerformanceManager manager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3924,8 +3924,10 @@ class LiveState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        Core.VirtualLive.StateBase.PreLoad(/* … */);
+    B42:
+        UnresolvedCall();
+        if (x20 == 0) goto B41;
+        UnresolvedCall();
         if (x8 == 0) goto B41;
         if (x8 == 0) goto B41;
         if (w8 != 0) goto B6;

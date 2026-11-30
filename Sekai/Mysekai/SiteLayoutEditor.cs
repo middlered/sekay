@@ -846,7 +846,7 @@ class SiteLayoutEditor
 
     public UniTask EditDiscardAsync()
     {
-        // Async MoveNext: 1932 bytes, 123 blocks, 49 conditional branches.
+        // Async MoveNext: 1800 bytes, 121 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureSiteLayoutedManager.SyncByUserData x1
         // Async call: Sekai.Mysekai.HUD.MysekaiGridController.SetFocus x1
@@ -856,12 +856,13 @@ class SiteLayoutEditor
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.Mysekai.SiteLayoutEditor.RevertSiteEnvironment x1
+        // Async call: Sekai.Mysekai.SiteLayoutLoader.ReloadPlayerLayoutDataAsync x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.ReleaseNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.ShowNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x8
-        // Generated implementations: 2, 1944 bytes total.
+        // Generated implementations: 2, 1812 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -2232,7 +2233,7 @@ class SiteLayoutEditor
 
     public UniTask Setup(int level, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 1884 bytes, 121 blocks, 46 conditional branches.
+        // Async MoveNext: 1752 bytes, 119 blocks, 45 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSiteLayouts x1
@@ -2244,9 +2245,10 @@ class SiteLayoutEditor
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteType x1
         // Async call: Sekai.Mysekai.SiteEnvironmentUtility.GetFixedHomesitePhenomenaId x1
         // Async call: Sekai.Mysekai.SiteLayoutEditor.TryCreateGrid x1
+        // Async call: Sekai.Mysekai.SiteLayoutLoader.LoadPlayerLayoutDataAsync x1
         // Async call: Sekai.Mysekai.TutorialGuideController..ctor x1
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
-        // Generated implementations: 2, 1896 bytes total.
+        // Generated implementations: 2, 1764 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

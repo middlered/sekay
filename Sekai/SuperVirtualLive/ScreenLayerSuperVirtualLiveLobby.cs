@@ -394,7 +394,7 @@ class ScreenLayerSuperVirtualLiveLobby
         UnresolvedCall();
         if (w8 == 0) goto B82;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B83;
+        if (w0 != 0) goto B135;
         goto B87;
 
     B82:
@@ -402,11 +402,13 @@ class ScreenLayerSuperVirtualLiveLobby
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B87;
 
-    B83:
+    B135:
+        if (x8 == 0) goto B88;
         if (x0 == 0) goto B88;
-        SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.set_EnableScreenShot(/* … */);
+        ScreenShotCameraController.set_EnableScreenShot(/* … */);
+        if (x8 == 0) goto B88;
         if (x0 == 0) goto B88;
-        SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.set_EnableAvaterSettings(/* … */);
+        UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B88;
         SuperVirtualLive.ScreenLayerSuperVirtualLiveLobbyHeader.ChangeToNormalHeader(/* … */);
 
@@ -542,7 +544,7 @@ class ScreenLayerSuperVirtualLiveLobby
 
     protected override void OnScreenStart()
     {
-        // Generated implementations: 1, 224 bytes total.
+        // Generated implementations: 1, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -762,8 +764,8 @@ class ScreenLayerSuperVirtualLiveLobby
 
     private void ShowVirtualLiveRewardsDialog(VirtualLiveRewardData reward)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -773,9 +775,9 @@ class ScreenLayerSuperVirtualLiveLobby
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.ScreenLayerSuperVirtualLiveLobby.<>c__DisplayClass65_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
@@ -843,8 +845,8 @@ class ScreenLayerSuperVirtualLiveLobby
         if (x0 == 0) goto B18;
         ScreenManager.ExistsDialog(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B17;
-        if (x0 == 0) goto B18;
-        SuperVirtualLive.MultiplayControllerBase.ExecuteOffline(/* … */);
+        if (x19 == 0) goto B18;
+        SuperVirtualLive.MultiplayControllerBase.ShowOfflineDialog(/* … */);
 
     B17:
         return;

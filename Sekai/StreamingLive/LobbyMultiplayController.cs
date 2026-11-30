@@ -14,8 +14,15 @@ class LobbyMultiplayController
         if (x0 == 0) goto B4;
         if (x8 == 0) goto B4;
         SuperVirtualLive.RoomBase.GetScheduleId(/* … */);
-        if (x19 == 0) goto B4;
-        TailCall(Sekai.StreamingLive.NoticeGroup.SetupLiveId);
+        if (x20 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B4;
+        MasterDataManager.GetMasterVirtualLiveSchedule(/* … */);
+        TailCall(Unresolved);
 
     B4:
         UnresolvedCall();
@@ -129,16 +136,17 @@ class LobbyMultiplayController
 
     public UniTask Setup()
     {
-        // Async MoveNext: 2016 bytes, 117 blocks, 44 conditional branches.
+        // Async MoveNext: 2072 bytes, 120 blocks, 46 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachGroupModule x1
         // Async call: CP.Realtime.MultiplayCore<object>.DetachGroupModule x1
         // Async call: CP.Realtime.MultiplayCore<object>.GetGroup x1
         // Async call: CP.Realtime.MultiplayCore<object>.SetupGroup x1
         // Async call: CP.Realtime.MultiplayCore<object>.TakeOverRoomModule x1
         // Async call: CP.Realtime.MultiplayCore<object>.get_InRoom x2
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.MasterDataManager.GetMasterVirtualLiveSchedule x1
         // Async call: Sekai.StreamingLive.NoticeGroup..ctor x1
-        // Async call: Sekai.StreamingLive.NoticeGroup.SetupLiveId x1
         // Async call: Sekai.SuperVirtualLive.LobbyRoomBase..ctor x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.CheckConnectionStatus x1
         // Async call: Sekai.SuperVirtualLive.MultiplayControllerBase.StartRejoin x1
@@ -149,7 +157,7 @@ class LobbyMultiplayController
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Application.get_internetReachability x1
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
-        // Generated implementations: 4, 2048 bytes total.
+        // Generated implementations: 4, 2104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

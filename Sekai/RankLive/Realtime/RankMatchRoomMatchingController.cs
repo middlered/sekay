@@ -11,18 +11,14 @@ class RankMatchRoomMatchingController
     private void Awake()
     {
         RankLive.Realtime.RankMatchRoomMatchingController.CreateIConnections(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.RankMatchRoomMatchingController.<PingCoroutine>d__29>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B4:
-        UnresolvedCall();
     }
 
     private void CreateIConnections()
@@ -203,19 +199,15 @@ class RankMatchRoomMatchingController
 
     private IEnumerator PingCoroutine()
     {
-        // Generated implementations: 6, 588 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 708 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.RankMatchRoomMatchingController.<PingCoroutine>d__29>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public void TakeOver()

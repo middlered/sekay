@@ -413,16 +413,17 @@ class RankLiveResultPointRewardView
         if ((w24 & (1UL << 31)) != 0) goto B10;
         if (x0 == 0) goto B16;
         RankLive.RankIconView.RefreshNotFixed(/* … */);
-        if (x0 != 0) goto B12;
+        if (x8 != 0) goto B19;
         goto B16;
 
     B10:
         if (x0 == 0) goto B16;
         RankLive.RankIconView.Refresh(/* … */);
-        if (x0 == 0) goto B16;
+        if (x8 == 0) goto B16;
 
-    B12:
-        RankLive.RankIconView.SetLoopEffect(/* … */);
+    B19:
+        if (x0 == 0) goto B16;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x21 == 0) goto B14;
         goto B15;
 
@@ -523,24 +524,25 @@ class RankLiveResultPointRewardView
 
     public UniTask PlayTierPointAnimationAsync(bool isBestGrade, int current, int next, float delaySec, CancellationToken ctx)
     {
-        // Async MoveNext: 5772 bytes, 389 blocks, 166 conditional branches.
+        // Async MoveNext: 5972 bytes, 394 blocks, 169 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
-        // Async call: Sekai.RankLive.RankLiveResultPointRewardView.UpdateBestGradeTierPoint x2
-        // Async call: Sekai.RankLive.RankLiveResultPointRewardView.<>c__DisplayClass31_0..ctor x1
-        // Async call: Sekai.RankLive.RankLiveResultPointRewardView.<>c__DisplayClass31_1..ctor x1
+        // Async call: Sekai.RankLive.RankLiveResultPointRewardView.UpdateBestGradeTierPoint x1
         // Async call: Sekai.RankLive.TierPointIconView.Activate x2
         // Async call: Sekai.RankLive.TierPointIconView.Deactivate x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x2
+        // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x9
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x2
+        // Async call: System.String.Format x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x5
         // Async call: UnityEngine.Animator.SetBool x2
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 4, 5848 bytes total.
+        // Generated implementations: 4, 6040 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -840,7 +842,7 @@ class RankLiveResultPointRewardView
         if (ArmCondition.LT) goto B40;
         goto B25;
 
-    B24:
+    B45:
         RankLive.TierPointIconView.Deactivate(/* … */);
         // cmp w23, w8
         if (ArmCondition.GE) goto B40;
@@ -874,7 +876,7 @@ class RankLiveResultPointRewardView
     B37:
         if (x0 == 0) goto B44;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 != 0) goto B24;
+        if (x0 != 0) goto B45;
         goto B44;
 
     B40:

@@ -314,7 +314,7 @@ class TimelineNode
     B6:
         if (x9 == 0) goto B80;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B81;
+        if (ArmCondition.LT) goto B100;
 
     B9:
         Core.MVDataLoader.LoadTimelineAsset(/* … */);
@@ -450,7 +450,7 @@ class TimelineNode
         if (x25 != 0) goto B96;
         // cmp w19, w8
         if (ArmCondition.LT) goto B9;
-        goto B81;
+        goto B100;
 
     B68:
         UnresolvedCall();
@@ -479,32 +479,27 @@ class TimelineNode
         // cmp w8, #1
         if (ArmCondition.GE) goto B94;
 
-    B81:
+    B100:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<Live.Model.MusicVideoTimelineModel>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B86;
         if (w8 != 0) goto B84;
         UnresolvedCall();
 
     B84:
         if (x0 == 0) goto B94;
-        goto B93;
+        Live.Model.MusicVideoModel.RegisterMainTimelineModel(/* … */);
+        goto B104;
 
     B86:
-        if (w8 != 0) goto B88;
+        if (w8 != 0) goto B102;
         UnresolvedCall();
 
-    B88:
-        if (x8 == 0) goto B94;
-        if (x19 == 0) goto B94;
-        UnresolvedCall();
-        if (x0 == 0) goto B97;
-        // cmp w21, w8
-        if (ArmCondition.HS) goto B95;
+    B102:
+        if (x0 == 0) goto B94;
+        Live.Model.MusicVideoModel.RegisterCutInTimelineModel(/* … */);
 
-    B93:
-        UnresolvedCall();
+    B104:
         return;
 
     B94:
@@ -514,10 +509,6 @@ class TimelineNode
         UnresolvedCall();
 
     B96:
-        UnresolvedCall();
-
-    B97:
-        UnresolvedCall();
         UnresolvedCall();
 
     B98:

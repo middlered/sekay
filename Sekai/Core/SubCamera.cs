@@ -5,20 +5,20 @@ class SubCamera
 {
     public SubCamera()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.SubCamera.StateCache>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.SubCamera.StateCache>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
@@ -51,10 +51,10 @@ class SubCamera
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B7;
+        if (w0 != 0) goto B41;
 
-    B3:
-        if (x9 != 0) goto B8;
+    B40:
+        if (x0 != 0) goto B42;
         goto B39;
 
     B5:
@@ -66,17 +66,16 @@ class SubCamera
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B3;
+        if (w0 == 0) goto B40;
 
-    B7:
+    B41:
         UnityEngine.Resources.Load<object>(/* … */);
         UnresolvedCall();
-        if (x9 == 0) goto B39;
+        if (x0 == 0) goto B39;
 
-    B8:
-        if (x9 == 0) goto B39;
-        // cmp w8, w9
-        if (ArmCondition.EQ) goto B15;
+    B42:
+        Core.SubCamera.StateCache.HasSameValue(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B15;
         _ = Core.SubCamera.CurrentCamera;
         UnityEngine.Rendering.Universal.CameraExtensions.GetUniversalAdditionalCameraData(/* … */);
         if (w21 == 0) goto B13;
@@ -138,9 +137,8 @@ class SubCamera
     B35:
         if (x20 == 0) goto B39;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x8 == 0) goto B39;
-        if (x9 == 0) goto B39;
-        return;
+        if (x0 == 0) goto B39;
+        TailCall(Sekai.Core.SubCamera.StateCache.Copy);
 
     B39:
         UnresolvedCall();

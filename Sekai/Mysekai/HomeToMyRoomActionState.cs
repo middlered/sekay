@@ -112,7 +112,7 @@ class HomeToMyRoomActionState
 
     private UniTask MoveMyRoom(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 4868 bytes, 328 blocks, 124 conditional branches.
+        // Async MoveNext: 4628 bytes, 328 blocks, 126 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: CP.SystemUtility.DelayCall x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
@@ -121,7 +121,6 @@ class HomeToMyRoomActionState
         // Async call: Sekai.Mysekai.HomeToMyRoomActionState.ChangeEnvironment x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x2
         // Async call: Sekai.Mysekai.MysekaiBGMManager.PlayBGMAsync x1
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x2
         // Async call: Sekai.Mysekai.MysekaiTransitioner.SafeFinish x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.TryExecuteProcess x1
         // Async call: Sekai.Mysekai.MysekaiTutorialUtility.FileterNavigateIcon x1
@@ -130,6 +129,8 @@ class HomeToMyRoomActionState
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.Show x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.ForceSetPosition x1
         // Async call: Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag x2
+        // Async call: Sekai.Mysekai.RoomController.CloseDoorAsync x1
+        // Async call: Sekai.Mysekai.RoomController.OpenDoorAsync x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.Mysekai.SiteEnvironmentUtility.GetSiteEnvironmentId x1
@@ -144,7 +145,7 @@ class HomeToMyRoomActionState
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 4, 5012 bytes total.
+        // Generated implementations: 4, 4772 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

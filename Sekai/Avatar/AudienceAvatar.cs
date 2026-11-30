@@ -227,10 +227,10 @@ class AudienceAvatar
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TailCall(Sekai.Avatar.AvatarBase.ChangeMotion);
     }
 
@@ -257,13 +257,13 @@ class AudienceAvatar
     public void Setup(Transform parent, AvatarData data)
     {
         // Generated implementations: 1, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         Avatar.AvatarBase.Setup(/* … */);
         UnresolvedCall();
         _ = UnityEngine.Component.transform;
@@ -434,12 +434,12 @@ class AudienceAvatar
 
     public UniTask UpdateAvatarAsync(AvatarData data)
     {
-        // Async MoveNext: 1852 bytes, 118 blocks, 37 conditional branches.
+        // Async MoveNext: 2328 bytes, 152 blocks, 54 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.Avatar.AudienceAvatar.ChangeLeftPenlightColor x1
-        // Async call: Sekai.Avatar.AudienceAvatar.ChangeRightPenlightColor x1
-        // Async call: Sekai.Avatar.AudienceAvatar.DestroyAsset x1
+        // Async call: Sekai.Avatar.AvatarBase.SetLeftPenlightColor x1
+        // Async call: Sekai.Avatar.AvatarBase.SetRightPenlightColor x1
         // Async call: Sekai.Core.VirtualLive.PenlightColorData..ctor x1
+        // Async call: Sekai.Core.VirtualLive.PenlightColorData.get_ExistMasterPenlightColor x2
         // Async call: Sekai.MasterDataManager.GetMasterPenlightColor x1
         // Async call: Sekai.MasterPenlightColorModel..ctor x1
         // Async call: Sekai.Utility.AvatarUtility.CreateAssetAsync x1
@@ -447,15 +447,16 @@ class AudienceAvatar
         // Async call: UnityEngine.Material.SetColor x2
         // Async call: UnityEngine.Material.SetFloat x1
         // Async call: UnityEngine.Material.SetTexture x1
-        // Async call: UnityEngine.Object.Destroy x1
-        // Async call: UnityEngine.Renderer.get_sharedMaterial x4
+        // Async call: UnityEngine.Object.Destroy x3
+        // Async call: UnityEngine.Renderer.get_sharedMaterial x5
         // Async call: UnityEngine.Renderer.set_enabled x2
         // Async call: UnityEngine.Renderer.set_sharedMaterial x1
+        // Async call: UnityEngine.SkinnedMeshRenderer.get_sharedMesh x1
         // Async call: UnityEngine.SkinnedMeshRenderer.set_bones x1
         // Async call: UnityEngine.SkinnedMeshRenderer.set_sharedMesh x1
         // Async call: UnityEngine.Transform.GetChild x1
         // Async call: UnityEngine.Transform.get_childCount x1
-        // Generated implementations: 2, 1864 bytes total.
+        // Generated implementations: 2, 2340 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

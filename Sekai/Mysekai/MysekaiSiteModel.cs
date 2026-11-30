@@ -339,7 +339,7 @@ class MysekaiSiteModel
     public void CreateGridData(MysekaiLayoutType layoutType, Vector3Int size)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -350,9 +350,9 @@ class MysekaiSiteModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiSiteModel.<>c__DisplayClass29_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B18;
         if (x8 == 0) goto B18;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -580,19 +580,16 @@ class MysekaiSiteModel
 
     private IEnumerable<GridPosition> GetMoveableGridPositions(MysekaiLayoutType type)
     {
-        // Generated implementations: 8, 940 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 928 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiSiteModel.<GetMoveableGridPositions>d__51>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
+        _ = System.Environment.CurrentManagedThreadId;
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public IEnumerable<FieldPosition> GetNPCWalkableFloorPositions()
@@ -696,7 +693,7 @@ class MysekaiSiteModel
     public List<MysekaiUniqueID> GetPlacedFixtureUniqueIdList(MysekaiLayoutType layoutType)
     {
         // Generated implementations: 2, 156 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -707,9 +704,9 @@ class MysekaiSiteModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiSiteModel.<>c__DisplayClass47_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B11;
         if (x8 == 0) goto B11;
         UnresolvedCall();
@@ -889,19 +886,16 @@ class MysekaiSiteModel
 
     private IEnumerable<GridPosition> GetPlacedPositions(MysekaiLayoutType type)
     {
-        // Generated implementations: 8, 920 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 916 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiSiteModel.<GetPlacedPositions>d__53>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
+        _ = System.Environment.CurrentManagedThreadId;
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public TileData GetPlacedTileData(MysekaiLayoutType layoutType, MysekaiUniqueID uid)
@@ -1487,7 +1481,7 @@ class MysekaiSiteModel
     public void RefreshGridData(MysekaiLayoutType layoutType, Vector3Int size)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1502,9 +1496,9 @@ class MysekaiSiteModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B69:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiSiteModel.<>c__DisplayClass30_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B57;
         if (x8 == 0) goto B57;
         UnresolvedCall();
@@ -1810,7 +1804,7 @@ class MysekaiSiteModel
     public ValueTuple<bool, Vector3> SearchMovableFloorPositionInTargetRange(GridPosition startPosition, int minDistance, int maxDistance)
     {
         // Generated implementations: 2, 184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B84;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1833,9 +1827,9 @@ class MysekaiSiteModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B84:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiSiteModel.<>c__DisplayClass56_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B66;
         if (x8 == 0) goto B66;
         Mysekai.MysekaiSiteModel.GetPlayerAndNPCPosition(/* … */);
@@ -2085,7 +2079,7 @@ class MysekaiSiteModel
     public void UpdateWalkableGridPositionList()
     {
         // Generated implementations: 1, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B156;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2110,34 +2104,34 @@ class MysekaiSiteModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+    B156:
+        if ((w8 & (1UL << 0)) != 0) goto B157;
         UnresolvedCall();
 
-    B4:
+    B157:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiSiteModel.<GetMoveableGridPositions>d__51>(/* … */);
-        if (x20 == 0) goto B102;
+        CallConstructor<System.Object>(/* … */);
+        _ = System.Environment.CurrentManagedThreadId;
         UnresolvedCall();
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B158;
         UnresolvedCall();
 
-    B7:
+    B158:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiSiteModel.<GetPlacedPositions>d__53>(/* … */);
-        if (x20 == 0) goto B102;
+        CallConstructor<System.Object>(/* … */);
+        _ = System.Environment.CurrentManagedThreadId;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B102;
+        if (x0 == 0) goto B164;
         Mysekai.FixtureManager.GetAllFixture(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B102;
+        if (x0 == 0) goto B164;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B12;
 
@@ -2145,7 +2139,7 @@ class MysekaiSiteModel
 
     B12:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B54;
+        if ((w0 & (1UL << 0)) == 0) goto B159;
         if ((w9 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
@@ -2250,17 +2244,17 @@ class MysekaiSiteModel
         UnresolvedCall();
         goto B47;
 
-    B54:
+    B159:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B55:
-        if (x21 == 0) goto B102;
+    B160:
+        if (x20 == 0) goto B164;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Except<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B102;
+        if (x21 == 0) goto B164;
         if (x9 == 0) goto B61;
 
     B59:
@@ -2294,7 +2288,7 @@ class MysekaiSiteModel
 
     B71:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B83;
+        if ((w0 & (1UL << 0)) == 0) goto B161;
         if (x22 == 0) goto B98;
         if (x9 == 0) goto B77;
 
@@ -2320,7 +2314,7 @@ class MysekaiSiteModel
         UnresolvedCall();
         goto B64;
 
-    B83:
+    B161:
         if (x22 == 0) goto B91;
 
     B84:
@@ -2343,12 +2337,12 @@ class MysekaiSiteModel
     B91:
         if (x21 != 0) goto B108;
         // cmp w19, #0xd
-        if (ArmCondition.EQ) goto B94;
+        if (ArmCondition.EQ) goto B163;
         if (w19 != 0) goto B96;
 
-    B94:
+    B163:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B102;
+        if (x19 == 0) goto B164;
         UnresolvedCall();
 
     B96:
@@ -2374,9 +2368,6 @@ class MysekaiSiteModel
         UnresolvedCall();
         goto B155;
 
-    B102:
-        UnresolvedCall();
-
     B103:
         if (w8 != 0) goto B107;
         UnresolvedCall();
@@ -2389,6 +2380,9 @@ class MysekaiSiteModel
         CallConstructor<Mysekai.GridPosition>(/* … */);
         UnresolvedCall();
         goto B155;
+
+    B164:
+        UnresolvedCall();
 
     B108:
         UnresolvedCall();
@@ -2445,7 +2439,7 @@ class MysekaiSiteModel
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B55;
+        if (x20 == 0) goto B160;
         UnresolvedCall();
 
     B150:

@@ -10,7 +10,7 @@ class VirtualMessageState
 
     public override void Init(long timeMs, LivePerformanceManager livePerformanceManager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -28,7 +28,7 @@ class VirtualMessageState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B70:
         Core.VirtualLive.MCTimelineStateBase.Init(/* … */);
         if (x20 == 0) goto B39;
         if (x9 == 0) goto B39;

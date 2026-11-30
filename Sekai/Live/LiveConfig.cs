@@ -1024,33 +1024,25 @@ class LiveConfig
 
     public static void LoadMasterConfig()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B6;
-        goto B32;
+    B35:
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
 
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
+    B37:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B32;
-
-    B6:
         MasterDataManager.GetMasterConfigToInt(/* … */);
         // cmp w8, #0
         if (ArmCondition.LE) goto B28;
@@ -1066,7 +1058,7 @@ class LiveConfig
         UnresolvedCall();
         if (x0 == 0) goto B32;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B27;
+        if (ArmCondition.LT) goto B42;
         goto B16;
 
     B13:
@@ -1076,7 +1068,7 @@ class LiveConfig
 
     B15:
         // cmp x25, x8
-        if (ArmCondition.GE) goto B27;
+        if (ArmCondition.GE) goto B42;
 
     B16:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1084,31 +1076,29 @@ class LiveConfig
         MasterDataManager.GetMasterIngameJudgeFrame(/* … */);
         if (x0 == 0) goto B15;
         if (w8 == 0) goto B22;
-        if (x8 == 0) goto B23;
-
-    B20:
-        if (w8 != 0) goto B13;
-        goto B26;
+        if (x8 != 0) goto B41;
+        goto B23;
 
     B22:
         UnresolvedCall();
-        if (x8 != 0) goto B20;
+        if (x8 != 0) goto B41;
 
     B23:
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B25:
+    B40:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B13;
 
-    B26:
+    B41:
+        CallConstructor<Live.JudgeTimeData>(/* … */);
+        if (w8 != 0) goto B13;
         UnresolvedCall();
         goto B13;
 
-    B27:
+    B42:
         return;
 
     B28:

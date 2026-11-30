@@ -5,7 +5,7 @@ class CharacterArchiveMemberFilterDialog
 {
     public CharacterArchiveMemberFilterDialog()
     {
-        TailCall(Sekai.CharacterArchive.CharacterArchiveSortFilterDialogBase..ctor);
+        TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
     protected override void Awake()
@@ -104,10 +104,10 @@ class CharacterArchiveMemberFilterDialog
 
     public void Setup(CharacterArchiveSortFilterData setting, int ownerCharacterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         CharacterArchive.CharacterArchiveSortFilterDialogBase.Setup(/* … */);
         if (x19 == 0) goto B9;
         if (x0 == 0) goto B9;

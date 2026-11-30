@@ -56,10 +56,10 @@ class GachaCategoryVoicePageModel
 
     B2:
         if (x20 == 0) goto B6;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B5:
+    B7:
         AssetBundleNames.GetGachaVoiceBundleName(/* … */);
         UnresolvedCall();
         CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
@@ -1108,12 +1108,12 @@ class GachaCategoryVoicePageModel
         // cmp w8, #1
         if (ArmCondition.NE) goto B15;
         if (x20 == 0) goto B33;
-        _ = CharacterArchive.State.VoicePageGachaCellViewData.IsAcquiredCard;
+        // cmp x8, #0
         return Result();
 
     B13:
         if (x20 == 0) goto B33;
-        _ = CharacterArchive.State.VoicePageGachaCellViewData.IsAcquiredCard;
+        // cmp x8, #0
         return Result();
 
     B15:

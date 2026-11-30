@@ -78,9 +78,8 @@ class LotteryResultListView
 
     public UniTask PlayStampAnimationIfNeededAsync()
     {
-        // Async MoveNext: 1000 bytes, 63 blocks, 28 conditional branches.
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultView.PlayStampAnimationIfNeededAsync x1
-        // Generated implementations: 2, 1012 bytes total.
+        // Async MoveNext: 1116 bytes, 65 blocks, 29 conditional branches.
+        // Generated implementations: 2, 1128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

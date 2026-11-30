@@ -862,51 +862,39 @@ class APIManager
     public IEnumerator WaitFinishAllAPI(float timeout = 10)
     {
         // Generated implementations: 6, 356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<APIManager.<WaitFinishAllAPI>d__39>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public IEnumerator WaitFinishSerialAPI()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<APIManager.<WaitFinishSerialAPI>d__37>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public IEnumerator WaitFinishSerialAPI(string ignoreApiId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<APIManager.<WaitFinishSerialAPI>d__38>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public FastAESCrypt get_Crypt()

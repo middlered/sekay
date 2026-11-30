@@ -18,8 +18,15 @@ class MysekaiMissionPage
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
         AssetManager.DisposeImmediate(/* … */);
+        if (x8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B9:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
-        Mysekai.MysekaiMissionView.Dispose(/* … */);
+        AssetManager.DisposeImmediate(/* … */);
         TailCall(CP.GameObjectUtility.DestroyInTransform);
 
     B5:

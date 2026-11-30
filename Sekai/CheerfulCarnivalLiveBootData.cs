@@ -3,7 +3,7 @@ namespace Sekai;
 
 class CheerfulCarnivalLiveBootData
 {
-    public CheerfulCarnivalLiveBootData(MultiLivePartyInfo ownPartyInfo, MultiLivePartyInfo opponentPartyInfo, int musicId, string difficulty, int vocalId, int deckId, MultiLiveFormationData[] formationDataArray, LiveType liveType, PartyRoomMeta ownRoomMeta, PartyRoomMeta opponentRoomMeta, bool isOriginalMember = false, string randomSeed)
+    public CheerfulCarnivalLiveBootData(MultiLivePartyInfo ownPartyInfo, MultiLivePartyInfo opponentPartyInfo, int musicId, string difficulty, int vocalId, int deckId, MultiLiveFormationData[] formationDataArray, LiveType liveType, PartyRoomMeta ownRoomMeta, PartyRoomMeta opponentRoomMeta, LiveMusicData.CollaborationModeState collaboModeState, bool isOriginalMember = false, string randomSeed)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

@@ -319,13 +319,12 @@ class ResourceAdapter
     B19:
         if (x8 == 0) goto B25;
         if (x19 == 0) goto B25;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B23:
+    B26:
         UnresolvedCall();
-        CallConstructor<Core.Streaming.StageManager.<UnloadUnusedAssetsAndGcCollectCoroutine>d__99>(/* … */);
-        if (x20 == 0) goto B25;
+        CallConstructor<System.Object>(/* … */);
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B25:
@@ -830,8 +829,14 @@ class ResourceAdapter
     public void StopSe()
     {
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(Sekai.Core.Streaming.StageSoundManager.PlaySe);
+        if (x19 == 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B8:
+        TailCall(Sekai.Core.Streaming.StageSoundManager.StopLoopSe);
 
     B3:
         UnresolvedCall();
@@ -1166,46 +1171,15 @@ class ResourceAdapter
 
     B6:
         if (x8 == 0) goto B30;
-        if (x23 == 0) goto B30;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        if (x8 == 0) goto B18;
-        // cmp w9, w22
-        if (ArmCondition.LE) goto B18;
-        if (ArmCondition.LS) goto B31;
+        if (x0 == 0) goto B30;
+        Core.Streaming.CharacterManager.IsSpawnCharacter(/* … */);
         if (x8 == 0) goto B30;
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        UnityEngine.Object.op_Equality(/* … */);
-        if (x8 != 0) goto B19;
-        goto B30;
-
-    B18:
+        if (x0 == 0) goto B30;
+        Core.Streaming.CharacterManager.IsUnspawningCharacter(/* … */);
+        if (w23 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         if (x8 == 0) goto B30;
-
-    B19:
-        if (x8 == 0) goto B30;
-        if (x9 == 0) goto B25;
-        // cmp w10, w22
-        if (ArmCondition.LE) goto B27;
-        if (ArmCondition.LS) goto B31;
-        if (x9 == 0) goto B30;
-        // cmp w9, #0
-
-    B25:
-        if ((w9 & (1UL << 0)) == 0) goto B28;
-
-    B26:
-        return Result();
-
-    B27:
-        if ((w9 & (1UL << 0)) != 0) goto B26;
-
-    B28:
+        if (x0 == 0) goto B30;
         Core.Streaming.CharacterManager.UnspawnCharacter(/* … */);
         // cmp w0, #0
         // ccmp w20, #0, #4, ne
@@ -1215,10 +1189,10 @@ class ResourceAdapter
         Core.Streaming.ResourceAdapter.BindCharacter(/* … */);
         return Result();
 
-    B30:
-        UnresolvedCall();
+    B26:
+        return Result();
 
-    B31:
+    B30:
         UnresolvedCall();
     }
 
@@ -1298,8 +1272,17 @@ class ResourceAdapter
     public void UpdateCheerVolume(float volume)
     {
         if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B10:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
-        Core.Streaming.StageSoundManager.UpdateCheerVolume(/* … */);
+        // fcmp s8, s0
+        // fcmp s8, #0.0
+        SoundManager.UpdateVirtualLiveAisacSe(/* … */);
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Streaming.MobAvatarManager.UpdateCheerVolume);
@@ -1311,8 +1294,17 @@ class ResourceAdapter
     public void UpdateGayaVolume(float volume)
     {
         if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B10:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
-        Core.Streaming.StageSoundManager.UpdateGayaVolume(/* … */);
+        // fcmp s8, s0
+        // fcmp s8, #0.0
+        SoundManager.UpdateVirtualLiveAisacSe(/* … */);
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         TailCall(Sekai.Core.Streaming.MobAvatarManager.UpdateGayaVolume);

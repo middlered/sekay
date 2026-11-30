@@ -5,12 +5,12 @@ class ScreenLayerBeltBackground
 {
     public ScreenLayerBeltBackground()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+        return;
     }
 
     protected override void OnExitScene()
@@ -89,10 +89,10 @@ class ScreenLayerBeltBackground
     B5:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B16;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B8:
+    B18:
         ScreenLayer.CreateSlideAnimation(/* … */);
         if (x0 == 0) goto B16;
         if (x9 == 0) goto B13;
@@ -104,11 +104,11 @@ class ScreenLayerBeltBackground
 
     B13:
         UnresolvedCall();
-        goto B15;
+        goto B19;
 
     B14:
 
-    B15:
+    B19:
         TailJumpIndirect(x3);
 
     B16:
@@ -117,7 +117,7 @@ class ScreenLayerBeltBackground
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        return;
     }
 
 }

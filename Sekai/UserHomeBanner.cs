@@ -23,7 +23,7 @@ class UserHomeBanner
         _ = ClientConfig.Shop.OfficialStoreHomeBannerId;
         // cmp w19, w0
         if (ArmCondition.NE) goto B2;
-        TailCall(Sekai.OfficialStoreLinkValidator.ShouldShowOfficialStoreLink);
+        TailCall(Sekai.OfficialStoreLinkValidator.ShouldShowOfficialStoreLinkForHomeBanner);
 
     B2:
         return Result();

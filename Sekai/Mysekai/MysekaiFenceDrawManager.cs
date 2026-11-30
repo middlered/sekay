@@ -507,15 +507,15 @@ class MysekaiFenceDrawManager
 
     B24:
         UnresolvedCall();
-        goto B26;
+        goto B77;
 
     B25:
 
-    B26:
+    B77:
         CallIndirect(x8);
-        if (x0 == 0) goto B55;
-        _ = Mysekai.FixtureController.FixtureHandleType;
-        // cmp w0, #1
+        if (x1 == 0) goto B55;
+        if (x8 == 0) goto B81;
+        // cmp w8, #1
         if (ArmCondition.NE) goto B11;
         Mysekai.MysekaiFenceDrawManager.RegisterFenceTransform(/* … */);
         goto B11;
@@ -590,6 +590,10 @@ class MysekaiFenceDrawManager
         goto B57;
 
     B55:
+        UnresolvedCall();
+        goto B57;
+
+    B81:
         UnresolvedCall();
         goto B57;
 
@@ -703,23 +707,42 @@ class MysekaiFenceDrawManager
 
     B2:
         if (x20 == 0) goto B30;
-        _ = Mysekai.FixtureController.FixtureId;
+        if (x8 == 0) goto B30;
         MysekaiFixtureId.op_Explicit(/* … */);
-        _ = Mysekai.FixtureController.ColorId;
+        if (x8 == 0) goto B30;
         MysekaiFixtureColorId.op_Explicit(/* … */);
-        _ = Mysekai.FixtureController.ViewObject;
+        if ((w8 & (1UL << 0)) == 0) goto B37;
+        if (w8 == 0) goto B38;
+
+    B35:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B39;
+        goto B30;
+
+    B37:
+        UnresolvedCall();
+        if (w8 != 0) goto B35;
+
+    B38:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B30;
+
+    B39:
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B30;
         UnityEngine.GameObject.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B29;
         if (x8 == 0) goto B30;
-        if (x24 == 0) goto B30;
+        if (x25 == 0) goto B30;
         // cmp w8, #1
         if (ArmCondition.LT) goto B29;
         goto B10;
 
-    B9:
+    B43:
         CP.LogUtility.LogError(/* … */);
-        // cmp w25, w8
+        // cmp w26, w8
         if (ArmCondition.GE) goto B29;
 
     B10:
@@ -746,9 +769,9 @@ class MysekaiFenceDrawManager
         UnresolvedCall();
 
     B18:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
-        goto B9;
+        goto B43;
 
     B20:
         UnresolvedCall();
@@ -761,7 +784,7 @@ class MysekaiFenceDrawManager
         _ = UnityEngine.Component.transform;
         if (x23 == 0) goto B30;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w25, w8
+        // cmp w26, w8
         if (ArmCondition.LT) goto B10;
         goto B29;
 

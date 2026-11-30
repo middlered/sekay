@@ -36,10 +36,10 @@ class FarAvatarGroup.CloneAvatar
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         Core.VirtualLive.PenlightColorData.GetRandom(/* … */);
         Core.VirtualLive.FarAvatarGroup.CloneAvatar.ChangeColor(/* … */);
         return;
@@ -70,10 +70,10 @@ class FarAvatarGroup.CloneAvatar
         UnresolvedCall();
 
     B6:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B8:
+    B10:
         Core.VirtualLive.PenlightColorData.GetRandom(/* … */);
         Core.VirtualLive.FarAvatarGroup.CloneAvatar.ChangeColor(/* … */);
         return;

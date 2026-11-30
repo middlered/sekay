@@ -28,17 +28,29 @@ class LotteryResultModel
     B7:
         TimeUtility.IsWithinCurrentTime(/* … */);
         // cmp w0, #0
-        goto B9;
+        goto B12;
 
     B8:
 
-    B9:
+    B12:
         Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.SetEmptyCellDataList(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultViewData>(/* … */);
         UnresolvedCall();
-        Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.LoadOrCreate(/* … */);
-        if (x0 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        ApplicationLocalSettings.LoadFromStorage(/* … */);
+        if (x0 == 0) goto B16;
+        if (x20 != 0) goto B10;
+
+    B16:
+        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData>(/* … */);
+        if (x20 == 0) goto B11;
+
+    B10:
         return Result();
 
     B11:
@@ -56,11 +68,7 @@ class LotteryResultModel
         FriendUtility.IsFriend(/* … */);
         Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.IsSelf(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultCellData>(/* … */);
         return Result();
 
     B4:
@@ -154,14 +162,29 @@ class LotteryResultModel
 
     B18:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B20;
+        if ((w0 & (1UL << 0)) == 0) goto B23;
         return;
 
-    B20:
-        Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.LoadOrCreate(/* … */);
-        if (x0 == 0) goto B22;
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        ApplicationLocalSettings.LoadFromStorage(/* … */);
+        if (x0 == 0) goto B27;
+        if (x20 != 0) goto B28;
+
+    B27:
+        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData>(/* … */);
+        if (x20 == 0) goto B22;
+
+    B28:
         Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.RemoveElements(/* … */);
-        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.SaveToStorage);
+        ApplicationLocalSettings.LoadFromStorage(/* … */);
+        if (x0 == 0) goto B22;
+        UnresolvedCall();
+        TailCall(Sekai.ApplicationLocalSettings.SaveToStorage);
 
     B22:
         UnresolvedCall();
@@ -186,16 +209,17 @@ class LotteryResultModel
 
     public UniTask<LotteryResultRefreshResultType> ExecuteForceLotteryAsync()
     {
-        // Async MoveNext: 884 bytes, 44 blocks, 13 conditional branches.
+        // Async MoveNext: 1004 bytes, 49 blocks, 17 conditional branches.
+        // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x2
+        // Async call: Sekai.ApplicationLocalSettings.SaveToStorage x1
         // Async call: Sekai.ClientConfig.Mysekai.get_MysekaiHousingCompetitionForceLotteryCoolTimeSeconds x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.LoadOrCreate x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.SaveToStorage x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData..ctor x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.RefreshViewData x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.TryRefreshAsync x1
         // Async call: Sekai.TimeUtility.DateTimeToTimestamp x1
         // Async call: Sekai.TimeUtility.GetCurrentTime x1
         // Async call: System.DateTime.AddSeconds x1
-        // Generated implementations: 2, 976 bytes total.
+        // Generated implementations: 2, 1096 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -427,17 +451,38 @@ class LotteryResultModel
         if (x0 == 0) goto B74;
         MasterDataManager.GetMysekaiHousingCompetitionLotteryHourList(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
+        if ((w0 & (1UL << 0)) == 0) goto B94;
         goto B70;
 
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
+    B94:
+        if (w8 == 0) goto B98;
         TimeUtility.GetCurrentTime(/* … */);
-        Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.LoadOrCreate(/* … */);
-        if (x0 == 0) goto B74;
+        if ((w8 & (1UL << 0)) == 0) goto B99;
+
+    B96:
+        ApplicationLocalSettings.LoadFromStorage(/* … */);
+        if (x0 != 0) goto B100;
+        goto B101;
+
+    B98:
+        UnresolvedCall();
+        TimeUtility.GetCurrentTime(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B96;
+
+    B99:
+        UnresolvedCall();
+        ApplicationLocalSettings.LoadFromStorage(/* … */);
+        if (x0 == 0) goto B101;
+
+    B100:
+        if (x21 != 0) goto B10;
+
+    B101:
+        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData>(/* … */);
+        if (x21 == 0) goto B74;
+
+    B10:
         Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.GetElement(/* … */);
         if (x0 == 0) goto B16;
         if (w8 != 0) goto B13;
@@ -654,24 +699,24 @@ class LotteryResultModel
     public void RefreshForceLotteryButton()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B9;
 
-    B2:
+    B7:
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if (x19 == 0) goto B6;
+        if (x20 == 0) goto B6;
 
-    B3:
+    B8:
         // cmp x0, x8
-        TailCall(Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultViewData.RefreshForceLotteryButton);
+        return;
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B7;
 
-    B5:
+    B9:
         UnresolvedCall();
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if (x19 != 0) goto B3;
+        if (x20 != 0) goto B8;
 
     B6:
         UnresolvedCall();
@@ -718,7 +763,7 @@ class LotteryResultModel
         if ((w8 & (1UL << 0)) == 0) goto B51;
 
     B11:
-        if (x20 != 0) goto B52;
+        if (x20 != 0) goto B72;
         goto B68;
 
     B13:
@@ -764,7 +809,7 @@ class LotteryResultModel
         if ((w8 & (1UL << 0)) == 0) goto B63;
 
     B27:
-        if (x21 != 0) goto B64;
+        if (x21 != 0) goto B73;
         goto B68;
 
     B29:
@@ -808,7 +853,7 @@ class LotteryResultModel
 
     B43:
         TimeUtility.GetCurrentTimestamp(/* … */);
-        if (x23 != 0) goto B47;
+        if (x23 != 0) goto B71;
         goto B68;
 
     B45:
@@ -820,7 +865,7 @@ class LotteryResultModel
         TimeUtility.GetCurrentTimestamp(/* … */);
         if (x23 == 0) goto B68;
 
-    B47:
+    B71:
         // cmp x0, x8
         goto B65;
 
@@ -838,7 +883,7 @@ class LotteryResultModel
         UnresolvedCall();
         if (x20 == 0) goto B68;
 
-    B52:
+    B72:
         goto B65;
 
     B53:
@@ -876,7 +921,7 @@ class LotteryResultModel
         UnresolvedCall();
         if (x21 == 0) goto B68;
 
-    B64:
+    B73:
 
     B65:
         Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultViewData.Refresh(/* … */);
@@ -884,7 +929,6 @@ class LotteryResultModel
     B66:
         Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.HasSubmitted(/* … */);
         if (x20 == 0) goto B68;
-        Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultViewData.RefreshHasSubmitted(/* … */);
         return;
 
     B68:
@@ -1029,21 +1073,27 @@ class LotteryResultModel
 
     private UniTask<LotteryResultRequestResultType> TryCreateLotterySubmitCellDataListAsync(bool isForceLottery)
     {
-        // Async MoveNext: 2540 bytes, 166 blocks, 55 conditional branches.
+        // Async MoveNext: 3348 bytes, 186 blocks, 67 conditional branches.
         // Async call: CP.LogUtility.LogError x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.GetElement x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.LoadOrCreate x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.SaveToStorage x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.Element.IsEntered x1
+        // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
+        // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x2
+        // Async call: Sekai.ApplicationLocalSettings.SaveToStorage x1
+        // Async call: Sekai.FriendUtility.IsFriend x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData..ctor x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.Element.NeedsEnteredNotice x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.Element.SetOffEnteredNotice x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.CreateLotteryResultCellData x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultCellData..ctor x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.IsSelf x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.TryGetMysekaiHousingCompetitionLotteryList x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResultRequestResultData.get_IsSuccess x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitId..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x4
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x4
+        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x2
         // Async call: System.String.Format x1
-        // Generated implementations: 2, 2632 bytes total.
+        // Generated implementations: 2, 3440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1064,15 +1114,16 @@ class LotteryResultModel
 
     private UniTask<LotteryResultRequestResultData> TryGetMysekaiHousingCompetitionLotteryList(bool isForceLottery)
     {
-        // Async MoveNext: 912 bytes, 42 blocks, 14 conditional branches.
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.LoadOrCreate x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.SaveToStorage x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.UpdateElementByLastLotteryAt x1
+        // Async MoveNext: 1016 bytes, 49 blocks, 19 conditional branches.
+        // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x2
+        // Async call: Sekai.ApplicationLocalSettings.SaveToStorage x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData..ctor x1
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData.GetOrAddElement x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResult.LotteryResultModel.GetLotteryResultRequestResultData x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.LotteryResultRequestResultData.get_IsSuccess x1
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item x1
-        // Generated implementations: 2, 1004 bytes total.
+        // Generated implementations: 2, 1108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -17,6 +17,9 @@ class ScreenLayerChallengeLiveMusicSelect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -30,6 +33,16 @@ class ScreenLayerChallengeLiveMusicSelect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<Service.LimitedTimeMusicService>(/* … */);
+        if (x20 == 0) goto B13;
+        Service.LimitedTimeMusicService.GetOpenedCollaborationLimitedTimeMusics(/* … */);
+        if (x0 == 0) goto B19;
+        System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B19;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Insert(/* … */);
+
+    B19:
 
     B4:
         if (w8 != 0) goto B6;

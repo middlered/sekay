@@ -85,17 +85,44 @@ class LightIntensityMixer
 
     B27:
         if (x8 == 0) goto B45;
+        goto B29;
+
+    B28:
+
+    B47:
+        // cmp x8, x9
+        if (ArmCondition.LT) goto B20;
+
+    B48:
+        if (x8 == 0) goto B45;
 
     B29:
         if (x0 == 0) goto B45;
         // cmp w28, w8
         if (ArmCondition.GE) goto B35;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B45;
-        Core.Streaming.LightOverrideData.IsInGroup(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B20;
-        if (x8 != 0) goto B29;
-        goto B45;
+        if (x8 == 0) goto B45;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B54;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B20;
+        // cmp w10, w8
+        if (ArmCondition.LE) goto B48;
+        goto B20;
+
+    B54:
+        if (x11 == 0) goto B45;
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B48;
+        // cmp x26, x8
+        if (ArmCondition.EQ) goto B20;
+
+    B58:
+        // cmp x12, x8
+        if (ArmCondition.EQ) goto B28;
+        // cmp x26, x13
+        if (ArmCondition.NE) goto B58;
+        goto B47;
 
     B35:
         if (x8 == 0) goto B45;

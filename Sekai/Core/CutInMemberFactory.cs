@@ -904,8 +904,8 @@ class CutInMemberFactory
 
     private static void OverrideCharacterOneDeck(int musicId, MusicVideoData[] cutInMusicVideoDataArray, AnotherCutInCharacterData characterData, LiveCharacterModelData[] cutInMembers, LiveCharacterModelData[] mainMembers, int formationIndex)
     {
-        // Generated implementations: 1, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 92 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -918,9 +918,9 @@ class CutInMemberFactory
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B38:
         UnresolvedCall();
-        CallConstructor<Core.CutInMemberFactory.<>c__DisplayClass9_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x25 == 0) goto B35;
         UnresolvedCall();
         if (w8 == 0) goto B6;

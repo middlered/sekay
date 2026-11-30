@@ -12,13 +12,14 @@ class SelectCardState
 
     private SelectContentInfo BuildData(UserCard card, CardMemberType type, bool specialTraining, bool showDetail)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<CustomProfile.GenerateCardMemberData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         CP.BinarySerializer.Serialize<__Il2CppFullySharedGenericType>(/* … */);
         CallConstructor<CustomProfile.SelectContentInfo>(/* … */);
         return Result();

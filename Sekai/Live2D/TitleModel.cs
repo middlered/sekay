@@ -114,9 +114,8 @@ class TitleModel
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B36;
 
-    B35:
+    B40:
         UnityEngine.Random.Range(/* … */);
-        Live2D.Live2DModel.SetBreathCycle(/* … */);
 
     B36:
         UnresolvedCall();
@@ -125,7 +124,7 @@ class TitleModel
     B37:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B35;
+        if (w0 != 0) goto B40;
         goto B36;
 
     B39:
@@ -205,17 +204,23 @@ class TitleModel
         UnresolvedCall();
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B18;
 
     B4:
         if (x20 == 0) goto B10;
         Live2D.Live2DRenderStudio.ResizeTexture(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B7:
-        Live2D.Live2DRenderStudio.SetStandScale(/* … */);
-        Live2D.Live2DRenderStudio.SetStandPosition(/* … */);
+    B13:
+        if (x0 == 0) goto B10;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B10;
+        UnityEngine.Transform.set_localScale(/* … */);
+        if (x0 == 0) goto B10;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B10;
+        UnityEngine.Transform.set_localPosition(/* … */);
         TailCall(Unresolved);
 
     B8:
@@ -223,7 +228,7 @@ class TitleModel
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B4;
 
-    B9:
+    B18:
         return;
 
     B10:
@@ -244,8 +249,14 @@ class TitleModel
     B4:
         if (x20 == 0) goto B8;
         Live2D.Live2DRenderStudio.ResizeTexture(/* … */);
-        Live2D.Live2DRenderStudio.SetStandScale(/* … */);
-        Live2D.Live2DRenderStudio.SetStandPosition(/* … */);
+        if (x0 == 0) goto B8;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B8;
+        UnityEngine.Transform.set_localScale(/* … */);
+        if (x0 == 0) goto B8;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B8;
+        UnityEngine.Transform.set_localPosition(/* … */);
         TailCall(Unresolved);
 
     B6:

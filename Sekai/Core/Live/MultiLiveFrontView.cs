@@ -151,7 +151,7 @@ class MultiLiveFrontView
 
     public override void MusicStart(float time)
     {
-        // Generated implementations: 1, 108 bytes total.
+        // Generated implementations: 1, 212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -160,6 +160,30 @@ class MultiLiveFrontView
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(DG.Tweening.DOVirtual.DelayedCall);
+    }
+
+    private void OnFinishViewGroupFade()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x19 == 0) goto B8;
+        TailCall(Sekai.SoundManager.PlayIngameVoiceOneShot);
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
     }
 
     public override void OnLoad()
@@ -179,6 +203,8 @@ class MultiLiveFrontView
 
     public override void OnUnload()
     {
+        if (x0 == 0) goto B2;
+        TapEffectView.Dispose(/* … */);
         if (x0 == 0) goto B2;
         TailCall(Sekai.Core.Live.MultiCutinManager.Unload);
 
@@ -314,7 +340,7 @@ class MultiLiveFrontView
         _ = UnityEngine.Component.transform;
         _ = UnityEngine.Screen.width;
         _ = UnityEngine.Screen.height;
-        if (x21 == 0) goto B63;
+        if (x22 == 0) goto B63;
         UnityEngine.Transform.set_localScale(/* … */);
         if (x0 == 0) goto B63;
         _ = UnityEngine.Renderer.material;
@@ -329,12 +355,12 @@ class MultiLiveFrontView
         UnityEngine.Material.set_color(/* … */);
         if (x0 == 0) goto B63;
         _ = CameraSizeUpdater.OrthographicSize;
-        if (x21 == 0) goto B63;
-        if (w8 != 0) goto B41;
+        if (x22 == 0) goto B63;
+        if (w8 != 0) goto B67;
         UnresolvedCall();
 
-    B41:
-        if (x21 == 0) goto B63;
+    B67:
+        if (x22 == 0) goto B63;
         UnityEngine.SpriteRenderer.set_size(/* … */);
         if (x0 == 0) goto B63;
         UnityEngine.Renderer.set_enabled(/* … */);
@@ -350,14 +376,14 @@ class MultiLiveFrontView
         LaneView.Setup(/* … */);
         if (x0 == 0) goto B63;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B58;
-        if (x22 == 0) goto B59;
+        if (w8 == 0) goto B74;
+        if (x23 == 0) goto B59;
 
     B50:
         if (w8 == 0) goto B62;
 
-    B51:
-        if (x23 != 0) goto B55;
+    B70:
+        if (x24 != 0) goto B55;
         if (w9 != 0) goto B54;
         UnresolvedCall();
 
@@ -375,11 +401,14 @@ class MultiLiveFrontView
         if (x0 == 0) goto B63;
         if (x8 == 0) goto B63;
         AnotherCutInUtility.IsCutInEnable(/* … */);
+        if (x8 == 0) goto B63;
+        if (x9 == 0) goto B63;
+        // cmp w8, #1
         return;
 
-    B58:
+    B74:
         UnresolvedCall();
-        if (x22 != 0) goto B50;
+        if (x23 != 0) goto B50;
 
     B59:
         if (w9 != 0) goto B61;
@@ -389,11 +418,11 @@ class MultiLiveFrontView
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B51;
+        if (w8 != 0) goto B70;
 
     B62:
         UnresolvedCall();
-        goto B51;
+        goto B70;
 
     B63:
         UnresolvedCall();
@@ -524,11 +553,21 @@ class MultiLiveFrontView
     {
         if (x0 == 0) goto B3;
         Core.Live.MultiFeverView.StartFeverMode(/* … */);
+        if (x19 == 0) goto B3;
+        if (x8 == 0) goto B3;
+
+    B7:
+        // cmp x20, x9
+        if (ArmCondition.GE) goto B10;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.Core.Live.MultiThumbnailViewGroup.StartFeverTime);
+        Core.Live.MultiThumbnailView.StartMultiLiveFeverTime(/* … */);
+        if (x8 != 0) goto B7;
 
     B3:
         UnresolvedCall();
+
+    B10:
+        return;
     }
 
     public override void Unpicked(int lane, ref LiveTouch touch)
@@ -567,6 +606,8 @@ class MultiLiveFrontView
 
     public override void UpdateCombo(LiveScore score)
     {
+        if (x0 == 0) goto B2;
+        Core.Live.MultiCutinManager.PlayComboVoice(/* … */);
         if (x0 == 0) goto B2;
         ComboView.Excute(/* … */);
         return;
@@ -614,8 +655,15 @@ class MultiLiveFrontView
         if (ArmCondition.LS) goto B8;
         if (x0 == 0) goto B7;
         Core.Live.MultiCutinManager.PlayOutstanding(/* … */);
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        // cmp w20, w9
+        if (ArmCondition.GE) goto B16;
+        if (ArmCondition.HS) goto B8;
         if (x0 == 0) goto B7;
-        Core.Live.MultiThumbnailViewGroup.PlayPraiseAction(/* … */);
+        Core.Live.MultiThumbnailView.PlayPraiseAction(/* … */);
+
+    B16:
         // cmp x9, x8
         if (ArmCondition.NE) goto B9;
         return;
@@ -632,8 +680,30 @@ class MultiLiveFrontView
 
     public override void UpdateMultiLiveScore(LiveScore[] multiScores, ScoreRank rank, int addScore)
     {
-        if (x0 == 0) goto B3;
-        Core.Live.MultiThumbnailViewGroup.UpdateScore(/* … */);
+        if (x24 == 0) goto B3;
+        if (x8 == 0) goto B3;
+        if (x1 == 0) goto B14;
+        goto B10;
+
+    B8:
+        Core.Live.MultiThumbnailView.UpdateScore(/* … */);
+
+    B9:
+        if (x8 == 0) goto B3;
+
+    B10:
+        // cmp x25, x9
+        if (ArmCondition.GE) goto B15;
+        // cmp x25, x9
+        if (ArmCondition.GE) goto B9;
+        if (x0 != 0) goto B8;
+        goto B3;
+
+    B14:
+        // cmp w8, #0
+        if (ArmCondition.GT) goto B3;
+
+    B15:
         if (x0 == 0) goto B3;
         Core.Live.MultiScoreView.UpdateScore(/* … */);
         return;

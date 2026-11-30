@@ -117,13 +117,15 @@ class ScreenLayerMysekaiGateInvitationView
 
     public UniTask FadeInAsync()
     {
-        // Async MoveNext: 756 bytes, 40 blocks, 14 conditional branches.
+        // Async MoveNext: 796 bytes, 42 blocks, 16 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
         // Async call: Sekai.ScreenManager.FadeInLayer x2
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
-        // Generated implementations: 2, 768 bytes total.
+        // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
+        // Async call: UnityEngine.CanvasGroup.set_interactable x1
+        // Generated implementations: 2, 808 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -137,13 +139,15 @@ class ScreenLayerMysekaiGateInvitationView
 
     public UniTask FadeOutAsync()
     {
-        // Async MoveNext: 756 bytes, 40 blocks, 14 conditional branches.
+        // Async MoveNext: 796 bytes, 42 blocks, 16 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
         // Async call: Sekai.ScreenManager.FadeOutLayer x2
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: Sekai.TweenAwaiter.GetAwaiter x1
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
-        // Generated implementations: 2, 768 bytes total.
+        // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x1
+        // Async call: UnityEngine.CanvasGroup.set_interactable x1
+        // Generated implementations: 2, 808 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -343,6 +347,17 @@ class ScreenLayerMysekaiGateInvitationView
         ScreenLayerMysekaiGateInvitationViewModel.GetToGameCharacterName(/* … */);
         if (x19 == 0) goto B3;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
+
+    B3:
+        UnresolvedCall();
+    }
+
+    private void SetCanvasGroupInteractivity(bool isActive)
+    {
+        if (x0 == 0) goto B3;
+        UnityEngine.CanvasGroup.set_interactable(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
 
     B3:
         UnresolvedCall();

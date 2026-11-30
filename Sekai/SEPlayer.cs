@@ -543,12 +543,13 @@ class SEPlayer
         UnresolvedCall();
     }
 
-    public void PlayOneShotForIngame(string cueName)
+    public CriAtomExPlayer PlayOneShotForIngame(string cueName, float startTime)
     {
-        TailCall(CP.CRI.CriCorePlayer.PlayCoreSimple);
+        CP.CRI.CriCorePlayer.PlayCoreSimple(/* … */);
+        return Result();
     }
 
-    public void PlayOneShotForIngame(string cueName, float startTime)
+    public void PlayOneShotForIngame(string cueName)
     {
         TailCall(CP.CRI.CriCorePlayer.PlayCoreSimple);
     }

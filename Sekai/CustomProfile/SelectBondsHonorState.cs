@@ -87,7 +87,7 @@ class SelectBondsHonorState
 
     private void OnSelectedItem(int index)
     {
-        // Generated implementations: 1, 216 bytes total.
+        // Generated implementations: 1, 212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

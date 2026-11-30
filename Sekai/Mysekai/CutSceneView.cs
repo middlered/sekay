@@ -37,7 +37,7 @@ class CutSceneView
     public void BindAnimator(Animator animator, int characterUnitId)
     {
         // Generated implementations: 2, 436 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -50,9 +50,9 @@ class CutSceneView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B62:
         UnresolvedCall();
-        CallConstructor<Mysekai.CutSceneView.<>c__DisplayClass35_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B49;
         if (x0 == 0) goto B49;
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
@@ -781,7 +781,7 @@ class CutSceneView
     public void BindGameObject(NPCAvatarView npcAvatarView, int npcCharacterUnitId)
     {
         // Generated implementations: 1, 300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -792,9 +792,9 @@ class CutSceneView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B62:
         UnresolvedCall();
-        CallConstructor<Mysekai.CutSceneView.<>c__DisplayClass47_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B48;
         if (x0 == 0) goto B48;
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
@@ -1228,7 +1228,7 @@ class CutSceneView
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B52;
         UnresolvedCall();
-        CallConstructor<Mysekai.CutSceneView.<>c__DisplayClass52_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B64;
         if (x9 == 0) goto B42;
 
@@ -2957,7 +2957,7 @@ class CutSceneView
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B38;
         UnresolvedCall();
-        CallConstructor<Mysekai.CutSceneView.<>c__DisplayClass30_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B52;
         if (x9 == 0) goto B27;
 

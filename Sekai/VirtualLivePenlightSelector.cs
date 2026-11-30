@@ -643,8 +643,8 @@ class VirtualLivePenlightSelector
 
     public override void Drop(int index)
     {
-        // Generated implementations: 2, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -656,9 +656,9 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLivePenlightSelector.<>c__DisplayClass76_0>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
         // cmp w8, #0
@@ -843,7 +843,7 @@ class VirtualLivePenlightSelector
         if (x19 == 0) goto B22;
         if (w8 == 0) goto B15;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLivePenlightSelector.<>c__DisplayClass92_0>(/* … */);
         _ = MasterSubGameCharacterPenlightColorModel.PenlightColorDisplayPositionTypeId;
         if (x20 == 0) goto B22;
         _ = MasterSubGameCharacterPenlightColorModel.GroupId;
@@ -939,7 +939,7 @@ class VirtualLivePenlightSelector
 
     private void Hide(Action onCompleted, bool shouldCloseCanvas = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -954,9 +954,9 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLivePenlightSelector.<>c__DisplayClass98_0>(/* … */);
         if (x21 == 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
@@ -1498,8 +1498,8 @@ class VirtualLivePenlightSelector
 
     public override void Pickup(int index, float offsetRadius = 50)
     {
-        // Generated implementations: 2, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 116 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1511,9 +1511,9 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLivePenlightSelector.<>c__DisplayClass75_0>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
         // cmp w8, #0
@@ -2573,7 +2573,7 @@ class VirtualLivePenlightSelector
 
     private void Show(bool shouldShowUnitListButton, Action onCompleted)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2588,9 +2588,9 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<VirtualLivePenlightSelector.<>c__DisplayClass96_0>(/* … */);
         if (x20 == 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();

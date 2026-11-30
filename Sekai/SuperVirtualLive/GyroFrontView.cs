@@ -236,7 +236,7 @@ class GyroFrontView
         if (x0 == 0) goto B66;
         if (x8 == 0) goto B66;
         if (x9 == 0) goto B66;
-        // cmp w9, #5
+        // cmp w9, #6
         if (ArmCondition.NE) goto B60;
         // cmp w8, #0x49
         if (w8 != 0) goto B58;

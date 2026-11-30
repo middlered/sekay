@@ -5,20 +5,20 @@ class LightColorOverridePreset
 {
     public LightColorOverridePreset()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.Core.Streaming.LightOverridePreset..ctor);
+        TailCall(System.Object..ctor);
     }
 
     public void DeepCopy(LightColorOverridePreset preset)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -27,20 +27,19 @@ class LightColorOverridePreset
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        Core.Streaming.LightOverridePreset.DeepCopy(/* … */);
+    B7:
+        if (x20 == 0) goto B26;
         if (x21 == 0) goto B26;
         UnresolvedCall();
         if (w0 == 0) goto B6;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B8;
         System.Array.Clear(/* … */);
-        goto B7;
+        goto B8;
 
     B6:
 
-    B7:
-        if (x20 == 0) goto B26;
+    B8:
         if (x0 == 0) goto B26;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -50,28 +49,28 @@ class LightColorOverridePreset
         if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
-        goto B16;
+        goto B38;
 
     B14:
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B15:
         UnresolvedCall();
 
-    B16:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B18:
+    B40:
         UnresolvedCall();
         CallConstructor<UnityEngine.Gradient>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.LightOverrideData>(/* … */);
-        Core.Streaming.LightOverrideData.DeepCopy(/* … */);
-        if (x22 == 0) goto B23;
+        CallConstructor<System.Object>(/* … */);
+        if (x27 == 0) goto B23;
+        UnresolvedCall();
         Core.Streaming.LightColorOverrideData.DeepCopyGradient(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B24;

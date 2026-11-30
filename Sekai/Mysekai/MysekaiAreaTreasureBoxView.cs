@@ -18,22 +18,14 @@ class MysekaiAreaTreasureBoxView
 
     public MysekaiAreaTreasureBoxView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Mysekai.HarvestBaseView..ctor);
     }
 
     public void BoostOrEnhanceStaminaDamageEffect()
@@ -64,13 +56,13 @@ class MysekaiAreaTreasureBoxView
 
     public override void Dispose()
     {
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B5;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
-        if (x0 == 0) goto B3;
-        TailCall(System.Threading.CancellationTokenSource.Dispose);
+        if (x0 == 0) goto B5;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
 
-    B3:
-        return;
+    B5:
+        TailCall(Sekai.Mysekai.HarvestBaseView.Dispose);
     }
 
     public override void ForceChangeAfterObject()

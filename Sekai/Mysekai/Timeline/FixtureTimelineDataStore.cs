@@ -140,7 +140,7 @@ class FixtureTimelineDataStore
 
     public void Remove(NPCFixtureTimelineController controller)
     {
-        // Generated implementations: 1, 156 bytes total.
+        // Generated implementations: 1, 172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

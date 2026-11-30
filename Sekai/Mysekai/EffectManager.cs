@@ -137,12 +137,12 @@ class EffectManager
         CallConstructor<ResourcePool<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B3:
+    B7:
         UnresolvedCall();
-        CallConstructor<Mysekai.EffectModel>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B6;
         CallIndirect(x9);
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B7;
         return;
 
     B6:
@@ -201,7 +201,8 @@ class EffectManager
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-        Mysekai.EffectModel.Reset(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
         UnityEngine.Quaternion.Internal_MakePositive(/* … */);
         if (x0 == 0) goto B15;
@@ -241,7 +242,8 @@ class EffectManager
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-        Mysekai.EffectModel.Reset(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -280,7 +282,8 @@ class EffectManager
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-        Mysekai.EffectModel.Reset(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B15;
@@ -318,7 +321,8 @@ class EffectManager
         if (x0 == 0) goto B15;
         CallIndirect(x9);
         if (x0 == 0) goto B15;
-        Mysekai.EffectModel.Reset(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -345,7 +349,8 @@ class EffectManager
         if (x0 == 0) goto B3;
         CallIndirect(x9);
         if (x0 == 0) goto B3;
-        Mysekai.EffectModel.Reset(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         return Result();
 
     B3:
@@ -467,7 +472,8 @@ class EffectManager
         if (x0 == 0) goto B9;
         CallIndirect(x9);
         if (x0 == 0) goto B9;
-        Mysekai.ManagedEffect.Pause(/* … */);
+        if (x0 == 0) goto B9;
+        UnityEngine.ParticleSystem.Pause(/* … */);
 
     B8:
         return;
@@ -561,10 +567,11 @@ class EffectManager
     B29:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B35;
-        CallIndirect(x9);
         if (x0 == 0) goto B36;
-        Mysekai.ManagedEffect.Pause(/* … */);
+        CallIndirect(x9);
+        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B35;
+        UnityEngine.ParticleSystem.Pause(/* … */);
         goto B23;
 
     B32:
@@ -695,7 +702,11 @@ class EffectManager
         if (x0 == 0) goto B9;
         CallIndirect(x9);
         if (x0 == 0) goto B9;
-        Mysekai.ManagedEffect.Stop(/* … */);
+        if (x0 == 0) goto B9;
+        UnityEngine.ParticleSystem.Stop(/* … */);
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        CallIndirect(x9);
 
     B8:
         return;
@@ -789,10 +800,14 @@ class EffectManager
     B29:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B35;
-        CallIndirect(x9);
         if (x0 == 0) goto B36;
-        Mysekai.ManagedEffect.Stop(/* … */);
+        CallIndirect(x9);
+        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B35;
+        UnityEngine.ParticleSystem.Stop(/* … */);
+        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B23;
+        CallIndirect(x9);
         goto B23;
 
     B32:

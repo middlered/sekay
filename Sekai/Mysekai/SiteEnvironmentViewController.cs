@@ -42,9 +42,9 @@ class SiteEnvironmentViewController
 
     public UniTask CreateEnvironmentAsync(MysekaiSiteView siteView, string siteName, int phenomenaId)
     {
-        // Async MoveNext: 1708 bytes, 80 blocks, 28 conditional branches.
+        // Async MoveNext: 1652 bytes, 75 blocks, 25 conditional branches.
         // Async call: CP.LogUtility.LogError x1
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FieldCameraManager.SetRenderer x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.LoadData x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.PushAndRotateAssetBundles x1
@@ -55,10 +55,9 @@ class SiteEnvironmentViewController
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshRampTexture x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshShaderConfig x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshTimeline x1
-        // Async call: Sekai.Mysekai.SiteEnvironmentViewManager.GetSiteUniqueEffectController x1
-        // Async call: Sekai.Mysekai.SiteUniqueEffectController.ChangeSiteEnvironmentEffect x1
+        // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshUniqueEffect x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1720 bytes total.
+        // Generated implementations: 2, 1664 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -177,19 +176,19 @@ class SiteEnvironmentViewController
 
     private UniTask EmitCrossFadeUniqueEffect(EnvironmentCrossFieldParam environmentCrossFieldParam, EnvironmentLoadData data, CancellationToken ct)
     {
-        // Async MoveNext: 1968 bytes, 134 blocks, 56 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async MoveNext: 1920 bytes, 131 blocks, 54 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x2
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
+        // Async call: Sekai.Mysekai.SiteEnvironmentViewController.GetSiteUniqueEffectController x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshEffectVisible x1
-        // Async call: Sekai.Mysekai.SiteEnvironmentViewManager.GetSiteUniqueEffectController x2
-        // Async call: Sekai.Mysekai.SiteUniqueEffectController.ChangeSiteEnvironmentEffect x1
+        // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshUniqueEffect x1
         // Async call: Sekai.Mysekai.SiteUniqueEffectController.StopSiteEnvironmentEffect x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1980 bytes total.
+        // Generated implementations: 2, 1932 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -503,7 +502,8 @@ class SiteEnvironmentViewController
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
-        Mysekai.SiteEnvironmentViewManager.GetGlobalSkyEffect(/* … */);
+        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B21;
         Mysekai.SiteEnvironmentViewController.GetSiteUniqueEffectController(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
@@ -714,7 +714,23 @@ class SiteEnvironmentViewController
     B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
-        Mysekai.SiteEnvironmentViewManager.SetGridColor(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        if (w8 == 0) goto B25;
+
+    B22:
+        if (x0 != 0) goto B26;
+        goto B19;
+
+    B24:
+        UnresolvedCall();
+        if (w8 != 0) goto B22;
+
+    B25:
+        UnresolvedCall();
+        if (x0 == 0) goto B19;
+
+    B26:
+        UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
         TailCall(Sekai.Mysekai.HUD.MysekaiGridManager.UpdateGridColor);
@@ -1001,7 +1017,8 @@ class SiteEnvironmentViewController
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B5;
-        Mysekai.SiteEnvironmentViewManager.GetSiteUniqueEffectController(/* … */);
+        if (x0 == 0) goto B5;
+        Mysekai.SiteEnvironmentViewController.GetSiteUniqueEffectController(/* … */);
         if (x0 == 0) goto B5;
         TailCall(Sekai.Mysekai.SiteUniqueEffectController.ChangeSiteEnvironmentEffect);
 

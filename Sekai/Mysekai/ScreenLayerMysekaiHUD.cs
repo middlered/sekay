@@ -1435,7 +1435,7 @@ class ScreenLayerMysekaiHUD
         // cmp w0, #2
         if (ArmCondition.LT) goto B30;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiHUD.<>c__DisplayClass51_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B34;
         if (x20 == 0) goto B34;
@@ -1545,7 +1545,7 @@ class ScreenLayerMysekaiHUD
     public MysekaiPlayerHUD SetupPlayerName(MysekaiAudienceAvatarInfo info, PlayerAvatarView playerView)
     {
         // Generated implementations: 4, 972 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1559,9 +1559,9 @@ class ScreenLayerMysekaiHUD
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiHUD.<>c__DisplayClass40_0>(/* … */);
         if (x21 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
@@ -1571,7 +1571,7 @@ class ScreenLayerMysekaiHUD
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B9;
+        if (w0 != 0) goto B23;
         goto B20;
 
     B8:
@@ -1579,9 +1579,9 @@ class ScreenLayerMysekaiHUD
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B20;
 
-    B9:
+    B23:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiHUD.<>c__DisplayClass40_1>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
@@ -1745,7 +1745,7 @@ class ScreenLayerMysekaiHUD
     public void ShowPlayerInfo(MysekaiAudienceAvatarInfo info, PlayerAvatarView player)
     {
         // Generated implementations: 1, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1755,9 +1755,9 @@ class ScreenLayerMysekaiHUD
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiHUD.<>c__DisplayClass43_0>(/* … */);
         if (x20 == 0) goto B26;
         UnresolvedCall();
         if (w8 == 0) goto B16;

@@ -19,7 +19,7 @@ class CrystalShopItemData
     public override List<ShopBaseItemData.Setting> Create(UserShopItemResponse response)
     {
         // Generated implementations: 3, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B158;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -57,18 +57,18 @@ class CrystalShopItemData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B158:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B97;
-        if (w8 == 0) goto B6;
-        if (x22 != 0) goto B10;
+        if (x24 == 0) goto B97;
+        if (w8 == 0) goto B161;
+        if (x23 != 0) goto B10;
         goto B7;
 
-    B6:
+    B161:
         UnresolvedCall();
-        if (x22 != 0) goto B10;
+        if (x23 != 0) goto B10;
 
     B7:
         if (w9 != 0) goto B9;
@@ -81,13 +81,13 @@ class CrystalShopItemData
 
     B10:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B13;
-        if (x22 != 0) goto B17;
+        if (w8 == 0) goto B163;
+        if (x23 != 0) goto B164;
         goto B14;
 
-    B13:
+    B163:
         UnresolvedCall();
-        if (x22 != 0) goto B17;
+        if (x23 != 0) goto B164;
 
     B14:
         if (w9 != 0) goto B16;
@@ -98,13 +98,13 @@ class CrystalShopItemData
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B164:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B165;
         UnresolvedCall();
 
-    B19:
-        if (x22 != 0) goto B23;
+    B165:
+        if (x23 != 0) goto B23;
         if (w9 != 0) goto B22;
         UnresolvedCall();
 
@@ -119,25 +119,25 @@ class CrystalShopItemData
         if (x0 == 0) goto B97;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B25:
+    B166:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B74;
+        if ((w0 & (1UL << 0)) == 0) goto B187;
         if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B30;
-        goto B31;
+        goto B168;
 
     B29:
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B168;
 
     B30:
         UnresolvedCall();
 
-    B31:
+    B168:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x28 == 0) goto B91;
+        if (x24 == 0) goto B91;
         if (x0 == 0) goto B92;
         MasterDataManager.GetMasterBillingShopItem(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -145,160 +145,134 @@ class CrystalShopItemData
         MasterDataManager.GetMasterBillingProduct(/* … */);
         if (x0 == 0) goto B36;
         // cmp w8, #4
-        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.EQ) goto B166;
 
     B36:
         if (x20 == 0) goto B93;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B40;
+        if (ArmCondition.NE) goto B170;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B40;
-        if (w8 == 0) goto B25;
+        if (ArmCondition.NE) goto B170;
+        if (w8 == 0) goto B166;
 
-    B40:
+    B170:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B42;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B42:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting>(/* … */);
         CrystalShop.Data.ShopBaseItemData.CommonBillingSetting(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B98;
         MasterDataManager.GetMasterResourceBox(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x19 == 0) goto B99;
         UnresolvedCall();
-        if (x22 == 0) goto B45;
-        if (x22 != 0) goto B46;
+        if (x27 == 0) goto B45;
+        if (x27 != 0) goto B46;
 
     B45:
         UnresolvedCall();
-        if (x0 == 0) goto B102;
+        if (x0 == 0) goto B193;
 
     B46:
         // cmp w8, #1
         if (ArmCondition.LT) goto B52;
 
-    B48:
+    B174:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x25 == 0) goto B88;
+        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting.PackDetailSetting>(/* … */);
+        if (x25 == 0) goto B87;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x23 == 0) goto B87;
+        if (x28 == 0) goto B89;
         UnresolvedCall();
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B89;
+        if (x0 == 0) goto B88;
         UnresolvedCall();
-        // cmp w27, w8
-        if (ArmCondition.LT) goto B48;
+        // cmp w23, w8
+        if (ArmCondition.LT) goto B174;
 
     B52:
-        if ((w8 & (1UL << 0)) != 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B179;
         UnresolvedCall();
-        goto B55;
 
-    B54:
-
-    B55:
+    B179:
         UnresolvedCall();
-        if (w8 == 0) goto B67;
+        if (w8 == 0) goto B185;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x22 == 0) goto B101;
+        if (x27 == 0) goto B102;
         MasterDataManager.GetMasterResourceBox(/* … */);
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B185;
         CrystalShop.Data.ShopBaseItemData.AppendCostumeDataToCheckList(/* … */);
         if (x25 == 0) goto B103;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B67;
-        goto B62;
+        if (ArmCondition.LT) goto B185;
+        goto B182;
 
-    B61:
-        // cmp w27, w8
-        if (ArmCondition.GE) goto B67;
+    B181:
+        // cmp w23, w8
+        if (ArmCondition.GE) goto B185;
 
-    B62:
+    B182:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B95;
+        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting.PackDetailSetting>(/* … */);
+        if (x28 == 0) goto B95;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x22 == 0) goto B94;
+        if (x27 == 0) goto B94;
         UnresolvedCall();
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         UnresolvedCall();
         CrystalShop.Data.ShopBaseItemData.ExistFigureSetting(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B61;
+        if ((w0 & (1UL << 0)) == 0) goto B181;
         if (x0 == 0) goto B96;
         UnresolvedCall();
-        goto B61;
+        goto B181;
 
-    B67:
+    B185:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B69;
+        if (ArmCondition.NE) goto B186;
         // cmp x8, #0
 
-    B69:
+    B186:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B71;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B71:
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting.ExtensionSetting>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting.BillingServerSetting>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B100;
-        if (x0 == 0) goto B99;
+        if (x0 == 0) goto B101;
         UnresolvedCall();
-        goto B25;
+        goto B166;
 
-    B74:
+    B187:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B75:
-        if (x8 == 0) goto B86;
+    B188:
+        if (x8 == 0) goto B192;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B97;
         // cmp w8, #7
-        if (ArmCondition.EQ) goto B86;
+        if (ArmCondition.EQ) goto B192;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B80;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B80:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting>(/* … */);
         if (x8 == 0) goto B97;
         System.Int32.ToString(/* … */);
         System.String.Format(/* … */);
+        if (x22 == 0) goto B97;
         UnresolvedCall();
         if (w8 == 0) goto B84;
         if (x0 == 0) goto B97;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Insert(/* … */);
-        goto B86;
+        goto B192;
 
     B84:
         if (x0 == 0) goto B97;
         UnresolvedCall();
 
-    B86:
+    B192:
         return Result();
 
     B87:
@@ -364,75 +338,70 @@ class CrystalShopItemData
         UnresolvedCall();
         goto B104;
 
+    B193:
+        UnresolvedCall();
+        goto B104;
+
     B103:
         UnresolvedCall();
 
     B104:
-        goto B134;
-        goto B151;
-        goto B151;
-        goto B153;
-        goto B151;
-        goto B134;
-        goto B134;
-        goto B134;
-        goto B154;
-        goto B151;
-        goto B151;
-        goto B148;
-        goto B151;
-        goto B148;
-        goto B148;
-        goto B148;
-        goto B152;
-        goto B154;
-        goto B148;
-        goto B134;
-        goto B151;
-        goto B148;
-        goto B151;
-        goto B134;
-        goto B134;
-        goto B151;
-        goto B154;
-        goto B151;
-        goto B134;
-        goto B134;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
+        goto B226;
 
-    B134:
-        goto B154;
-        goto B148;
-        goto B148;
-        goto B148;
-        goto B151;
-        goto B151;
-        goto B151;
-        goto B148;
-        goto B148;
-        goto B151;
-        goto B151;
-        goto B151;
-        goto B151;
-        goto B151;
-
-    B148:
-        goto B153;
-        goto B151;
-        goto B151;
-
-    B151:
-
-    B152:
-
-    B153:
-
-    B154:
+    B226:
         // cmp w1, #1
         if (ArmCondition.NE) goto B157;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B75;
+        if (x19 == 0) goto B188;
         UnresolvedCall();
 
     B157:

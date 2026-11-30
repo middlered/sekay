@@ -310,7 +310,7 @@ class TutorialGuideController
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.TutorialGuideController.<>c__DisplayClass33_0>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
@@ -446,7 +446,7 @@ class TutorialGuideController
 
     private UniTask CreateFixtureCore(TutorialHousingGuideData.GuideData guideData, int fixtureId, int textureId, TutorialHousingGuideData.Position position, Direction rotation)
     {
-        // Async MoveNext: 3212 bytes, 204 blocks, 76 conditional branches.
+        // Async MoveNext: 3228 bytes, 204 blocks, 76 conditional branches.
         // Async call: Sekai.Mysekai.FenceView.SetupTutorialPreview x1
         // Async call: Sekai.Mysekai.FixtureController.DisableGuideCollider x1
         // Async call: Sekai.Mysekai.FixtureController.ForceSetRotate x1
@@ -472,7 +472,7 @@ class TutorialGuideController
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 3224 bytes total.
+        // Generated implementations: 2, 3240 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -539,17 +539,18 @@ class TutorialGuideController
 
     private UniTask CreateGuideFixture(int fixtureId)
     {
-        // Async MoveNext: 2092 bytes, 123 blocks, 52 conditional branches.
+        // Async MoveNext: 1884 bytes, 121 blocks, 51 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetCurrentSiteId x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
+        // Async call: Sekai.Mysekai.TutorialGuideController.CreateFixtureCore x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2104 bytes total.
+        // Generated implementations: 2, 1896 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1217,17 +1218,17 @@ class TutorialGuideController
 
     public void PublishNavigation(Vector3 fieldPositionOrigin, FixtureController target)
     {
-        // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 64 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.TutorialGuideController.<>c__DisplayClass20_0>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -1739,7 +1740,7 @@ class TutorialGuideController
     private void ShowNavigation(FixtureController target)
     {
         // Generated implementations: 1, 76 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1750,9 +1751,9 @@ class TutorialGuideController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.TutorialGuideController.<>c__DisplayClass21_0>(/* … */);
         if (x20 == 0) goto B27;
         UnresolvedCall();
         if (x8 == 0) goto B23;
@@ -1999,10 +2000,10 @@ class TutorialGuideController
         if (x0 == 0) goto B30;
         MasterDataManager.GetMasterMysekaiSite(/* … */);
         if (x0 == 0) goto B26;
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B25:
+    B37:
         _ = Mysekai.MysekaiConstants.HALF_TILE_SIZE;
         _ = Mysekai.MysekaiConstants.HALF_TILE_SIZE;
         Mysekai.ValueObjectConvertExtensions.ToFieldPosition(/* … */);
@@ -2044,12 +2045,13 @@ class TutorialGuideController
 
     public UniTask ShowTutorialGuideFixture(int fixtureId)
     {
-        // Async MoveNext: 1676 bytes, 104 blocks, 46 conditional branches.
+        // Async MoveNext: 1540 bytes, 102 blocks, 45 conditional branches.
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Async call: Sekai.Mysekai.TutorialGuideController.CreateGuideFixture x1
         // Async call: System.Array.Clear x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1688 bytes total.
+        // Generated implementations: 2, 1552 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -2064,7 +2066,7 @@ class TutorialGuideController
     public void ShowUITapNavigate(GameObject targetObj, CustomButton targetButton)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2073,9 +2075,9 @@ class TutorialGuideController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.TutorialGuideController.<>c__DisplayClass42_0>(/* … */);
         UnityEngine.Resources.Load(/* … */);
         if (x0 == 0) goto B12;
         // cmp x9, x8

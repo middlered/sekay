@@ -211,6 +211,24 @@ class TimelineTrackNames
         return Result();
     }
 
+    public static string GetSpringBoneControlTrackName(int trackCharacterIndex, bool isInsert)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        System.Int32.ToString(/* … */);
+        if ((w19 & (1UL << 0)) == 0) goto B4;
+        System.String.Concat(/* … */);
+        return Result();
+
+    B4:
+        System.String.Concat(/* … */);
+        return Result();
+    }
+
     public static string GetSpringBoneSlowTrackName(int trackCharacterIndex, bool isInsert)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

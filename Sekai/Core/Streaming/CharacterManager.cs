@@ -1069,13 +1069,18 @@ class CharacterManager
         if (ArmCondition.LO) goto B55;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B59;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B59:
+        UnresolvedCall();
+        System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B12;
-        if (x21 == 0) goto B50;
         UnresolvedCall();
         if (x0 == 0) goto B56;
-
-    B50:
         if (w8 == 0) goto B55;
         UnresolvedCall();
         UnresolvedCall();

@@ -139,11 +139,12 @@ class ReceiveSoundAccepter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B4:
+    B15:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
+        Streaming.RealTimeLiveTimeManager.TicksToSecond(/* … */);
         if (x0 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B9;
@@ -550,9 +551,9 @@ class ReceiveSoundAccepter
     private void Update()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B8;
 
-    B2:
+    B7:
         _ = Streaming.RealTimeLiveTimeManager.IsPause;
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
@@ -561,9 +562,9 @@ class ReceiveSoundAccepter
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B7;
 
-    B5:
+    B8:
         UnresolvedCall();
         _ = Streaming.RealTimeLiveTimeManager.IsPause;
         if ((w0 & (1UL << 0)) != 0) goto B3;

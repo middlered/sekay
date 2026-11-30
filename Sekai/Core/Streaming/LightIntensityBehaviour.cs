@@ -152,18 +152,49 @@ class LightIntensityBehaviour
     B2:
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
+        if (ArmCondition.MI) goto B30;
+        goto B6;
 
-    B5:
-        if (ArmCondition.MI) goto B11;
+    B15:
+
+    B16:
+        // cmp x8, x9
+        if (ArmCondition.LT) goto B10;
+
+    B17:
+        // cmp w21, #0
+        if (ArmCondition.LE) goto B30;
+
+    B6:
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B12;
-        Core.Streaming.LightOverrideData.IsInGroup(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B5;
-        return Result();
+        if (x8 == 0) goto B12;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B23;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B10;
+        // cmp w10, w8
+        if (ArmCondition.LE) goto B17;
+        goto B10;
 
-    B11:
+    B23:
+        if (x12 == 0) goto B12;
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B17;
+        // cmp w8, w19
+        if (ArmCondition.EQ) goto B10;
+
+    B27:
+        // cmp x11, x8
+        if (ArmCondition.EQ) goto B15;
+        // cmp w13, w19
+        if (ArmCondition.NE) goto B27;
+        goto B16;
+
+    B30:
+
+    B10:
         return Result();
 
     B12:
@@ -181,17 +212,63 @@ class LightIntensityBehaviour
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x19 == 0) goto B20;
+        if (x22 == 0) goto B20;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B22;
         return Result();
 
     B8:
         return Result();
 
-    B9:
-        Core.Streaming.LightOverrideData.GetIndexInGroup(/* … */);
-        Core.Streaming.LightOverrideData.GetIndexOffset(/* … */);
+    B22:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
+        // cmp w9, #2
+        if (ArmCondition.NE) goto B32;
+        goto B35;
+
+    B26:
+        if (x11 == 0) goto B20;
+        // cmp w10, #1
+        if (ArmCondition.LT) goto B31;
+
+    B29:
+        // cmp w12, w20
+        if (ArmCondition.EQ) goto B34;
+        // cmp x10, x9
+        if (ArmCondition.NE) goto B29;
+
+    B31:
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B35;
+
+    B32:
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B42;
+        goto B41;
+
+    B34:
+        // cmp w9, #2
+        if (ArmCondition.NE) goto B32;
+
+    B35:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B38;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B40;
+        goto B40;
+
+    B38:
+        if (x8 == 0) goto B20;
+
+    B40:
+
+    B41:
+        UnresolvedCall();
+
+    B42:
         if (x8 == 0) goto B20;
         // cmp w9, #4
         if (ArmCondition.HI) goto B12;
@@ -205,16 +282,16 @@ class LightIntensityBehaviour
     B16:
         // fcmp s0, s2
 
-    B17:
-        if (x20 == 0) goto B20;
+    B44:
+        if (x19 == 0) goto B20;
         // cmp w8, #4
         UnresolvedCall();
-        // cmp w19, #0
+        // cmp w20, #0
         UnityEngine.AnimationCurve.Evaluate(/* … */);
         return Result();
         Core.Streaming.LightIntensityBehaviour.GetGroupCurveDuration(/* … */);
         // fcmp s0, s2
-        if (x8 != 0) goto B17;
+        if (x8 != 0) goto B44;
 
     B20:
         UnresolvedCall();
@@ -233,23 +310,51 @@ class LightIntensityBehaviour
 
     B2:
         if (x8 == 0) goto B9;
+        goto B4;
+
+    B12:
+
+    B13:
+        // cmp x8, x9
+        if (ArmCondition.LT) goto B10;
+
+    B14:
+        if (x8 == 0) goto B9;
 
     B4:
         if (x0 == 0) goto B9;
         // cmp w21, w23
         if (ArmCondition.GE) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B9;
-        Core.Streaming.LightOverrideData.IsInGroup(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B10;
-        if (x8 != 0) goto B4;
+        if (x8 == 0) goto B9;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B20;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B10;
+        // cmp w10, w8
+        if (ArmCondition.LE) goto B14;
+        goto B10;
 
-    B9:
-        UnresolvedCall();
+    B20:
+        if (x11 == 0) goto B9;
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B14;
+        // cmp w8, w19
+        if (ArmCondition.EQ) goto B10;
+
+    B24:
+        // cmp x12, x8
+        if (ArmCondition.EQ) goto B12;
+        // cmp w13, w19
+        if (ArmCondition.NE) goto B24;
+        goto B13;
 
     B10:
         // cmp w21, w23
         return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
 }

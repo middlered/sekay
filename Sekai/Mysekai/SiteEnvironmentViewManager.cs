@@ -14,8 +14,12 @@ class SiteEnvironmentViewManager
 
     public void CancelClossFade()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.SiteEnvironmentViewController.CancelClossFade);
+        if (x8 == 0) goto B2;
+        if (x0 == 0) goto B6;
+        TailCall(System.Threading.CancellationTokenSource.Cancel);
+
+    B6:
+        return;
 
     B2:
         UnresolvedCall();
@@ -23,8 +27,9 @@ class SiteEnvironmentViewManager
 
     public void ChangePlainBgTexture(Texture2D texture)
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.SiteEnvironmentViewController.ChangePlainBgTexture);
+        TailCall(Sekai.Mysekai.PlainBackground.ChangeTexture);
 
     B2:
         UnresolvedCall();
@@ -32,7 +37,7 @@ class SiteEnvironmentViewManager
 
     public UniTask CreateEnvironmentAsync(MysekaiSiteView siteView, string siteName, int phenomenaId)
     {
-        // Async MoveNext: 1852 bytes, 124 blocks, 52 conditional branches.
+        // Async MoveNext: 1848 bytes, 124 blocks, 52 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.MysekaiPhenomenaSEManager.PlaySitePhenomenaSE x1
@@ -44,7 +49,7 @@ class SiteEnvironmentViewManager
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.CreateEnvironmentAsync x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1864 bytes total.
+        // Generated implementations: 2, 1860 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -60,9 +65,8 @@ class SiteEnvironmentViewManager
 
     public UniTask CrossFade(EnvironmentCrossFieldParam environmentCrossFieldParam)
     {
-        // Async MoveNext: 1020 bytes, 63 blocks, 28 conditional branches.
-        // Async call: Sekai.Mysekai.SiteEnvironmentViewController.CrossFade x1
-        // Generated implementations: 2, 1032 bytes total.
+        // Async MoveNext: 1152 bytes, 65 blocks, 29 conditional branches.
+        // Generated implementations: 2, 1164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -85,8 +89,9 @@ class SiteEnvironmentViewManager
 
     public SiteEnvironmentEffector GetGlobalSkyEffect()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.SiteEnvironmentViewController.GetGlobalEffector);
+        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B2;
+        return Result();
 
     B2:
         UnresolvedCall();
@@ -181,8 +186,13 @@ class SiteEnvironmentViewManager
 
     public void SetupPlainBackgroundCamera(Camera camera)
     {
+        if (x8 == 0) goto B2;
+        if (x20 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.SiteEnvironmentViewController.SetupPlainBackgroundCamera);
+        _ = UnityEngine.MeshFilter.mesh;
+        UnresolvedCall();
+        UnresolvedCall();
+        TailCall(Sekai.Mysekai.PlainBackground.SetupVertices);
 
     B2:
         UnresolvedCall();
@@ -190,9 +200,12 @@ class SiteEnvironmentViewManager
 
     public void ShowPlainBackground(MysekaiSiteType siteType)
     {
-        if (x19 == 0) goto B2;
-        Mysekai.SiteEnvironmentViewController.IsRequirePlainBackground(/* … */);
-        TailCall(Sekai.Mysekai.SiteEnvironmentViewController.ShowPlainBackground);
+        if (x8 == 0) goto B2;
+        if (x0 == 0) goto B2;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B2;
+        // cmp w8, #3
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B2:
         UnresolvedCall();

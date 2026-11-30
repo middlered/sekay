@@ -20,19 +20,19 @@ class FenceController
         if (x0 == 0) goto B22;
         Mysekai.FenceView.SwitchWing(/* … */);
         if (x0 == 0) goto B22;
-        Mysekai.FenceConnectData.CanConnectCenterUp(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B22;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B22;
         Mysekai.FenceView.SwitchWing(/* … */);
         if (x0 == 0) goto B22;
-        Mysekai.FenceConnectData.CanConnectRightUp(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B22;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B22;
         Mysekai.FenceView.SwitchWing(/* … */);
         if (x0 == 0) goto B22;
-        Mysekai.FenceConnectData.CanConnectLeftUp(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B22;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B22;
@@ -40,19 +40,19 @@ class FenceController
         Mysekai.FenceController.ConnectRight(/* … */);
         Mysekai.FenceController.ConnectLeft(/* … */);
         if (x0 == 0) goto B22;
-        Mysekai.FenceConnectData.CanConnectCenterDown(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B22;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B22;
         Mysekai.FenceView.SwitchWing(/* … */);
         if (x0 == 0) goto B22;
-        Mysekai.FenceConnectData.CanConnectRightDown(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B22;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B22;
         Mysekai.FenceView.SwitchWing(/* … */);
         if (x0 == 0) goto B22;
-        Mysekai.FenceConnectData.CanConnectLeftDown(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B22;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B22;
@@ -64,7 +64,7 @@ class FenceController
 
     private void ConnectCenter()
     {
-        // Generated implementations: 1, 116 bytes total.
+        // Generated implementations: 1, 148 bytes total.
         Mysekai.FenceController.<ConnectCenter>g__CanShowPole|5_0(/* … */);
         if (x0 == 0) goto B3;
         Mysekai.FenceView.SwitchPole(/* … */);
@@ -78,7 +78,7 @@ class FenceController
     private void ConnectCenterDown()
     {
         if (x0 == 0) goto B4;
-        Mysekai.FenceConnectData.CanConnectCenterDown(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B4;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B4;
@@ -91,7 +91,7 @@ class FenceController
     private void ConnectCenterUp()
     {
         if (x0 == 0) goto B4;
-        Mysekai.FenceConnectData.CanConnectCenterUp(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B4;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B4;
@@ -104,21 +104,30 @@ class FenceController
     private void ConnectLeft()
     {
         if (x0 == 0) goto B10;
-        Mysekai.FenceConnectData.CanConnectLeft(/* … */);
-        if (x8 == 0) goto B10;
-        if (x8 == 0) goto B10;
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B6;
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B10;
-        goto B8;
-
-    B6:
+        _ = Mysekai.FenceConnectData.Direction;
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B15;
         if (x0 == 0) goto B10;
+        _ = Mysekai.FenceConnectData.Direction;
+        // cmp w0, #3
+        if (ArmCondition.NE) goto B18;
 
-    B8:
+    B15:
+        if (x0 == 0) goto B10;
+        Mysekai.FenceView.SwitchPole(/* … */);
+        Mysekai.FenceController.ShowLeftShortWing(/* … */);
+        if (x20 != 0) goto B9;
+        goto B10;
+
+    B18:
+        if (x0 == 0) goto B10;
         Mysekai.FenceView.SwitchPole(/* … */);
         Mysekai.FenceController.ShowLeftShortWing(/* … */);
         if (x20 == 0) goto B10;
+
+    B9:
         TailCall(Sekai.Mysekai.FenceView.SwitchWing);
 
     B10:
@@ -128,7 +137,7 @@ class FenceController
     private void ConnectLeftDown()
     {
         if (x0 == 0) goto B4;
-        Mysekai.FenceConnectData.CanConnectLeftDown(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B4;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B4;
@@ -141,7 +150,7 @@ class FenceController
     private void ConnectLeftUp()
     {
         if (x0 == 0) goto B4;
-        Mysekai.FenceConnectData.CanConnectLeftUp(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B4;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B4;
@@ -154,21 +163,30 @@ class FenceController
     private void ConnectRight()
     {
         if (x0 == 0) goto B10;
-        Mysekai.FenceConnectData.CanConnectRight(/* … */);
-        if (x8 == 0) goto B10;
-        if (x8 == 0) goto B10;
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B6;
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B10;
-        goto B8;
-
-    B6:
+        _ = Mysekai.FenceConnectData.Direction;
+        // cmp w0, #2
+        if (ArmCondition.EQ) goto B15;
         if (x0 == 0) goto B10;
+        _ = Mysekai.FenceConnectData.Direction;
+        // cmp w0, #3
+        if (ArmCondition.NE) goto B18;
 
-    B8:
+    B15:
+        if (x0 == 0) goto B10;
+        Mysekai.FenceView.SwitchPole(/* … */);
+        Mysekai.FenceController.ShowRightShortWing(/* … */);
+        if (x20 != 0) goto B9;
+        goto B10;
+
+    B18:
+        if (x0 == 0) goto B10;
         Mysekai.FenceView.SwitchPole(/* … */);
         Mysekai.FenceController.ShowRightShortWing(/* … */);
         if (x20 == 0) goto B10;
+
+    B9:
         TailCall(Sekai.Mysekai.FenceView.SwitchWing);
 
     B10:
@@ -178,7 +196,7 @@ class FenceController
     private void ConnectRightDown()
     {
         if (x0 == 0) goto B4;
-        Mysekai.FenceConnectData.CanConnectRightDown(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B4;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B4;
@@ -191,7 +209,7 @@ class FenceController
     private void ConnectRightUp()
     {
         if (x0 == 0) goto B4;
-        Mysekai.FenceConnectData.CanConnectRightUp(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B4;
         Mysekai.FenceView.SwitchPole(/* … */);
         if (x0 == 0) goto B4;
@@ -204,12 +222,12 @@ class FenceController
     private bool ShowLeftShortWing()
     {
         if (x0 == 0) goto B9;
-        Mysekai.FenceConnectData.CanConnectLeft(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (w0 == 0) goto B6;
         if (x0 == 0) goto B9;
-        Mysekai.FenceConnectData.CanConnectCenterUp(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B9;
-        Mysekai.FenceConnectData.CanConnectCenterDown(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B7;
 
     B6:
@@ -217,7 +235,7 @@ class FenceController
 
     B7:
         if (x0 == 0) goto B9;
-        Mysekai.FenceConnectData.CanConnectRight(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         return Result();
 
     B9:
@@ -227,12 +245,12 @@ class FenceController
     private bool ShowRightShortWing()
     {
         if (x0 == 0) goto B9;
-        Mysekai.FenceConnectData.CanConnectRight(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (w0 == 0) goto B6;
         if (x0 == 0) goto B9;
-        Mysekai.FenceConnectData.CanConnectCenterUp(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if (x0 == 0) goto B9;
-        Mysekai.FenceConnectData.CanConnectCenterDown(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B7;
 
     B6:
@@ -240,7 +258,7 @@ class FenceController
 
     B7:
         if (x0 == 0) goto B9;
-        Mysekai.FenceConnectData.CanConnectLeft(/* … */);
+        Mysekai.FenceConnectData.CanConnect(/* … */);
         return Result();
 
     B9:

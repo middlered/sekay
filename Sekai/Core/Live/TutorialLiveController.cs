@@ -14,7 +14,13 @@ class TutorialLiveController
 
     public TutorialLiveController()
     {
-        TailCall(Sekai.Core.Live.BaseLiveController..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        TailCall(Sekai.Core.BaseController..ctor);
     }
 
     private LiveResultAnimationType GetLiveResultAnimationType()
@@ -30,10 +36,9 @@ class TutorialLiveController
         if (ArmCondition.EQ) goto B8;
         // cmp w8, #3
         if (ArmCondition.NE) goto B9;
-        if (x8 == 0) goto B22;
-        if (x8 == 0) goto B22;
-        // cmp w9, w10
-        if (ArmCondition.NE) goto B17;
+        if (x0 == 0) goto B22;
+        _ = Core.Live.LiveLogic.IsAllPerfectCombo;
+        if ((w0 & (1UL << 0)) == 0) goto B25;
         return Result();
 
     B8:
@@ -62,8 +67,10 @@ class TutorialLiveController
         CP.LogUtility.LogError(/* … */);
         return Result();
 
-    B17:
-        // cmp w9, w8
+    B25:
+        if (x0 == 0) goto B22;
+        _ = Core.Live.LiveLogic.IsPerfectCombo;
+        // cmp w0, #0
         return Result();
 
     B18:
@@ -89,23 +96,30 @@ class TutorialLiveController
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
-        TailCall(Sekai.Core.Live.BaseLiveController.MusicReady);
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        return Result();
     }
 
     protected override void OnAwake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B30:
         Core.Live.BaseLiveController.OnAwake(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
@@ -115,9 +129,9 @@ class TutorialLiveController
         _ = UnityEngine.Component.transform;
         Live.LiveViewFactory.Create(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B8;
+        if (x22 == 0) goto B31;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B31;
 
     B6:
         if (x0 == 0) goto B29;
@@ -125,7 +139,7 @@ class TutorialLiveController
         // cmp x23, x8
         if (ArmCondition.LT) goto B6;
 
-    B8:
+    B31:
         UnresolvedCall();
         CallConstructor<Core.Live.LiveLogic>(/* … */);
         UnresolvedCall();
@@ -142,25 +156,7 @@ class TutorialLiveController
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B29;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        goto B16;
-
-    B15:
-        UnresolvedCall();
-        // cmp x0, x22
-        if (ArmCondition.EQ) goto B19;
-
-    B16:
-        System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B15;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B15;
-        UnresolvedCall();
-
-    B19:
+        Core.Live.LiveLogic.add_OnFinished(/* … */);
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         LiveOutUIController.Initialize(/* … */);
@@ -209,18 +205,18 @@ class TutorialLiveController
 
     protected override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         Core.Live.BaseLiveController.OnExit(/* … */);
-        if (x20 == 0) goto B7;
+        if (x20 == 0) goto B17;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B17;
 
     B5:
         if (x0 == 0) goto B15;
@@ -228,15 +224,38 @@ class TutorialLiveController
         // cmp x21, x8
         if (ArmCondition.LT) goto B5;
 
-    B7:
+    B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
+        if (x0 == 0) goto B15;
+        _ = Core.Live.LiveLogic.Score;
         if (x8 == 0) goto B15;
-        if (x9 == 0) goto B15;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<FreeLiveResultData>(/* … */);
-        if (x20 == 0) goto B15;
+        if (x21 == 0) goto B15;
         UnresolvedCall();
         if (w8 != 0) goto B12;
         UnresolvedCall();
@@ -245,7 +264,8 @@ class TutorialLiveController
         if (x8 == 0) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
-        TailCall(Sekai.SceneManager.RequestScene);
+        SceneManager.RequestScene(/* … */);
+        return;
 
     B15:
         UnresolvedCall();
@@ -291,7 +311,6 @@ class TutorialLiveController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         SoundManager.PauseIngame(/* … */);
-        _ = Core.Live.BaseLiveController.currentAudioLatencyMusicTimeMs;
         if (x20 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B12;
@@ -349,12 +368,11 @@ class TutorialLiveController
     protected override void OnRhythmGameStart()
     {
         // Generated implementations: 1, 128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        _ = Core.Live.BaseLiveController.currentAudioLatencyMusicTimeMs;
+    B10:
         if (x20 == 0) goto B7;
         // cmp w8, #1
         if (ArmCondition.LT) goto B7;
@@ -382,19 +400,22 @@ class TutorialLiveController
 
     protected override void OnUpdate()
     {
-        Core.Live.BaseLiveController.OnUpdate(/* … */);
+        _ = UnityEngine.Time.realtimeSinceStartupAsDouble;
+        Core.BaseController.OnUpdate(/* … */);
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B11;
+        Core.Live.BaseLiveController.ApplyShaderPerformanceTime(/* … */);
+        _ = UnityEngine.Time.unscaledDeltaTime;
         // cmp w8, #1
         if (ArmCondition.NE) goto B11;
         CallIndirect(x9);
-        _ = Core.Live.BaseLiveController.currentAudioLatencyMusicTimeMs;
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
-        if (x20 == 0) goto B12;
+        if (x0 == 0) goto B12;
         Core.Live.LiveLogic.OnUpdate(/* … */);
         if (x0 == 0) goto B12;
         Core.Live.LiveLogic.OnInput(/* … */);
-        _ = Core.Live.BaseLiveController.currentAudioLatencyMusicTimeMs;
         if (x20 == 0) goto B11;
         // cmp w8, #1
         if (ArmCondition.LT) goto B11;
@@ -402,7 +423,7 @@ class TutorialLiveController
     B9:
         if (x0 == 0) goto B12;
         CallIndirect(x9);
-        // cmp x19, x8
+        // cmp x21, x8
         if (ArmCondition.LT) goto B9;
 
     B11:
@@ -415,16 +436,16 @@ class TutorialLiveController
     protected override void PreExit(float delay = 0, float waitTime = 4)
     {
         // Generated implementations: 1, 152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B17;
+        if (x20 == 0) goto B17;
         UnresolvedCall();
         // cmp w8, #6
         if (ArmCondition.NE) goto B5;
@@ -438,25 +459,7 @@ class TutorialLiveController
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x21 == 0) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        goto B13;
-
-    B12:
-        UnresolvedCall();
-        // cmp x0, x20
-        if (ArmCondition.EQ) goto B16;
-
-    B13:
-        System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B12;
-        // cmp x9, x1
-        if (ArmCondition.EQ) goto B12;
-        UnresolvedCall();
-
-    B16:
+        Core.Live.LiveLogic.remove_OnFinished(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(DG.Tweening.DOVirtual.DelayedCall);
@@ -480,7 +483,7 @@ class TutorialLiveController
 
     private IEnumerator ResumeCoroutine()
     {
-        // Generated implementations: 6, 500 bytes total.
+        // Generated implementations: 6, 524 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -493,7 +496,7 @@ class TutorialLiveController
 
     private IEnumerator TutorialDialogCallBack()
     {
-        // Generated implementations: 6, 1240 bytes total.
+        // Generated implementations: 6, 1244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

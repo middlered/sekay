@@ -6,26 +6,34 @@ class ComplementInfoData
     static ComplementInfoData()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B13;
 
-    B2:
-        if (x0 == 0) goto B6;
+    B7:
+        if (x8 == 0) goto B6;
 
-    B3:
-        _ = Streaming.Signature.Next;
+    B8:
         UnresolvedCall();
-        CallConstructor<Streaming.Signature>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        CallConstructor<System.Object>(/* … */);
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        Streaming.Signature.AddSignature(/* … */);
         TailCall(Unresolved);
 
     B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B7;
 
-    B5:
+    B13:
         UnresolvedCall();
-        if (x0 != 0) goto B3;
+        if (x8 != 0) goto B8;
 
     B6:
         UnresolvedCall();
@@ -33,12 +41,13 @@ class ComplementInfoData
 
     public ComplementInfoData(CompressType compress = (CompressType)2)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        TailCall(Sekai.Streaming.StreamingData..ctor);
+        CallConstructor<System.Object>(/* … */);
+        return Result();
     }
 
     private T GetInformation<T>()

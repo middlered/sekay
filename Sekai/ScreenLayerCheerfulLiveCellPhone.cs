@@ -75,7 +75,11 @@ class ScreenLayerCheerfulLiveCellPhone
 
     protected override void OnExited()
     {
-        return;
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.CollaborationModeToggle.Dispose);
+
+    B3:
+        UnresolvedCall();
     }
 
     protected override void OnFinishStartAnimation()
@@ -139,6 +143,10 @@ class ScreenLayerCheerfulLiveCellPhone
         ScreenLayerCheerfulLiveCellPhone.SetupMusicContent(/* … */);
         if (x0 == 0) goto B17;
         JacketContent.MoveToJacketPosition(/* … */);
+        if (x0 == 0) goto B17;
+        CollaborationModeToggle.Setup(/* … */);
+        if (x0 == 0) goto B17;
+        CollaborationModeToggle.SwitchIsTouchable(/* … */);
         TailJumpIndirect(x3);
 
     B17:
@@ -197,6 +205,15 @@ class ScreenLayerCheerfulLiveCellPhone
         TailCall(Sekai.MultiFinalConfirmButtonContent.Setup);
 
     B12:
+        UnresolvedCall();
+    }
+
+    public void SwitchCollaborationToggleContent(bool isTouchable)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CollaborationModeToggle.SwitchIsTouchable);
+
+    B2:
         UnresolvedCall();
     }
 

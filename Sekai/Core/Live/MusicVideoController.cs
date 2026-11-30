@@ -16,7 +16,7 @@ class MusicVideoController
 
     private IEnumerator LiveExit(float waitTime)
     {
-        // Generated implementations: 6, 436 bytes total.
+        // Generated implementations: 6, 508 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -79,8 +79,28 @@ class MusicVideoController
         _ = UnityEngine.Component.transform;
         Live.LiveViewFactory.Create(/* … */);
         UnresolvedCall();
-        Core.Live.LiveViewExt.Setup(/* … */);
-        Core.Live.LiveViewExt.OnLoad(/* … */);
+        if (x22 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B17;
+
+    B14:
+        if (x0 == 0) goto B9;
+        CallIndirect(x9);
+        // cmp x23, x8
+        if (ArmCondition.LT) goto B14;
+        if (x22 == 0) goto B21;
+
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B21;
+
+    B19:
+        if (x0 == 0) goto B9;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B19;
+
+    B21:
         if (x8 == 0) goto B9;
         // cmp w8, #0
         if ((w9 & (1UL << 0)) != 0) goto B6;
@@ -102,23 +122,34 @@ class MusicVideoController
     protected override void OnBackKey()
     {
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B3;
+        if (ArmCondition.EQ) goto B12;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B11;
         CallIndirect(x9);
-        TailCall(Sekai.Core.Live.LiveViewExt.Pause);
+        if (x20 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B11;
 
-    B3:
+    B9:
+        if (x0 == 0) goto B13;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B9;
+
+    B11:
+        return;
+
+    B12:
         TailJumpIndirect(x2);
 
-    B4:
-        return;
+    B13:
+        UnresolvedCall();
     }
 
     protected override void OnExit()
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,8 +157,18 @@ class MusicVideoController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        Core.Live.LiveViewExt.Finish3D(/* … */);
+    B19:
+        if (x20 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B24;
+
+    B22:
+        if (x0 == 0) goto B17;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B22;
+
+    B24:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         SoundManager.StopAll(/* … */);
@@ -177,7 +218,18 @@ class MusicVideoController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B4;
         SoundManager.ResumePreparedPlaybackIngame(/* … */);
-        TailCall(Sekai.Core.Live.LiveViewExt.MusicStart);
+        if (x20 == 0) goto B4;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B11;
+
+    B9:
+        if (x0 == 0) goto B4;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B9;
+
+    B11:
+        return;
 
     B4:
         UnresolvedCall();
@@ -190,16 +242,24 @@ class MusicVideoController
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
         SoundManager.GetAudioSyncedUnityTimer(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
         SoundManager.PauseIngame(/* … */);
-        TailCall(Sekai.Core.Live.LiveViewExt.Pause);
+        if (x20 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B14;
 
-    B6:
+    B12:
+        if (x0 == 0) goto B7;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B12;
+
+    B14:
         return;
 
     B7:
@@ -215,7 +275,18 @@ class MusicVideoController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B4;
         SoundManager.ResumeIngame(/* … */);
-        TailCall(Sekai.Core.Live.LiveViewExt.Resume);
+        if (x20 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B11;
+
+    B9:
+        if (x0 == 0) goto B4;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B9;
+
+    B11:
+        return;
 
     B4:
         UnresolvedCall();
@@ -256,14 +327,25 @@ class MusicVideoController
 
     protected override void OnSystemPause(bool pause)
     {
-        if (w1 == 0) goto B3;
+        if (w1 == 0) goto B10;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B10;
         CallIndirect(x9);
-        TailCall(Sekai.Core.Live.LiveViewExt.Pause);
+        if (x20 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B10;
 
-    B3:
+    B8:
+        if (x0 == 0) goto B11;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B8;
+
+    B10:
         return;
+
+    B11:
+        UnresolvedCall();
     }
 
     protected override void OnUpdate()
@@ -275,17 +357,25 @@ class MusicVideoController
         _ = UnityEngine.Time.realtimeSinceStartupAsDouble;
         Core.BaseController.OnUpdate(/* … */);
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B14;
         Core.Live.BaseLiveController.ApplyShaderPerformanceTime(/* … */);
         _ = UnityEngine.Time.unscaledDeltaTime;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B7;
         SoundManager.GetAudioSyncedUnityTimer(/* … */);
-        TailCall(Sekai.Core.Live.LiveViewExt.OnUpdate);
+        if (x20 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B14;
 
-    B6:
+    B12:
+        if (x0 == 0) goto B7;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B12;
+
+    B14:
         return;
 
     B7:
@@ -326,12 +416,23 @@ class MusicVideoController
     private void SystemPause()
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B2;
+        if (ArmCondition.NE) goto B9;
         CallIndirect(x9);
-        TailCall(Sekai.Core.Live.LiveViewExt.Pause);
+        if (x20 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B9;
 
-    B2:
+    B7:
+        if (x0 == 0) goto B10;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B7;
+
+    B9:
         return;
+
+    B10:
+        UnresolvedCall();
     }
 
 }

@@ -53,10 +53,11 @@ class MultiLivePrivateRoomJoiner
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.MultiLive.MultiRoomMatchingOrganizer.ClearCallbacks);
+        if (x19 == 0) goto B5;
+        UnresolvedCall();
+        TailCall(Unresolved);
 
-    B2:
+    B5:
         return;
     }
 
@@ -88,14 +89,18 @@ class MultiLivePrivateRoomJoiner
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B5;
+        if (x8 != 0) goto B15;
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiRoomMatchingOrganizer>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B5:
+    B14:
+        CallConstructor<MultiLive.Base.BaseMatchingOrganizer<object, object>>(/* … */);
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiRoomMatchingOrganizer.JoinPrivateRoomRequest>(/* … */);
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);

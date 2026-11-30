@@ -287,27 +287,36 @@ class FriendInviteGuestMissionContent
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B13;
+        if (x20 == 0) goto B48;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
-        goto B24;
+        goto B59;
 
-    B13:
+    B48:
         System.Linq.Enumerable.ElementAtOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B15;
-        FriendInviteMissionNode.Setup(/* … */);
+        if (x8 == 0) goto B52;
+        if (x0 == 0) goto B46;
+        _ = UnityEngine.GameObject.gameObject;
+        if (x0 == 0) goto B46;
+        UnityEngine.GameObject.SetActive(/* … */);
 
-    B15:
+    B52:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Linq.Enumerable.ElementAtOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B17;
-        FriendInviteMissionNode.Setup(/* … */);
+        if (x8 == 0) goto B56;
+        if (x0 == 0) goto B46;
+        _ = UnityEngine.GameObject.gameObject;
+        if (x0 == 0) goto B46;
+        UnityEngine.GameObject.SetActive(/* … */);
 
-    B17:
+    B56:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Linq.Enumerable.ElementAtOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B45;
-        goto B44;
+        if (x8 == 0) goto B45;
+        if (x0 == 0) goto B46;
+        _ = UnityEngine.GameObject.gameObject;
+        if (x0 == 0) goto B46;
+        goto B70;
 
     B19:
         if (x22 == 0) goto B46;
@@ -316,16 +325,19 @@ class FriendInviteGuestMissionContent
         if (x8 == 0) goto B46;
         // cmp w9, w8
 
-    B24:
+    B59:
         System.Linq.Enumerable.ElementAtOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B26;
-        FriendInviteMissionNode.Setup(/* … */);
+        if (x8 == 0) goto B26;
+        if (x0 == 0) goto B46;
+        _ = UnityEngine.GameObject.gameObject;
+        if (x0 == 0) goto B46;
+        UnityEngine.GameObject.SetActive(/* … */);
 
     B26:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
-        goto B33;
+        goto B63;
 
     B28:
         if (x22 == 0) goto B46;
@@ -334,16 +346,19 @@ class FriendInviteGuestMissionContent
         if (x8 == 0) goto B46;
         // cmp w9, w8
 
-    B33:
+    B63:
         System.Linq.Enumerable.ElementAtOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B35;
-        FriendInviteMissionNode.Setup(/* … */);
+        if (x8 == 0) goto B35;
+        if (x0 == 0) goto B46;
+        _ = UnityEngine.GameObject.gameObject;
+        if (x0 == 0) goto B46;
+        UnityEngine.GameObject.SetActive(/* … */);
 
     B35:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B37;
-        goto B42;
+        goto B67;
 
     B37:
         if (x21 == 0) goto B46;
@@ -352,12 +367,15 @@ class FriendInviteGuestMissionContent
         if (x8 == 0) goto B46;
         // cmp w9, w8
 
-    B42:
+    B67:
         System.Linq.Enumerable.ElementAtOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B45;
+        if (x8 == 0) goto B45;
+        if (x0 == 0) goto B46;
+        _ = UnityEngine.GameObject.gameObject;
+        if (x0 == 0) goto B46;
 
-    B44:
-        FriendInviteMissionNode.Setup(/* … */);
+    B70:
+        UnityEngine.GameObject.SetActive(/* … */);
 
     B45:
         return;

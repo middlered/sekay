@@ -109,13 +109,12 @@ class MysekaiGetResourceSubWindowDialog
 
     private UniTask SetupBlueprint(UserResource resource)
     {
-        // Async MoveNext: 1136 bytes, 68 blocks, 29 conditional branches.
-        // Async call: Sekai.Mysekai.MysekaiGetBlueprintView.Setup x1
+        // Async MoveNext: 1276 bytes, 70 blocks, 30 conditional branches.
         // Async call: Sekai.SubWindowDialog.SetMessageBodyText x1
         // Async call: Sekai.Utility.ResourceBoxUtility.GetResourceName x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.String.Format x1
-        // Generated implementations: 2, 1148 bytes total.
+        // Generated implementations: 2, 1288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

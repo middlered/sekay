@@ -30,7 +30,7 @@ class MysekaiRecordSettingDataList
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiRecordSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x0 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 

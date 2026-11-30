@@ -70,8 +70,15 @@ class MyListShowState
         MusicUtility.GetMyList(/* … */);
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
+        if (x22 == 0) goto B15;
         if (x0 == 0) goto B15;
-        MyList.MusicMyListInfoContent.SetNameText(/* … */);
+        CallIndirect(x9);
+        if (x0 == 0) goto B15;
+        TMPro.TMP_InputField.set_text(/* … */);
+        if (x8 == 0) goto B20;
+        CallIndirect(x9);
+
+    B20:
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         TailCall(Sekai.MusicSelectUnitTabList.UpdateTabText);
@@ -238,7 +245,7 @@ class MyListShowState
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B26;
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
-        if (x8 != 0) goto B18;
+        if (x8 != 0) goto B27;
         goto B26;
 
     B13:
@@ -264,9 +271,14 @@ class MyListShowState
         NGWordChecker.ShowNGWordSubWindow(/* … */);
         if (x8 == 0) goto B26;
 
-    B18:
+    B27:
+        if (x20 == 0) goto B26;
         if (x0 == 0) goto B26;
-        MyList.MusicMyListInfoContent.SetNameText(/* … */);
+        CallIndirect(x9);
+        if (x0 == 0) goto B26;
+        TMPro.TMP_InputField.set_text(/* … */);
+        if (x8 == 0) goto B20;
+        CallIndirect(x9);
 
     B20:
         return;

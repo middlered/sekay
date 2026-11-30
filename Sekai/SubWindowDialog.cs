@@ -296,10 +296,9 @@ class SubWindowDialog
 
     public virtual UniTask ShowAsync()
     {
-        // Async MoveNext: 1092 bytes, 68 blocks, 30 conditional branches.
-        // Async call: Sekai.SubWindowDialog.SetDisplayed x1
+        // Async MoveNext: 1108 bytes, 68 blocks, 30 conditional branches.
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1104 bytes total.
+        // Generated implementations: 2, 1120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -3,20 +3,20 @@ namespace Sekai;
 
 class MultiLiveBootData
 {
-    public MultiLiveBootData(MultiLivePartyInfo partyInfo, int musicId, string difficulty, int vocalId, int deckId, MultiLiveFormationData[] formationDataArray, LiveType liveType, bool isOriginalMember = false, string randomSeed, bool isTournamentScoreCalculate = false, bool isHiddenPlayerInfo = false)
+    public MultiLiveBootData(MultiLivePartyInfo partyInfo, int musicId, string difficulty, int vocalId, int deckId, MultiLiveFormationData[] formationDataArray, LiveType liveType, LiveMusicData.CollaborationModeState collaboModeState, bool isOriginalMember = false, string randomSeed, bool isTournamentScoreCalculate = false, bool isHiddenPlayerInfo = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         CallConstructor<LiveBootDataBase>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (w27 == 0) goto B4;
+        if (w28 == 0) goto B4;
         CallConstructor<LiveModelData>(/* … */);
         goto B5;
 

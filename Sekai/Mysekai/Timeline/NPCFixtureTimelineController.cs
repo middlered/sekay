@@ -2494,21 +2494,21 @@ class NPCFixtureTimelineController
 
     public UniTask SetupAsync(string timelineAssetBundleName, string timelineFileName, FixtureController fixture, ICollection<NPCAvatarPresenter> characters, NPCAvatarPresenter mainCharacter, List<FixtureNpcActionLocateData> fixtureNpcActionLocateDataList, Action onEndCallback, CancellationToken ct)
     {
-        // Async MoveNext: 2636 bytes, 154 blocks, 55 conditional branches.
+        // Async MoveNext: 2816 bytes, 159 blocks, 58 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsset_Old<object> x1
         // Async call: Sekai.Mysekai.FixtureController.add_FixtureTimelineDispose x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetIKEnabled x1
-        // Async call: Sekai.Mysekai.Timeline.FixtureTimelineDataStore.Add x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.CanPlayFixtureTimeline x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.Dispose x2
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.SetCharacterEnableTalk x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.SetUpView x1
         // Async call: System.Action..ctor x1
-        // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x2
+        // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x3
+        // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 2648 bytes total.
+        // Generated implementations: 2, 2828 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

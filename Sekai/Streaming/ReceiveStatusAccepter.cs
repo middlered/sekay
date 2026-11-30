@@ -142,10 +142,10 @@ class ReceiveStatusAccepter
     B2:
         if (x8 == 0) goto B19;
         if (w8 == 0) goto B20;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B6:
+    B21:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (x0 == 0) goto B19;
         goto B10;
@@ -194,10 +194,10 @@ class ReceiveStatusAccepter
         if (x20 == 0) goto B57;
         if (x8 == 0) goto B30;
         if (x8 == 0) goto B30;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B60;
         UnresolvedCall();
 
-    B7:
+    B60:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (w8 != 0) goto B9;
         UnresolvedCall();
@@ -346,10 +346,10 @@ class ReceiveStatusAccepter
     B2:
         if (x8 == 0) goto B19;
         if (w8 == 0) goto B20;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B6:
+    B21:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (x0 == 0) goto B19;
         goto B10;
@@ -440,10 +440,10 @@ class ReceiveStatusAccepter
         if (ArmCondition.LS) goto B10;
 
     B20:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B65;
         UnresolvedCall();
 
-    B22:
+    B65:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (w8 != 0) goto B24;
         UnresolvedCall();
@@ -1319,10 +1319,10 @@ class ReceiveStatusAccepter
 
     B9:
         if (x20 == 0) goto B22;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B12:
+    B36:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B15;
@@ -1346,10 +1346,10 @@ class ReceiveStatusAccepter
 
     B22:
         if (x20 == 0) goto B4;
-        if (w8 != 0) goto B25;
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B25:
+    B37:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B28;
@@ -1438,10 +1438,10 @@ class ReceiveStatusAccepter
     B2:
         if (x8 == 0) goto B23;
         if (w8 == 0) goto B24;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B6:
+    B26:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (x0 == 0) goto B23;
         goto B10;
@@ -1624,10 +1624,10 @@ class ReceiveStatusAccepter
     B2:
         if (x8 == 0) goto B23;
         if (w8 == 0) goto B24;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B6:
+    B26:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (x0 == 0) goto B23;
         goto B10;
@@ -1734,13 +1734,13 @@ class ReceiveStatusAccepter
     B2:
         if (x21 == 0) goto B30;
         if (w8 == 0) goto B29;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B32;
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         // cmp w8, #1
         if (ArmCondition.GE) goto B8;
         goto B29;
 
-    B7:
+    B32:
         UnresolvedCall();
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         // cmp w8, #1
@@ -1866,10 +1866,10 @@ class ReceiveStatusAccepter
     B2:
         if (x8 == 0) goto B19;
         if (w8 == 0) goto B20;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B6:
+    B21:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (x0 == 0) goto B19;
         goto B10;

@@ -150,33 +150,42 @@ class MusicVideoCharacterModel
 
     public bool TryGetCharacter(int characterNumber, bool isInsert, out CharacterInfo outCharacterInfo)
     {
-        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B17;
         // cmp w11, #1
         if (ArmCondition.LT) goto B8;
         goto B5;
 
-    B3:
-
     B4:
         // cmp x9, x12
         // cmp x11, x9
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B14;
 
     B5:
         // cmp w21, #0
         if ((w13 & (1UL << 0)) != 0) goto B4;
         // cmp w10, w1
-        if (ArmCondition.NE) goto B3;
-        UnresolvedCall();
-        UnresolvedCall();
-        return Result();
+        if (ArmCondition.EQ) goto B16;
+        goto B4;
 
     B8:
 
-    B9:
+    B14:
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B10;
+
+    B15:
         return Result();
 
+    B16:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B15;
+
     B10:
+        UnresolvedCall();
+
+    B17:
         UnresolvedCall();
     }
 

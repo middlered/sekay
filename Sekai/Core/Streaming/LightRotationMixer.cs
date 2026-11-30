@@ -180,15 +180,24 @@ class LightRotationMixer
 
     B71:
         if (w8 == 0) goto B79;
-        if (x8 == 0) goto B83;
         if (x0 == 0) goto B83;
-        Core.Streaming.LightGroupRotationController.SetNormalizedPan(/* … */);
-        if (x8 == 0) goto B83;
+        Core.Streaming.MeshLightGroup.SetNormalizedPan(/* … */);
         if (x0 == 0) goto B83;
-        Core.Streaming.LightGroupRotationController.SetNormalizedTilt(/* … */);
+        Core.Streaming.MeshLightGroup.SetNormalizedTilt(/* … */);
         if (x8 == 0) goto B83;
+        if (x20 == 0) goto B83;
+        if (x19 == 0) goto B79;
+        if (x8 == 0) goto B79;
+
+    B90:
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B79;
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B79;
         if (x0 == 0) goto B83;
-        Core.Streaming.LightGroupRotationController.SetNormalizedZoom(/* … */);
+        Core.Streaming.LightRotationController.SetNormalizedZoom(/* … */);
+        if (x8 != 0) goto B90;
+        goto B83;
 
     B79:
         return;

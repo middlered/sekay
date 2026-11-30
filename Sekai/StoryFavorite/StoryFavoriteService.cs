@@ -168,16 +168,17 @@ class StoryFavoriteService
 
     public UniTask PostShareStoryFavoriteAsync(int shareNo, string storyType, int storyId)
     {
-        // Async MoveNext: 1884 bytes, 104 blocks, 51 conditional branches.
+        // Async MoveNext: 1616 bytes, 85 blocks, 33 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource..ctor x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource.get_Task x1
-        // Async call: Sekai.APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
-        // Async call: System.Object..ctor x2
-        // Generated implementations: 3, 1964 bytes total.
+        // Async call: Sekai.StoryFavorite.PostShareStoryFavoriteAPI..ctor x1
+        // Async call: Sekai.StoryFavorite.PostShareStoryFavoriteRequest..ctor x1
+        // Async call: Sekai.StoryFavorite.StoryFavoriteService.<>c__DisplayClass6_0..ctor x1
+        // Generated implementations: 3, 1696 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -195,8 +196,8 @@ class StoryFavoriteService
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource..ctor x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource.get_Task x1
         // Async call: Sekai.CommunityReportUtility.ExecuteStoryFavoriteCommunityReport x1
+        // Async call: Sekai.StoryFavorite.StoryFavoriteService.<>c__DisplayClass5_0..ctor x1
         // Async call: System.Action..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 3, 1280 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -212,17 +213,18 @@ class StoryFavoriteService
 
     public UniTask PutMyStoryFavoriteCommentsAsync(StoryType storyType, int storyId, string comment, bool isSpoiler)
     {
-        // Async MoveNext: 1952 bytes, 104 blocks, 51 conditional branches.
+        // Async MoveNext: 1684 bytes, 85 blocks, 33 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource..ctor x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource.get_Task x1
-        // Async call: Sekai.APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
+        // Async call: Sekai.StoryFavorite.PutMyStoryFavoriteCommentAPI..ctor x1
+        // Async call: Sekai.StoryFavorite.PutMyStoryFavoriteCommentRequest..ctor x1
+        // Async call: Sekai.StoryFavorite.StoryFavoriteService.<>c__DisplayClass3_0..ctor x1
         // Async call: System.Enum.ToString x1
-        // Async call: System.Object..ctor x2
-        // Generated implementations: 3, 2032 bytes total.
+        // Generated implementations: 3, 1764 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

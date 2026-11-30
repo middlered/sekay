@@ -32,7 +32,7 @@ class GachaHeaderExtension
 
     private void ExecuteExchange()
     {
-        // Async MoveNext: 1560 bytes, 96 blocks, 35 conditional branches.
+        // Async MoveNext: 1552 bytes, 96 blocks, 35 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.GachaHeaderExtension.UpdateCeilItem x1
         // Async call: Sekai.GachaHeaderExtension.UpdateCeilItemCurrencyButton x1
@@ -41,7 +41,7 @@ class GachaHeaderExtension
         // Async call: Sekai.UserGachaCeilExchangeRequest..ctor x1
         // Async call: Sekai.UserGachaCeilItemExchangeRequest..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1572 bytes total.
+        // Generated implementations: 2, 1564 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -802,13 +802,8 @@ class GachaHeaderExtension
 
     public void StopGachaBonusAnimation()
     {
-        if (x19 == 0) goto B5;
-        if (x0 == 0) goto B4;
-        if (w8 == 0) goto B4;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B4:
-        TailCall(Unresolved);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.GachaBonusGauge.StopAnimation);
 
     B5:
         UnresolvedCall();
@@ -816,13 +811,8 @@ class GachaHeaderExtension
 
     public void StopGachaBonusItemDoubleGaugeAnimation()
     {
-        if (x19 == 0) goto B5;
-        if (x0 == 0) goto B4;
-        if (w8 == 0) goto B4;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B4:
-        TailCall(Unresolved);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.GachaBonusItemReceivableDoubleGauge.StopAnimation);
 
     B5:
         UnresolvedCall();
@@ -830,13 +820,8 @@ class GachaHeaderExtension
 
     public void StopGachaBonusItemSingleGaugeAnimation()
     {
-        if (x19 == 0) goto B5;
-        if (x0 == 0) goto B4;
-        if (w8 == 0) goto B4;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B4:
-        TailCall(Unresolved);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.GachaBonusItemReceivableSingleGauge.StopAnimation);
 
     B5:
         UnresolvedCall();
@@ -844,13 +829,8 @@ class GachaHeaderExtension
 
     public void StopGachaBonusItemSingleShortGaugeAnimation()
     {
-        if (x19 == 0) goto B5;
-        if (x0 == 0) goto B4;
-        if (w8 == 0) goto B4;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B4:
-        TailCall(Unresolved);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.GachaBonusItemReceivableSingleGauge.StopAnimation);
 
     B5:
         UnresolvedCall();

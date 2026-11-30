@@ -5,15 +5,15 @@ class ScreenLayerAdRewardList
 {
     public ScreenLayerAdRewardList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected void CloseContent()
@@ -62,7 +62,7 @@ class ScreenLayerAdRewardList
     B3:
         if (x20 == 0) goto B5;
         UnityEngine.Transform.set_position(/* … */);
-        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+        return;
 
     B5:
         UnresolvedCall();
@@ -159,7 +159,7 @@ class ScreenLayerAdRewardList
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        return;
     }
 
     public void RefleshDisplay()

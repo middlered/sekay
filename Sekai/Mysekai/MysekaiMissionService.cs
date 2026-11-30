@@ -28,7 +28,7 @@ class MysekaiMissionService
     private void ExecuteRewardApi(UserMysekaiNormalMissionRewardRequest request, Action<bool, UserMysekaiNormalMissionRewardResponse> onFinish)
     {
         // Generated implementations: 2, 784 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -39,9 +39,9 @@ class MysekaiMissionService
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiMissionService.<>c__DisplayClass18_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -111,15 +111,15 @@ class MysekaiMissionService
     public bool get_IsCompleteSheet()
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiMissionService.<>c__DisplayClass14_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B7;
         if (x8 == 0) goto B7;
         Mysekai.MysekaiMissionUtility.GetParentMission(/* … */);

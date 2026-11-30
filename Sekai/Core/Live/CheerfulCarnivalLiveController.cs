@@ -229,7 +229,17 @@ class CheerfulCarnivalLiveController
         _ = UnityEngine.Component.transform;
         Live.LiveViewFactory.Create(/* … */);
         UnresolvedCall();
-        Core.Live.LiveViewExt.Setup(/* … */);
+        if (x23 == 0) goto B53;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B53;
+
+    B29:
+        if (x0 == 0) goto B47;
+        CallIndirect(x9);
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B29;
+
+    B53:
         UnresolvedCall();
         CallConstructor<Core.Live.LiveLogic>(/* … */);
         UnresolvedCall();
@@ -278,7 +288,17 @@ class CheerfulCarnivalLiveController
     B43:
         if (x0 == 0) goto B47;
         LiveOutUIController.Initialize(/* … */);
-        Core.Live.LiveViewExt.OnLoad(/* … */);
+        if (x21 == 0) goto B61;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B61;
+
+    B59:
+        if (x0 == 0) goto B47;
+        CallIndirect(x9);
+        // cmp x22, x8
+        if (ArmCondition.LT) goto B59;
+
+    B61:
         Core.Live.CheerfulCarnivalLiveController.MultiLiveReady(/* … */);
         if ((w20 & (1UL << 0)) != 0) goto B46;
         Core.Live.CheerfulCarnivalLiveController.OnDisconnect(/* … */);
@@ -335,13 +355,23 @@ class CheerfulCarnivalLiveController
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         SoundManager.TryGetAudioSyncedUnityTimer(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B23;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         SoundManager.PauseIngame(/* … */);
 
-    B17:
-        Core.Live.LiveViewExt.Pause(/* … */);
+    B23:
+        if (x20 == 0) goto B28;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B28;
+
+    B26:
+        if (x0 == 0) goto B20;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B26;
+
+    B28:
         if (x0 == 0) goto B20;
         LiveOutUIController.CloseMultiLiveWaitingDialog(/* … */);
         UnresolvedCall();
@@ -401,7 +431,7 @@ class CheerfulCarnivalLiveController
 
     protected override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -409,59 +439,77 @@ class CheerfulCarnivalLiveController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B4;
+    B62:
+        if (x0 == 0) goto B63;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B4:
+    B63:
         Core.Live.BaseLiveController.OnExit(/* … */);
-        Core.Live.LiveViewExt.Finish3D(/* … */);
+        if (x20 == 0) goto B68;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B68;
+
+    B66:
+        if (x0 == 0) goto B56;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B66;
+
+    B68:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B61;
-        if (x8 == 0) goto B61;
+        if (x0 == 0) goto B56;
+        if (x8 == 0) goto B56;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B61;
-        if (x8 == 0) goto B61;
-        if (x10 == 0) goto B61;
-        if (x9 == 0) goto B61;
-        if (x10 == 0) goto B61;
+        if (x0 == 0) goto B56;
+        if (x8 == 0) goto B56;
+        if (x10 == 0) goto B56;
+        if (x9 == 0) goto B56;
+        if (x10 == 0) goto B56;
         UnresolvedCall();
-        if (x22 == 0) goto B61;
+        if (x23 == 0) goto B56;
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
         // cmp w0, #1
         if (ArmCondition.LT) goto B29;
         goto B17;
 
-    B14:
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B56;
+    B70:
+        // cmp w28, w8
+        if (ArmCondition.HS) goto B61;
         UnresolvedCall();
 
-    B16:
+    B71:
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
-        // cmp x27, w0, sxtw
+        // cmp x22, w0, sxtw
         if (ArmCondition.GE) goto B30;
 
     B17:
-        if (x8 == 0) goto B61;
-        // cmp x27, x9
-        if (ArmCondition.HS) goto B56;
+        if (x8 == 0) goto B56;
+        // cmp x22, x9
+        if (ArmCondition.HS) goto B61;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B16;
-        if (x8 == 0) goto B61;
-        // cmp x27, x9
-        if (ArmCondition.HS) goto B56;
-        if (x0 == 0) goto B61;
-        Core.Live.CheerfulCarnivalScoreLogic.GetOwnPartyLiveScoreOf(/* … */);
-        if (x8 == 0) goto B61;
-        // cmp x27, x9
-        if (ArmCondition.HS) goto B56;
+        if ((w0 & (1UL << 0)) != 0) goto B71;
+        if (x8 == 0) goto B56;
+        // cmp x22, x9
+        if (ArmCondition.HS) goto B61;
+        if (x25 == 0) goto B56;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        if (x0 == 0) goto B56;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x25 == 0) goto B56;
+        // cmp w8, w9
+        if (ArmCondition.HS) goto B61;
+        if (x9 == 0) goto B56;
+        // cmp x22, x10
+        if (ArmCondition.HS) goto B61;
         UnresolvedCall();
         CallConstructor<CheerfulCarnivalLiveResultData.UserScoreInfo>(/* … */);
-        if (x20 == 0) goto B61;
-        if (x23 == 0) goto B14;
+        if (x20 == 0) goto B56;
+        if (x24 == 0) goto B70;
         UnresolvedCall();
-        if (x0 != 0) goto B14;
+        if (x0 != 0) goto B70;
 
     B28:
         UnresolvedCall();
@@ -470,75 +518,67 @@ class CheerfulCarnivalLiveController
     B29:
 
     B30:
-        if (x21 == 0) goto B61;
+        if (x21 == 0) goto B56;
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
         // cmp w0, #1
-        if (x20 == 0) goto B44;
-        if (ArmCondition.LT) goto B45;
+        if (ArmCondition.LT) goto B95;
 
     B34:
-        if (x8 == 0) goto B61;
-        // cmp x25, x9
-        if (ArmCondition.HS) goto B56;
-        if (x0 == 0) goto B61;
-        Core.Live.CheerfulCarnivalScoreLogic.GetOpponentPartyLiveScoreOf(/* … */);
-        if (x8 == 0) goto B61;
-        // cmp x25, x9
-        if (ArmCondition.HS) goto B56;
+        if (x8 == 0) goto B56;
+        // cmp x22, x9
+        if (ArmCondition.HS) goto B61;
+        if (x24 == 0) goto B56;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        if (x0 == 0) goto B56;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x24 == 0) goto B56;
+        // cmp w8, w9
+        if (ArmCondition.HS) goto B61;
+        if (x9 == 0) goto B56;
+        // cmp x22, x10
+        if (ArmCondition.HS) goto B61;
         UnresolvedCall();
         CallConstructor<CheerfulCarnivalLiveResultData.UserScoreInfo>(/* … */);
-        if (x22 == 0) goto B41;
+        if (x20 == 0) goto B56;
+        if (x23 == 0) goto B41;
         UnresolvedCall();
         if (x0 == 0) goto B28;
 
     B41:
         // cmp w8, w9
-        if (ArmCondition.HS) goto B56;
+        if (ArmCondition.HS) goto B61;
         UnresolvedCall();
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
-        // cmp x25, w0, sxtw
+        // cmp x22, w0, sxtw
         if (ArmCondition.LT) goto B34;
-        goto B45;
 
-    B44:
-        if (ArmCondition.GE) goto B54;
-
-    B45:
-        if (x8 == 0) goto B61;
-        if (x0 == 0) goto B61;
+    B95:
+        if (x24 == 0) goto B56;
+        if (x0 == 0) goto B56;
         _ = Core.Live.LiveLogic.Score;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B61;
+        if (x8 == 0) goto B56;
         // cmp w22, #2
         UnresolvedCall();
         CallConstructor<CheerfulCarnivalLiveResultData>(/* … */);
-        if (x21 == 0) goto B61;
+        if (x21 == 0) goto B56;
         UnresolvedCall();
         Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus(/* … */);
         if (w8 != 0) goto B51;
         UnresolvedCall();
 
     B51:
-        if (x8 == 0) goto B61;
+        if (x8 == 0) goto B56;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B61;
+        if (x0 == 0) goto B56;
         SceneManager.RequestScene(/* … */);
         return;
 
-    B54:
-        if (x8 == 0) goto B61;
-        if (w9 != 0) goto B57;
-
     B56:
         UnresolvedCall();
-
-    B57:
-        if (x0 == 0) goto B61;
-        Core.Live.CheerfulCarnivalScoreLogic.GetOpponentPartyLiveScoreOf(/* … */);
-        if (x8 == 0) goto B61;
-        if (w9 == 0) goto B56;
-        UnresolvedCall();
-        CallConstructor<CheerfulCarnivalLiveResultData.UserScoreInfo>(/* … */);
 
     B61:
         UnresolvedCall();
@@ -636,20 +676,33 @@ class CheerfulCarnivalLiveController
     private void OnStart()
     {
         // Generated implementations: 1, 4 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        Core.Live.LiveViewExt.RhythmGameStart(/* … */);
+    B4:
+        if (x20 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B9;
+
+    B7:
+        if (x0 == 0) goto B10;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B7;
+
+    B9:
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.DOVirtual.DelayedCall(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetDelay<object>(/* … */);
         DG.Tweening.TweenSettingsExtensions.SetLoops<object>(/* … */);
         TailCall(Unresolved);
+
+    B10:
+        UnresolvedCall();
     }
 
     protected override void OnSystemPause(bool pause)
@@ -710,7 +763,15 @@ class CheerfulCarnivalLiveController
     B23:
         if (x0 == 0) goto B26;
         Core.Live.LiveLogic.OnInput(/* … */);
-        TailCall(Sekai.Core.Live.LiveViewExt.OnUpdate);
+        if (x20 == 0) goto B25;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B25;
+
+    B31:
+        if (x0 == 0) goto B26;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B31;
 
     B25:
         return;
@@ -757,7 +818,7 @@ class CheerfulCarnivalLiveController
 
     private IEnumerator ResultAnim(float waitTime = 4)
     {
-        // Generated implementations: 6, 540 bytes total.
+        // Generated implementations: 6, 668 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -5,7 +5,7 @@ class UIPartsReleaseConditionsBalloon
 {
     public UIPartsReleaseConditionsBalloon()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.UI.UIPartsCommonBalloon..ctor);
     }
 
     protected override void AdjustSize(RectOffset padding)
@@ -15,39 +15,35 @@ class UIPartsReleaseConditionsBalloon
 
     B2:
         if (x8 == 0) goto B17;
-        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B20;
         if (x0 == 0) goto B17;
         _ = UnityEngine.RectTransform.rect;
-        // fcmp s2, s0
         if (x20 == 0) goto B17;
+        // fcmp s2, s0
         _ = UnityEngine.RectOffset.left;
         _ = UnityEngine.RectOffset.right;
         _ = UnityEngine.RectOffset.top;
         _ = UnityEngine.RectOffset.bottom;
         UnresolvedCall();
         CallConstructor<UnityEngine.RectOffset>(/* … */);
-        if (x0 == 0) goto B17;
-        _ = TMPro.TMP_Text.rectTransform;
+        _ = UI.UIPartsCommonBalloon.MainTextRt;
         Extensions.RectTransformExtensions.SetAnchor(/* … */);
-        if (x0 == 0) goto B17;
-        _ = TMPro.TMP_Text.rectTransform;
+        _ = UI.UIPartsCommonBalloon.MainTextRt;
         if (x0 == 0) goto B17;
         // cmp w25, #0
-        goto B16;
+        goto B21;
 
-    B10:
-        if (x0 == 0) goto B17;
-        _ = TMPro.TMP_Text.rectTransform;
+    B20:
+        _ = UI.UIPartsCommonBalloon.MainTextRt;
         Extensions.RectTransformExtensions.SetAnchor(/* … */);
-        if (x0 == 0) goto B17;
-        _ = TMPro.TMP_Text.rectTransform;
+        _ = UI.UIPartsCommonBalloon.MainTextRt;
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
     B14:
         if (x21 == 0) goto B17;
 
-    B16:
+    B21:
         UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         TailCall(Sekai.UI.UIPartsCommonBalloon.AdjustSize);
 
@@ -74,21 +70,7 @@ class UIPartsReleaseConditionsBalloon
         UI.UIPartsReleaseConditionsBalloon.SetupTransitionButton(/* … */);
         if (x20 == 0) goto B9;
         if (x8 == 0) goto B9;
-        if (x0 == 0) goto B9;
-        UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B5;
-        CallIndirect(x9);
-
-    B5:
-        UI.UIPartsCommonBalloon.SetCanvas(/* … */);
-        if (x0 == 0) goto B9;
-        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        if (x0 == 0) goto B8;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B8:
-        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
-        TailCall(Unresolved);
+        TailCall(Sekai.UI.UIPartsCommonBalloon.Setup);
 
     B9:
         UnresolvedCall();

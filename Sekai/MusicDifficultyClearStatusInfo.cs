@@ -10,22 +10,33 @@ class MusicDifficultyClearStatusInfo
 
     public void Setup(MasterMusicAllModel musicAll, MusicClearStatus clearStatus)
     {
-        // cmp w8, #6
-        if (ArmCondition.NE) goto B5;
+        // cmp w22, #6
+        if (ArmCondition.NE) goto B13;
         if (x21 == 0) goto B9;
         _ = MasterMusicAllModel.ExistsAppend;
-        if ((w0 & (1UL << 0)) != 0) goto B6;
-        if (x0 == 0) goto B9;
-        TailCall(Sekai.UIPartsMusicDifficultyClearStatus.Hide);
+        if (w0 == 0) goto B18;
+        goto B14;
 
-    B5:
+    B13:
         if (x21 == 0) goto B9;
 
-    B6:
+    B14:
+        if (x23 == 0) goto B9;
         if (x0 == 0) goto B9;
-        UIPartsMusicDifficultyClearStatus.Setup(/* … */);
+        MasterMusicAll.ExistDifficulty(/* … */);
+        UIPartsMusicDifficultyClearStatus.SetClearStatusImage(/* … */);
+        if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
-        TailCall(Sekai.UIPartsMusicDifficultyClearStatus.Show);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B18:
+        if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B9:
         UnresolvedCall();

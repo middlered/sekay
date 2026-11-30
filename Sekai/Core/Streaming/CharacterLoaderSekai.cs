@@ -65,60 +65,60 @@ class CharacterLoaderSekai
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Streaming.CharacterLoaderSekai.AdjustParameter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         return Result();
@@ -799,59 +799,33 @@ class CharacterLoaderSekai
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
 
-    B5:
+    B26:
         return;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B26;
 
     B7:
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B26;
         goto B11;
 
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B26;
 
     B11:
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B24;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B24;
-        if ((w8 & (1UL << 0)) == 0) goto B18;
-        if (w8 == 0) goto B19;
-
-    B15:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B20;
-
-    B16:
-        Core.Streaming.EyeController.SetupEyeMove(/* … */);
-        _ = UnityEngine.Component.gameObject;
-        if (x0 != 0) goto B21;
-        goto B24;
-
-    B18:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B19:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B16;
-
-    B20:
-        UnresolvedCall();
-        Core.Streaming.EyeController.SetupEyeMove(/* … */);
+        Core.Streaming.EyeController.Setup(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B24;
-
-    B21:
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B24;
         _ = UnityEngine.GameObject.gameObject;

@@ -31,7 +31,7 @@ class ArchiveFileLoader
 
     public virtual IEnumerator LoadChapterFramesAsync(int chapter)
     {
-        // Generated implementations: 6, 508 bytes total.
+        // Generated implementations: 6, 520 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -186,31 +186,38 @@ class ArchiveFileLoader
     B2:
         UnresolvedCall();
         if (x8 == 0) goto B18;
-        // cmp w20, #1
+        // cmp w22, #1
         if (ArmCondition.LT) goto B16;
         if (x9 == 0) goto B16;
         if (x9 == 0) goto B16;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B8:
+    B27:
         TimeUtil.SecToTicks(/* … */);
         if (x8 == 0) goto B24;
-        if (x24 == 0) goto B24;
+        if (x27 == 0) goto B24;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B23;
+        if (ArmCondition.LT) goto B36;
 
-    B12:
-        if (x0 == 0) goto B24;
-        Streaming.ArchiveHeader.MakeArchiveFileName(/* … */);
+    B9:
+        if (x24 == 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B32:
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B24;
+        if (x23 == 0) goto B24;
         UnresolvedCall();
-        // cmp x26, x8
-        if (ArmCondition.LT) goto B12;
-        goto B23;
+        // cmp x28, x8
+        if (ArmCondition.LT) goto B9;
+        goto B36;
 
     B16:
         UnresolvedCall();
@@ -224,12 +231,12 @@ class ArchiveFileLoader
         UnresolvedCall();
         if (w0 == 0) goto B22;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B23;
+        if (ArmCondition.LT) goto B36;
         TailCall(System.Array.Clear);
 
     B22:
 
-    B23:
+    B36:
         return;
 
     B24:

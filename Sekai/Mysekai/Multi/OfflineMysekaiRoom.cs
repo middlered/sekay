@@ -227,12 +227,12 @@ class OfflineMysekaiRoom
 
     public NPCAvatarAITalkDataPayload GetNPCTalkDataChangedPayload(NPCAvatarPresenter npc)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.NPCAvatarAITalkDataPayload>(/* … */);
         return Result();
     }
 
@@ -253,12 +253,12 @@ class OfflineMysekaiRoom
 
     public PlayerInfoData GetPlayerInfo(PlayerAvatarPresenter player)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.PlayerInfoData>(/* … */);
         return Result();
     }
 
@@ -730,7 +730,7 @@ class OfflineMysekaiRoom
     private void SetupPlayerProperties()
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B301;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -768,9 +768,9 @@ class OfflineMysekaiRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B301:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.RoomUserBasicInfo>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B118;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -779,39 +779,39 @@ class OfflineMysekaiRoom
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B132;
-        if (x8 == 0) goto B133;
+        if (x0 == 0) goto B133;
         if (x8 == 0) goto B134;
-        if (x21 == 0) goto B135;
+        if (x8 == 0) goto B135;
+        if (x21 == 0) goto B136;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B136;
-        if (x8 == 0) goto B137;
+        if (x0 == 0) goto B137;
+        if (x8 == 0) goto B138;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x24 == 0) goto B138;
-        if (x0 == 0) goto B139;
+        if (x24 == 0) goto B139;
+        if (x0 == 0) goto B140;
         UserDataManager.GetCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B140;
-        if (x0 == 0) goto B141;
+        if (x22 == 0) goto B141;
+        if (x0 == 0) goto B142;
         MasterDataManager.GetMasterCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B142;
-        if (x0 == 0) goto B143;
+        if (x21 == 0) goto B143;
+        if (x0 == 0) goto B144;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B144;
-        if (x8 == 0) goto B145;
+        if (x0 == 0) goto B145;
         if (x8 == 0) goto B146;
+        if (x8 == 0) goto B147;
         UnresolvedCall();
         CallConstructor<LiveDeckData>(/* … */);
-        if (x21 == 0) goto B147;
+        if (x21 == 0) goto B148;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B148;
-        if (x8 == 0) goto B149;
+        if (x0 == 0) goto B149;
+        if (x8 == 0) goto B150;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B32;
@@ -838,48 +838,39 @@ class OfflineMysekaiRoom
         if (ArmCondition.GE) goto B182;
 
     B35:
-        if (x27 == 0) goto B150;
+        if (x27 == 0) goto B151;
         System.String.op_Equality(/* … */);
         UnresolvedCall();
-        if (x21 == 0) goto B151;
+        if (x21 == 0) goto B152;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B45;
+        if ((w0 & (1UL << 0)) == 0) goto B303;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B179;
-        UserDataManager.GetHonorMissionMap(/* … */);
         if (x0 == 0) goto B180;
+        UserDataManager.GetHonorMissionMap(/* … */);
+        if (x0 == 0) goto B181;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B42;
+        if (w8 != 0) goto B302;
         UnresolvedCall();
 
-    B42:
+    B302:
         HonorUtility.TryFindUserHonorMission(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x24 == 0) goto B181;
-        _ = UserProfileHonor.Type;
-        _ = UserProfileHonor.BondsViewType;
-        if (x23 == 0) goto B46;
-        goto B47;
-
-    B45:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.RoomUserHonorInfo>(/* … */);
         UnresolvedCall();
         goto B48;
 
-    B46:
-
-    B47:
+    B303:
+        UnresolvedCall();
+        CallConstructor<Mysekai.Multi.RoomUserHonorInfo>(/* … */);
         UnresolvedCall();
 
     B48:
         UnresolvedCall();
-        if (x0 == 0) goto B152;
-        if (w1 == 0) goto B153;
+        if (x0 == 0) goto B153;
+        if (w1 == 0) goto B154;
         // cmp w1, #1
-        if (ArmCondition.EQ) goto B154;
+        if (ArmCondition.EQ) goto B155;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #1
@@ -892,67 +883,63 @@ class OfflineMysekaiRoom
 
     B54:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B63;
+        if ((w0 & (1UL << 0)) == 0) goto B306;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B126;
+        if (x0 == 0) goto B128;
         UserDataManager.GetHonorMissionMap(/* … */);
-        if (x0 == 0) goto B127;
+        if (x0 == 0) goto B129;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B59;
+        if (w8 != 0) goto B304;
         UnresolvedCall();
 
-    B59:
+    B304:
         HonorUtility.TryFindUserHonorMission(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x26 == 0) goto B123;
-        _ = UserProfileHonor.Type;
-        _ = UserProfileHonor.BondsViewType;
-        if (x25 == 0) goto B67;
-        if (x27 != 0) goto B68;
-        goto B123;
+        CallConstructor<Mysekai.Multi.RoomUserHonorInfo>(/* … */);
+        if (x27 == 0) goto B127;
+        if (x24 == 0) goto B65;
+        UnresolvedCall();
+        if (x0 == 0) goto B308;
 
-    B63:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x25 == 0) goto B128;
-        UnresolvedCall();
-        if (x0 == 0) goto B124;
+    B65:
         // cmp x19, x8
-        if (ArmCondition.HS) goto B129;
+        if (ArmCondition.HS) goto B123;
         UnresolvedCall();
         goto B53;
 
-    B67:
-        if (x27 == 0) goto B123;
-
-    B68:
+    B306:
         UnresolvedCall();
-        if (x0 == 0) goto B125;
+        CallConstructor<Mysekai.Multi.RoomUserHonorInfo>(/* … */);
+        if (x25 == 0) goto B130;
+        if (x24 == 0) goto B69;
+        UnresolvedCall();
+        if (x0 == 0) goto B309;
+
+    B69:
         // cmp x19, x8
-        if (ArmCondition.HS) goto B130;
+        if (ArmCondition.HS) goto B126;
         UnresolvedCall();
         goto B53;
 
     B71:
         _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B155;
         if (x0 == 0) goto B156;
+        if (x0 == 0) goto B157;
         CP.Realtime.SyncProperty.AddSendData<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B157;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B158;
-        if (x8 == 0) goto B159;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B159;
         if (x8 == 0) goto B160;
-        if (x20 == 0) goto B161;
+        if (x8 == 0) goto B161;
+        if (x20 == 0) goto B162;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B162;
-        _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B163;
-        if (x23 == 0) goto B164;
+        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B164;
+        if (x23 == 0) goto B165;
         if ((w8 & (1UL << 0)) != 0) goto B83;
         UnresolvedCall();
 
@@ -969,7 +956,7 @@ class OfflineMysekaiRoom
     B87:
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B165;
+        if (x0 == 0) goto B166;
         if ((w8 & (1UL << 0)) != 0) goto B90;
         UnresolvedCall();
 
@@ -986,7 +973,7 @@ class OfflineMysekaiRoom
     B94:
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B166;
+        if (x0 == 0) goto B167;
         if ((w8 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
 
@@ -1003,7 +990,7 @@ class OfflineMysekaiRoom
     B101:
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B167;
+        if (x0 == 0) goto B168;
         if ((w8 & (1UL << 0)) != 0) goto B104;
         UnresolvedCall();
 
@@ -1016,27 +1003,27 @@ class OfflineMysekaiRoom
     B106:
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B168;
         if (x0 == 0) goto B169;
-        CP.Realtime.SyncProperty.AddSendData(/* … */);
-        _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B170;
+        CP.Realtime.SyncProperty.AddSendData(/* … */);
+        _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B171;
-        CP.Realtime.SyncProperty.AddSendData(/* … */);
-        _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B172;
+        CP.Realtime.SyncProperty.AddSendData(/* … */);
+        _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B173;
-        CP.Realtime.SyncProperty.AddSendData(/* … */);
-        _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B174;
+        CP.Realtime.SyncProperty.AddSendData(/* … */);
+        _ = CP.Realtime.Room.MyPlayer;
         if (x0 == 0) goto B175;
+        if (x0 == 0) goto B176;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         _ = CP.Realtime.Room.MyPlayer;
         _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B176;
         if (x0 == 0) goto B177;
+        if (x0 == 0) goto B178;
         CP.Realtime.SyncProperty.PackToObject(/* … */);
-        if (x20 == 0) goto B178;
+        if (x20 == 0) goto B179;
         CP.Realtime.Player.UnpackProperty(/* … */);
 
     B118:
@@ -1061,16 +1048,6 @@ class OfflineMysekaiRoom
         UnresolvedCall();
         goto B299;
 
-    B124:
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B299;
-
-    B125:
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B299;
-
     B126:
         UnresolvedCall();
         goto B299;
@@ -1091,12 +1068,18 @@ class OfflineMysekaiRoom
         UnresolvedCall();
         goto B299;
 
-    B131:
+    B308:
         UnresolvedCall();
-
-    B132:
         UnresolvedCall();
         goto B299;
+
+    B309:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B299;
+
+    B131:
+        UnresolvedCall();
 
     B133:
         UnresolvedCall();

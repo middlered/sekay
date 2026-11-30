@@ -112,7 +112,7 @@ class RankMatchUtility
     public static void ExecuteReportPenaltyApiAndForget(int penaltyCount = 0, string liveId = "", long penaltyJudgeStartAt = 0)
     {
         // Generated implementations: 1, 72 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -123,9 +123,9 @@ class RankMatchUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
-        CallConstructor<RankMatchUtility.<>c__DisplayClass63_0>(/* … */);
+        CallConstructor<RankMatchUtility.<>c__DisplayClass64_0>(/* … */);
         if (x21 == 0) goto B12;
         UnresolvedCall();
         RankMatchUtility.GetMasterRankMatchSeasonInSession(/* … */);
@@ -180,7 +180,7 @@ class RankMatchUtility
     private static void ExecuteReportPenaltyApiInternal(int penaltyCount, string liveId, Action onSuccess, bool allowThrough, long penaltyJudgeStartAt)
     {
         // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -192,9 +192,9 @@ class RankMatchUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
-        CallConstructor<RankMatchUtility.<>c__DisplayClass73_0>(/* … */);
+        CallConstructor<RankMatchUtility.<>c__DisplayClass74_0>(/* … */);
         if (x22 == 0) goto B18;
         UnresolvedCall();
         RankMatchUtility.GetMasterRankMatchSeasonInSession(/* … */);
@@ -285,7 +285,7 @@ class RankMatchUtility
     public static int GetClassCountOf(MasterRankMatchTier masterTier)
     {
         // Generated implementations: 2, 616 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -300,9 +300,9 @@ class RankMatchUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnresolvedCall();
-        CallConstructor<RankMatchUtility.<>c__DisplayClass53_0>(/* … */);
+        CallConstructor<RankMatchUtility.<>c__DisplayClass54_0>(/* … */);
         if (x21 == 0) goto B26;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -443,6 +443,38 @@ class RankMatchUtility
         return Result();
 
     B5:
+        UnresolvedCall();
+    }
+
+    private static bool GetDifficultyByPlayLevel(in MasterMusicDifficultyValueModel difficulty, int fromLevel, int toLevel, long currentTime)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B10;
+        MasterDataManager.GetMasterMusicAll(/* … */);
+        if (x0 == 0) goto B7;
+        if (w8 == 0) goto B8;
+        MusicUtility.IsValidRandomPickMusic(/* … */);
+        if (w0 == 0) goto B7;
+
+    B6:
+        // cmp w8, w20
+        // ccmp w8, w19, #0, ge
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+        MusicUtility.IsValidRandomPickMusic(/* … */);
+        if (w0 != 0) goto B6;
+        goto B7;
+
+    B10:
         UnresolvedCall();
     }
 
@@ -1433,7 +1465,7 @@ class RankMatchUtility
     public static MasterRankMatchTier GetMyMasterRankMatchTier(int seasonId)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1447,9 +1479,9 @@ class RankMatchUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B37:
         UnresolvedCall();
-        CallConstructor<RankMatchUtility.<>c__DisplayClass29_0>(/* … */);
+        CallConstructor<RankMatchUtility.<>c__DisplayClass30_0>(/* … */);
         if (x20 == 0) goto B36;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
@@ -1548,7 +1580,7 @@ class RankMatchUtility
     public static int GetMyTier(int seasonId)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1561,9 +1593,9 @@ class RankMatchUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnresolvedCall();
-        CallConstructor<RankMatchUtility.<>c__DisplayClass28_0>(/* … */);
+        CallConstructor<RankMatchUtility.<>c__DisplayClass29_0>(/* … */);
         if (x20 == 0) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
@@ -2989,7 +3021,7 @@ class RankMatchUtility
     public static void ShowInternetNotReachableDialog(MatchingState stateMachine)
     {
         // Generated implementations: 1, 44 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2998,9 +3030,9 @@ class RankMatchUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<RankMatchUtility.<>c__DisplayClass57_0>(/* … */);
+        CallConstructor<RankMatchUtility.<>c__DisplayClass58_0>(/* … */);
         if (x19 == 0) goto B9;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -3025,7 +3057,7 @@ class RankMatchUtility
     public static void ShowNotStartSeasonDialog(Action onOk)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3034,9 +3066,9 @@ class RankMatchUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<RankMatchUtility.<>c__DisplayClass58_0>(/* … */);
+        CallConstructor<RankMatchUtility.<>c__DisplayClass59_0>(/* … */);
         if (x19 == 0) goto B9;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -3061,7 +3093,7 @@ class RankMatchUtility
     public static void ShowOnlyHarassmentDialog(Action onOk)
     {
         // Generated implementations: 1, 196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3071,9 +3103,9 @@ class RankMatchUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<RankMatchUtility.<>c__DisplayClass79_0>(/* … */);
+        CallConstructor<RankMatchUtility.<>c__DisplayClass80_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -3130,7 +3162,7 @@ class RankMatchUtility
     public static void ShowResultDisconnectDialog(bool isReport, long penaltyJudgeStartAt, Action onClickOk, DisplayLayerType layerType = (DisplayLayerType)4)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3141,9 +3173,9 @@ class RankMatchUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<RankMatchUtility.<>c__DisplayClass62_0>(/* … */);
+        CallConstructor<RankMatchUtility.<>c__DisplayClass63_0>(/* … */);
         if (x23 == 0) goto B11;
         UnresolvedCall();
         if (w21 == 0) goto B7;
@@ -3440,5 +3472,5 @@ class RankMatchUtility
         return Result();
     }
 
-    // Generated implementations without a unique parent method: 29.
+    // Generated implementations without a unique parent method: 27.
 }

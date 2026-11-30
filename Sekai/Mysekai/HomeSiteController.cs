@@ -1475,18 +1475,18 @@ class HomeSiteController
 
     private UniTask SetupField()
     {
-        // Async MoveNext: 3268 bytes, 197 blocks, 73 conditional branches.
+        // Async MoveNext: 3268 bytes, 196 blocks, 72 conditional branches.
         // Async call: CP.GameObjectUtility.DestroyInTransform x1
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsset_Old<object> x1
+        // Async call: Sekai.Mysekai.HomeSiteController.HideSite x1
         // Async call: Sekai.Mysekai.HomeSiteController.RefreshSite x1
         // Async call: Sekai.Mysekai.HomeSiteController.SetupNavMeshField x1
+        // Async call: Sekai.Mysekai.HomeSiteController.SetupSiteLayoutEditor x1
         // Async call: Sekai.Mysekai.HomeSiteObstacleController..ctor x1
-        // Async call: Sekai.Mysekai.HomeSiteObstacleController.Setup x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_AssetBundleName x2
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SitePosition x1
-        // Async call: Sekai.Mysekai.MysekaiSiteView.HideSite x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.Initialize x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.String.Concat x1
@@ -1965,7 +1965,7 @@ class HomeSiteController
 
     public UniTask UpdateGateModelAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1656 bytes, 92 blocks, 31 conditional branches.
+        // Async MoveNext: 1660 bytes, 92 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.FixtureController.get_ColorId x1
@@ -1980,7 +1980,7 @@ class HomeSiteController
         // Async call: Sekai.Mysekai.ObjectCollisionManager.ForceUpdate x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1804 bytes total.
+        // Generated implementations: 3, 1808 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -2004,7 +2004,7 @@ class HomeSiteController
 
     public UniTask UpdateSite()
     {
-        // Async MoveNext: 6184 bytes, 441 blocks, 173 conditional branches.
+        // Async MoveNext: 6076 bytes, 437 blocks, 171 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x11
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSiteLevel x1
@@ -2017,7 +2017,8 @@ class HomeSiteController
         // Async call: Sekai.Mysekai.HomeSiteController.RemoveUnusedShowActionButtonStack x1
         // Async call: Sekai.Mysekai.HomeSiteController.SetupFixtureCollisionEvent x1
         // Async call: Sekai.Mysekai.HomeSiteController.SetupLockAtCameraBounds x1
-        // Async call: Sekai.Mysekai.HomeSiteObstacleController.UpdateView x1
+        // Async call: Sekai.Mysekai.HomeSiteController.SetupSiteLayoutEditor x1
+        // Async call: Sekai.Mysekai.HomeSiteController.UpdateObstacle x1
         // Async call: Sekai.Mysekai.HouseView.ResetAnimation x1
         // Async call: Sekai.Mysekai.MysekaiRankUtility.GetUnlockedMasterMysekaiRankRelease x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.ClearAllTileData x1
@@ -2037,7 +2038,7 @@ class HomeSiteController
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: UnityEngine.Component.get_transform x1
-        // Generated implementations: 2, 6196 bytes total.
+        // Generated implementations: 2, 6088 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

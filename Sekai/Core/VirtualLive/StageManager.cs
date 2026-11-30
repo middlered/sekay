@@ -3094,14 +3094,14 @@ class StageManager
 
     public void UpdateCharacterAmbientLight(Color color, float intensity, int characterIndex, float duration, float startTime = 0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.StageManager.<>c__DisplayClass94_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B15;
         if (x8 == 0) goto B15;
         // cmp w9, w19
@@ -3153,14 +3153,14 @@ class StageManager
 
     public void UpdateCharacterRimLight(Color color, int characterIndex, float duration, float startTime = 0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.StageManager.<>c__DisplayClass95_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B15;
         if (x8 == 0) goto B15;
         // cmp w9, w19
@@ -3213,14 +3213,14 @@ class StageManager
     public void UpdateFog(Color color, float near, float far, float duration = 0)
     {
         // Generated implementations: 1, 120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.StageManager.<>c__DisplayClass91_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -3262,14 +3262,14 @@ class StageManager
     public void UpdateGlobalSpotLight(Color outerColor, Vector3 position, float radiusNear, float radiusFar, float duration = 0, float offset = 0)
     {
         // Generated implementations: 1, 232 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.StageManager.<>c__DisplayClass90_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -3466,14 +3466,14 @@ class StageManager
     public void UpdateStageAmbientLight(Color color, float intensity, float duration, float startTime = 0)
     {
         // Generated implementations: 1, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.StageManager.<>c__DisplayClass92_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -3494,14 +3494,14 @@ class StageManager
     public void UpdateStageGrowLight(float intensity, float duration, float startTime = 0)
     {
         // Generated implementations: 1, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.StageManager.<>c__DisplayClass93_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         if (x0 == 0) goto B5;

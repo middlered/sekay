@@ -792,15 +792,16 @@ class PlayerManager
 
     public void FinishJumpTime()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x8 == 0) goto B18;
+    B24:
+        if (x0 == 0) goto B18;
+        SuperVirtualLive.LivePlayerController.FinishJumpTime(/* … */);
         if (x0 == 0) goto B18;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B18;
@@ -824,8 +825,7 @@ class PlayerManager
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B17;
-        if (x0 == 0) goto B17;
-        SuperVirtualLive.PlayerView.PlayerJumpSimulator.Inactivate(/* … */);
+        if (x8 == 0) goto B17;
         goto B6;
 
     B15:
@@ -2259,16 +2259,15 @@ class PlayerManager
         if (x0 == 0) goto B10;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B7;
+        if (x0 == 0) goto B10;
         if (x8 == 0) goto B10;
-        if (x9 == 0) goto B10;
-        if (w9 == 0) goto B8;
+        if (w8 == 0) goto B12;
 
     B7:
         return;
 
-    B8:
-        if (x0 == 0) goto B10;
-        SuperVirtualLive.PlayerView.PlayerJumpSimulator.Jump(/* … */);
+    B12:
+        SuperVirtualLive.PlayerView.Jump(/* … */);
         return;
 
     B10:
@@ -3041,26 +3040,18 @@ class PlayerManager
 
     public LivePlayerController SetupLivePlayerController(SuperVirtualLiveBaseController controller)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<UnityEngine.AI.NavMeshPath>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<SuperVirtualLive.LivePlayerController>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B9;
         CallIndirect(x9);
         if (x19 == 0) goto B9;
         CallIndirect(x9);
-        if (x20 == 0) goto B9;
+        if (x21 == 0) goto B9;
         SuperVirtualLive.PlayerControllerBase.BindUpdateProperty(/* … */);
         if (x0 == 0) goto B9;
         SuperVirtualLive.PlayerControllerBase.InitializeStatus(/* … */);
@@ -3072,10 +3063,10 @@ class PlayerManager
 
     public LobbyPlayerController SetupLobbyPlayerController(LobbyControllerBase controller)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.LobbyPlayerController>(/* … */);
         UnresolvedCall();
@@ -3083,7 +3074,7 @@ class PlayerManager
         CallIndirect(x9);
         if (x19 == 0) goto B7;
         _ = SuperVirtualLive.LobbyControllerBase.LobbyRoomBase;
-        if (x21 == 0) goto B7;
+        if (x20 == 0) goto B7;
         SuperVirtualLive.PlayerControllerBase.BindUpdateProperty(/* … */);
         if (x0 == 0) goto B7;
         SuperVirtualLive.PlayerControllerBase.InitializeStatus(/* … */);
@@ -3127,15 +3118,16 @@ class PlayerManager
 
     public void StartJumpTime(JumpEvent jumpEvent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x8 == 0) goto B19;
+    B3:
+        if (x0 == 0) goto B19;
+        SuperVirtualLive.LivePlayerController.StartJumpTime(/* … */);
         if (x0 == 0) goto B19;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B19;
@@ -3217,15 +3209,16 @@ class PlayerManager
 
     public void StartJumpTime(JumpTimeBehaviour.EventData jumpEvent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x8 == 0) goto B19;
+    B3:
+        if (x0 == 0) goto B19;
+        SuperVirtualLive.LivePlayerController.StartJumpTime(/* … */);
         if (x0 == 0) goto B19;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B19;

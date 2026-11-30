@@ -152,7 +152,7 @@ class PostEffectTrackBase<object, __Il2CppFullySharedGenericType, __Il2CppFullyS
         UnresolvedCall();
     }
 
-    void Sekai_Core_Live_PostEffectTrackBase_object____Il2CppFullySharedGenericType____Il2CppFullySharedGenericStructType___SetParamTypeForClip (Sekai_Core_Live_PostEffectTrackBase_TMixerBehaviour__TClip__TParamType__o* __this, UnityEngine_Timeline_TimelineClip_o* clip, const MethodInfo_1F09690* method) // Native signature
+    void Sekai_Core_Live_PostEffectTrackBase_object____Il2CppFullySharedGenericType____Il2CppFullySharedGenericStructType___SetParamTypeForClip (Sekai_Core_Live_PostEffectTrackBase_TMixerBehaviour__TClip__TParamType__o* __this, UnityEngine_Timeline_TimelineClip_o* clip, const MethodInfo_1F2707C* method) // Native signature
     {
         if ((w9 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -208,7 +208,7 @@ class PostEffectTrackBase<object, __Il2CppFullySharedGenericType, __Il2CppFullyS
         UnresolvedCall();
     }
 
-    void Sekai_Core_Live_PostEffectTrackBase_object____Il2CppFullySharedGenericType____Il2CppFullySharedGenericStructType___SetParamTypeForClip (Sekai_Core_Live_PostEffectTrackBase_TMixerBehaviour__TClip__TParamType__o* __this, const MethodInfo_1F0960C* method) // Native signature
+    void Sekai_Core_Live_PostEffectTrackBase_object____Il2CppFullySharedGenericType____Il2CppFullySharedGenericStructType___SetParamTypeForClip (Sekai_Core_Live_PostEffectTrackBase_TMixerBehaviour__TClip__TParamType__o* __this, const MethodInfo_1F26FF8* method) // Native signature
     {
         if (x0 == 0) goto B6;
         _ = UnityEngine.Timeline.TrackAsset.clips;

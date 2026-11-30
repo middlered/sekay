@@ -43,7 +43,7 @@ class UserResourceContentList
     private bool CheckFilterCollection(UserResource sort)
     {
         // Generated implementations: 3, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -59,9 +59,9 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass29_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
@@ -128,7 +128,7 @@ class UserResourceContentList
     private bool CheckFilterItem(UserResource sort)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -136,9 +136,9 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass32_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B12;
         if (x0 == 0) goto B12;
@@ -167,7 +167,7 @@ class UserResourceContentList
     private bool CheckFilterMaterial(UserResource sort)
     {
         // Generated implementations: 5, 312 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -180,9 +180,9 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass27_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B27;
         if (x0 == 0) goto B27;
@@ -327,7 +327,7 @@ class UserResourceContentList
     private bool CheckFilterRecordJacket(UserResource sort)
     {
         // Generated implementations: 3, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -343,9 +343,9 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass31_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B22;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -411,7 +411,7 @@ class UserResourceContentList
     private bool CheckFilterTool(UserResource sort)
     {
         // Generated implementations: 2, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -420,9 +420,9 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass28_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x21 == 0) goto B18;
         if (x0 == 0) goto B18;
@@ -519,15 +519,15 @@ class UserResourceContentList
     public UserResourceSelectData GetSelected(UIPartsLeftTabListCellBase.ViewData next)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass53_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -568,7 +568,7 @@ class UserResourceContentList
     private string GetSortTypeAlphabeticalOrderOrderValue(UserResource sort)
     {
         // Generated implementations: 3, 620 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -586,9 +586,9 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B75:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass37_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B64;
         UnresolvedCall();
         if (x8 == 0) goto B62;
@@ -765,7 +765,7 @@ class UserResourceContentList
     private int GetSortTypeCountOrderValue(UserResource sort)
     {
         // Generated implementations: 5, 240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -784,9 +784,9 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass36_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
         if (x8 == 0) goto B7;
@@ -850,7 +850,7 @@ class UserResourceContentList
     private int GetSortTypeDefaultOrderValue(UserResource sort)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -859,9 +859,9 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B51:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass34_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B39;
         UnresolvedCall();
         if (x8 == 0) goto B35;
@@ -974,7 +974,7 @@ class UserResourceContentList
     private long GetSortTypeGetOrderValue(UserResource sort)
     {
         // Generated implementations: 4, 192 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -990,9 +990,9 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass35_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
         if (x8 == 0) goto B17;
@@ -1253,21 +1253,19 @@ class UserResourceContentList
         // cmp w8, #1
         if (ArmCondition.NE) goto B10;
         Mysekai.ContentList.UserResourceContentList.SetupCellInPlaceable(/* … */);
-        goto B11;
+        goto B17;
 
     B9:
         Mysekai.ContentList.UserResourceContentList.SetupCellInPlaced(/* … */);
-        goto B11;
+        goto B17;
 
     B10:
         Mysekai.ContentList.UserResourceContentList.SetupCellInDefault(/* … */);
 
-    B11:
-        if (x0 == 0) goto B14;
-        UIPartsItemThumbnail.SetSeName(/* … */);
-        if (x0 == 0) goto B14;
+    B17:
+        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetClickSe(/* … */);
         // cmp w8, w9
-        UnityEngine.GameObject.SetActive(/* … */);
+        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetSelected(/* … */);
         Mysekai.ContentList.ContentListBase.OnCreateCell(/* … */);
         return;
 
@@ -1286,7 +1284,7 @@ class UserResourceContentList
     protected virtual void OnSelectCellTabList(UIPartsLeftTabListCellBase.ViewData data)
     {
         // Generated implementations: 2, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1300,9 +1298,9 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B57:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass49_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B55;
         UnresolvedCall();
         UnresolvedCall();
@@ -1521,15 +1519,15 @@ class UserResourceContentList
     private void SetupCellInDefault(int index, UIPartsItemThumbnailListViewItem cell, UserResource userResource)
     {
         // Generated implementations: 2, 112 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass42_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
@@ -1538,19 +1536,14 @@ class UserResourceContentList
         _ = UserResource.ResourceType;
         UnresolvedCall();
         // cmp w24, #0x1c
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.NE) goto B16;
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
-        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.Setup(/* … */);
         if (x22 == 0) goto B12;
-        if (x0 == 0) goto B12;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        if (x0 == 0) goto B12;
-        TailCall(Sekai.UIPartsThumbnail.set_VisibleInnerText);
+        TailCall(Sekai.Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetupCustomProfileCollectionResource);
 
-    B10:
+    B16:
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B12;
+        if (x22 == 0) goto B12;
         TailCall(Sekai.Mysekai.ContentList.UIPartsItemThumbnailListViewItem.Setup);
 
     B12:
@@ -1560,7 +1553,7 @@ class UserResourceContentList
     private void SetupCellInPlaceable(int index, UIPartsItemThumbnailListViewItem cell, UserResource userResource)
     {
         // Generated implementations: 2, 120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1569,15 +1562,15 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass43_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass43_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
         if (x8 == 0) goto B23;
@@ -1601,13 +1594,8 @@ class UserResourceContentList
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B23;
-        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.Setup(/* … */);
         if (x22 == 0) goto B23;
-        if (x0 == 0) goto B23;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        if (x0 == 0) goto B23;
-        TailCall(Sekai.UIPartsThumbnail.set_VisibleInnerText);
+        TailCall(Sekai.Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetupCustomProfileCollectionResource);
 
     B20:
         if (x22 == 0) goto B23;
@@ -1623,7 +1611,7 @@ class UserResourceContentList
     private void SetupCellInPlaced(int index, UIPartsItemThumbnailListViewItem cell, UserResource userResource)
     {
         // Generated implementations: 2, 120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1632,15 +1620,15 @@ class UserResourceContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass44_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Mysekai.ContentList.UserResourceContentList.<>c__DisplayClass44_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
         if (x8 == 0) goto B23;
@@ -1664,13 +1652,8 @@ class UserResourceContentList
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B23;
-        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.Setup(/* … */);
         if (x22 == 0) goto B23;
-        if (x0 == 0) goto B23;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        if (x0 == 0) goto B23;
-        TailCall(Sekai.UIPartsThumbnail.set_VisibleInnerText);
+        TailCall(Sekai.Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetupCustomProfileCollectionResource);
 
     B20:
         if (x22 == 0) goto B23;

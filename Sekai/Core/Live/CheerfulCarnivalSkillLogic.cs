@@ -5,15 +5,15 @@ class CheerfulCarnivalSkillLogic
 {
     public CheerfulCarnivalSkillLogic(string liveId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.Live.SkillLogic>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
     }
 
@@ -43,13 +43,13 @@ class CheerfulCarnivalSkillLogic
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B42;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B47;
         if (x21 == 0) goto B42;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B12:
-        if (x23 != 0) goto B16;
+    B44:
+        if (x24 != 0) goto B45;
         if (w9 != 0) goto B15;
         UnresolvedCall();
 
@@ -58,47 +58,37 @@ class CheerfulCarnivalSkillLogic
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B45:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B49;
         if (x9 == 0) goto B42;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B40;
+        if (ArmCondition.LT) goto B49;
 
-    B20:
-        if (x10 == 0) goto B42;
-        if (ArmCondition.NE) goto B20;
-        goto B26;
+    B46:
+        if (x11 == 0) goto B42;
+        if (ArmCondition.NE) goto B46;
 
-    B23:
-        if (x23 != 0) goto B27;
-        goto B31;
-
-    B25:
-
-    B26:
-        if (x23 == 0) goto B31;
-
-    B27:
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B31;
-
-    B29:
-        if (x0 == 0) goto B42;
-        CallIndirect(x9);
-        // cmp x24, x8
-        if (ArmCondition.LT) goto B29;
-
-    B31:
+    B47:
+        Core.Live.LiveViewExt.UpdateMultiLiveSkill(/* … */);
         if (x21 == 0) goto B42;
+        if (x8 != 0) goto B33;
+        goto B42;
+
+    B49:
+        Core.Live.LiveViewExt.UpdateMultiLiveSkill(/* … */);
         if (x8 == 0) goto B42;
+
+    B33:
 
     B34:
         // cmp x22, x9
         if (ArmCondition.GE) goto B37;
         CallIndirect(x9);
         if (x8 != 0) goto B34;
-        goto B42;
+
+    B42:
+        UnresolvedCall();
 
     B37:
         if (x0 == 0) goto B42;
@@ -106,13 +96,6 @@ class CheerfulCarnivalSkillLogic
 
     B39:
         return;
-
-    B40:
-        if (x23 != 0) goto B27;
-        goto B31;
-
-    B42:
-        UnresolvedCall();
     }
 
     public override void ExcuteEvent(EventBase eventInfo, LiveScore score)
@@ -264,7 +247,7 @@ class CheerfulCarnivalSkillLogic
     B22:
         if (x8 == 0) goto B27;
         // cmp w27, w9
-        if (ArmCondition.GE) goto B28;
+        if (ArmCondition.GE) goto B45;
         if (x24 == 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
@@ -275,7 +258,7 @@ class CheerfulCarnivalSkillLogic
     B27:
         UnresolvedCall();
 
-    B28:
+    B45:
         Core.Live.SkillLogic.ConvertUserLiveIdToSkillSeed(/* … */);
         if (w8 == 0) goto B31;
         if (x22 != 0) goto B35;

@@ -78,10 +78,9 @@ class RecommendedDeckOrganizationDialog
 
     private UniTask<List<RecommendedDeckOrganizationDialog.RecommendData>> GetBestMembersAsync(List<RecommendedDeckOrganizationDialog.RecommendData> entries, RecommendedDeckOrganizationDialog.RecommendUnitType recommendUnitType, RecommendedDeckOrganizationDialog.RecommendAttributeType recommendAttributeType, HashSet<int> ignoreCharacterId)
     {
-        // Async MoveNext: 3176 bytes, 163 blocks, 51 conditional branches.
+        // Async MoveNext: 3196 bytes, 165 blocks, 52 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SwitchToThreadPool x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
-        // Async call: Sekai.RecommendedDeckOrganizationDialog.ConvertUnitType x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindAll x3
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove x1
@@ -91,7 +90,7 @@ class RecommendedDeckOrganizationDialog
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Object..ctor x5
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x6
-        // Generated implementations: 11, 4048 bytes total.
+        // Generated implementations: 11, 4068 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -179,9 +178,8 @@ class RecommendedDeckOrganizationDialog
 
     protected override void OnClickOK()
     {
-        // Async MoveNext: 6464 bytes, 377 blocks, 125 conditional branches.
-        // Async call: Sekai.RecommendedDeckOrganizationDialog.<>n__0 x1
-        // Async call: Sekai.RecommendedDeckOrganizationDialog.ConvertUnitType x1
+        // Async MoveNext: 6444 bytes, 378 blocks, 126 conditional branches.
+        // Async call: Sekai.DialogBase.Close x1
         // Async call: Sekai.RecommendedDeckOrganizationDialog.CreateRecommendData x1
         // Async call: Sekai.RecommendedDeckOrganizationDialog.GetBestMembersAsync x4
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
@@ -199,7 +197,7 @@ class RecommendedDeckOrganizationDialog
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x7
         // Async call: System.Object..ctor x2
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x4
-        // Generated implementations: 13, 7520 bytes total.
+        // Generated implementations: 13, 7500 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -74,17 +74,8 @@ class PaidVirtualLiveBuyConfirmDialog
 
     public void Setup(PaidVirtualLiveBuyConfirmDialogSetting setting)
     {
-        // Generated implementations: 2, 188 bytes total.
+        // Generated implementations: 1, 144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -119,7 +110,20 @@ class PaidVirtualLiveBuyConfirmDialog
         CrystalShop.ShopConfirmDialogPriceParts.Setup(/* … */);
         if (x0 == 0) goto B67;
         UIPartsCheckBox.set_Check(/* … */);
-        if (w8 == 0) goto B22;
+        if (w8 == 0) goto B10;
+
+    B22:
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        WordingManager.Get(/* … */);
+        if (x8 == 0) goto B67;
+        System.String.Format(/* … */);
+        if (x21 != 0) goto B111;
+        goto B67;
+
+    B10:
         if (x8 == 0) goto B67;
         if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
@@ -140,26 +144,11 @@ class PaidVirtualLiveBuyConfirmDialog
         if (x22 == 0) goto B67;
         if (x8 == 0) goto B67;
         System.String.Format(/* … */);
-        if (x21 != 0) goto B26;
-        goto B67;
-
-    B22:
-        if (w8 != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
-        WordingManager.Get(/* … */);
-        if (x8 == 0) goto B67;
-        System.String.Format(/* … */);
         if (x21 == 0) goto B67;
 
-    B26:
+    B111:
         UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B69;
-        if (x0 == 0) goto B67;
-        UnityEngine.GameObject.SetActive(/* … */);
-
-    B29:
+        PaidVirtualLiveBuyConfirmDialog.SetupReward(/* … */);
         if (x0 == 0) goto B67;
         _ = CrystalShop.ShopConfirmDialogPriceParts.IsPaidJewel;
         if ((w0 & (1UL << 0)) == 0) goto B44;
@@ -230,7 +219,7 @@ class PaidVirtualLiveBuyConfirmDialog
 
     B62:
         // cmp w8, w9
-        if (ArmCondition.GE) goto B68;
+        if (ArmCondition.GE) goto B112;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
@@ -244,90 +233,81 @@ class PaidVirtualLiveBuyConfirmDialog
     B67:
         UnresolvedCall();
 
-    B68:
+    B112:
         return;
 
-    B69:
-        if (x0 == 0) goto B67;
+    B104:
+        UnresolvedCall();
+    }
+
+    private void SetupReward(PaidVirtualLiveBuyConfirmDialogSetting setting)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B29;
+        if (x0 == 0) goto B29;
+        // cmp w8, #0
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B67;
-        if (w8 == 0) goto B74;
-        if (x22 != 0) goto B78;
-        goto B75;
-
-    B74:
-        UnresolvedCall();
-        if (x22 != 0) goto B78;
-
-    B75:
-        if (w9 != 0) goto B77;
-        UnresolvedCall();
-
-    B77:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B78:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 != 0) goto B81;
-        if (x8 == 0) goto B67;
-        ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B67;
-
-    B81:
+        if (w8 == 0) goto B26;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B14;
+        PaidVirtualLiveBuyConfirmDialogSetting.GetArchiveReward(/* … */);
+        if (x0 == 0) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B67;
+        if (x0 == 0) goto B29;
         MasterDataManager.GetMasterResourceBox(/* … */);
-        if (x0 == 0) goto B67;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x21 == 0) goto B67;
-        if (x23 == 0) goto B67;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B29;
-        goto B88;
+        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B14;
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+        if (x23 == 0) goto B29;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B27;
+        goto B19;
 
-    B87:
-        // cmp w8, w9
-        if (ArmCondition.GE) goto B29;
+    B14:
+        if (x0 == 0) goto B29;
 
-    B88:
-        // cmp w8, w9
-        if (ArmCondition.HS) goto B104;
-        if (x21 == 0) goto B67;
-        System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B92;
-        System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B87;
+    B16:
+        TailCall(UnityEngine.GameObject.SetActive);
 
-    B92:
-        if (x0 == 0) goto B67;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B67;
-        _ = UnityEngine.GameObject.transform;
-        CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B67;
-        UIPartsRewardConfirmDialogCellItem.Setup(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B67;
-        if (x0 == 0) goto B67;
-        UserDataManager.GetVirtualLiveReward(/* … */);
-        if (x0 == 0) goto B99;
-        goto B100;
+    B17:
 
-    B99:
-
-    B100:
+    B18:
         // cmp w8, #0
         PaidVirtualLiveBuyRewardCellItem.SetGetIconActive(/* … */);
-        if (x0 == 0) goto B67;
-        _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B87;
-        if (x0 == 0) goto B67;
-        UnityEngine.GameObject.SetActive(/* … */);
-        goto B87;
+        // cmp x24, x8
+        if (ArmCondition.GE) goto B27;
 
-    B104:
+    B19:
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.GameObject.transform;
+        CP.GameObjectUtility.Instantiate<object>(/* … */);
+        if (x0 == 0) goto B29;
+        UIPartsRewardConfirmDialogCellItem.Setup(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B29;
+        if (x0 == 0) goto B29;
+        UserDataManager.GetVirtualLiveReward(/* … */);
+        if (x0 != 0) goto B17;
+        goto B18;
+
+    B26:
+        return;
+
+    B27:
+        if (x0 == 0) goto B29;
+        goto B16;
+
+    B29:
         UnresolvedCall();
     }
 

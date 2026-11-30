@@ -122,8 +122,8 @@ class SingleInputState
         CustomProfile.FrameViewController.Refresh(/* … */);
         if (x8 == 0) goto B19;
         if (x8 == 0) goto B19;
-        if (x8 == 0) goto B19;
-        return;
+        if (x0 == 0) goto B19;
+        TailCall(Sekai.CustomProfile.EditTargetUtilityButtonGroup.Refresh);
 
     B19:
         UnresolvedCall();
@@ -581,7 +581,7 @@ class SingleInputState
         UnityEngine.Quaternion.op_Multiply(/* … */);
         UnityEngine.Quaternion.Inverse(/* … */);
         UnityEngine.Quaternion.op_Multiply(/* … */);
-        if (x8 == 0) goto B26;
+        if (x0 == 0) goto B26;
         if (x8 == 0) goto B26;
         CustomProfile.EditContentState.UpdateScale(/* … */);
         return;

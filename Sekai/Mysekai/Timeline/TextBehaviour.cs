@@ -44,7 +44,7 @@ class TextBehaviour
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,9 +54,9 @@ class TextBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<Mysekai.Timeline.TextBehaviour.<>c__DisplayClass7_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -70,7 +70,7 @@ class TextBehaviour
 
     B6:
         if (x0 == 0) goto B18;
-        Mysekai.Timeline.TextTrack.RefreshBindings(/* … */);
+        Mysekai.Timeline.TextTrack.SetReferences(/* … */);
         Mysekai.Timeline.TextBehaviour.TryCacheScreenLayer(/* … */);
         UnityEngine.Playables.PlayableExtensions.GetGraph<__Il2CppFullySharedGenericStructType>(/* … */);
         UnityEngine.Playables.PlayableGraph.GetRootPlayable(/* … */);

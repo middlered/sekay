@@ -5,7 +5,7 @@ class StoryUnlockDialog
 {
     public StoryUnlockDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.SubWindowDialog..ctor);
     }
 
     private void OnDownloadFinish(AssetManager.BundleElement el)

@@ -4757,6 +4757,106 @@ class SiteLayoutUtility
         return Result();
     }
 
+    public static void SetDefaultFloorAppearanceId(MysekaiSiteModel siteModel)
+    {
+        _ = ClientConfig.Mysekai.MyRoomDefaultFloorAppearanceId;
+        if (x19 == 0) goto B2;
+        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceFloorId);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public static void SetDefaultWallAppearanceId(MysekaiSiteModel siteModel)
+    {
+        _ = ClientConfig.Mysekai.MyRoomDefaultWallAppearanceId;
+        if (x19 == 0) goto B2;
+        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceWallId);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public static void SetFloorAppearanceIdFromFirstFloor(MysekaiSiteModel siteModel)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B15;
+        MasterDataManager.GetMasterMysekaiSite(/* … */);
+        if (x0 == 0) goto B11;
+        if (w8 == 0) goto B7;
+        Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
+        if (x0 != 0) goto B8;
+        goto B11;
+
+    B7:
+        UnresolvedCall();
+        Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
+        if (x0 == 0) goto B11;
+
+    B8:
+        ApiData.UserMysekaiSiteHousingLayout.GetFloorAppearanceData(/* … */);
+        if (x0 == 0) goto B11;
+        if (x19 == 0) goto B15;
+        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceFloorId);
+
+    B11:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        _ = ClientConfig.Mysekai.MyRoomDefaultFloorAppearanceId;
+        if (x19 == 0) goto B15;
+        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceFloorId);
+
+    B15:
+        UnresolvedCall();
+    }
+
+    public static void SetWallAppearanceIdFromFirstFloor(MysekaiSiteModel siteModel)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B15;
+        MasterDataManager.GetMasterMysekaiSite(/* … */);
+        if (x0 == 0) goto B11;
+        if (w8 == 0) goto B7;
+        Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
+        if (x0 != 0) goto B8;
+        goto B11;
+
+    B7:
+        UnresolvedCall();
+        Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
+        if (x0 == 0) goto B11;
+
+    B8:
+        ApiData.UserMysekaiSiteHousingLayout.GetWallAppearanceData(/* … */);
+        if (x0 == 0) goto B11;
+        if (x19 == 0) goto B15;
+        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceWallId);
+
+    B11:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        _ = ClientConfig.Mysekai.MyRoomDefaultWallAppearanceId;
+        if (x19 == 0) goto B15;
+        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceWallId);
+
+    B15:
+        UnresolvedCall();
+    }
+
     private static void ShowLongTouchGauge(Vector2 touchPos)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;

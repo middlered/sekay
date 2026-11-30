@@ -5,7 +5,7 @@ class ScreenLayerBackground
 {
     public ScreenLayerBackground()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void ChangeBackground(ScreenLayerBackground.BackgroundType type, Action<CrossFader.FinishedStatus> onFinished)
@@ -193,7 +193,6 @@ class ScreenLayerBackground
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        ScreenLayer.ScreenBootDone(/* … */);
         if (x0 == 0) goto B2;
         TailCall(Sekai.CrossFader.Initialize);
 
@@ -238,7 +237,7 @@ class ScreenLayerBackground
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        return;
     }
 
     private void SetActiveCommonParticle(bool active)

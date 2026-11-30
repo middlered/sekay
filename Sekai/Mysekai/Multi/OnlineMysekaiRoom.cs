@@ -5,16 +5,16 @@ class OnlineMysekaiRoom
 {
     public OnlineMysekaiRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.LobbyChatData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -451,24 +451,24 @@ class OnlineMysekaiRoom
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B7;
+        if (x19 == 0) goto B15;
         _ = Mysekai.PlayerAvatarPresenter.UserId;
         if (x21 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B16;
         _ = Mysekai.PlayerAvatarPresenter.UserId;
         if (x20 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         return Result();
 
-    B7:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.PlayerInfoData>(/* … */);
         return Result();
 
-    B8:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.PlayerInfoData>(/* … */);
         _ = Mysekai.PlayerAvatarPresenter.UserId;
         CP.Realtime.Room.GetPlayer(/* … */);
         if (x0 == 0) goto B14;

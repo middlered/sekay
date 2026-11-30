@@ -30,16 +30,16 @@ class FixtureManager
 
     B2:
         if (x20 == 0) goto B13;
-        if (x8 == 0) goto B13;
-        if (x8 == 0) goto B13;
+        _ = Mysekai.FixtureController.UId;
         if (x0 == 0) goto B13;
+        if (x21 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
-        if (x8 == 0) goto B13;
-        if (x8 == 0) goto B13;
+        _ = Mysekai.FixtureController.UId;
         if (x0 == 0) goto B13;
+        if (x21 == 0) goto B13;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        if (x8 == 0) goto B13;
+        _ = Mysekai.FixtureController.UId;
         Mysekai.FixtureManager.RemoveCachedFixture(/* … */);
 
     B12:
@@ -52,16 +52,16 @@ class FixtureManager
     public bool AnyExistsFixtures(ICollection<int> targetFixtureIds, MysekaiSiteType characterCurrentSiteType)
     {
         // Generated implementations: 1, 256 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass20_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B5;
         UnresolvedCall();
         if (x0 == 0) goto B5;
@@ -97,21 +97,22 @@ class FixtureManager
         if ((w9 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B52;
 
     B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B52;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B52:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B37;
-        if (x8 == 0) goto B38;
-        // cmp w9, w19
+        if (x22 == 0) goto B38;
+        _ = Mysekai.FixtureController.LocatedSiteType;
+        // cmp w0, w19
         if (ArmCondition.NE) goto B6;
+        _ = Mysekai.FixtureController.FixtureId;
         if (x9 == 0) goto B19;
 
     B17:
@@ -138,21 +139,22 @@ class FixtureManager
         if ((w9 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B29;
-        goto B30;
+        goto B55;
 
     B28:
-        if ((w9 & (1UL << 0)) != 0) goto B30;
+        if ((w9 & (1UL << 0)) != 0) goto B55;
 
     B29:
         UnresolvedCall();
 
-    B30:
+    B55:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B37;
-        if (x8 == 0) goto B38;
-        // cmp w8, w19
+        if (x20 == 0) goto B38;
+        _ = Mysekai.FixtureController.LocatedSiteType;
+        // cmp w0, w19
         if (ArmCondition.NE) goto B24;
+        _ = Mysekai.FixtureController.FixtureId;
         UnresolvedCall();
         goto B39;
 
@@ -164,10 +166,6 @@ class FixtureManager
     B36:
         return Result();
 
-    B37:
-        UnresolvedCall();
-        goto B39;
-
     B38:
         UnresolvedCall();
 
@@ -175,6 +173,9 @@ class FixtureManager
 
     B40:
         UnresolvedCall();
+        goto B47;
+        goto B47;
+        goto B47;
         goto B47;
         goto B47;
         goto B47;
@@ -254,10 +255,10 @@ class FixtureManager
 
     B2:
         _ = UnityEngine.Component.transform;
-        if (w8 == 0) goto B4;
+        if (w8 == 0) goto B6;
         TailCall(Sekai.Mysekai.FixtureFactory.CreateBlockFixtureViewManager);
 
-    B4:
+    B6:
         UnresolvedCall();
         TailCall(Sekai.Mysekai.FixtureFactory.CreateBlockFixtureViewManager);
     }
@@ -333,16 +334,16 @@ class FixtureManager
     public bool ExistsCacheFixture(MysekaiUniqueID uid)
     {
         // Generated implementations: 1, 136 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass22_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -360,16 +361,16 @@ class FixtureManager
 
     public bool ExistsFixture(int fixtureId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass18_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B5;
         if (x0 == 0) goto B5;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
@@ -391,9 +392,9 @@ class FixtureManager
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B17;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B17;
         System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B5:
@@ -402,22 +403,23 @@ class FixtureManager
         if ((w9 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B28;
 
     B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B17;
-        if (x8 == 0) goto B18;
-        // cmp w9, w20
+        if (x22 == 0) goto B31;
+        _ = Mysekai.FixtureController.FixtureId;
+        // cmp w0, w20
         if (ArmCondition.NE) goto B5;
-        // cmp w8, w19
+        _ = Mysekai.FixtureController.ColorId;
+        // cmp w0, w19
         if (ArmCondition.NE) goto B5;
 
     B15:
@@ -426,17 +428,12 @@ class FixtureManager
     B16:
         return Result();
 
+    B31:
+        UnresolvedCall();
+
     B17:
         UnresolvedCall();
-        goto B19;
-
-    B18:
-        UnresolvedCall();
-
-    B19:
-
-    B20:
-        UnresolvedCall();
+        goto B23;
         goto B23;
         goto B23;
         goto B23;
@@ -474,16 +471,16 @@ class FixtureManager
 
     public FixtureController GetCachedFixture(MysekaiUniqueID uid)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass12_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -502,16 +499,16 @@ class FixtureManager
 
     public FixtureController GetCachedFixture(int fixtureId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass13_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B6;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
@@ -655,7 +652,7 @@ class FixtureManager
     public List<FixtureController> GetFixtureTagBy(int fixtureTagId)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -663,9 +660,9 @@ class FixtureManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass25_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B5;
         if (x0 == 0) goto B5;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
@@ -680,33 +677,30 @@ class FixtureManager
 
     public IEnumerable<FixtureController> GetFixtures(ICollection<MysekaiUniqueID> uids)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<GetFixtures>d__11>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
+        _ = System.Environment.CurrentManagedThreadId;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public IEnumerable<FixtureController> GetFixtures(int fixtureId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass15_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B5;
         if (x0 == 0) goto B5;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
@@ -741,20 +735,20 @@ class FixtureManager
         if ((w9 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B43;
 
     B10:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B43;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B43:
         UnresolvedCall();
         UnresolvedCall();
-        if (x1 == 0) goto B29;
-        if (x8 == 0) goto B30;
-        // cmp w8, w19
+        if (x21 == 0) goto B30;
+        _ = Mysekai.FixtureController.FixtureId;
+        // cmp w0, w19
         if (ArmCondition.NE) goto B6;
         UnresolvedCall();
         goto B6;
@@ -767,20 +761,20 @@ class FixtureManager
         if ((w9 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
-        goto B23;
+        goto B46;
 
     B21:
-        if ((w9 & (1UL << 0)) != 0) goto B23;
+        if ((w9 & (1UL << 0)) != 0) goto B46;
 
     B22:
         UnresolvedCall();
 
-    B23:
+    B46:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B29;
-        if (x8 == 0) goto B30;
-        // cmp w8, w19
+        if (x0 == 0) goto B30;
+        _ = Mysekai.FixtureController.FixtureId;
+        // cmp w0, w19
         if (ArmCondition.NE) goto B17;
         UnresolvedCall();
         goto B31;
@@ -791,10 +785,6 @@ class FixtureManager
     B28:
         return;
 
-    B29:
-        UnresolvedCall();
-        goto B31;
-
     B30:
         UnresolvedCall();
 
@@ -802,6 +792,7 @@ class FixtureManager
 
     B32:
         UnresolvedCall();
+        goto B39;
         goto B39;
         goto B39;
         goto B39;
@@ -828,7 +819,7 @@ class FixtureManager
     public List<FixtureController> GetFixturesBy(int fixtureId)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -836,9 +827,9 @@ class FixtureManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass24_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B5;
         if (x0 == 0) goto B5;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
@@ -984,26 +975,7 @@ class FixtureManager
     B6:
         Mysekai.FixtureManager.GetHomeFixture(/* … */);
         if (x0 == 0) goto B16;
-        if ((w8 & (1UL << 0)) == 0) goto B11;
-        if (w8 == 0) goto B12;
-
-    B9:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B13;
-        goto B16;
-
-    B11:
-        UnresolvedCall();
-        if (w8 != 0) goto B9;
-
-    B12:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B16;
-
-    B13:
-        if (x0 == 0) goto B16;
-        _ = UnityEngine.Component.gameObject;
+        _ = Mysekai.FixtureController.ViewObject;
         if (x0 == 0) goto B16;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -1053,16 +1025,16 @@ class FixtureManager
     public IEnumerable<FixtureController> GetSystemFixtureList(MysekaiSystemFixtureType systemFixtureType)
     {
         // Generated implementations: 1, 136 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass30_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B5;
         if (x0 == 0) goto B5;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
@@ -1077,16 +1049,16 @@ class FixtureManager
     public IEnumerable<FixtureController> GetTargetSiteFixtures(int fixtureId, MysekaiSiteType siteType)
     {
         // Generated implementations: 1, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass17_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B5;
         if (x0 == 0) goto B5;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
@@ -1154,25 +1126,25 @@ class FixtureManager
         if ((w9 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B32;
 
     B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B19;
-        if (x9 == 0) goto B20;
-        // cmp w10, w19
+        if (x20 == 0) goto B36;
+        _ = Mysekai.FixtureController.LocatedSiteType;
+        // cmp w0, w19
         if (ArmCondition.NE) goto B5;
-        // cmp w9, #6
+        _ = Mysekai.FixtureController.FixtureHandleType;
+        // cmp w0, #6
         if (ArmCondition.NE) goto B5;
-        if (x0 == 0) goto B21;
-        Mysekai.FixtureView.SetRendererActive(/* … */);
+        Mysekai.FixtureController.SetRendererActive(/* … */);
         goto B5;
 
     B17:
@@ -1181,18 +1153,8 @@ class FixtureManager
     B18:
         return;
 
-    B19:
+    B36:
         UnresolvedCall();
-        goto B22;
-
-    B20:
-        UnresolvedCall();
-        goto B22;
-
-    B21:
-        UnresolvedCall();
-
-    B22:
 
     B23:
         UnresolvedCall();
@@ -1219,7 +1181,7 @@ class FixtureManager
 
     public void HideObstacleListIfNeeded()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1229,13 +1191,13 @@ class FixtureManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B48:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B34;
         _ = ClientConfig.Mysekai.PhotoShotHideAreaTileCount;
-        if (x21 == 0) goto B36;
+        if (x21 == 0) goto B34;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B34;
         _ = UnityEngine.Transform.position;
         if (w8 != 0) goto B7;
         UnresolvedCall();
@@ -1244,10 +1206,11 @@ class FixtureManager
         _ = UnityEngine.Transform.eulerAngles;
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiCollisionBox2D>(/* … */);
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B34;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
-        if (x0 == 0) goto B36;
+        if (x0 == 0) goto B34;
         System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        if (x19 == 0) goto B53;
 
     B10:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -1255,67 +1218,72 @@ class FixtureManager
         if ((w9 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B15;
-        goto B16;
+        goto B51;
 
     B14:
-        if ((w9 & (1UL << 0)) != 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
 
     B15:
         UnresolvedCall();
 
-    B16:
+    B51:
         UnresolvedCall();
         UnresolvedCall();
-        if (x27 == 0) goto B32;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        if (w8 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B24;
-        if (x0 == 0) goto B34;
-        _ = UnityEngine.Component.gameObject;
-        goto B25;
-
-    B24:
-
-    B25:
-        if (x8 == 0) goto B33;
-        if (x19 == 0) goto B33;
+        if (x21 == 0) goto B36;
+        _ = Mysekai.FixtureController.ViewObject;
+        _ = Mysekai.FixtureController.CollisionBox;
         Mysekai.MysekaiCollisionBox2D.IsOrientedRectangleCollide(/* … */);
-        if (x21 == 0) goto B31;
+        if (x20 == 0) goto B33;
         UnityEngine.GameObject.SetActive(/* … */);
         goto B10;
+
+    B53:
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if (w0 != 0) goto B55;
 
     B29:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B30:
+    B54:
         return;
-
-    B31:
-        UnresolvedCall();
-        goto B35;
-
-    B32:
-        UnresolvedCall();
-        goto B35;
 
     B33:
         UnresolvedCall();
-        goto B35;
+        goto B61;
 
     B34:
         UnresolvedCall();
 
+    B55:
+        if ((w9 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+        goto B57;
+
     B35:
+
+    B57:
+        if ((w9 & (1UL << 0)) != 0) goto B59;
+        UnresolvedCall();
+
+    B59:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 != 0) goto B60;
 
     B36:
         UnresolvedCall();
+        goto B61;
+
+    B60:
+        _ = Mysekai.FixtureController.ViewObject;
+        _ = Mysekai.FixtureController.CollisionBox;
+        UnresolvedCall();
+
+    B61:
+        goto B43;
+        goto B43;
+        goto B43;
+        goto B43;
         goto B43;
         goto B43;
         goto B43;
@@ -1330,7 +1298,7 @@ class FixtureManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B30;
+        if (x19 == 0) goto B54;
         UnresolvedCall();
 
     B46:
@@ -1347,7 +1315,7 @@ class FixtureManager
     public void ReleaseUsingFixture(int characterUnitId, FixtureController targetFixture)
     {
         // Generated implementations: 2, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1364,15 +1332,16 @@ class FixtureManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B82:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass41_0>(/* … */);
-        if (x20 == 0) goto B61;
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B89;
         if (x19 == 0) goto B55;
-        if (x0 == 0) goto B61;
-        Mysekai.FixtureView.SetIsUsingNPC(/* … */);
-        if (x8 == 0) goto B61;
-        if (x21 == 0) goto B55;
+        Mysekai.FixtureController.SetNPCOnlyTalkUsingFlag(/* … */);
+        _ = Mysekai.FixtureController.ActionPoints;
+        if (x0 == 0) goto B55;
+        _ = Mysekai.FixtureController.ActionPoints;
+        if (x0 == 0) goto B89;
         if (x9 == 0) goto B11;
 
     B9:
@@ -1383,19 +1352,19 @@ class FixtureManager
     B11:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w0 != 0) goto B14;
+        if (w0 != 0) goto B86;
         goto B55;
 
     B13:
         CallIndirect(x8);
         if (w0 == 0) goto B55;
 
-    B14:
-        if (x8 == 0) goto B61;
+    B86:
+        _ = Mysekai.FixtureController.ActionPoints;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B61;
+        if (x0 == 0) goto B89;
         if (x9 == 0) goto B20;
 
     B18:
@@ -1435,7 +1404,7 @@ class FixtureManager
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B46;
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass41_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B59;
         if (x9 == 0) goto B37;
 
@@ -1457,10 +1426,10 @@ class FixtureManager
         if (x8 == 0) goto B58;
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B24;
-        if (x8 == 0) goto B60;
+        if (x8 == 0) goto B62;
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B24;
-        if (x8 == 0) goto B62;
+        _ = Mysekai.FixtureController.ActionPoints;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1510,17 +1479,13 @@ class FixtureManager
         UnresolvedCall();
         goto B63;
 
-    B60:
-        UnresolvedCall();
-        goto B63;
-
-    B61:
-        UnresolvedCall();
-
     B62:
         UnresolvedCall();
 
     B63:
+
+    B89:
+        UnresolvedCall();
 
     B64:
         UnresolvedCall();
@@ -1555,16 +1520,16 @@ class FixtureManager
     public void RemoveCachedFixture(MysekaiUniqueID uniqueID)
     {
         // Generated implementations: 1, 136 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass6_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         Mysekai.FixtureManager.ExistsCacheFixture(/* … */);
@@ -1592,14 +1557,14 @@ class FixtureManager
 
     B2:
         if (x19 == 0) goto B16;
-        if (x8 == 0) goto B16;
-        if (x8 == 0) goto B16;
+        _ = Mysekai.FixtureController.UId;
         if (x0 == 0) goto B16;
+        if (x21 == 0) goto B16;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B11;
-        if (x8 == 0) goto B16;
-        if (x8 == 0) goto B16;
+        _ = Mysekai.FixtureController.UId;
         if (x0 == 0) goto B16;
+        if (x21 == 0) goto B16;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
 
     B11:
@@ -1618,14 +1583,14 @@ class FixtureManager
 
     public void ShowAll()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
         if (x0 == 0) goto B25;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B25;
@@ -1637,38 +1602,27 @@ class FixtureManager
         if ((w9 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B36;
 
     B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B36;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B36:
         UnresolvedCall();
         UnresolvedCall();
-        if (x26 == 0) goto B23;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B22;
         if (x0 == 0) goto B22;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B22;
+        _ = Mysekai.FixtureController.ViewObject;
+        if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
         goto B5;
 
     B20:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B21:
+    B38:
         return;
 
     B22:
@@ -1682,21 +1636,21 @@ class FixtureManager
 
     B25:
         UnresolvedCall();
-        goto B29;
-        goto B29;
-        goto B29;
-        goto B29;
+        goto B39;
+        goto B39;
+        goto B39;
+        goto B39;
 
-    B29:
+    B39:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B21;
+        if (x19 == 0) goto B38;
         UnresolvedCall();
 
-    B32:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1723,25 +1677,25 @@ class FixtureManager
         if ((w9 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B32;
 
     B9:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
+        if ((w9 & (1UL << 0)) != 0) goto B32;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B19;
-        if (x9 == 0) goto B20;
-        // cmp w10, w19
+        if (x20 == 0) goto B36;
+        _ = Mysekai.FixtureController.LocatedSiteType;
+        // cmp w0, w19
         if (ArmCondition.NE) goto B5;
-        // cmp w9, #6
+        _ = Mysekai.FixtureController.FixtureHandleType;
+        // cmp w0, #6
         if (ArmCondition.NE) goto B5;
-        if (x0 == 0) goto B21;
-        Mysekai.FixtureView.SetRendererActive(/* … */);
+        Mysekai.FixtureController.SetRendererActive(/* … */);
         goto B5;
 
     B17:
@@ -1750,18 +1704,8 @@ class FixtureManager
     B18:
         return;
 
-    B19:
+    B36:
         UnresolvedCall();
-        goto B22;
-
-    B20:
-        UnresolvedCall();
-        goto B22;
-
-    B21:
-        UnresolvedCall();
-
-    B22:
 
     B23:
         UnresolvedCall();
@@ -1789,7 +1733,7 @@ class FixtureManager
     public void UpdateCutsceneAreaWithinGridAll(MysekaiSiteType siteType)
     {
         // Generated implementations: 2, 448 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1805,9 +1749,9 @@ class FixtureManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B41:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass36_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B34;
         _ = Mysekai.Site.SiteManager.Instance;
         if (x0 == 0) goto B34;
@@ -1865,20 +1809,19 @@ class FixtureManager
         if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B27;
-        goto B28;
+        goto B42;
 
     B26:
-        if ((w9 & (1UL << 0)) != 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
 
     B27:
         UnresolvedCall();
 
-    B28:
+    B42:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
-        Mysekai.FixtureModel.UpdateCutsceneAreaWithinGrid(/* … */);
+        Mysekai.FixtureController.UpdateCutsceneAreaWithinGrid(/* … */);
         goto B22;
 
     B31:
@@ -1914,7 +1857,7 @@ class FixtureManager
     public void UpdateMotionAreaOverlapState(MysekaiSiteType siteType)
     {
         // Generated implementations: 2, 448 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1930,9 +1873,9 @@ class FixtureManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B36:
         UnresolvedCall();
-        CallConstructor<Mysekai.FixtureManager.<>c__DisplayClass35_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B30;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -2081,13 +2024,11 @@ class FixtureManager
     B13:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B14:
-        if (x8 == 0) goto B52;
+    B82:
+        _ = Mysekai.FixtureController.FixtureId;
         Mysekai.MysekaiBirthdayPartyUtility.IsWithinBirthdayTimeByFixtureId(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if (x8 == 0) goto B52;
-        Mysekai.MysekaiBirthdayPartyUtility.IsWithinBirthdayTimeByFixtureId(/* … */);
-        if (w0 == 0) goto B52;
+        Mysekai.FixtureController.GetCutsceneAreaBoundList(/* … */);
         if (x0 == 0) goto B52;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -2158,11 +2099,8 @@ class FixtureManager
     B44:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B45:
-        if (x0 == 0) goto B52;
-        Mysekai.FixtureModel.UpdateMotionAreaOverlap(/* … */);
-        if (x0 == 0) goto B52;
-        Mysekai.FixtureModel.UpdateCutsceneAreaOverlap(/* … */);
+    B84:
+        Mysekai.FixtureController.UpdateMotionAreaAndCutsceneArea(/* … */);
         return;
 
     B48:
@@ -2216,7 +2154,7 @@ class FixtureManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x24 == 0) goto B14;
+        if (x24 == 0) goto B82;
 
     B75:
         UnresolvedCall();
@@ -2231,7 +2169,7 @@ class FixtureManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B45;
+        if (x21 == 0) goto B84;
         UnresolvedCall();
 
     B80:

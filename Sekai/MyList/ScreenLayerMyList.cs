@@ -426,8 +426,15 @@ class ScreenLayerMyList
     B4:
         if (x0 == 0) goto B13;
         MusicSelectUnitTabList.GetTabText(/* … */);
+        if (x21 == 0) goto B13;
         if (x0 == 0) goto B13;
-        MyList.MusicMyListInfoContent.SetNameText(/* … */);
+        CallIndirect(x9);
+        if (x0 == 0) goto B13;
+        TMPro.TMP_InputField.set_text(/* … */);
+        if (x8 == 0) goto B19;
+        CallIndirect(x9);
+
+    B19:
         if (w8 == 0) goto B11;
         MusicUtility.GetMyList(/* … */);
         if (x0 == 0) goto B12;
@@ -436,7 +443,7 @@ class ScreenLayerMyList
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
 
-    B10:
+    B20:
         TailCall(Sekai.MyList.MusicMyListInfoContent.SetMusicCount);
 
     B11:
@@ -445,7 +452,7 @@ class ScreenLayerMyList
         if (x0 != 0) goto B8;
 
     B12:
-        if (x0 != 0) goto B10;
+        if (x0 != 0) goto B20;
 
     B13:
         UnresolvedCall();

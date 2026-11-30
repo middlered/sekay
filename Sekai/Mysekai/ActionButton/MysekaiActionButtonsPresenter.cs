@@ -5,18 +5,19 @@ class MysekaiActionButtonsPresenter
 {
     public MysekaiActionButtonsPresenter(MysekaiActionButtonsView actionButtonsView, SelectFixtureHeadUpDisplayView viewSelectFixtureHeadUpDisplayView)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.ActionButton.MysekaiActionButtonsModel>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         TailCall(Unresolved);
     }
 
@@ -143,7 +144,7 @@ class MysekaiActionButtonsPresenter
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -151,9 +152,19 @@ class MysekaiActionButtonsPresenter
         UnresolvedCall();
         UnresolvedCall();
 
+    B9:
+        if (x8 == 0) goto B8;
+        if (x20 == 0) goto B8;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B14;
+
     B2:
         if (x0 == 0) goto B8;
-        Mysekai.ActionButton.MysekaiActionButtonsView.Dispose(/* … */);
+        Mysekai.ActionButton.MysekaiActionButtonBase.Dispose(/* … */);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B2;
+
+    B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -458,8 +469,19 @@ class MysekaiActionButtonsPresenter
 
     public void HideAllActionButton()
     {
+        if (x8 == 0) goto B2;
+        if (x19 == 0) goto B2;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B9;
+
+    B7:
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.ActionButton.MysekaiActionButtonsView.HideAllButtons);
+        CallIndirect(x9);
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B7;
+
+    B9:
+        return;
 
     B2:
         UnresolvedCall();
@@ -475,14 +497,30 @@ class MysekaiActionButtonsPresenter
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B12;
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
 
+    B12:
+        if (x8 == 0) goto B10;
+        if (x19 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B19;
+        goto B8;
+
+    B16:
+        // cmp x20, w8, sxtw
+        if (ArmCondition.GE) goto B19;
+
     B8:
         if (x0 == 0) goto B10;
-        Mysekai.ActionButton.MysekaiActionButtonsView.HideButton(/* … */);
+        // cmp w9, #0x10
+        if (ArmCondition.NE) goto B16;
+        CallIndirect(x9);
+        goto B16;
+
+    B19:
         return;
 
     B10:
@@ -705,22 +743,7 @@ class MysekaiActionButtonsPresenter
         if (x0 == 0) goto B20;
         UnresolvedCall();
         Mysekai.ActionButton.MysekaiActionButtonsPresenter.UpdateShowButtonStack(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        if (x8 == 0) goto B20;
-        if (w9 == 0) goto B16;
-        if (x0 != 0) goto B18;
-        goto B20;
-
-    B16:
-        if (x8 == 0) goto B20;
-        // cmp w8, #1
-        if (x0 == 0) goto B20;
-
-    B18:
-        Mysekai.ActionButton.MysekaiActionButtonsView.SetChangeButton(/* … */);
+        Mysekai.ActionButton.MysekaiActionButtonsPresenter.SetChangeButton(/* … */);
 
     B19:
         return;
@@ -853,14 +876,13 @@ class MysekaiActionButtonsPresenter
 
     private UniTask OnClickBirthdayCutScene()
     {
-        // Async MoveNext: 2164 bytes, 132 blocks, 55 conditional branches.
+        // Async MoveNext: 2188 bytes, 132 blocks, 55 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.BirthdayPartyPresenter..ctor x1
         // Async call: Sekai.BirthdayPartyPresenter.ExecuteAsync x1
         // Async call: Sekai.BirthdayPartyPresenter.IsExecutable x1
         // Async call: Sekai.DialogUtility.ShowCommon1ButtonDialog x1
         // Async call: Sekai.DialogUtility.ShowCommonSubWindowDialog x1
-        // Async call: Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.IsCantActionButtonInput x1
         // Async call: Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.get_FirstShowButtonStack x2
         // Async call: Sekai.Mysekai.ActionButtonEventData..ctor x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x1
@@ -869,7 +891,8 @@ class MysekaiActionButtonsPresenter
         // Async call: Sekai.Mysekai.FixtureManager.GetFixture x1
         // Async call: Sekai.Mysekai.MysekaiBirthdayPartyUtility.IsWithinBirthdayStartTime x1
         // Async call: Sekai.WordingManager.Get x1
-        // Generated implementations: 2, 2176 bytes total.
+        // Async call: UnityEngine.Time.get_time x2
+        // Generated implementations: 2, 2200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -961,10 +984,10 @@ class MysekaiActionButtonsPresenter
 
     private UniTask OnClickPlayerTalkAction(NPCAvatarPresenter npc)
     {
-        // Async MoveNext: 996 bytes, 60 blocks, 27 conditional branches.
+        // Async MoveNext: 992 bytes, 60 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.RemoveNotCollisionObject x1
         // Async call: Sekai.Mysekai.MysekaiPlayerTalkAction.OnClickPlayerTalkAction x1
-        // Generated implementations: 2, 1008 bytes total.
+        // Generated implementations: 2, 1004 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1372,16 +1395,22 @@ class MysekaiActionButtonsPresenter
         // cmp w11, w10
         if (ArmCondition.LO) goto B6;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B7;
+        if (ArmCondition.NE) goto B6;
+        Mysekai.ActionButton.MysekaiActionButtonsPresenter.RemoveNotCollisionObject(/* … */);
+        Mysekai.ActionButton.MysekaiActionButtonsPresenter.UpdateShowButtonStack(/* … */);
+        if (x8 == 0) goto B9;
+        if (x20 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B6;
+
+    B15:
+        if (x0 == 0) goto B9;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B15;
 
     B6:
         return;
-
-    B7:
-        Mysekai.ActionButton.MysekaiActionButtonsPresenter.RemoveNotCollisionObject(/* … */);
-        Mysekai.ActionButton.MysekaiActionButtonsPresenter.UpdateShowButtonStack(/* … */);
-        if (x0 == 0) goto B9;
-        TailCall(Sekai.Mysekai.ActionButton.MysekaiActionButtonsView.UpdateButtonsView);
 
     B9:
         UnresolvedCall();
@@ -1414,8 +1443,9 @@ class MysekaiActionButtonsPresenter
         if (x1 == 0) goto B5;
         // cmp w8, #0x40
         if (ArmCondition.NE) goto B4;
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.ResetFollowTarget);
+        TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.ResetFollowTarget);
 
     B4:
         return;
@@ -1432,8 +1462,8 @@ class MysekaiActionButtonsPresenter
 
     private void OnReceiveTweetUI(MysekaiEventDataBase obj)
     {
-        // Generated implementations: 1, 72 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 68 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1441,9 +1471,9 @@ class MysekaiActionButtonsPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<Mysekai.ActionButton.MysekaiActionButtonsPresenter.<>c__DisplayClass17_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B17;
         UnresolvedCall();
         if (x19 == 0) goto B17;
@@ -1470,8 +1500,9 @@ class MysekaiActionButtonsPresenter
         if (x8 == 0) goto B17;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B17;
-        Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.ChangeSelectFixture(/* … */);
+        if (x23 == 0) goto B17;
+        if (x0 == 0) goto B17;
+        Mysekai.SelectFixtureHeadUpDisplayView.ChangeSelectNPC(/* … */);
         return;
 
     B17:
@@ -1650,7 +1681,7 @@ class MysekaiActionButtonsPresenter
         if (x8 == 0) goto B36;
         if (x8 == 0) goto B36;
         // cmp w20, #1
-        if (ArmCondition.MI) goto B22;
+        if (ArmCondition.MI) goto B37;
         goto B10;
 
     B6:
@@ -1662,7 +1693,7 @@ class MysekaiActionButtonsPresenter
 
     B9:
         // cmp w20, #0
-        if (ArmCondition.LE) goto B22;
+        if (ArmCondition.LE) goto B37;
 
     B10:
         if (x8 == 0) goto B36;
@@ -1689,23 +1720,8 @@ class MysekaiActionButtonsPresenter
         if (x8 != 0) goto B7;
         goto B36;
 
-    B22:
-        if ((w8 & (1UL << 0)) != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
-        if (x8 == 0) goto B36;
-        if (w9 == 0) goto B28;
-        if (x0 != 0) goto B30;
-        goto B36;
-
-    B28:
-        if (x8 == 0) goto B36;
-        // cmp w8, #1
-        if (x0 == 0) goto B36;
-
-    B30:
-        Mysekai.ActionButton.MysekaiActionButtonsView.SetChangeButton(/* … */);
+    B37:
+        Mysekai.ActionButton.MysekaiActionButtonsPresenter.SetChangeButton(/* … */);
         if (x8 == 0) goto B36;
         if (x9 == 0) goto B36;
         if (w9 != 0) goto B35;
@@ -1842,8 +1858,9 @@ class MysekaiActionButtonsPresenter
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         Mysekai.ActionButton.MysekaiActionButtonsView.HideActionButtonIgnoreAddButtons(/* … */);
+        if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
-        Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.ResetFollowTarget(/* … */);
+        Mysekai.SelectFixtureHeadUpDisplayView.ResetFollowTarget(/* … */);
         TailCall(Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.UpdateShowButtonStack);
 
     B15:
@@ -1852,8 +1869,9 @@ class MysekaiActionButtonsPresenter
 
     public void ResetFollowTarget()
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.ResetFollowTarget);
+        TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.ResetFollowTarget);
 
     B2:
         UnresolvedCall();
@@ -1861,8 +1879,9 @@ class MysekaiActionButtonsPresenter
 
     public void ResetFollowTargetHeadUpDisplay()
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.ResetFollowTarget);
+        TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.ResetFollowTarget);
 
     B2:
         UnresolvedCall();
@@ -1913,16 +1932,33 @@ class MysekaiActionButtonsPresenter
     B2:
         if (x8 == 0) goto B9;
         if (w9 == 0) goto B6;
-        if (x0 != 0) goto B8;
+        if (x8 != 0) goto B13;
         goto B9;
 
     B6:
         if (x8 == 0) goto B9;
         // cmp w8, #1
-        if (x0 == 0) goto B9;
+        if (x8 == 0) goto B9;
 
-    B8:
-        TailCall(Sekai.Mysekai.ActionButton.MysekaiActionButtonsView.SetChangeButton);
+    B13:
+        if (x20 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B20;
+        goto B17;
+
+    B16:
+        // cmp x21, w8, sxtw
+        if (ArmCondition.GE) goto B20;
+
+    B17:
+        if (x0 == 0) goto B9;
+        // cmp w9, #0xc
+        if (ArmCondition.NE) goto B16;
+        CallIndirect(x9);
+        goto B16;
+
+    B20:
+        return;
 
     B9:
         UnresolvedCall();
@@ -1931,22 +1967,7 @@ class MysekaiActionButtonsPresenter
     private void SetLockActionButton(bool isLock)
     {
         if (x8 == 0) goto B9;
-        if ((w9 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-        if (x8 == 0) goto B9;
-
-    B3:
-        if (w9 == 0) goto B6;
-        if (x0 != 0) goto B8;
-        goto B9;
-
-    B6:
-        if (x8 == 0) goto B9;
-        // cmp w8, #1
-        if (x0 == 0) goto B9;
-
-    B8:
-        TailCall(Sekai.Mysekai.ActionButton.MysekaiActionButtonsView.SetChangeButton);
+        TailCall(Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.SetChangeButton);
 
     B9:
         UnresolvedCall();
@@ -1954,8 +1975,8 @@ class MysekaiActionButtonsPresenter
 
     private void SetTweetSelecting(ValueTuple<PlayerActionButtonType, MysekaiUniqueID> target, TweetHUDEvent tweetEvent)
     {
-        // Generated implementations: 2, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 88 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1966,9 +1987,9 @@ class MysekaiActionButtonsPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
-        CallConstructor<Mysekai.ActionButton.MysekaiActionButtonsPresenter.<>c__DisplayClass18_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
@@ -1994,8 +2015,9 @@ class MysekaiActionButtonsPresenter
         CallConstructor<Mysekai.TweetSelectingEvent>(/* … */);
         if (x22 == 0) goto B13;
         Mysekai.EventDispatcher.Publish(/* … */);
+        if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
-        TailCall(Sekai.Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.ResetFollowTarget);
+        TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.ResetFollowTarget);
 
     B12:
         return;
@@ -2006,7 +2028,7 @@ class MysekaiActionButtonsPresenter
 
     public void Setup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2016,12 +2038,23 @@ class MysekaiActionButtonsPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         Mysekai.ActionButton.MysekaiActionButtonsPresenter.SetupButtons(/* … */);
+        if (x8 == 0) goto B10;
+        if (x20 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B17;
+
+    B15:
         if (x0 == 0) goto B10;
-        Mysekai.ActionButton.MysekaiActionButtonsView.HideAllButtons(/* … */);
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B15;
+
+    B17:
+        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.SetupSelectFixtureHeadUpDisplay(/* … */);
+        Mysekai.SelectFixtureHeadUpDisplayView.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B10;
@@ -2075,8 +2108,8 @@ class MysekaiActionButtonsPresenter
 
     private void ShowActionButton(PlayerActionButtonType actionButtonType, MysekaiUniqueID uid, bool isSwitch)
     {
-        // Generated implementations: 2, 184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 180 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2086,15 +2119,27 @@ class MysekaiActionButtonsPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<Mysekai.ActionButton.MysekaiActionButtonsPresenter.<>c__DisplayClass31_0>(/* … */);
-        if (x20 == 0) goto B23;
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B23;
+        if (x23 == 0) goto B23;
+        if (x25 == 0) goto B23;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B30;
+
+    B4:
         if (x0 == 0) goto B23;
-        Mysekai.ActionButton.MysekaiActionButtonsView.ShowButton(/* … */);
+        // cmp w8, w22
+        CallIndirect(x9);
+        // cmp x26, x8
+        if (ArmCondition.LT) goto B4;
+
+    B30:
+        Mysekai.ActionButton.MysekaiActionButtonsView.UpdateAddButtons(/* … */);
         Mysekai.ActionButton.MysekaiActionButtonsPresenter.GetAddButton(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
@@ -2114,27 +2159,32 @@ class MysekaiActionButtonsPresenter
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B23;
-        Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.ChangeSelectFixture(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        if (x8 == 0) goto B23;
-        if (w9 == 0) goto B19;
-        if (x0 != 0) goto B21;
-        goto B23;
-
-    B19:
-        if (x8 == 0) goto B23;
-        // cmp w8, #1
+        if (x25 == 0) goto B23;
+        // cmp w26, #0x17
+        if (ArmCondition.HI) goto B42;
+        // tst w8, w9
+        if (ArmCondition.EQ) goto B38;
         if (x0 == 0) goto B23;
+        Mysekai.SelectFixtureHeadUpDisplayView.ChangeSelectFixture(/* … */);
 
-    B21:
-        Mysekai.ActionButton.MysekaiActionButtonsView.SetChangeButton(/* … */);
+    B37:
+        Mysekai.ActionButton.MysekaiActionButtonsPresenter.SetChangeButton(/* … */);
         if (x0 == 0) goto B23;
         UnresolvedCall();
         return;
+
+    B38:
+        if (w26 == 0) goto B37;
+        // cmp w26, #1
+        if (ArmCondition.NE) goto B42;
+        if (x0 == 0) goto B23;
+        Mysekai.SelectFixtureHeadUpDisplayView.ChangeSelectNPC(/* … */);
+        goto B37;
+
+    B42:
+        if (x0 == 0) goto B23;
+        Mysekai.SelectFixtureHeadUpDisplayView.ResetFollowTarget(/* … */);
+        goto B37;
 
     B23:
         UnresolvedCall();
@@ -2275,18 +2325,18 @@ class MysekaiActionButtonsPresenter
 
     private UniTask TimelineFixtureFinishAsync()
     {
-        // Async MoveNext: 1348 bytes, 80 blocks, 34 conditional branches.
+        // Async MoveNext: 1372 bytes, 85 blocks, 37 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.HideActionButtonIgnoreAddButtons x1
         // Async call: Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.RemoveNotCollisionObject x1
         // Async call: Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.RemoveTimelineFixtureEvents x1
-        // Async call: Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.SetLockActionButton x1
+        // Async call: Sekai.Mysekai.ActionButton.MysekaiActionButtonsPresenter.SetChangeButton x1
+        // Async call: Sekai.Mysekai.ActionButton.MysekaiActionButtonsView.HideActionButtonIgnoreAddButtons x1
         // Async call: Sekai.Mysekai.MysekaiUtility.EnableJoyStick x1
         // Async call: Sekai.Mysekai.MysekaiUtility.ResetScreenShotMode x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 3, 1464 bytes total.
+        // Generated implementations: 3, 1488 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -2349,12 +2399,13 @@ class MysekaiActionButtonsPresenter
     B18:
         if (x8 == 0) goto B36;
 
-    B19:
-        if (x8 == 0) goto B21;
-        CallIndirect(x9);
+    B40:
+        if (x9 == 0) goto B42;
+        CallIndirect(x8);
+        if (x8 == 0) goto B36;
 
-    B21:
-        Mysekai.ActionButton.MysekaiActionButtonsPresenter.SetLockActionButton(/* … */);
+    B42:
+        Mysekai.ActionButton.MysekaiActionButtonsPresenter.SetChangeButton(/* … */);
         _ = Mysekai.ActionButton.MysekaiActionButtonsPresenter.FirstShowButtonStack;
         Mysekai.MysekaiPlayerFixtureAction.OnClickTimelineFixtureAction(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B23;
@@ -2400,7 +2451,7 @@ class MysekaiActionButtonsPresenter
 
     B35:
         CP.LogUtility.LogError(/* … */);
-        if (x8 != 0) goto B19;
+        if (x8 != 0) goto B40;
 
     B36:
         UnresolvedCall();
@@ -2419,8 +2470,9 @@ class MysekaiActionButtonsPresenter
 
     public void Update()
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.Update);
+        TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.UpdateFollowTargetPos);
 
     B2:
         UnresolvedCall();
@@ -2438,8 +2490,9 @@ class MysekaiActionButtonsPresenter
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         Mysekai.ActionButton.MysekaiActionButtonsView.ShowAddButtonOnly(/* … */);
+        if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
-        TailCall(Sekai.Mysekai.ActionButton.SelectFixtureHeadUpDisplayPresenter.ResetFollowTarget);
+        TailCall(Sekai.Mysekai.SelectFixtureHeadUpDisplayView.ResetFollowTarget);
 
     B8:
         _ = Mysekai.ActionButton.MysekaiActionButtonsPresenter.FirstShowButtonStack;

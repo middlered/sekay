@@ -120,7 +120,7 @@ class WallGridController
         if (x19 == 0) goto B15;
         goto B9;
 
-    B7:
+    B21:
         Mysekai.HUD.WallGridModel.GetModel(/* … */);
         Mysekai.HUD.WallTileGridController.Refresh(/* … */);
 
@@ -140,7 +140,7 @@ class WallGridController
         if ((w0 & (1UL << 0)) != 0) goto B8;
 
     B13:
-        if (x20 != 0) goto B7;
+        if (x20 != 0) goto B21;
 
     B14:
         UnresolvedCall();
@@ -293,7 +293,7 @@ class WallGridController
         UnresolvedCall();
 
     B2:
-        if (x23 == 0) goto B7;
+        if (x23 == 0) goto B45;
         if (w8 == 0) goto B8;
 
     B4:
@@ -301,12 +301,17 @@ class WallGridController
         if (w0 != 0) goto B9;
 
     B5:
-        if (x8 != 0) goto B11;
+        if (x8 != 0) goto B48;
         goto B17;
 
-    B7:
+    B45:
         _ = UnityEngine.Component.transform;
-        Mysekai.HUD.GridFactory.CreateWallLineGridController(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B47;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B47:
+        Mysekai.HUD.GridFactory.Create<object>(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B4;
 
@@ -320,7 +325,7 @@ class WallGridController
         Mysekai.HUD.WallLineGridController.CreateLineMesh(/* … */);
         if (x8 == 0) goto B17;
 
-    B11:
+    B48:
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
         if (w8 == 0) goto B41;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -343,7 +348,7 @@ class WallGridController
         UnresolvedCall();
         goto B23;
 
-    B21:
+    B49:
         Mysekai.HUD.WallGridModel.GetModel(/* … */);
         Mysekai.HUD.WallTileGridController.Setup(/* … */);
 
@@ -356,7 +361,7 @@ class WallGridController
     B25:
         if (x8 == 0) goto B40;
         // cmp x19, x9
-        if (ArmCondition.GE) goto B11;
+        if (ArmCondition.GE) goto B48;
         if (w9 != 0) goto B29;
         UnresolvedCall();
         if (x8 == 0) goto B40;
@@ -369,7 +374,12 @@ class WallGridController
         if (ArmCondition.HS) goto B43;
         if (x8 != 0) goto B37;
         _ = UnityEngine.Component.transform;
-        Mysekai.HUD.GridFactory.CreateWallTileGridController(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B52;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B52:
+        Mysekai.HUD.GridFactory.Create<object>(/* … */);
         if (x0 == 0) goto B35;
         UnresolvedCall();
         if (x0 == 0) goto B44;
@@ -383,8 +393,8 @@ class WallGridController
     B37:
         // cmp x19, x8
         if (ArmCondition.HS) goto B43;
-        if (x25 == 0) goto B22;
-        if (x20 != 0) goto B21;
+        if (x27 == 0) goto B22;
+        if (x20 != 0) goto B49;
 
     B40:
         UnresolvedCall();

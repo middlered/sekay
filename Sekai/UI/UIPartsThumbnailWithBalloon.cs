@@ -32,26 +32,32 @@ class UIPartsThumbnailWithBalloon
         if (x8 == 0) goto B43;
         if (x0 == 0) goto B43;
         MasterDataManager.GetMasterCard(/* … */);
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B46;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B43;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B46;
         _ = MasterGameCharacter.FullName;
         System.String.Concat(/* … */);
-        goto B32;
+        goto B45;
 
     B10:
         if (x8 == 0) goto B43;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B15;
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B14:
+    B44:
         WordingManager.Get(/* … */);
         System.String.Concat(/* … */);
-        goto B32;
+
+    B45:
+
+    B46:
+        if (x0 == 0) goto B43;
+        UI.UIPartsCommonBalloon.Setup(/* … */);
+        return;
 
     B15:
         if (x0 == 0) goto B43;
@@ -68,55 +74,32 @@ class UIPartsThumbnailWithBalloon
         MasterDataManager.GetMasterMusicAll(/* … */);
         if (x0 == 0) goto B43;
         if (x8 == 0) goto B43;
-        if (x19 != 0) goto B34;
-        goto B43;
+        goto B46;
 
     B25:
         if (x0 == 0) goto B43;
         _ = UserResource.ResourceType;
         // cmp w0, #0x27
-        if (ArmCondition.NE) goto B31;
+        if (ArmCondition.NE) goto B49;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B43;
         MasterDataManager.GetMysekaiFixtures(/* … */);
-        if (x0 == 0) goto B41;
+        if (x0 == 0) goto B32;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B42;
-        goto B42;
+        if (x8 == 0) goto B50;
+        goto B50;
 
-    B31:
+    B49:
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
+        goto B45;
 
     B32:
 
-    B33:
-        if (x19 == 0) goto B43;
-
-    B34:
-        if (x0 == 0) goto B43;
-        UI.CustomTextMesh.SetText(/* … */);
-        if (w8 == 0) goto B37;
-        CallIndirect(x9);
-
-    B37:
-        UI.UIPartsCommonBalloon.SetCanvas(/* … */);
-        if (x0 == 0) goto B43;
-        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        if (x0 == 0) goto B40;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B40:
-        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
-        UnresolvedCall();
-        return;
-
-    B41:
-
-    B42:
+    B50:
         // cmp x8, #0
-        if (x19 != 0) goto B34;
+        goto B46;
 
     B43:
         UnresolvedCall();

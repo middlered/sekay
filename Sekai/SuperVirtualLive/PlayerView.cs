@@ -5,12 +5,12 @@ class PlayerView
 {
     public PlayerView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.PlayerView.PlayerJumpSimulator>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
@@ -339,9 +339,11 @@ class PlayerView
         UnresolvedCall();
         // cmp w8, #2
         if (ArmCondition.NE) goto B9;
-        if (x0 == 0) goto B25;
-        _ = SuperVirtualLive.PlayerView.PlayerJumpSimulator.IsGround;
-        if (w0 == 0) goto B9;
+        if (x8 == 0) goto B25;
+        // fcmp s0, #0.0
+        if (ArmCondition.NE) goto B9;
+        // fcmp s0, #0.0
+        if (ArmCondition.NE) goto B9;
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.LE) goto B9;
@@ -364,27 +366,27 @@ class PlayerView
 
     private UniTask CreateAvatarAsync(AvatarData data)
     {
-        // Async MoveNext: 2288 bytes, 138 blocks, 43 conditional branches.
+        // Async MoveNext: 2428 bytes, 158 blocks, 53 conditional branches.
+        // Async call: Sekai.Avatar.AudienceAvatar.ChangeLeftPenlightColor x1
+        // Async call: Sekai.Avatar.AudienceAvatar.ChangeRightPenlightColor x1
         // Async call: Sekai.Avatar.AvatarBase.SetAnimatorCullingMode x1
+        // Async call: Sekai.Avatar.AvatarBase.SetAvatarAlpha x1
         // Async call: Sekai.Avatar.AvatarBase.SetPlayableUpdateMode x1
+        // Async call: Sekai.Avatar.AvatarBase.set_AnimationSpeed x1
         // Async call: Sekai.Core.VirtualLive.AvatarCameraRoot.set_HeightRoot x1
         // Async call: Sekai.SuperVirtualLive.PlayerView.ChangeMotion x1
-        // Async call: Sekai.SuperVirtualLive.PlayerView.SetAvatarAlpha x1
         // Async call: Sekai.SuperVirtualLive.PlayerView.SetCurrentArea x1
-        // Async call: Sekai.SuperVirtualLive.PlayerView.SetLeftPenlightColor x1
-        // Async call: Sekai.SuperVirtualLive.PlayerView.SetRightPenlightColor x1
         // Async call: Sekai.SuperVirtualLive.PlayerView.SetSittingBench x1
         // Async call: Sekai.SuperVirtualLive.PlayerView.SetSittingSwing x1
-        // Async call: Sekai.SuperVirtualLive.PlayerView.UpdateAnimationSpeed x1
         // Async call: Sekai.SuperVirtualLive.PlayerView.UpdateFloat x1
         // Async call: Sekai.SuperVirtualLive.PlayerView.UpdatePlayerPlace x1
-        // Async call: Sekai.SuperVirtualLive.PlayerView.set_Avatar x1
         // Async call: Sekai.Utility.AvatarUtility.CreateAudienceAvatarAsync x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.LayerMask.NameToLayer x1
-        // Generated implementations: 2, 2300 bytes total.
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 2440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -399,8 +401,8 @@ class PlayerView
 
     public void FinishJumpMode()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.SuperVirtualLive.PlayerView.PlayerJumpSimulator.Inactivate);
+        if (x8 == 0) goto B2;
+        return;
 
     B2:
         UnresolvedCall();
@@ -477,9 +479,42 @@ class PlayerView
     public bool Jump(float power)
     {
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        // cmp w8, #0
-        TailCall(Sekai.SuperVirtualLive.PlayerView.PlayerJumpSimulator.Jump);
+        if (x19 == 0) goto B3;
+        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B15;
+
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        if (w8 == 0) goto B17;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        if (w8 == 0) goto B19;
+        goto B20;
+
+    B15:
+        // fcmp s0, #0.0
+        if (ArmCondition.EQ) goto B8;
+
+    B16:
+        return Result();
+
+    B17:
+        if ((w9 & (1UL << 0)) == 0) goto B12;
+        goto B13;
+
+    B19:
+
+    B20:
+        // fcmp s8, s1
+        // fcmp s8, #0.0
+        return Result();
 
     B3:
         UnresolvedCall();
@@ -508,12 +543,11 @@ class PlayerView
         UnresolvedCall();
         UnresolvedCall();
         // cmp w8, #8
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B20;
         TailCall(Sekai.SuperVirtualLive.PlayerView.OnGround);
 
-    B6:
-        if (x0 == 0) goto B19;
-        SuperVirtualLive.PlayerView.PlayerJumpSimulator.Inactivate(/* … */);
+    B20:
+        if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
         _ = UnityEngine.Transform.position;
         // fcmp s0, #0.0
@@ -550,39 +584,24 @@ class PlayerView
 
     B2:
         // cmp w8, #2
-        if (ArmCondition.GT) goto B12;
+        if (ArmCondition.GT) goto B35;
         if (w8 == 0) goto B8;
         if ((w8 & (1UL << 0)) == 0) goto B9;
 
     B5:
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B38;
 
-    B6:
-        if (x20 != 0) goto B11;
-        goto B29;
-
-    B8:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-
-    B9:
-        UnresolvedCall();
-        if (w8 != 0) goto B6;
-
-    B10:
-        UnresolvedCall();
-        if (x20 == 0) goto B29;
-
-    B11:
+    B31:
         // cmp w22, #2
         // cmp w22, #1
-        SuperVirtualLive.PlayerView.PlayerJumpSimulator.Activate(/* … */);
+        if (x21 == 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+        UnresolvedCall();
 
-    B12:
-        if (x8 == 0) goto B29;
-        if (x0 == 0) goto B29;
-        // cmp w8, #0
-        SuperVirtualLive.PlayerView.PlayerJumpSimulator.Jump(/* … */);
+    B34:
+
+    B35:
+        SuperVirtualLive.PlayerView.Jump(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B29;
@@ -606,11 +625,23 @@ class PlayerView
 
     B25:
         if (x8 == 0) goto B29;
-        if (w8 == 0) goto B28;
+        if (w8 == 0) goto B37;
         TailCall(CP.NativePlugin.Haptic.Light);
 
-    B28:
+    B37:
         return;
+
+    B8:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+
+    B9:
+        UnresolvedCall();
+        if (w8 != 0) goto B31;
+
+    B38:
+        UnresolvedCall();
+        goto B31;
 
     B29:
         UnresolvedCall();
@@ -1306,8 +1337,8 @@ class PlayerView
 
     public void SetSittingSwing(int swingId)
     {
-        // Generated implementations: 3, 1524 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 1616 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1323,9 +1354,9 @@ class PlayerView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B89:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.PlayerView.<>c__DisplayClass104_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B87;
         UnresolvedCall();
         // cmp w8, w20
@@ -1400,9 +1431,9 @@ class PlayerView
         if (x0 == 0) goto B87;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 31)) != 0) goto B43;
+        if ((w8 & (1UL << 31)) != 0) goto B91;
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.PlayerView.<>c__DisplayClass104_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B87;
         UnresolvedCall();
         if (w8 != 0) goto B37;
@@ -1421,9 +1452,9 @@ class PlayerView
         if (w0 != 0) goto B51;
         goto B87;
 
-    B43:
+    B91:
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.PlayerView.<>c__DisplayClass104_2>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B87;
         UnresolvedCall();
         if (x22 == 0) goto B87;
@@ -1680,24 +1711,96 @@ class PlayerView
     public void StartJumpMode(float maxHeight, float powerMin, float powerMax, float gravity, bool isInfinite, bool isShared)
     {
         if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
         // cmp w8, #0
-        SuperVirtualLive.PlayerView.PlayerJumpSimulator.Activate(/* … */);
+        if (x22 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if (w20 == 0) goto B18;
+        goto B19;
+
+    B18:
+
+    B19:
         if (x8 == 0) goto B11;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B30;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B11;
         _ = ApplicationLocalSettings.VirtualLiveAutoAction;
-        if (w0 == 0) goto B10;
-        if (x0 == 0) goto B11;
-        TailCall(Sekai.SuperVirtualLive.PlayerView.PlayerJumpSimulator.Jump);
+        if (w0 == 0) goto B53;
+        if (x19 == 0) goto B11;
+        if (w8 == 0) goto B53;
+        if (w8 == 0) goto B42;
 
-    B8:
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        if (w8 == 0) goto B48;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
+
+    B27:
+        UnresolvedCall();
+
+    B28:
+        if (w8 == 0) goto B50;
+        goto B51;
+
+    B30:
         UnityEngine.Random.Range(/* … */);
-        if (x0 == 0) goto B11;
-        TailCall(Sekai.SuperVirtualLive.PlayerView.PlayerJumpSimulator.Jump);
+        if (x19 == 0) goto B11;
+        if (w8 == 0) goto B53;
+        if (w8 == 0) goto B40;
 
-    B10:
+    B33:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        if (w8 == 0) goto B44;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
+
+    B37:
+        UnresolvedCall();
+
+    B38:
+        if (w8 == 0) goto B46;
+        goto B47;
+
+    B40:
+        // fcmp s0, #0.0
+        if (ArmCondition.NE) goto B53;
+        goto B33;
+
+    B42:
+        // fcmp s0, #0.0
+        if (ArmCondition.NE) goto B53;
+        goto B23;
+
+    B44:
+        if ((w9 & (1UL << 0)) == 0) goto B37;
+        goto B38;
+
+    B46:
+
+    B47:
+        // fcmp s8, s1
+        // fcmp s8, #0.0
+        goto B52;
+
+    B48:
+        if ((w9 & (1UL << 0)) == 0) goto B27;
+        goto B28;
+
+    B50:
+
+    B51:
+
+    B52:
+
+    B53:
         return;
 
     B11:
@@ -2227,8 +2330,10 @@ class PlayerView
         // cmp w8, #8
         if (ArmCondition.NE) goto B24;
         if (x20 == 0) goto B33;
-        _ = SuperVirtualLive.PlayerView.PlayerJumpSimulator.IsGround;
-        if (w0 == 0) goto B33;
+        // fcmp s0, #0.0
+        if (ArmCondition.NE) goto B33;
+        // fcmp s0, #0.0
+        if (ArmCondition.NE) goto B33;
         if (w8 == 0) goto B34;
         if ((w8 & (1UL << 0)) == 0) goto B35;
 
@@ -2798,9 +2903,11 @@ class PlayerView
         UnresolvedCall();
         // cmp w8, #2
         if (ArmCondition.NE) goto B8;
-        if (x0 == 0) goto B30;
-        _ = SuperVirtualLive.PlayerView.PlayerJumpSimulator.IsGround;
-        if (w0 == 0) goto B8;
+        if (x8 == 0) goto B30;
+        // fcmp s0, #0.0
+        if (ArmCondition.NE) goto B8;
+        // fcmp s0, #0.0
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B30;
         _ = SuperVirtualLive.PlayerManager.LobbyFieldView;
         if (x0 == 0) goto B30;
@@ -3016,10 +3123,13 @@ class PlayerView
 
     public bool get_IsGround()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.SuperVirtualLive.PlayerView.PlayerJumpSimulator.get_IsGround);
+        if (x8 == 0) goto B6;
+        // fcmp s0, #0.0
+        if (ArmCondition.NE) goto B6;
+        // fcmp s0, #0.0
+        return Result();
 
-    B2:
+    B6:
         return Result();
     }
 

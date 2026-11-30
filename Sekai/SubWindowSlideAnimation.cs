@@ -162,18 +162,15 @@ class SubWindowSlideAnimation
     private Vector2 get_SlideSize()
     {
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B13;
         if (w8 != 0) goto B8;
-        if (x8 == 0) goto B11;
-        if (x0 != 0) goto B7;
-        goto B11;
-
-    B5:
-        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
+        _ = SubWindowComponent.WindowSize;
+        return Result();
 
-    B7:
-        _ = UnityEngine.RectTransform.sizeDelta;
+    B13:
+        if (x0 == 0) goto B11;
+        _ = SubWindowComponent.ContentSize;
         return Result();
 
     B8:

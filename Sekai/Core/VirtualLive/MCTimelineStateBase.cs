@@ -5,11 +5,11 @@ class MCTimelineStateBase
 {
     public MCTimelineStateBase(BaseMCTimelineData timelineData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        CallConstructor<Core.VirtualLive.StateBase>(/* … */);
+    B6:
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
@@ -222,7 +222,7 @@ class MCTimelineStateBase
 
     public override void PreLoad(int index, LivePerformanceManager manager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -231,8 +231,10 @@ class MCTimelineStateBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        Core.VirtualLive.StateBase.PreLoad(/* … */);
+    B52:
+        UnresolvedCall();
+        if (x19 == 0) goto B38;
+        UnresolvedCall();
         if (x8 == 0) goto B38;
         if (x0 == 0) goto B38;
         CallIndirect(x9);
@@ -320,25 +322,25 @@ class MCTimelineStateBase
         UnresolvedCall();
 
     B40:
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
-        goto B48;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
 
-    B48:
+    B54:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B51;
+        if (ArmCondition.NE) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B28;
         UnresolvedCall();
 
-    B51:
+    B57:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

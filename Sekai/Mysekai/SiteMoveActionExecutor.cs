@@ -200,7 +200,9 @@ class SiteMoveActionExecutor
 
     B14:
         return Result();
-        goto B21;
+        UnresolvedCall();
+        CallConstructor<Mysekai.MyRoomToMyRoomActionState>(/* … */);
+        return Result();
 
     B16:
         UnresolvedCall();
@@ -214,8 +216,6 @@ class SiteMoveActionExecutor
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B9;
         goto B10;
-
-    B21:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         return Result();

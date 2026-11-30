@@ -176,16 +176,16 @@ class ScreenLayerMysekaiCanvas
 
     private void SelectContent(ContentListBase contentListBase, object obj, int selectIndex)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<Mysekai.ScreenLayerMysekaiCanvas.<>c__DisplayClass15_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B11;
         UnresolvedCall();
         if (x0 == 0) goto B11;

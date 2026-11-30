@@ -92,7 +92,7 @@ class CutinManager
 
     private IEnumerator ObserveComboCutInCoroutine()
     {
-        // Generated implementations: 6, 624 bytes total.
+        // Generated implementations: 6, 644 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -105,70 +105,96 @@ class CutinManager
 
     public void PlayCombo(LiveScore score)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
+        if (x8 == 0) goto B33;
+        // cmp w8, w1
+        if (w9 == 0) goto B45;
+        if (ArmCondition.EQ) goto B57;
         if (x0 == 0) goto B33;
-        if (w8 == 0) goto B32;
-        // cmp w9, w8
-        if (ArmCondition.EQ) goto B31;
-        if (x10 == 0) goto B33;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B31;
-
-    B8:
-        // cmp w11, w8
-        if (ArmCondition.EQ) goto B11;
-        if (ArmCondition.NE) goto B8;
-        goto B31;
-
-    B11:
+        Core.Live.CollaborationComboVoicePlayer.GetComboVoiceCueName(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B39;
         if (x8 == 0) goto B33;
         if (x9 == 0) goto B14;
-        if (w9 != 0) goto B20;
+        if (w9 != 0) goto B39;
 
     B14:
         if (x9 == 0) goto B16;
-        if (w9 != 0) goto B20;
+        if (w9 != 0) goto B39;
 
     B16:
         if (x9 == 0) goto B18;
-        if (w9 != 0) goto B20;
+        if (w9 != 0) goto B39;
 
     B18:
-        if (x8 == 0) goto B26;
-        if (w8 == 0) goto B26;
+        if (x8 == 0) goto B58;
+        if (w8 == 0) goto B58;
 
-    B20:
+    B39:
+        if (x10 == 0) goto B33;
+
+    B6:
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B42;
+
+    B41:
+        // cmp w11, w1
+        if (ArmCondition.EQ) goto B48;
+        if (ArmCondition.NE) goto B41;
+
+    B42:
+        if (w8 == 0) goto B57;
+        if (x0 == 0) goto B33;
+        Core.Live.CollaborationComboVoicePlayer.PlayComboVoice(/* … */);
+        goto B57;
+
+    B45:
+        if (ArmCondition.EQ) goto B32;
+        if (x0 == 0) goto B33;
+        TailCall(Sekai.Core.Live.CollaborationComboVoicePlayer.PlayComboVoice);
+
+    B48:
+        if (w8 == 0) goto B51;
+        if (x0 == 0) goto B33;
+        Core.Live.CollaborationComboVoicePlayer.PlayComboVoice(/* … */);
+        goto B55;
+
+    B51:
+        if (x0 == 0) goto B33;
+        _ = Core.Live.CollaborationComboVoicePlayer.IsPlaying;
+        if ((w0 & (1UL << 0)) != 0) goto B55;
+        if (x0 == 0) goto B33;
+        _ = Core.Live.CutinView.IsAlreadyPlaying;
+        if (w0 == 0) goto B59;
+
+    B55:
+        if (x0 == 0) goto B33;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
-        if (x21 == 0) goto B33;
-        if (x0 == 0) goto B33;
-        CallIndirect(x9);
-        if (w8 == 0) goto B31;
-        if (x0 == 0) goto B33;
-        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
-        if (x8 != 0) goto B31;
-        Core.Live.CutinManager.ObserveComboCutInCoroutine(/* … */);
-        UnresolvedCall();
-        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
-        goto B31;
+        Core.Live.CutinManager.ReserveCutin(/* … */);
 
-    B26:
-        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
-        if (x21 == 0) goto B33;
-        if (x0 == 0) goto B33;
-        CallIndirect(x9);
-        if (w8 == 0) goto B31;
-        if (x0 == 0) goto B33;
-        Core.Live.CutinView.Execute(/* … */);
-
-    B31:
+    B57:
 
     B32:
         return;
+
+    B58:
+        if (x10 != 0) goto B6;
+        goto B33;
+
+    B59:
+        if (x0 == 0) goto B33;
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
+        if (x21 == 0) goto B33;
+        if (x0 == 0) goto B33;
+        CallIndirect(x9);
+        if (w8 == 0) goto B57;
+        if (x0 == 0) goto B33;
+        Core.Live.CutinView.Execute(/* … */);
+        goto B57;
 
     B33:
         UnresolvedCall();
@@ -193,9 +219,42 @@ class CutinManager
         UnresolvedCall();
     }
 
+    private void ReserveCutin(CutinData cutInData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        CallIndirect(x9);
+        if (w8 == 0) goto B7;
+        if (x0 == 0) goto B11;
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
+        if (x8 == 0) goto B8;
+
+    B7:
+        return;
+
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B11:
+        UnresolvedCall();
+    }
+
     public void Setup(LiveBootDataBase bootData, BaseLiveController baseLiveController)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -217,6 +276,18 @@ class CutinManager
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         UnresolvedCall();
         if (x19 == 0) goto B26;
+        if (x9 == 0) goto B26;
+        // cmp w9, #1
+        if (ArmCondition.NE) goto B31;
+        // cmp w9, #0
+        goto B32;
+
+    B31:
+
+    B32:
+        UnresolvedCall();
+        CallConstructor<Core.Live.CollaborationComboVoicePlayer>(/* … */);
+        UnresolvedCall();
         if (x8 == 0) goto B26;
         if (x21 == 0) goto B26;
         UnresolvedCall();
@@ -249,14 +320,14 @@ class CutinManager
         if (x9 == 0) goto B25;
         if (x0 == 0) goto B26;
 
-    B23:
+    B33:
         Core.Live.SoloSkillTextViewGroup.Setup(/* … */);
 
     B24:
         return;
 
     B25:
-        if (x0 != 0) goto B23;
+        if (x0 != 0) goto B33;
 
     B26:
         UnresolvedCall();
@@ -366,12 +437,13 @@ class CutinManager
     {
         if (x0 == 0) goto B5;
         Core.Live.SoloSkillTextViewGroup.Dispose(/* … */);
-        if (w8 == 0) goto B4;
+        if (w8 == 0) goto B8;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.Core.Live.CutinView.Unload);
+        Core.Live.CutinView.Unload(/* … */);
 
-    B4:
-        return;
+    B8:
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Core.Live.CollaborationComboVoicePlayer.Dispose);
 
     B5:
         UnresolvedCall();

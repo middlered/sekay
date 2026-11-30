@@ -36,25 +36,49 @@ class GridModel
         TailCall(Unresolved);
     }
 
+    private IEnumerable<GridBound> CalculateHighlightGridBounds(FixtureController editFixture, GridBound highlightBound)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        System.Linq.Enumerable.Append<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+
+    B5:
+        UnresolvedCall();
+        if (x0 == 0) goto B8;
+        if (w8 == 0) goto B9;
+        return Result();
+
+    B8:
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+    }
+
     private static void CalculateMotionConflictArea(Grid2DTileTable outputTable)
     {
         if (x0 == 0) goto B7;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B6;
-        goto B4;
+        if (ArmCondition.LT) goto B14;
+        goto B12;
 
-    B3:
-        // cmp x20, w8, sxtw
-        if (ArmCondition.GE) goto B6;
+    B11:
+        // cmp x9, w8, sxtw
+        if (ArmCondition.GE) goto B14;
 
-    B4:
-        // cmp w10, #0
-        // ccmp w9, #0, #4, ne
-        if (ArmCondition.EQ) goto B3;
-        Mysekai.HUD.Grid2DTileTable.OverwriteState(/* … */);
-        goto B3;
+    B12:
+        // cmp w13, #0
+        // ccmp w12, #0, #4, ne
+        if (ArmCondition.EQ) goto B11;
+        goto B11;
 
-    B6:
+    B14:
         return;
 
     B7:
@@ -73,26 +97,45 @@ class GridModel
         // cmp w20, w8
         if (ArmCondition.GT) goto B12;
         // cmp w9, w8
-        if (ArmCondition.GT) goto B12;
+        if (ArmCondition.LE) goto B4;
+
+    B12:
+        return;
+
+    B4:
         // cmp w21, #1
         if (ArmCondition.NE) goto B13;
+        goto B33;
 
-    B6:
+    B32:
+        // cmp w20, w9
+        if (ArmCondition.EQ) goto B12;
+
+    B33:
+        goto B7;
+
+    B34:
+        Mysekai.ValueObjectConvertExtensions.ToArrayIndex(/* … */);
+
+    B35:
+        // cmp w25, w23
+        if (ArmCondition.EQ) goto B32;
 
     B7:
         CallConstructor<Mysekai.HUD.Grid2DPosition>(/* … */);
         if (x8 == 0) goto B29;
         Mysekai.ValueObjectConvertExtensions.ToGridIndex(/* … */);
         if (x8 == 0) goto B29;
+        if (x27 == 0) goto B29;
+        Mysekai.ValueObjectConvertExtensions.ToArrayIndex(/* … */);
         if (x8 == 0) goto B29;
-        Mysekai.HUD.Grid2DFillDataTable.SetFill(/* … */);
-        // cmp w25, w24
-        if (ArmCondition.NE) goto B7;
-        // cmp w20, w9
-        if (ArmCondition.NE) goto B6;
+        if ((w0 & (1UL << 31)) != 0) goto B35;
+        // cmp w0, w9
+        if (ArmCondition.GE) goto B35;
+        if (x27 != 0) goto B34;
 
-    B12:
-        return;
+    B29:
+        UnresolvedCall();
 
     B13:
         goto B15;
@@ -147,9 +190,6 @@ class GridModel
     B28:
         UnresolvedCall();
         goto B16;
-
-    B29:
-        UnresolvedCall();
     }
 
     private Grid2DFillDataTable GetFillData(GridType gridType)
@@ -301,18 +341,17 @@ class GridModel
         if (x19 == 0) goto B13;
         // cmp w8, #1
         if (ArmCondition.LT) goto B12;
-        goto B10;
+        goto B16;
 
-    B9:
-        // cmp x20, w8, sxtw
+    B15:
+        // cmp x9, w8, sxtw
         if (ArmCondition.GE) goto B12;
 
-    B10:
-        // cmp w10, #0
-        // ccmp w9, #0, #4, ne
-        if (ArmCondition.EQ) goto B9;
-        Mysekai.HUD.Grid2DTileTable.OverwriteState(/* … */);
-        goto B9;
+    B16:
+        // cmp w13, #0
+        // ccmp w12, #0, #4, ne
+        if (ArmCondition.EQ) goto B15;
+        goto B15;
 
     B12:
         return;
@@ -421,18 +460,17 @@ class GridModel
         if (x19 == 0) goto B51;
         // cmp w8, #1
         if (ArmCondition.LT) goto B46;
-        goto B44;
+        goto B65;
 
-    B43:
-        // cmp x20, w8, sxtw
+    B64:
+        // cmp x9, w8, sxtw
         if (ArmCondition.GE) goto B46;
 
-    B44:
-        // cmp w10, #0
-        // ccmp w9, #0, #4, ne
-        if (ArmCondition.EQ) goto B43;
-        Mysekai.HUD.Grid2DTileTable.OverwriteState(/* … */);
-        goto B43;
+    B65:
+        // cmp w13, #0
+        // ccmp w12, #0, #4, ne
+        if (ArmCondition.EQ) goto B64;
+        goto B64;
 
     B46:
         return;
@@ -537,14 +575,14 @@ class GridModel
 
     public void SetFocus(MysekaiLayoutType layoutTypeFlags, IEnumerable<GridBound> highlightBounds, IEnumerable<Grid2DBound> deadZoneBounds, IEnumerable<Grid2DBound> motionAreas, IEnumerable<Grid2DBound> motionDisableAreas, IEnumerable<Grid2DBound> motionConflictAreas, bool canPlaceFixture, out GridBound floatingGridBound)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B80;
+        if (w8 == 0) goto B81;
 
-    B2:
-        if (x19 != 0) goto B6;
+    B79:
+        if (x10 != 0) goto B6;
         goto B74;
 
-    B4:
+    B80:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -552,25 +590,25 @@ class GridModel
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B79;
 
-    B5:
+    B81:
         UnresolvedCall();
-        if (x19 == 0) goto B74;
+        if (x10 == 0) goto B74;
 
     B6:
         // cmp w8, #1
         if (ArmCondition.LT) goto B73;
-        goto B10;
+        goto B85;
 
-    B8:
+    B83:
 
-    B9:
-        // cmp x25, x8
+    B84:
+        // cmp x11, x8
         if (ArmCondition.GE) goto B73;
 
-    B10:
-        if (ArmCondition.NE) goto B9;
+    B85:
+        if (ArmCondition.NE) goto B84;
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -583,7 +621,7 @@ class GridModel
         Mysekai.HUD.Grid2DFillDataTable.SetFill(/* … */);
         Mysekai.HUD.Grid2DFillDataTable.SetFill(/* … */);
         Mysekai.HUD.Grid2DFillDataTable.SetFill(/* … */);
-        if (x21 == 0) goto B74;
+        if (x19 == 0) goto B74;
         if (x9 == 0) goto B19;
 
     B17:
@@ -593,13 +631,13 @@ class GridModel
 
     B19:
         UnresolvedCall();
-        goto B21;
+        goto B89;
 
     B20:
 
-    B21:
+    B89:
         CallIndirect(x8);
-        if (x0 == 0) goto B56;
+        if (x0 == 0) goto B115;
 
     B23:
         if (x9 == 0) goto B27;
@@ -617,8 +655,8 @@ class GridModel
 
     B29:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B41;
-        if (x21 == 0) goto B55;
+        if ((w0 & (1UL << 0)) == 0) goto B109;
+        if (x19 == 0) goto B55;
         if (x9 == 0) goto B35;
 
     B33:
@@ -628,30 +666,67 @@ class GridModel
 
     B35:
         UnresolvedCall();
-        goto B37;
+        goto B91;
 
     B36:
 
-    B37:
+    B91:
         CallIndirect(x9);
         Mysekai.ValueObjectConvertExtensions.ToGrid2D(/* … */);
-        Mysekai.HUD.Grid2DFillDataTable.SetFill(/* … */);
-        if (w8 != 0) goto B39;
+        // cmp w9, w22
+        if (ArmCondition.GT) goto B93;
+        // cmp w20, w8
+        if (ArmCondition.LE) goto B96;
+
+    B93:
+        if (w8 != 0) goto B94;
         UnresolvedCall();
 
-    B39:
+    B94:
         System.Math.Min(/* … */);
         System.Math.Min(/* … */);
         System.Math.Max(/* … */);
         System.Math.Max(/* … */);
-        if (x28 != 0) goto B23;
+        if (x19 != 0) goto B23;
+        goto B116;
 
-    B40:
-        UnresolvedCall();
-        goto B77;
+    B96:
+        goto B98;
 
-    B41:
-        if (x21 == 0) goto B49;
+    B97:
+        // cmp w24, w22
+        if (ArmCondition.EQ) goto B93;
+
+    B98:
+        goto B101;
+
+    B99:
+
+    B100:
+        // cmp w28, w27
+        if (ArmCondition.EQ) goto B97;
+
+    B101:
+        // cmp w24, w9, asr #24
+        // ccmp w24, w10, #0, ge
+        if (ArmCondition.GT) goto B100;
+        // cmp w27, w9, asr #24
+        if (ArmCondition.LT) goto B100;
+        // cmp w27, w8, asr #24
+        if (ArmCondition.GT) goto B100;
+        CallConstructor<Mysekai.HUD.Grid2DPosition>(/* … */);
+        Mysekai.ValueObjectConvertExtensions.ToGridIndex(/* … */);
+        Mysekai.ValueObjectConvertExtensions.ToArrayIndex(/* … */);
+        if (x8 == 0) goto B114;
+        if ((w0 & (1UL << 31)) != 0) goto B100;
+        // cmp w0, w9
+        if (ArmCondition.GE) goto B100;
+        if (x26 == 0) goto B114;
+        Mysekai.ValueObjectConvertExtensions.ToArrayIndex(/* … */);
+        goto B99;
+
+    B109:
+        if (x20 == 0) goto B110;
 
     B42:
         if (x9 == 0) goto B46;
@@ -670,8 +745,8 @@ class GridModel
     B48:
         CallIndirect(x8);
 
-    B49:
-        if (x23 != 0) goto B75;
+    B110:
+        if (x19 != 0) goto B75;
         CallConstructor<Mysekai.GridPosition>(/* … */);
         CallConstructor<Mysekai.GridPosition>(/* … */);
         CallConstructor<Mysekai.GridBound>(/* … */);
@@ -680,37 +755,47 @@ class GridModel
         if (w8 == 0) goto B76;
         if (x19 == 0) goto B74;
         UnresolvedCall();
-        if (x8 != 0) goto B8;
+        if (x8 != 0) goto B83;
         goto B74;
+
+    B114:
+        UnresolvedCall();
+        goto B77;
 
     B55:
         UnresolvedCall();
         goto B77;
 
-    B56:
-        goto B40;
-        goto B68;
-        goto B68;
+    B115:
+
+    B116:
+        UnresolvedCall();
+        goto B77;
+        goto B119;
         goto B66;
         goto B69;
         goto B69;
-        goto B68;
-        goto B68;
-        goto B68;
+        goto B118;
+        goto B118;
+        goto B118;
 
     B66:
         goto B69;
-        goto B68;
+        goto B118;
+        goto B118;
 
-    B68:
+    B118:
+        goto B69;
+
+    B119:
 
     B69:
         // cmp w1, #1
         if (ArmCondition.NE) goto B78;
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 != 0) goto B42;
-        goto B49;
+        if (x20 != 0) goto B42;
+        goto B110;
 
     B72:
 
@@ -736,7 +821,7 @@ class GridModel
 
     public void SetFocus(SiteLayoutEditor siteLayoutEditor, IEnumerable<GridBound> highlightBounds, MysekaiLayoutType layoutTypeFlags, bool canPlaceFixture, out GridBound floatingGridBound)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -750,35 +835,38 @@ class GridModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B79;
+    B85:
+        if (x1 == 0) goto B79;
         if (x0 == 0) goto B79;
         _ = Mysekai.MysekaiSiteModel.SiteId;
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B87;
         UnresolvedCall();
 
-    B6:
+    B87:
         Mysekai.SiteLayoutUtility.GetGridBound(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B88;
         UnresolvedCall();
 
-    B8:
-        if (x20 == 0) goto B79;
+    B88:
+        if (x19 == 0) goto B79;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B74;
-        goto B12;
+        if (ArmCondition.LT) goto B126;
+        goto B92;
 
-    B11:
-        // cmp x24, x8
-        if (ArmCondition.GE) goto B74;
+    B90:
+        UnresolvedCall();
 
-    B12:
+    B91:
+        // cmp x10, x8
+        if (ArmCondition.GE) goto B126;
+
+    B92:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        // cmp x24, x8
+        // cmp x10, x8
         if (ArmCondition.HS) goto B77;
-        if (x27 == 0) goto B79;
-        if (ArmCondition.NE) goto B11;
+        if (x23 == 0) goto B79;
+        if (ArmCondition.NE) goto B91;
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
@@ -787,16 +875,16 @@ class GridModel
         Mysekai.HUD.GridModel.GetFillData(/* … */);
         if (x0 == 0) goto B76;
         Mysekai.HUD.Grid2DFillDataTable.ResetFill(/* … */);
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B95;
         UnresolvedCall();
 
-    B20:
+    B95:
         Mysekai.SiteLayoutUtility.GetDeadZoneBounds(/* … */);
-        if (x19 == 0) goto B78;
+        if (x22 == 0) goto B127;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B79;
+        if (x8 == 0) goto B79;
         Mysekai.HUD.GridModel.SetFillCore(/* … */);
         if (x9 == 0) goto B26;
 
@@ -831,7 +919,7 @@ class GridModel
 
     B36:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B46;
+        if ((w0 & (1UL << 0)) == 0) goto B114;
         if (x19 == 0) goto B64;
         if (x9 == 0) goto B42;
 
@@ -842,20 +930,52 @@ class GridModel
 
     B42:
         UnresolvedCall();
-        goto B44;
+        goto B100;
 
     B43:
 
-    B44:
+    B100:
         CallIndirect(x9);
         Mysekai.ValueObjectConvertExtensions.ToGrid2D(/* … */);
         Mysekai.HUD.GridModel.GetFillData(/* … */);
         if (x0 == 0) goto B29;
-        Mysekai.HUD.Grid2DFillDataTable.SetFill(/* … */);
-        goto B29;
+        // cmp w19, w23
+        // ccmp w27, w8, #0, le
+        if (ArmCondition.GT) goto B29;
+        goto B104;
 
-    B46:
-        if (x22 == 0) goto B54;
+    B103:
+        // cmp w19, w23
+        if (ArmCondition.EQ) goto B29;
+
+    B104:
+        goto B106;
+
+    B105:
+        // cmp w26, w21
+        if (ArmCondition.EQ) goto B103;
+
+    B106:
+        // cmp w19, w9, asr #24
+        // ccmp w19, w10, #0, ge
+        if (ArmCondition.GT) goto B105;
+        // cmp w21, w9, asr #24
+        if (ArmCondition.LT) goto B105;
+        // cmp w21, w8, asr #24
+        if (ArmCondition.GT) goto B105;
+        CallConstructor<Mysekai.HUD.Grid2DPosition>(/* … */);
+        Mysekai.ValueObjectConvertExtensions.ToGridIndex(/* … */);
+        Mysekai.ValueObjectConvertExtensions.ToArrayIndex(/* … */);
+        if (x8 == 0) goto B121;
+        if ((w0 & (1UL << 31)) != 0) goto B105;
+        // cmp w0, w9
+        if (ArmCondition.GE) goto B105;
+        if (x25 == 0) goto B121;
+        Mysekai.ValueObjectConvertExtensions.ToArrayIndex(/* … */);
+        goto B105;
+
+    B114:
+        if (x20 == 0) goto B54;
 
     B47:
         if (x9 == 0) goto B51;
@@ -876,24 +996,27 @@ class GridModel
 
     B54:
         if (x19 != 0) goto B80;
-        // cmp w20, #0xb
+        // cmp w21, #0xb
         if (ArmCondition.EQ) goto B57;
-        if (w20 != 0) goto B76;
+        if (w21 != 0) goto B76;
 
     B57:
-        if (w8 != 0) goto B59;
+        if (w8 != 0) goto B117;
         UnresolvedCall();
 
-    B59:
+    B117:
         Mysekai.GridBound.Merge(/* … */);
         Mysekai.ValueObjectConvertExtensions.ToGrid2D(/* … */);
         Mysekai.ValueObjectConvertExtensions.ToGrid3D(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B79;
         if (w8 == 0) goto B77;
-        if (x19 == 0) goto B79;
+        if (x19 != 0) goto B90;
+        goto B79;
+
+    B121:
         UnresolvedCall();
-        goto B11;
+        goto B82;
 
     B63:
         UnresolvedCall();
@@ -902,22 +1025,27 @@ class GridModel
     B64:
         UnresolvedCall();
         goto B82;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
-        goto B71;
+        goto B122;
+        goto B122;
+        goto B122;
+        goto B123;
+        goto B122;
+        goto B122;
 
-    B71:
+    B122:
+        goto B124;
+
+    B123:
+
+    B124:
         // cmp w1, #1
         if (ArmCondition.NE) goto B83;
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 != 0) goto B47;
+        if (x20 != 0) goto B47;
         goto B54;
 
-    B74:
+    B126:
         if (x8 == 0) goto B79;
 
     B76:
@@ -926,8 +1054,8 @@ class GridModel
     B77:
         UnresolvedCall();
 
-    B78:
-        if (x23 != 0) goto B81;
+    B127:
+        if (x8 != 0) goto B81;
 
     B79:
         UnresolvedCall();
@@ -949,20 +1077,17 @@ class GridModel
 
     public void SetFocus(SiteLayoutEditor siteLayoutEditor, MysekaiLayoutType layoutTypeFlags, bool canPlaceFixture)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B1;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
+    B1:
+        if (w8 == 0) goto B32;
         if (x26 != 0) goto B6;
         goto B27;
 
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
+    B32:
         UnresolvedCall();
         if (x26 == 0) goto B27;
 
@@ -1035,12 +1160,138 @@ class GridModel
 
     public void SetFocus(SiteLayoutEditor siteLayoutEditor, MysekaiLayoutType layoutTypeFlags, bool canPlaceFixture, FixtureController editFixture, out GridBound highlightBound)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B74;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B74:
+        if (x22 == 0) goto B8;
+        _ = Mysekai.FixtureController.BoundingBox;
+        goto B77;
+
+    B8:
+        if (w8 != 0) goto B76;
+        UnresolvedCall();
+
+    B76:
+
+    B77:
+        Mysekai.HUD.GridModel.CalculateHighlightGridBounds(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B48;
+        if (w8 == 0) goto B84;
+
+    B78:
+        if (x26 == 0) goto B24;
+
+    B16:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B83;
+        goto B81;
+
+    B80:
+        // cmp x27, w8, sxtw
+        if (ArmCondition.GE) goto B83;
+
+    B81:
+        if (ArmCondition.NE) goto B80;
+        Mysekai.HUD.GridModel.UpdateFillDataForLayout(/* … */);
+        goto B80;
+
+    B83:
+        Mysekai.HUD.GridModel.UpdateFloorGridModel(/* … */);
+        Mysekai.HUD.GridModel.UpdateWallGridModels(/* … */);
+        return;
+
+    B48:
+        UnresolvedCall();
+        if (w8 != 0) goto B78;
+
+    B84:
+        UnresolvedCall();
+        if (x26 != 0) goto B16;
+
+    B24:
+        UnresolvedCall();
+    }
+
+    private bool ShouldSetFloatingGridBounds(FixtureController editFixture)
+    {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B11;
+        _ = Mysekai.FixtureController.FixtureId;
+        if (w8 == 0) goto B6;
+        Mysekai.MysekaiFixtureUtility.IsCustomFixture(/* … */);
+        if (w0 == 0) goto B11;
+        goto B7;
+
+    B6:
         UnresolvedCall();
+        Mysekai.MysekaiFixtureUtility.IsCustomFixture(/* … */);
+        if (w0 == 0) goto B11;
+
+    B7:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        _ = Mysekai.FixtureController.CustomData;
+        if (x0 == 0) goto B12;
+        if (x20 == 0) goto B12;
+        MasterDataManager.GetMasterCustomFixture(/* … */);
+        if (x0 == 0) goto B11;
+        // cmp w8, #3
+        return Result();
+
+    B11:
+        return Result();
+
+    B12:
         UnresolvedCall();
+    }
+
+    private void UpdateFillDataForAllLayouts(SiteLayoutEditor siteLayoutEditor, MysekaiLayoutType layoutTypeFlags, IEnumerable<GridBound> highlightGridBounds, FixtureController editFixture)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if (w8 == 0) goto B10;
+
+    B2:
+        if (x24 == 0) goto B11;
+
+    B3:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B8;
+        goto B6;
+
+    B5:
+        // cmp x25, w8, sxtw
+        if (ArmCondition.GE) goto B8;
+
+    B6:
+        if (ArmCondition.NE) goto B5;
+        Mysekai.HUD.GridModel.UpdateFillDataForLayout(/* … */);
+        goto B5;
+
+    B8:
+        return;
+
+    B9:
         UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B10:
+        UnresolvedCall();
+        if (x24 != 0) goto B3;
+
+    B11:
+        UnresolvedCall();
+    }
+
+    private void UpdateFillDataForLayout(SiteLayoutEditor siteLayoutEditor, MysekaiLayoutType layoutType, IEnumerable<GridBound> highlightGridBounds, FixtureController editFixture)
+    {
+        // Generated implementations: 1, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1049,190 +1300,212 @@ class GridModel
         UnresolvedCall();
 
     B2:
-        if (x23 == 0) goto B8;
-        _ = Mysekai.FixtureController.BoundingBox;
-        if (x22 == 0) goto B11;
         UnresolvedCall();
-        if (x0 == 0) goto B71;
-        if (w8 == 0) goto B72;
-        System.Linq.Enumerable.Concat<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B15;
-        goto B14;
+        CallConstructor<System.Object>(/* … */);
+        if (x22 == 0) goto B10;
+        if (w8 == 0) goto B8;
+        Mysekai.HUD.GridModel.GetGridType(/* … */);
+        Mysekai.HUD.GridModel.GetFillData(/* … */);
+        if (x0 == 0) goto B9;
 
-    B8:
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-
-    B11:
-        UnresolvedCall();
-        if (x0 == 0) goto B71;
-        if (w8 == 0) goto B72;
-        if (w8 != 0) goto B15;
-
-    B14:
+    B5:
+        Mysekai.HUD.Grid2DFillDataTable.ResetFill(/* … */);
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B15:
-        if (x19 == 0) goto B71;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B28;
-        goto B20;
-
-    B18:
+    B7:
         Mysekai.SiteLayoutUtility.GetDeadZoneBounds(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         Mysekai.HUD.GridModel.SetFillCore(/* … */);
-        Mysekai.HUD.Grid2DFillDataTable.SetFill(/* … */);
+        TailCall(Sekai.Mysekai.HUD.Grid2DFillDataTable.SetFill);
 
-    B19:
-        // cmp x23, x8
-        if (ArmCondition.GE) goto B28;
-
-    B20:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        // cmp x23, x8
-        if (ArmCondition.HS) goto B72;
-        if (x25 == 0) goto B71;
-        if (ArmCondition.NE) goto B19;
-        if (w8 != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
         Mysekai.HUD.GridModel.GetGridType(/* … */);
         Mysekai.HUD.GridModel.GetFillData(/* … */);
-        if (x0 == 0) goto B70;
-        Mysekai.HUD.Grid2DFillDataTable.ResetFill(/* … */);
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-        goto B18;
+        if (x0 != 0) goto B5;
 
-    B28:
-        if ((w20 & (1UL << 1)) != 0) goto B36;
-        if ((w20 & (1UL << 2)) != 0) goto B40;
-        if (x8 == 0) goto B44;
-        if ((w8 & (1UL << 0)) == 0) goto B45;
-
-    B32:
-        if (w8 == 0) goto B46;
-
-    B33:
-        if ((w8 & (1UL << 0)) == 0) goto B47;
-
-    B34:
-        if (x23 != 0) goto B48;
-        goto B71;
-
-    B36:
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B71;
-        UnresolvedCall();
-        if (x8 == 0) goto B71;
-        if (w8 != 0) goto B42;
-        goto B49;
-
-    B40:
-        if (x23 == 0) goto B71;
-        if (w8 == 0) goto B49;
-
-    B42:
-        if (x25 != 0) goto B50;
-        goto B71;
-
-    B44:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B32;
-
-    B45:
-        UnresolvedCall();
-        if (w8 != 0) goto B33;
-
-    B46:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B34;
-
-    B47:
-        UnresolvedCall();
-        if (x23 == 0) goto B71;
-
-    B48:
-        UnresolvedCall();
-        if (w8 != 0) goto B42;
-
-    B49:
-        UnresolvedCall();
-        if (x25 == 0) goto B71;
-
-    B50:
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B70;
-        goto B53;
-
-    B52:
-        // cmp x19, x8
-        if (ArmCondition.GE) goto B70;
-
-    B53:
-        if (w8 != 0) goto B55;
-        UnresolvedCall();
-
-    B55:
-        Mysekai.SiteLayoutUtility.GetGridType(/* … */);
-        if (x0 == 0) goto B71;
-        Mysekai.HUD.WallGridModel.GetModel(/* … */);
-        if (ArmCondition.NE) goto B59;
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B71;
-        UnresolvedCall();
-        goto B52;
-
-    B59:
-        if (x8 == 0) goto B65;
-        if ((w8 & (1UL << 0)) == 0) goto B66;
-
-    B61:
-        if (w8 == 0) goto B67;
-
-    B62:
-        if ((w8 & (1UL << 0)) == 0) goto B68;
-
-    B63:
-        if (x23 != 0) goto B69;
-        goto B71;
-
-    B65:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B61;
-
-    B66:
-        UnresolvedCall();
-        if (w8 != 0) goto B62;
-
-    B67:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B63;
-
-    B68:
-        UnresolvedCall();
-        if (x23 == 0) goto B71;
-
-    B69:
-        UnresolvedCall();
-        goto B52;
-
-    B70:
+    B9:
         return;
 
-    B71:
-        UnresolvedCall();
-
-    B72:
+    B10:
         UnresolvedCall();
     }
 
-    // Generated implementations without a unique parent method: 2.
+    private void UpdateFloorGridModel(MysekaiLayoutType layoutTypeFlags, bool canPlaceFixture, FixtureController editFixture, GridBound[] highlightGridBoundsArray)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w23 & (1UL << 1)) != 0) goto B10;
+        if ((w23 & (1UL << 2)) != 0) goto B13;
+        if (x8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+
+    B6:
+        if (w8 == 0) goto B23;
+
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+
+    B8:
+        if (x20 != 0) goto B25;
+        goto B33;
+
+    B10:
+        Mysekai.HUD.GridModel.ShouldSetFloatingGridBounds(/* … */);
+        if (w0 == 0) goto B15;
+        if (x21 == 0) goto B33;
+        goto B31;
+
+    B13:
+        if (x20 == 0) goto B33;
+        return;
+
+    B15:
+        if (x8 == 0) goto B26;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+
+    B17:
+        if (w8 == 0) goto B28;
+
+    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B29;
+
+    B19:
+        if (x21 != 0) goto B30;
+        goto B33;
+
+    B21:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+
+    B22:
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B23:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B24:
+        UnresolvedCall();
+        if (x20 == 0) goto B33;
+
+    B25:
+        TailCall(Unresolved);
+
+    B26:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B27:
+        UnresolvedCall();
+        if (w8 != 0) goto B18;
+
+    B28:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B29:
+        UnresolvedCall();
+        if (x21 == 0) goto B33;
+
+    B30:
+
+    B31:
+        UnresolvedCall();
+        if (x8 == 0) goto B33;
+        return;
+
+    B33:
+        UnresolvedCall();
+    }
+
+    private void UpdateWallGridModels(MysekaiLayoutType layoutTypeFlags, bool canPlaceFixture, GridBound[] highlightGridBoundsArray)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        if (x25 != 0) goto B6;
+        goto B27;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x25 == 0) goto B27;
+
+    B6:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B26;
+        goto B9;
+
+    B8:
+        // cmp x26, x8
+        if (ArmCondition.GE) goto B26;
+
+    B9:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        Mysekai.SiteLayoutUtility.GetGridType(/* … */);
+        if (x0 == 0) goto B27;
+        Mysekai.HUD.WallGridModel.GetModel(/* … */);
+        if (ArmCondition.NE) goto B15;
+        if (x23 == 0) goto B27;
+        UnresolvedCall();
+        goto B8;
+
+    B15:
+        if (x8 == 0) goto B21;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+
+    B17:
+        if (w8 == 0) goto B23;
+
+    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+
+    B19:
+        if (x23 != 0) goto B25;
+        goto B27;
+
+    B21:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B22:
+        UnresolvedCall();
+        if (w8 != 0) goto B18;
+
+    B23:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B24:
+        UnresolvedCall();
+        if (x23 == 0) goto B27;
+
+    B25:
+        UnresolvedCall();
+        goto B8;
+
+    B26:
+        return;
+
+    B27:
+        UnresolvedCall();
+    }
+
+    // Generated implementations without a unique parent method: 1.
 }

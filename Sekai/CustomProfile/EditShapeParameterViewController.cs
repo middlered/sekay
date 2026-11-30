@@ -130,7 +130,7 @@ class EditShapeParameterViewController
     private void Sekai.CustomProfile.IEditParameterViewController.Setup(ScreenLayerCustomProfileCardEditor editor, CustomProfileEditParameterSubWindow parent)
     {
         // Generated implementations: 7, 1216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -144,9 +144,9 @@ class EditShapeParameterViewController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B42:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.EditShapeParameterViewController.<>c__DisplayClass12_0>(/* … */);
         if (x20 == 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();

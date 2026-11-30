@@ -5,23 +5,15 @@ class StampPage
 {
     public StampPage()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.CharacterArchive.CharacterArchivePageBase..ctor);
     }
 
     private void Awake()
@@ -104,7 +96,7 @@ class StampPage
 
     public IEnumerator Refresh(List<CharacterArchiveStampCell.ViewData> viewData, int index, Action<int, int> pageAction)
     {
-        // Generated implementations: 6, 932 bytes total.
+        // Generated implementations: 6, 936 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

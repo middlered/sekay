@@ -18,7 +18,7 @@ class ColorfulPassItemData
 
     public override List<ShopBaseItemData.Setting> Create(UserShopItemResponse response)
     {
-        // Generated implementations: 2, 1224 bytes total.
+        // Generated implementations: 2, 1020 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

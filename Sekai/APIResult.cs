@@ -5,14 +5,13 @@ class APIResult
 {
     public APIResult(APIState state, ClientErrorResponse errorResponse)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<ClientErrorInfomation>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B4;
         TailCall(Unresolved);

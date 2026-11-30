@@ -66,23 +66,19 @@ class PlayerFrameListCell
 
     B2:
         if (x21 == 0) goto B12;
-        if (x8 == 0) goto B12;
-        if (x8 == 0) goto B12;
-        if (x8 == 0) goto B12;
+        _ = PlayerFrameModel.ExistPlayerFrame;
+        if ((w0 & (1UL << 0)) == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B54;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B9:
-        if (x9 == 0) goto B20;
-        if (x8 == 0) goto B21;
-
-    B11:
-        System.Int32.ToString(/* … */);
-        goto B22;
+        PlayerFrameModel.GetAssetBundleName(/* … */);
+        if (x8 == 0) goto B26;
+        System.String.op_Inequality(/* … */);
+        if (w0 == 0) goto B29;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B54;
+        AssetManager.Dispose(/* … */);
+        goto B27;
 
     B12:
         if (x0 == 0) goto B54;
@@ -100,22 +96,6 @@ class PlayerFrameListCell
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B54;
         TailCall(UnityEngine.GameObject.SetActive);
-
-    B20:
-        if (x8 != 0) goto B11;
-
-    B21:
-
-    B22:
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x8 == 0) goto B26;
-        System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B29;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B54;
-        AssetManager.Dispose(/* … */);
-        goto B27;
 
     B26:
 

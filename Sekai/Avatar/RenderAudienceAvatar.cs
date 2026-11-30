@@ -5,11 +5,11 @@ class RenderAudienceAvatar
 {
     public RenderAudienceAvatar()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -604,10 +604,10 @@ class RenderAudienceAvatar
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         TailCall(Sekai.Avatar.AvatarBase.ChangeMotion);
     }
 
@@ -687,10 +687,10 @@ class RenderAudienceAvatar
 
     public void Setup(Transform parent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B2:
+    B7:
         Avatar.AvatarBase.Setup(/* … */);
         Avatar.AvatarBase.IsDisposed(/* … */);
         if (w0 == 0) goto B5;
@@ -899,7 +899,7 @@ class RenderAudienceAvatar
 
     public UniTask UpdateAvatarAsync(AvatarData data, int layer)
     {
-        // Async MoveNext: 5032 bytes, 293 blocks, 99 conditional branches.
+        // Async MoveNext: 5012 bytes, 293 blocks, 99 conditional branches.
         // Async call: CP.GameObjectUtility.ChangeLayer x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AssetBundleNames.GetVirtualLiveAvatarDecorationBundleName x1
@@ -934,7 +934,7 @@ class RenderAudienceAvatar
         // Async call: UnityEngine.Renderer.SetPropertyBlock x1
         // Async call: UnityEngine.Renderer.get_sharedMaterial x2
         // Async call: UnityEngine.Shader.PropertyToID x3
-        // Generated implementations: 3, 5100 bytes total.
+        // Generated implementations: 3, 5080 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -122,7 +122,7 @@ class CharacterLoaderCollaboE
         if (x28 == 0) goto B27;
 
     B24:
-        if (x27 != 0) goto B30;
+        if (x27 != 0) goto B77;
         goto B75;
 
     B26:
@@ -139,7 +139,7 @@ class CharacterLoaderCollaboE
         UnresolvedCall();
         if (x27 == 0) goto B75;
 
-    B30:
+    B77:
         Streaming.BlendShapeController.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<Live.CharacterSetupSignals>(/* … */);

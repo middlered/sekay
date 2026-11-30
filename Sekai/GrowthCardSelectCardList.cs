@@ -53,7 +53,7 @@ class GrowthCardSelectCardList
     protected override void OnCreateCell(ListViewItem item, int listIndex)
     {
         // Generated implementations: 2, 212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -71,9 +71,9 @@ class GrowthCardSelectCardList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B54:
         UnresolvedCall();
-        CallConstructor<GrowthCardSelectCardList.<>c__DisplayClass6_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B52;
         UnresolvedCall();
         if (x21 == 0) goto B22;

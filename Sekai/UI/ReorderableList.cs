@@ -331,14 +331,18 @@ class ReorderableList
     private IEnumerator DelayCallFunction(Action callback)
     {
         // Generated implementations: 6, 340 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.ReorderableList.<DelayCallFunction>d__63>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void DestroyEmptySpace(ReorderableElement element)
@@ -373,14 +377,14 @@ class ReorderableList
     public void EndOrder(ReorderableElement element, PointerEventData eventData)
     {
         // Generated implementations: 1, 144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.ReorderableList.<>c__DisplayClass55_0>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
@@ -402,12 +406,13 @@ class ReorderableList
         UI.ReorderableList.DestroyEmptySpace(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.ReorderableList.<DelayCallFunction>d__63>(/* … */);
+        if (x20 == 0) goto B14;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         return;

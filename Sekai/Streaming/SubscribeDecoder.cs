@@ -5,7 +5,7 @@ class SubscribeDecoder
 {
     public SubscribeDecoder()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16,7 +16,7 @@ class SubscribeDecoder
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<CP.Serialize.SerializableValueSet>(/* … */);
         UnresolvedCall();
@@ -59,36 +59,36 @@ class SubscribeDecoder
         UnresolvedCall();
         if (x0 == 0) goto B32;
         CallIndirect(x9);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B33;
         UnresolvedCall();
 
-    B5:
-        if (x21 == 0) goto B32;
+    B33:
+        Streaming.Signature.op_Implicit(/* … */);
         if (x20 == 0) goto B32;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B32;
         CallIndirect(x9);
-        if (x0 == 0) goto B32;
+        Streaming.Signature.op_Implicit(/* … */);
         if (x20 == 0) goto B32;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B32;
         CallIndirect(x9);
-        if (x0 == 0) goto B32;
+        Streaming.Signature.op_Implicit(/* … */);
         if (x20 == 0) goto B32;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B32;
         CallIndirect(x9);
-        if (x0 == 0) goto B32;
+        Streaming.Signature.op_Implicit(/* … */);
         if (x20 == 0) goto B32;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B32;
         CallIndirect(x9);
-        if (x0 == 0) goto B32;
+        Streaming.Signature.op_Implicit(/* … */);
         if (x20 == 0) goto B32;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         if (x0 == 0) goto B32;
         CallIndirect(x9);
-        if (x0 == 0) goto B32;
+        Streaming.Signature.op_Implicit(/* … */);
         if (x20 == 0) goto B32;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
@@ -136,21 +136,21 @@ class SubscribeDecoder
 
     public StreamingData Decode(byte[] data, int length)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B39:
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
     B4:
         Streaming.StreamingCommon.CheckHeader(/* … */);
-        if (w0 == 0) goto B35;
+        if (w0 == 0) goto B42;
         if (w8 == 0) goto B7;
         Streaming.SubscribeDecoder.DecodeSplit(/* … */);
-        goto B35;
+        goto B42;
 
     B7:
         if (w8 == 0) goto B14;
@@ -163,7 +163,7 @@ class SubscribeDecoder
         if (x0 == 0) goto B36;
         CallIndirect(x9);
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B35;
+        if ((w0 & (1UL << 0)) != 0) goto B42;
         CP.Base64Utility.Decode(/* … */);
         if (x0 == 0) goto B34;
         goto B17;
@@ -178,32 +178,17 @@ class SubscribeDecoder
     B17:
         // cmp w21, w8
         if (ArmCondition.HS) goto B37;
-        if (w8 == 0) goto B23;
-        if ((w8 & (1UL << 0)) == 0) goto B24;
+        if (w8 == 0) goto B41;
+        Streaming.Signature.IsValid(/* … */);
+        if (w0 == 0) goto B42;
+        goto B27;
 
-    B20:
-        if (w8 == 0) goto B25;
-
-    B21:
-        if (x0 != 0) goto B26;
-        goto B36;
-
-    B23:
+    B41:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        Streaming.Signature.IsValid(/* … */);
+        if (w0 == 0) goto B42;
 
-    B24:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B21;
-
-    B25:
-        UnresolvedCall();
-        if (x0 == 0) goto B36;
-
-    B26:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if (w0 == 0) goto B34;
+    B27:
         if (x0 == 0) goto B36;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B34;
@@ -211,16 +196,16 @@ class SubscribeDecoder
         if (w0 == 0) goto B34;
         if (x1 == 0) goto B36;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B42;
         // cmp x1, x8
-        if (ArmCondition.NE) goto B35;
+        if (ArmCondition.NE) goto B42;
         Streaming.SubscribeDecoder.DecodeHCA(/* … */);
         // cmp w0, #0
-        goto B35;
+        goto B42;
 
     B34:
 
-    B35:
+    B42:
         return Result();
 
     B36:
@@ -236,7 +221,7 @@ class SubscribeDecoder
         if (x21 == 0) goto B5;
 
     B2:
-        if (x19 != 0) goto B6;
+        if (x19 != 0) goto B15;
         goto B14;
 
     B4:
@@ -249,12 +234,8 @@ class SubscribeDecoder
         UnresolvedCall();
         if (x19 == 0) goto B14;
 
-    B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        if (x8 == 0) goto B14;
+    B15:
+        _ = Streaming.SoundData.EncodedData;
         if (x21 == 0) goto B14;
         HCADecoder.Decode(/* … */);
         if (w0 == 0) goto B13;
@@ -340,18 +321,18 @@ class SubscribeDecoder
 
     B12:
         CP.Serialize.SerializableBufferCache.op_Implicit(/* … */);
-        if (x0 == 0) goto B28;
-        CP.Serialize.SerializableBuffer.CopyFrom(/* … */);
         if (x0 == 0) goto B29;
+        CP.Serialize.SerializableBuffer.CopyFrom(/* … */);
+        if (x0 == 0) goto B30;
         CP.Serialize.SerializableBuffer.Rewind(/* … */);
         CP.Serialize.SerializableBuffer.ReadByte(/* … */);
         CallIndirect(x9);
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B16:
-        if (x23 == 0) goto B30;
-        // cmp w22, w8
+    B50:
+        Streaming.Signature.op_Implicit(/* … */);
+        // cmp w22, w0
         if (ArmCondition.NE) goto B24;
         CP.Serialize.SerializableBuffer.ReadInt(/* … */);
         if (w0 != 0) goto B22;
@@ -380,10 +361,6 @@ class SubscribeDecoder
 
     B27:
         UnresolvedCall();
-
-    B28:
-        UnresolvedCall();
-        goto B33;
 
     B29:
         UnresolvedCall();

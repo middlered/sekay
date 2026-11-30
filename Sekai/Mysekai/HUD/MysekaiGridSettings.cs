@@ -5,26 +5,26 @@ class MysekaiGridSettings
 {
     public MysekaiGridSettings()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<Mysekai.HUD.MaterialLibrary>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Mysekai.HUD.MysekaiGridSettings.LayoutDefineData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.ScriptableObject..ctor);
     }
 
     public void CreateMaterialClone()
     {
-        if (w8 == 0) goto B2;
+        if (w8 == 0) goto B3;
         return;
 
-    B2:
+    B3:
         Mysekai.HUD.GridMaterialFactory.CreateMaterialLibrary(/* … */);
         UnresolvedCall();
         Mysekai.HUD.GridMaterialFactory.CreateMaterialLibrary(/* … */);

@@ -5,7 +5,7 @@ class FixtureTimelineFactory
 {
     public static UniTask CreateFixtureTimelineForNPCAsync(string fixtureAssetBundleName, string fixtureTimelineAssetName, FixtureController fixture, ICollection<NPCAvatarPresenter> actionCharacters, NPCAvatarPresenter mainCharacter, List<FixtureNpcActionLocateData> fixtureNpcActionLocateDataList, bool startedFixtureTimelineOccured, CancellationToken ct, Action onEndCallback)
     {
-        // Async MoveNext: 3532 bytes, 223 blocks, 86 conditional branches.
+        // Async MoveNext: 3528 bytes, 223 blocks, 86 conditional branches.
         // Async call: CP.LogUtility.LogError x3
         // Async call: Sekai.Mysekai.FixtureController.get_PutType x1
         // Async call: Sekai.Mysekai.FixtureController.get_ViewObject x4
@@ -20,7 +20,7 @@ class FixtureTimelineFactory
         // Async call: UnityEngine.GameObject.get_transform x3
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Transform.get_localPosition x3
-        // Generated implementations: 2, 3544 bytes total.
+        // Generated implementations: 2, 3540 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

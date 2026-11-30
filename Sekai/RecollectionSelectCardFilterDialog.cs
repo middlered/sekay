@@ -228,15 +228,15 @@ class RecollectionSelectCardFilterDialog
     private void SetFilterSupplyType(RecollectionSelectCardFilterDialog.FilterCardSupplyType[] filterSupplyTypes)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<RecollectionSelectCardFilterDialog.<>c__DisplayClass23_0>(/* … */);
         if (x21 == 0) goto B9;
         if (x8 == 0) goto B9;
 
@@ -324,15 +324,15 @@ class RecollectionSelectCardFilterDialog
     private void SetupFilterCostume(CardList.FilterCostumeType[] filterCostumes)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<RecollectionSelectCardFilterDialog.<>c__DisplayClass25_0>(/* … */);
         if (x21 == 0) goto B9;
         if (x8 == 0) goto B9;
 
@@ -360,15 +360,15 @@ class RecollectionSelectCardFilterDialog
     private void SetupFilterSkillTypes(SkillFilterType[] filterSkillTypes)
     {
         // Generated implementations: 1, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<RecollectionSelectCardFilterDialog.<>c__DisplayClass27_0>(/* … */);
         if (x21 == 0) goto B9;
         if (x8 == 0) goto B9;
 

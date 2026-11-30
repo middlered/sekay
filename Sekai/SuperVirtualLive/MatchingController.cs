@@ -91,17 +91,17 @@ class MatchingController
 
     public UniTask ConnectPrivateRoom(string roomId, int virtualLiveId, int virtualLiveScheduleId, int roomNumber, Action<int> onJoined, Action onError, CancellationToken ctx)
     {
-        // Async MoveNext: 1328 bytes, 64 blocks, 22 conditional branches.
+        // Async MoveNext: 1324 bytes, 64 blocks, 22 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
         // Async call: Sekai.MultiplayCore.Connect x1
         // Async call: Sekai.SuperVirtualLive.MatchingController.ReadyConnection x1
-        // Async call: Sekai.SuperVirtualLive.MatchingRoom..ctor x1
         // Async call: Sekai.SuperVirtualLive.MatchingRoom.SetupPrivateRoom x1
+        // Async call: Sekai.SuperVirtualLive.RoomBase..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1340 bytes total.
+        // Generated implementations: 2, 1336 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -119,11 +119,11 @@ class MatchingController
 
     public UniTask CreatePrivateRoom(string roomId, int virtualLiveId, int virtualLiveScheduleId, Action onError, CancellationToken ctx)
     {
-        // Async MoveNext: 996 bytes, 51 blocks, 18 conditional branches.
+        // Async MoveNext: 992 bytes, 51 blocks, 18 conditional branches.
         // Async call: Sekai.SuperVirtualLive.MatchingController.ReadyConnection x1
         // Async call: Sekai.SuperVirtualLive.MatchingRoom.SetupCreatePrivateRoom x1
         // Async call: System.Action..ctor x1
-        // Generated implementations: 2, 1008 bytes total.
+        // Generated implementations: 2, 1004 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -268,17 +268,17 @@ class MatchingController
 
     public UniTask JoinPrivateRoom(string roomId, int roomNumber, Action<int> onJoined, Action onError, CancellationToken ctx)
     {
-        // Async MoveNext: 1356 bytes, 64 blocks, 22 conditional branches.
+        // Async MoveNext: 1352 bytes, 64 blocks, 22 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
         // Async call: Sekai.MultiplayCore.Connect x1
         // Async call: Sekai.SuperVirtualLive.MatchingController.ReadyConnection x1
-        // Async call: Sekai.SuperVirtualLive.MatchingRoom..ctor x1
         // Async call: Sekai.SuperVirtualLive.MatchingRoom.SetupPrivateRoom x1
+        // Async call: Sekai.SuperVirtualLive.RoomBase..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1368 bytes total.
+        // Generated implementations: 2, 1364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -315,37 +315,42 @@ class MatchingController
 
     protected void OnConnected()
     {
-        if (w9 == 0) goto B2;
+        if (w8 == 0) goto B18;
 
-    B1:
+    B17:
         return;
 
-    B2:
-        if (x0 == 0) goto B15;
-        // cmp w9, #5
-        if (ArmCondition.EQ) goto B10;
-        // cmp w9, #4
-        if (ArmCondition.EQ) goto B9;
-        if (w9 != 0) goto B1;
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B11;
-        if (w9 != 0) goto B1;
+    B18:
+        if (x19 == 0) goto B15;
+        // cmp w8, #5
+        if (ArmCondition.EQ) goto B25;
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B26;
+        if (w8 != 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B29;
+        if (w8 != 0) goto B17;
         TailCall(Sekai.SuperVirtualLive.MatchingRoom.JoinOrCreatePublicRoom);
 
-    B9:
-        TailCall(Sekai.SuperVirtualLive.MatchingRoom.JoinComeback);
+    B25:
+        SuperVirtualLive.MatchingRoom.CreateRoomOption(/* … */);
+        TailCall(Sekai.SuperVirtualLive.RoomBase.Create);
 
-    B10:
-        TailCall(Sekai.SuperVirtualLive.MatchingRoom.ReserveRoom);
+    B26:
+        SuperVirtualLive.ConnectionStorageCache.LoadFromStorage(/* … */);
+        if (x0 == 0) goto B15;
 
-    B11:
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B14;
-        if (w9 != 0) goto B1;
-        TailCall(Sekai.SuperVirtualLive.MatchingRoom.CreatePrivateRoom);
+    B28:
+        TailJumpIndirect(x4);
 
-    B14:
-        TailCall(Sekai.SuperVirtualLive.MatchingRoom.JoinPrivateRoom);
+    B29:
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B32;
+        if (w8 != 0) goto B17;
+        TailCall(Sekai.SuperVirtualLive.RoomBase.UnLockJoin);
+
+    B32:
+        goto B28;
 
     B15:
         UnresolvedCall();
@@ -425,7 +430,7 @@ class MatchingController
 
     public UniTask ReserveRoom(string roomId, int virtualLiveId, int virtualLiveScheduleId, Action onError, Action<string> onCompleteReserve, Action onFailedReserve, CancellationToken ctx)
     {
-        // Async MoveNext: 1320 bytes, 65 blocks, 22 conditional branches.
+        // Async MoveNext: 1316 bytes, 65 blocks, 22 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -433,11 +438,11 @@ class MatchingController
         // Async call: Sekai.MultiplayCore.Connect x1
         // Async call: Sekai.SuperVirtualLive.MatchingController.CreatePrivateRoom x1
         // Async call: Sekai.SuperVirtualLive.MatchingController.ReadyConnection x1
-        // Async call: Sekai.SuperVirtualLive.MatchingRoom..ctor x1
         // Async call: Sekai.SuperVirtualLive.MatchingRoom.SetupReserveRoom x1
+        // Async call: Sekai.SuperVirtualLive.RoomBase..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1332 bytes total.
+        // Generated implementations: 2, 1328 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -456,7 +461,7 @@ class MatchingController
 
     public UniTask StartComeback(Action<int> onJoined, Action onError)
     {
-        // Async MoveNext: 1312 bytes, 66 blocks, 23 conditional branches.
+        // Async MoveNext: 1308 bytes, 66 blocks, 23 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
@@ -466,7 +471,7 @@ class MatchingController
         // Async call: Sekai.SuperVirtualLive.RoomBase..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1324 bytes total.
+        // Generated implementations: 2, 1320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -482,7 +487,7 @@ class MatchingController
 
     public UniTask StartPublicMaching(int virtualLiveId, int virtualLiveScheduleId, Action<int> onJoined, Action onError, CancellationToken ctx)
     {
-        // Async MoveNext: 1348 bytes, 70 blocks, 25 conditional branches.
+        // Async MoveNext: 1344 bytes, 70 blocks, 25 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
@@ -492,7 +497,7 @@ class MatchingController
         // Async call: Sekai.SuperVirtualLive.RoomBase..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1360 bytes total.
+        // Generated implementations: 2, 1356 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

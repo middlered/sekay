@@ -611,10 +611,10 @@ class DistributeReplayRecorder
     B5:
         _ = System.DateTime.Now;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B7:
+    B9:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         UnresolvedCall();
         CallConstructor<Streaming.ArchiveHeader>(/* … */);
@@ -641,9 +641,9 @@ class DistributeReplayRecorder
     private void Update()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B10;
 
-    B2:
+    B9:
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (w8 != 0) goto B6;
 
@@ -652,9 +652,9 @@ class DistributeReplayRecorder
 
     B4:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B9;
 
-    B5:
+    B10:
         UnresolvedCall();
         _ = Streaming.RealTimeLiveTimeManager.Ticks;
         if (w8 == 0) goto B3;

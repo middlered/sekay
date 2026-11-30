@@ -698,7 +698,7 @@ class PlayerActionController
     private void UpdateItemHistory(int itemId)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -709,9 +709,9 @@ class PlayerActionController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Streaming.PlayerActionController.<>c__DisplayClass7_0>(/* … */);
         if (x20 == 0) goto B20;
         if (x8 == 0) goto B20;
         if (x21 == 0) goto B20;

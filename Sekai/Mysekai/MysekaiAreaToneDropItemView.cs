@@ -5,26 +5,19 @@ class MysekaiAreaToneDropItemView
 {
     public MysekaiAreaToneDropItemView()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Mysekai.MysekaiAreaDropItemView..ctor);
     }
 
     public override void Init(MysekaiUniqueID uid)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
-        Mysekai.ObjectCollisionManager.RegisterTarget(/* … */);
+    B23:
+        Mysekai.MysekaiAreaDropItemView.Init(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
         if (x0 == 0) goto B21;

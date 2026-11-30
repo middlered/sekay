@@ -314,9 +314,9 @@ class MatchingController
         // Async MoveNext: 1892 bytes, 87 blocks, 30 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.CheerfulCarnival.CarnivalRoomBase..ctor x1
         // Async call: Sekai.CheerfulCarnival.MatchingRoom.SetupReserveRoom x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
-        // Async call: Sekai.MultiLive.MultiLiveRoomBase..ctor x1
         // Async call: Sekai.MultiplayCore.Connect x1
         // Async call: Sekai.MultiplayCore.ReadyConnection x1
         // Async call: System.Action..ctor x3
@@ -423,12 +423,12 @@ class MatchingController
 
     B2:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
 
-    B4:
+    B14:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoomBase>(/* … */);
+        CallConstructor<CheerfulCarnival.CarnivalRoomBase>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B13;
         CP.Realtime.MultiplayCore<object>.TakeOverRoomModule(/* … */);
@@ -470,11 +470,11 @@ class MatchingController
         // Async MoveNext: 2316 bytes, 124 blocks, 41 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.CheerfulCarnival.CarnivalRoomBase..ctor x1
         // Async call: Sekai.CheerfulCarnival.MatchingRoom.SetupPrivatePartyMatching x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.CancelCore x1
         // Async call: Sekai.CheerfulCarnivalPrivateRoomParamater..ctor x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
-        // Async call: Sekai.MultiLive.MultiLiveRoomBase..ctor x1
         // Async call: Sekai.MultiplayCore.Connect x1
         // Async call: Sekai.MultiplayCore.ReadyConnection x1
         // Async call: System.Action..ctor x3
@@ -499,10 +499,10 @@ class MatchingController
         // Async MoveNext: 2024 bytes, 96 blocks, 33 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.CheerfulCarnival.CarnivalRoomBase..ctor x1
         // Async call: Sekai.CheerfulCarnival.MatchingRoom.SetupPartySettingCommon x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.CancelCore x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
-        // Async call: Sekai.MultiLive.MultiLiveRoomBase..ctor x1
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.SetupMasterLobby x1
         // Async call: Sekai.MultiplayCore.Connect x1
         // Async call: Sekai.MultiplayCore.ReadyConnection x1
@@ -530,9 +530,9 @@ class MatchingController
         // Async MoveNext: 1448 bytes, 73 blocks, 25 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.CheerfulCarnival.CarnivalRoomBase..ctor x1
         // Async call: Sekai.CheerfulCarnival.MatchingRoom.SetupRecreateRoom x1
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
-        // Async call: Sekai.MultiLive.MultiLiveRoomBase..ctor x1
         // Async call: Sekai.MultiplayCore.Connect x1
         // Async call: Sekai.MultiplayCore.ReadyConnection x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1

@@ -81,15 +81,15 @@ class MultiFeverView
 
     private void FadeIn(SpriteRenderer[] targetRenderers, float duration)
     {
-        // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 40 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Live.MultiFeverView.<>c__DisplayClass48_0>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -154,15 +154,15 @@ class MultiFeverView
 
     private void FadeOut(SpriteRenderer[] targetRenderers, float duration)
     {
-        // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 40 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Live.MultiFeverView.<>c__DisplayClass49_0>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -178,14 +178,14 @@ class MultiFeverView
     private void FadeOutFeverLineText(SpriteRenderer target, float duration = 0.2)
     {
         // Generated implementations: 1, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Live.MultiFeverView.<>c__DisplayClass40_0>(/* … */);
         if (x20 == 0) goto B4;
         UnresolvedCall();
         DG.Tweening.ShortcutExtensions43.DOColor(/* … */);
@@ -611,9 +611,10 @@ class MultiFeverView
 
     private UniTask Warmup()
     {
-        // Async MoveNext: 2332 bytes, 110 blocks, 44 conditional branches.
+        // Async MoveNext: 1532 bytes, 94 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Generated implementations: 2, 2344 bytes total.
+        // Async call: Sekai.Core.Live.MultiFeverView.MoveObjectOffScreenAndBack x8
+        // Generated implementations: 2, 1544 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

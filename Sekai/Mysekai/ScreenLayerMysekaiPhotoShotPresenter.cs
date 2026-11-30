@@ -79,23 +79,12 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     public void Dispose()
     {
-        if (x20 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
+        if (x0 == 0) goto B3;
+        Mysekai.MysekaiPhotoShotState.Dispose(/* … */);
 
     B3:
-        if (x0 == 0) goto B15;
-        FSM.StateMachine<__Il2CppFullySharedGenericType>.Exit(/* … */);
-        if (x0 == 0) goto B15;
-        Mysekai.MysekaiPhotoShotView.Dispose(/* … */);
-
-    B6:
-        if (x8 == 0) goto B10;
-        if (x20 == 0) goto B15;
-        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
-        if (x8 == 0) goto B15;
-        Extensions.TransformExtensions.DestroyAllChildren(/* … */);
-        UnresolvedCall();
+        if (x0 == 0) goto B10;
+        Mysekai.MysekaiPhotoFrameSelectState.Dispose(/* … */);
 
     B10:
         UnresolvedCall();
@@ -270,9 +259,8 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     private void OnPhotoShot(Texture2D texture)
     {
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        UnresolvedCall();
+        Mysekai.MysekaiPhotoFrameSelectState.SetPhotoTexture(/* … */);
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.ChangeView);
 
     B3:
@@ -334,7 +322,7 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     private UniTask SetupViewStateMachineAsync()
     {
-        // Async MoveNext: 1828 bytes, 80 blocks, 31 conditional branches.
+        // Async MoveNext: 1832 bytes, 80 blocks, 31 conditional branches.
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.Add x2
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
@@ -344,7 +332,7 @@ class ScreenLayerMysekaiPhotoShotPresenter
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x3
-        // Generated implementations: 2, 1840 bytes total.
+        // Generated implementations: 2, 1844 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -362,16 +350,15 @@ class ScreenLayerMysekaiPhotoShotPresenter
         if (w0 == 0) goto B3;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B7;
-        if (w8 == 0) goto B4;
+        if (w8 == 0) goto B8;
 
     B3:
         return;
 
-    B4:
+    B8:
         ApplicationLocalSettings.SaveToStorage(/* … */);
-        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        TailCall(Sekai.Mysekai.MysekaiPhotoShotView.ShowCallCharacterTutorialGuide);
+        TailCall(Sekai.Mysekai.MysekaiPhotoShotState.ShowCallCharacterTutorialGuide);
 
     B7:
         UnresolvedCall();
@@ -382,12 +369,12 @@ class ScreenLayerMysekaiPhotoShotPresenter
         // Async MoveNext: 1208 bytes, 51 blocks, 17 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.<>c__DisplayClass28_0..ctor x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1240 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

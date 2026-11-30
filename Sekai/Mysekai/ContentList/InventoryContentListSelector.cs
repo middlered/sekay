@@ -437,8 +437,9 @@ class InventoryContentListSelector
         CallIndirect(x8);
         if (w0 == 0) goto B16;
 
-    B9:
-        Mysekai.ContentList.UserResourceContentList.SelectUserResourceFirstItem(/* … */);
+    B20:
+        if (x0 == 0) goto B19;
+        UI.ListView.SetContentFirstIndex(/* … */);
         if (x20 == 0) goto B19;
         if (x9 == 0) goto B14;
 
@@ -453,7 +454,7 @@ class InventoryContentListSelector
 
     B15:
         CallIndirect(x8);
-        if (w0 != 0) goto B9;
+        if (w0 != 0) goto B20;
 
     B16:
         return;

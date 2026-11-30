@@ -25,7 +25,7 @@ class ScreenLayerMultiLiveCountDown
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B9;
         goto B8;
 
     B4:
@@ -38,7 +38,18 @@ class ScreenLayerMultiLiveCountDown
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
-    B6:
+    B9:
+        ScreenManager.IsActiveScreen(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+        return;
+
+    B11:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B8;
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.ScreenLayerHeader.ShowBackUIScreen);

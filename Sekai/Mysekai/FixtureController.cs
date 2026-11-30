@@ -1960,8 +1960,13 @@ class FixtureController
         if (x0 == 0) goto B60;
         UnityEngine.Component.TryGetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B51;
-        if (x0 == 0) goto B60;
-        Mysekai.FenceView.CacheMeshFilters(/* … */);
+        if (x20 == 0) goto B60;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
 
     B51:
         _ = CP.SingletonMonoBehaviour<object>.Instance;

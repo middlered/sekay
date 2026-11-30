@@ -166,23 +166,9 @@ class Live2DModel
         if (x0 == 0) goto B85;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B85;
-        if (w9 == 0) goto B47;
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B48;
-
-    B45:
-        if (x0 != 0) goto B49;
-        goto B85;
-
-    B47:
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B45;
-
-    B48:
         if (x0 == 0) goto B85;
-
-    B49:
+        Live2D.Live2DEyeBlinkController.Sleep(/* … */);
+        if (x0 == 0) goto B85;
         _ = Live2D.Cubism.Core.CubismModel.Parameters;
         Live2D.Cubism.Core.ArrayExtensionMethods.FindById(/* … */);
         if (w8 == 0) goto B54;
@@ -390,20 +376,8 @@ class Live2DModel
         Live2D.Live2DModel.GetBlendOutTime(/* … */);
         if (x21 == 0) goto B8;
         CP.PlayableAnimator.ChangeAnimation(/* … */);
-        if (x8 == 0) goto B8;
-        if (w9 == 0) goto B6;
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B7;
-
-    B5:
-        return;
-
-    B6:
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B5;
-
-    B7:
-        return;
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.Live2D.Live2DEyeBlinkController.Sleep);
 
     B8:
         UnresolvedCall();
@@ -414,20 +388,8 @@ class Live2DModel
         Live2D.Live2DModel.GetBlendInTime(/* … */);
         if (x22 == 0) goto B7;
         CP.PlayableAnimator.ChangeAnimation(/* … */);
-        if (x8 == 0) goto B7;
-        if (w9 == 0) goto B5;
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B6;
-
-    B4:
-        return;
-
-    B5:
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B4;
-
-    B6:
-        return;
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Live2D.Live2DEyeBlinkController.Sleep);
 
     B7:
         UnresolvedCall();
@@ -437,20 +399,8 @@ class Live2DModel
     {
         if (x0 == 0) goto B7;
         CP.PlayableAnimator.ChangeAnimation(/* … */);
-        if (x8 == 0) goto B7;
-        if (w9 == 0) goto B5;
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B6;
-
-    B4:
-        return;
-
-    B5:
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B4;
-
-    B6:
-        return;
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Live2D.Live2DEyeBlinkController.Sleep);
 
     B7:
         UnresolvedCall();
@@ -460,20 +410,8 @@ class Live2DModel
     {
         if (x0 == 0) goto B7;
         CP.PlayableAnimator.ChangeAnimation(/* … */);
-        if (x8 == 0) goto B7;
-        if (w9 == 0) goto B5;
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B6;
-
-    B4:
-        return;
-
-    B5:
-        // cmp w9, #1
-        if (ArmCondition.EQ) goto B4;
-
-    B6:
-        return;
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Live2D.Live2DEyeBlinkController.Sleep);
 
     B7:
         UnresolvedCall();
@@ -657,15 +595,12 @@ class Live2DModel
         CP.PlayableAnimator.GetCurrentAnimationClip(/* … */);
         if (x0 == 0) goto B8;
         _ = UnityEngine.Motion.isLooping;
-        if ((w0 & (1UL << 0)) != 0) goto B7;
-        if (x8 == 0) goto B8;
-        // cmp w9, #3
-        if (ArmCondition.NE) goto B6;
-
-    B6:
-
-    B7:
+        if ((w0 & (1UL << 0)) == 0) goto B10;
         return;
+
+    B10:
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.Live2D.Live2DEyeBlinkController.WakeUp);
 
     B8:
         UnresolvedCall();
@@ -974,334 +909,120 @@ class Live2DModel
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B144;
-        goto B6;
+        if (x19 == 0) goto B187;
+        _ = Live2D.Live2DMotionLoader.Motions;
+        if (x0 == 0) goto B187;
+        goto B149;
 
-    B4:
+    B148:
+        _ = Live2D.Live2DMotionLoader.Motions;
+        if (x0 == 0) goto B187;
+
+    B149:
+        // cmp w26, w8
+        if (ArmCondition.GE) goto B170;
+        _ = Live2D.Live2DMotionLoader.Motions;
+        if (x0 == 0) goto B187;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B187;
+        if (x21 == 0) goto B187;
+        CP.PlayableAnimator.RegisterAnimationClip(/* … */);
+        _ = Live2D.Live2DMotionLoader.Motions;
+        if (x0 == 0) goto B187;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B187;
+        if (x0 == 0) goto B187;
+        _ = UnityEngine.Object.name;
+        if (x21 == 0) goto B187;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        _ = Live2D.Live2DMotionLoader.Motions;
+        if ((w22 & (1UL << 0)) == 0) goto B164;
+        if (x0 == 0) goto B187;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B187;
+        if (x0 == 0) goto B187;
+        _ = UnityEngine.Object.name;
+        _ = Live2D.Live2DMotionLoader.Motions;
+        if (x0 == 0) goto B187;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B187;
+        if (x21 == 0) goto B187;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B148;
 
-    B5:
-
-    B6:
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
-
-    B8:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
-        goto B144;
-
-    B10:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B11:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B12:
-        if (x23 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w8
-        if (ArmCondition.GE) goto B85;
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-        if (w8 == 0) goto B20;
-
-    B17:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B21;
-        goto B144;
-
-    B19:
-        UnresolvedCall();
-        if (w8 != 0) goto B17;
-
-    B20:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B21:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B145;
-        if (x8 == 0) goto B144;
-        if (x22 == 0) goto B144;
-        CP.PlayableAnimator.RegisterAnimationClip(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B30;
-        if (w8 == 0) goto B31;
-
-    B28:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B32;
-        goto B144;
-
-    B30:
-        UnresolvedCall();
-        if (w8 != 0) goto B28;
-
-    B31:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B32:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B145;
-        if (x8 == 0) goto B144;
-        if (x0 == 0) goto B144;
+    B164:
+        if (x0 == 0) goto B187;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B187;
+        if (x0 == 0) goto B187;
         _ = UnityEngine.Object.name;
-        if (x22 == 0) goto B144;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B43;
-        if ((w8 & (1UL << 0)) == 0) goto B47;
-        if (w8 == 0) goto B48;
-
-    B41:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B49;
-        goto B144;
-
-    B43:
-        if ((w8 & (1UL << 0)) == 0) goto B58;
-        if (w8 == 0) goto B59;
-
-    B45:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B60;
-        goto B144;
-
-    B47:
-        UnresolvedCall();
-        if (w8 != 0) goto B41;
-
-    B48:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B49:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B145;
-        if (x8 == 0) goto B144;
-        if (x0 == 0) goto B144;
-        _ = UnityEngine.Object.name;
-        if ((w8 & (1UL << 0)) == 0) goto B69;
-        if (w8 == 0) goto B70;
-
-    B56:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B71;
-        goto B144;
-
-    B58:
-        UnresolvedCall();
-        if (w8 != 0) goto B45;
-
-    B59:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B60:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B145;
-        if (x8 == 0) goto B144;
-        if (x0 == 0) goto B144;
-        _ = UnityEngine.Object.name;
-        if ((w8 & (1UL << 0)) == 0) goto B77;
-        if (w8 == 0) goto B78;
-
-    B67:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B79;
-        goto B144;
-
-    B69:
-        UnresolvedCall();
-        if (w8 != 0) goto B56;
-
-    B70:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B71:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B145;
-        if (x8 == 0) goto B144;
-        if (x22 != 0) goto B4;
-        goto B144;
-
-    B77:
-        UnresolvedCall();
-        if (w8 != 0) goto B67;
-
-    B78:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B79:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w28, w9
-        if (ArmCondition.HS) goto B145;
-        if (x8 == 0) goto B144;
-        if (x22 == 0) goto B144;
+        _ = Live2D.Live2DMotionLoader.Motions;
+        if (x0 == 0) goto B187;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B187;
+        if (x21 == 0) goto B187;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B5;
+        goto B148;
 
-    B85:
-        goto B87;
+    B170:
+        _ = Live2D.Live2DMotionLoader.Facials;
+        if (x0 == 0) goto B187;
+        goto B174;
 
-    B86:
+    B172:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
-    B87:
-        if ((w8 & (1UL << 0)) == 0) goto B91;
-        if (w8 == 0) goto B92;
+    B173:
+        _ = Live2D.Live2DMotionLoader.Facials;
+        if (x0 == 0) goto B187;
 
-    B89:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B93;
-        goto B144;
-
-    B91:
-        UnresolvedCall();
-        if (w8 != 0) goto B89;
-
-    B92:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B93:
-        if (x23 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w25, w8
+    B174:
+        // cmp w26, w8
         if (ArmCondition.GE) goto B143;
-        if ((w8 & (1UL << 0)) == 0) goto B100;
-        if (w8 == 0) goto B101;
-
-    B98:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B102;
-        goto B144;
-
-    B100:
-        UnresolvedCall();
-        if (w8 != 0) goto B98;
-
-    B101:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B102:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B145;
-        if (x8 == 0) goto B144;
-        if (x22 == 0) goto B144;
+        _ = Live2D.Live2DMotionLoader.Facials;
+        if (x0 == 0) goto B187;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B187;
+        if (x21 == 0) goto B187;
         CP.PlayableAnimator.RegisterAnimationClip(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B111;
-        if (w8 == 0) goto B112;
-
-    B109:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B113;
-        goto B144;
-
-    B111:
-        UnresolvedCall();
-        if (w8 != 0) goto B109;
-
-    B112:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B113:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B145;
-        if (x8 == 0) goto B144;
-        if (x0 == 0) goto B144;
+        _ = Live2D.Live2DMotionLoader.Facials;
+        if (x0 == 0) goto B187;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B187;
+        if (x0 == 0) goto B187;
         _ = UnityEngine.Object.name;
-        if (x22 == 0) goto B144;
+        if (x21 == 0) goto B187;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B86;
-        if ((w8 & (1UL << 0)) == 0) goto B124;
-        if (w8 == 0) goto B125;
-
-    B122:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B126;
-        goto B144;
-
-    B124:
-        UnresolvedCall();
-        if (w8 != 0) goto B122;
-
-    B125:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B126:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B145;
-        if (x8 == 0) goto B144;
-        if (x0 == 0) goto B144;
+        if ((w0 & (1UL << 0)) != 0) goto B173;
+        _ = Live2D.Live2DMotionLoader.Facials;
+        if (x0 == 0) goto B187;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B187;
+        if (x0 == 0) goto B187;
         _ = UnityEngine.Object.name;
-        if ((w8 & (1UL << 0)) == 0) goto B135;
-        if (w8 == 0) goto B136;
+        _ = Live2D.Live2DMotionLoader.Facials;
+        if (x0 == 0) goto B187;
+        // cmp w26, w8
+        if (ArmCondition.HS) goto B144;
+        if (x8 == 0) goto B187;
+        if (x21 != 0) goto B172;
 
-    B133:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B137;
-        goto B144;
-
-    B135:
+    B187:
         UnresolvedCall();
-        if (w8 != 0) goto B133;
-
-    B136:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B144;
-
-    B137:
-        if (x8 == 0) goto B144;
-        if (x8 == 0) goto B144;
-        // cmp w25, w9
-        if (ArmCondition.HS) goto B145;
-        if (x8 == 0) goto B144;
-        if (x22 == 0) goto B144;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B86;
 
     B143:
         return;
 
     B144:
-        UnresolvedCall();
-
-    B145:
         UnresolvedCall();
     }
 
@@ -1321,152 +1042,46 @@ class Live2DModel
         if (x0 == 0) goto B69;
         CP.PlayableAnimator.SetTimeUpdateMode(/* … */);
         if (x20 == 0) goto B69;
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-        if (w8 == 0) goto B11;
+        _ = Live2D.Live2DMotionLoader.Motions;
+        if (x0 == 0) goto B79;
+        _ = Live2D.Live2DMotionLoader.Motions;
+        if (x0 == 0) goto B69;
 
-    B8:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
-        goto B36;
-
-    B10:
-        UnresolvedCall();
-        if (w8 != 0) goto B8;
-
-    B11:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B36;
-
-    B12:
-        if (x8 == 0) goto B69;
-        if (x8 == 0) goto B36;
-        if ((w8 & (1UL << 0)) == 0) goto B18;
-
-    B15:
-        if (w8 == 0) goto B19;
-
-    B16:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B20;
-        goto B69;
-
-    B18:
-        UnresolvedCall();
-        if (w8 != 0) goto B16;
-
-    B19:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B69;
-
-    B20:
-        if (x23 == 0) goto B69;
-        if (x8 == 0) goto B69;
-        // cmp w25, w8
-        if (ArmCondition.GE) goto B36;
-        if ((w8 & (1UL << 0)) == 0) goto B27;
-        if (w8 == 0) goto B28;
-
-    B25:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B29;
-        goto B69;
-
-    B27:
-        UnresolvedCall();
-        if (w8 != 0) goto B25;
-
-    B28:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B69;
-
-    B29:
-        if (x8 == 0) goto B69;
-        if (x8 == 0) goto B69;
-        // cmp w25, w9
+    B75:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B79;
+        _ = Live2D.Live2DMotionLoader.Motions;
+        if (x0 == 0) goto B69;
+        // cmp w22, w8
         if (ArmCondition.HS) goto B70;
         if (x8 == 0) goto B69;
         if (x0 == 0) goto B69;
         _ = UnityEngine.Object.name;
         Live2D.Live2DModel.RegisterMotion(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B18;
-        goto B15;
-
-    B36:
-        if ((w8 & (1UL << 0)) == 0) goto B40;
-        if (w8 == 0) goto B41;
-
-    B38:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B42;
-        goto B66;
-
-    B40:
-        UnresolvedCall();
-        if (w8 != 0) goto B38;
-
-    B41:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B66;
-
-    B42:
-        if (x8 == 0) goto B69;
-        if (x8 == 0) goto B66;
-        if ((w8 & (1UL << 0)) == 0) goto B48;
-
-    B45:
-        if (w8 == 0) goto B49;
-
-    B46:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B50;
+        _ = Live2D.Live2DMotionLoader.Motions;
+        if (x0 != 0) goto B75;
         goto B69;
 
-    B48:
-        UnresolvedCall();
-        if (w8 != 0) goto B46;
+    B79:
+        _ = Live2D.Live2DMotionLoader.Facials;
+        if (x0 == 0) goto B66;
+        _ = Live2D.Live2DMotionLoader.Facials;
+        if (x0 == 0) goto B69;
 
-    B49:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B69;
-
-    B50:
-        if (x23 == 0) goto B69;
-        if (x8 == 0) goto B69;
-        // cmp w25, w8
+    B82:
+        // cmp w22, w8
         if (ArmCondition.GE) goto B66;
-        if ((w8 & (1UL << 0)) == 0) goto B57;
-        if (w8 == 0) goto B58;
-
-    B55:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B59;
-        goto B69;
-
-    B57:
-        UnresolvedCall();
-        if (w8 != 0) goto B55;
-
-    B58:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B69;
-
-    B59:
-        if (x8 == 0) goto B69;
-        if (x8 == 0) goto B69;
-        // cmp w25, w9
+        _ = Live2D.Live2DMotionLoader.Facials;
+        if (x0 == 0) goto B69;
+        // cmp w22, w8
         if (ArmCondition.HS) goto B70;
         if (x8 == 0) goto B69;
         if (x0 == 0) goto B69;
         _ = UnityEngine.Object.name;
         Live2D.Live2DModel.RegisterMotion(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B48;
-        goto B45;
+        _ = Live2D.Live2DMotionLoader.Facials;
+        if (x0 != 0) goto B82;
+        goto B69;
 
     B66:
         if (x0 == 0) goto B69;

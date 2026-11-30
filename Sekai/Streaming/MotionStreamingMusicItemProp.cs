@@ -257,7 +257,7 @@ class MotionStreamingMusicItemProp
 
     public UniTask<Tween> PlaySpawnTweenAsync()
     {
-        // Async MoveNext: 1780 bytes, 96 blocks, 38 conditional branches.
+        // Async MoveNext: 1652 bytes, 81 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.DOTween.Sequence x1
         // Async call: DG.Tweening.DOVirtual.Float x2
@@ -266,11 +266,10 @@ class MotionStreamingMusicItemProp
         // Async call: DG.Tweening.TweenSettingsExtensions.Append x2
         // Async call: Sekai.Streaming.MotionStreamingMusicItemProp.ApplyMaterialProperty x1
         // Async call: Sekai.Streaming.MotionStreamingMusicItemProp.ResetTween x1
+        // Async call: Sekai.Streaming.MotionStreamingMusicItemProp.SetVisible x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Async call: UnityEngine.Component.get_gameObject x2
-        // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 5, 2228 bytes total.
+        // Generated implementations: 5, 2108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -636,7 +635,7 @@ class MotionStreamingMusicItemProp
         // cmp x25, x8
         if (ArmCondition.GE) goto B54;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.MotionStreamingMusicItemProp.<>c__DisplayClass32_0>(/* … */);
         if (x8 == 0) goto B64;
         // cmp x25, x9
         if (ArmCondition.HS) goto B66;
@@ -660,7 +659,7 @@ class MotionStreamingMusicItemProp
 
     B53:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B63;
+        if (ArmCondition.GE) goto B70;
 
     B54:
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
@@ -689,9 +688,9 @@ class MotionStreamingMusicItemProp
         UnresolvedCall();
         UnresolvedCall();
 
-    B63:
+    B70:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.MotionStreamingMusicItemProp.<>c__DisplayClass32_0>(/* … */);
         if (x8 != 0) goto B65;
 
     B64:

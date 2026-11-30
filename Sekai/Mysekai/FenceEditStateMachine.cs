@@ -68,18 +68,15 @@ class FenceEditStateMachine
         UnresolvedCall();
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<Mysekai.GridPosition>(/* … */);
-        CallConstructor<Mysekai.GridPosition>(/* … */);
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<Mysekai.FenceEditSelectState>(/* … */);
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         return;
     }

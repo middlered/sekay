@@ -381,7 +381,7 @@ class LobbyFieldView
         // cmp w8, #1
         if (ArmCondition.LT) goto B33;
 
-    B28:
+    B50:
         UnresolvedCall();
         CallConstructor<SuperVirtualLive.LobbyBench>(/* … */);
         if (x28 == 0) goto B38;
@@ -394,7 +394,7 @@ class LobbyFieldView
         if (ArmCondition.HS) goto B48;
         UnresolvedCall();
         // cmp x26, x8
-        if (ArmCondition.LT) goto B28;
+        if (ArmCondition.LT) goto B50;
 
     B33:
         if (x8 == 0) goto B38;

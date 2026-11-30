@@ -63,7 +63,7 @@ class PutUserBillingShopItemExchangeAPI
         UnresolvedCall();
     }
 
-    private void OnCallBack(APICore<EmptyRequest, SuiteUserCommonResponse> apiCore)
+    private void OnCallBack(APICore<EmptyRequest, UserBillingShopItemExchangeResponse> apiCore)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

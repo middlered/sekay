@@ -5,7 +5,7 @@ class ScenarioJumper
 {
     public ScenarioJumper()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -19,7 +19,7 @@ class ScenarioJumper
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);

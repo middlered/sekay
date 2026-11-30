@@ -3482,6 +3482,24 @@ class AssetBundleNames
         UnresolvedCall();
     }
 
+    public static string GetMusicCollaborationOutGameAssetBundleName(string assetBundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(System.String.Concat);
+    }
+
+    public static string GetMusicCollaborationRhythmGameAssetBundleName(string assetBundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(System.String.Concat);
+    }
+
     public static string GetMusicJacketName(string bundleName)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

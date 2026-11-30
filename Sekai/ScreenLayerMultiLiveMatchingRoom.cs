@@ -112,8 +112,9 @@ class ScreenLayerMultiLiveMatchingRoom
 
     private MusicViewDataBase GetRandomReleasedMusic(IEnumerable<MusicDifficulty> musicDifficultyTypes)
     {
-        // Generated implementations: 3, 1180 bytes total.
+        // Generated implementations: 3, 1256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -132,11 +133,24 @@ class ScreenLayerMultiLiveMatchingRoom
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
+        if (w8 == 0) goto B24;
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (w8 == 0) goto B25;
 
-    B5:
+    B22:
+        if (x8 != 0) goto B6;
+        goto B18;
+
+    B24:
+        UnresolvedCall();
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (w8 != 0) goto B22;
+
+    B25:
+        UnresolvedCall();
         if (x8 == 0) goto B18;
+
+    B6:
         if (x8 == 0) goto B18;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -1399,7 +1413,8 @@ class ScreenLayerMultiLiveMatchingRoom
 
     B53:
         if (x20 == 0) goto B55;
-        TailCall(UnityEngine.GameObject.SetActive);
+        UnityEngine.GameObject.SetActive(/* … */);
+        TailCall(Sekai.MusicCollaborationUtility.DownloadCollaborationToggleAssetBundleAsync);
 
     B55:
         UnresolvedCall();

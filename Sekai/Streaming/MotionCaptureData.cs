@@ -6,26 +6,34 @@ class MotionCaptureData
     static MotionCaptureData()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B13;
 
-    B2:
-        if (x0 == 0) goto B6;
+    B7:
+        if (x8 == 0) goto B6;
 
-    B3:
-        _ = Streaming.Signature.Next;
+    B8:
         UnresolvedCall();
-        CallConstructor<Streaming.Signature>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        CallConstructor<System.Object>(/* … */);
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        Streaming.Signature.AddSignature(/* … */);
         TailCall(Unresolved);
 
     B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B7;
 
-    B5:
+    B13:
         UnresolvedCall();
-        if (x0 != 0) goto B3;
+        if (x8 != 0) goto B8;
 
     B6:
         UnresolvedCall();
@@ -33,40 +41,50 @@ class MotionCaptureData
 
     public MotionCaptureData(CompressType compress = (CompressType)2)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.Streaming.StreamingData..ctor);
+        CallConstructor<System.Object>(/* … */);
+        return Result();
     }
 
     public MotionCaptureData Add(UdpPoseData src, long timeStamp)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x22 == 0) goto B8;
-        // cmp w1, w8
-        if (ArmCondition.GE) goto B5;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        goto B6;
-
-    B5:
-        UnresolvedCall();
-        CallConstructor<Streaming.CharacterCaptureData>(/* … */);
-        UnresolvedCall();
-
-    B6:
+    B10:
         if (x23 == 0) goto B8;
-        Streaming.CharacterCaptureData.Copy(/* … */);
+        // cmp w1, w8
+        if (ArmCondition.GE) goto B13;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x22 != 0) goto B16;
+        goto B8;
+
+    B13:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<Streaming.PoseData>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+
+    B16:
+        if (x21 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        Streaming.PoseData.Copy(/* … */);
         return Result();
 
     B8:
@@ -84,17 +102,24 @@ class MotionCaptureData
     B2:
         if (x24 == 0) goto B9;
         // cmp w1, w8
-        if (ArmCondition.GE) goto B5;
+        if (ArmCondition.GE) goto B13;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        goto B6;
+        if (x23 != 0) goto B7;
+        goto B9;
 
-    B5:
+    B13:
         UnresolvedCall();
-        CallConstructor<Streaming.CharacterCaptureData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B6:
-        if (x23 == 0) goto B9;
+    B15:
+        UnresolvedCall();
+        CallConstructor<Streaming.PoseData>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+
+    B7:
         if (x0 == 0) goto B9;
         Streaming.PoseData.Copy(/* … */);
         return Result();
@@ -105,19 +130,17 @@ class MotionCaptureData
 
     public override void AddTime(long ticks)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
-        Streaming.StreamingData.AddTime(/* … */);
+    B9:
         // cmp w22, #1
         if (ArmCondition.LT) goto B7;
 
     B4:
         if (x0 == 0) goto B8;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B8;
-        Streaming.CharacterCaptureData.AddTime(/* … */);
+        if (x8 == 0) goto B8;
         // cmp w22, w21
         if (ArmCondition.NE) goto B4;
 
@@ -130,42 +153,50 @@ class MotionCaptureData
 
     public MotionCaptureData Copy(MotionCaptureData src)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        Streaming.StreamingData.Copy(/* … */);
+    B16:
         if (x20 == 0) goto B15;
         // cmp w8, #1
         if (ArmCondition.LT) goto B14;
 
-    B5:
-        if (x24 == 0) goto B15;
+    B19:
+        if (x25 == 0) goto B15;
         // cmp w21, w8
-        if (ArmCondition.GE) goto B9;
+        if (ArmCondition.GE) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
         goto B11;
 
-    B9:
+    B20:
         UnresolvedCall();
-        CallConstructor<Streaming.CharacterCaptureData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        CallConstructor<Streaming.PoseData>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B11;
 
-    B10:
+    B23:
         UnresolvedCall();
 
     B11:
         if (x0 == 0) goto B15;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B15;
-        Streaming.CharacterCaptureData.Copy(/* … */);
+        if (x24 == 0) goto B15;
+        if (x8 == 0) goto B15;
+        if (x0 == 0) goto B15;
+        Streaming.PoseData.Copy(/* … */);
         // cmp w21, w8
-        if (ArmCondition.LT) goto B5;
+        if (ArmCondition.LT) goto B19;
 
     B14:
         return Result();

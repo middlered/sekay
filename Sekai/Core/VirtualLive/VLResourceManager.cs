@@ -1948,7 +1948,7 @@ class VLResourceManager
 
     public void LoadStateCharacter(int[] character3dIds, bool isMcState, int musicId = 0)
     {
-        // Generated implementations: 2, 68 bytes total.
+        // Generated implementations: 2, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1987,24 +1987,24 @@ class VLResourceManager
 
     B7:
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        goto B9;
+        goto B83;
 
     B8:
 
-    B9:
+    B83:
         if (x8 == 0) goto B79;
         if (x8 == 0) goto B79;
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B84;
         // cmp w12, w11
-        if (ArmCondition.HS) goto B15;
+        if (ArmCondition.HS) goto B85;
 
-    B13:
-        if (x25 != 0) goto B16;
+    B84:
+        if (x26 != 0) goto B16;
         goto B79;
 
-    B15:
+    B85:
         // cmp x10, x9
-        if (x25 == 0) goto B79;
+        if (x26 == 0) goto B79;
 
     B16:
         // cmp w8, #1
@@ -2021,19 +2021,15 @@ class VLResourceManager
         if (x0 == 0) goto B79;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B18;
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B79;
         if (x8 == 0) goto B79;
         if (x0 == 0) goto B79;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x25 == 0) goto B79;
-        UnresolvedCall();
         if (w8 == 0) goto B52;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B53;
+        if (w0 == 0) goto B98;
 
-    B29:
+    B89:
         if (w8 != 0) goto B31;
 
     B30:
@@ -2048,16 +2044,22 @@ class VLResourceManager
         UnresolvedCall();
 
     B35:
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B91;
         UnresolvedCall();
 
-    B37:
+    B91:
         Live.ModelUtility.CreateCharacterModel(/* … */);
-        if (w8 == 0) goto B40;
+        if (w8 == 0) goto B93;
         if (x25 == 0) goto B79;
         Core.CharacterModel.SetupShadowController(/* … */);
+        goto B95;
 
-    B40:
+    B93:
+        if (x25 == 0) goto B79;
+        // cmp w23, #0
+        Core.CharacterModel.SetupOriginalSpringParams(/* … */);
+
+    B95:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B79;
         MasterDataManager.GetCharacter3D(/* … */);
@@ -2065,20 +2067,11 @@ class VLResourceManager
         // fcmp s0, #0.0
         if (ArmCondition.LE) goto B46;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        // fcmp s0, #0.0
-        if (ArmCondition.GT) goto B47;
-
-    B44:
-        if (x25 != 0) goto B48;
-        goto B79;
 
     B46:
         // fcmp s0, #0.0
-        if (ArmCondition.LE) goto B44;
-
-    B47:
+        if (ArmCondition.LE) goto B48;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x25 == 0) goto B79;
 
     B48:
         _ = UnityEngine.Component.gameObject;
@@ -2088,41 +2081,61 @@ class VLResourceManager
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B57;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B58;
+        if (w0 != 0) goto B107;
         goto B71;
 
     B52:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B29;
+        if (w0 != 0) goto B89;
 
-    B53:
+    B98:
+        UnresolvedCall();
+        CallConstructor<Core.VirtualLive.VLResourceManager.<>c__DisplayClass29_0>(/* … */);
+        if (x25 == 0) goto B79;
+        if (x27 == 0) goto B79;
+        if (x8 == 0) goto B79;
+        CharacterUtility.IsMiku(/* … */);
+        if (w0 == 0) goto B111;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B79;
+        if (x0 == 0) goto B79;
+        MasterCharacter3D.GetUnitType(/* … */);
         if (x19 == 0) goto B79;
-        if (w8 == 0) goto B63;
-        if (x19 != 0) goto B67;
-        goto B64;
+        MasterDataManager.GetMasterGameCharacterUnit(/* … */);
+        if (x0 == 0) goto B79;
+        goto B113;
 
     B57:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B71;
 
-    B58:
+    B107:
         if (x8 == 0) goto B71;
         _ = Core.VirtualLive.GyroCamera.ZoomRate;
-        if (x19 == 0) goto B79;
+        if (x26 == 0) goto B79;
         Core.VirtualLive.LockOnHitCollision.OnUpdateZoom(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B69;
+        if (x0 == 0) goto B115;
         UnresolvedCall();
         if (x0 != 0) goto B70;
         goto B80;
 
+    B111:
+        if (x8 == 0) goto B79;
+
+    B113:
+        if (x23 == 0) goto B79;
+        if (w8 == 0) goto B63;
+        if (x19 != 0) goto B114;
+        goto B64;
+
     B63:
         UnresolvedCall();
-        if (x19 != 0) goto B67;
+        if (x19 != 0) goto B114;
 
     B64:
         if (w9 != 0) goto B66;
@@ -2133,7 +2146,7 @@ class VLResourceManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B67:
+    B114:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -2141,7 +2154,7 @@ class VLResourceManager
         if (w8 != 0) goto B31;
         goto B30;
 
-    B69:
+    B115:
 
     B70:
         UnresolvedCall();
@@ -2150,7 +2163,7 @@ class VLResourceManager
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B79;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B79;
+        if (x27 == 0) goto B79;
         if (x8 == 0) goto B79;
         if (x0 == 0) goto B79;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);

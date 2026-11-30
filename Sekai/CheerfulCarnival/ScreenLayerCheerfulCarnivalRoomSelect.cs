@@ -748,6 +748,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         CheerfulCarnival.TeamAnnounce.Setup(/* … */);
         if (x0 == 0) goto B49;
         CheerfulCarnival.TeamAnnounce.InitComponent(/* … */);
+        MusicCollaborationUtility.DownloadCollaborationToggleAssetBundleAsync(/* … */);
         return;
 
     B49:

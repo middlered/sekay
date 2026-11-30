@@ -87,7 +87,7 @@ class LotteryResultCell
 
     private UniTask<Texture2D> LoadThumbnailAsync()
     {
-        // Async MoveNext: 1480 bytes, 86 blocks, 26 conditional branches.
+        // Async MoveNext: 1456 bytes, 86 blocks, 26 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitThumbnailTextureLoader..ctor x1
@@ -99,7 +99,7 @@ class LotteryResultCell
         // Async call: Sekai.TextureScaler.ExecuteByRenderTexture x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1572 bytes total.
+        // Generated implementations: 2, 1548 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -5,11 +5,11 @@ class MCState
 {
     public MCState(MCData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        CallConstructor<Core.VirtualLive.StateBase>(/* … */);
+    B6:
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B5;
         if (x8 == 0) goto B5;
@@ -1230,7 +1230,7 @@ class MCState
     public override void PreLoad(int index, LivePerformanceManager manager)
     {
         // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1245,19 +1245,21 @@ class MCState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        Core.VirtualLive.StateBase.PreLoad(/* … */);
+    B98:
+        UnresolvedCall();
+        if (x19 == 0) goto B78;
+        UnresolvedCall();
         if (x8 == 0) goto B78;
         if (x0 == 0) goto B78;
         Core.VirtualLive.MasterOfCeremonyData.GetEventArray(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B7;
-        if (x22 != 0) goto B11;
+        if (w8 == 0) goto B101;
+        if (x23 != 0) goto B11;
         goto B8;
 
-    B7:
+    B101:
         UnresolvedCall();
-        if (x22 != 0) goto B11;
+        if (x23 != 0) goto B11;
 
     B8:
         if (w9 != 0) goto B10;

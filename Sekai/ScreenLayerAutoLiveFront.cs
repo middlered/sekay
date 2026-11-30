@@ -5,12 +5,12 @@ class ScreenLayerAutoLiveFront
 {
     public ScreenLayerAutoLiveFront()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+        return;
     }
 
     public void OnClickPause()
@@ -182,7 +182,7 @@ class ScreenLayerAutoLiveFront
 
     public override void OnWillExit()
     {
-        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+        return;
     }
 
     private void Resume()

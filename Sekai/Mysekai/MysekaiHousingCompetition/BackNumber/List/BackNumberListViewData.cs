@@ -5,17 +5,16 @@ class BackNumberListViewData
 {
     public BackNumberListViewData(AssetBundleLoader assetBundleLoader)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiHousingCompetition.BackNumber.PageHeaderViewData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -177,7 +176,7 @@ class BackNumberListViewData
     B8:
         WordingManager.GetFormat(/* … */);
         if (x22 == 0) goto B22;
-        UnresolvedCall();
+        Mysekai.MysekaiHousingCompetition.BackNumber.PageHeaderViewData.SetTitle(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B22;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;

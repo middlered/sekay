@@ -69,12 +69,12 @@ class RenderConfig
     B6:
         if (w8 == 0) goto B12;
         _ = UnityEngine.Rendering.Universal.UniversalRenderPipeline.asset;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B18;
 
     B8:
         UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset.DestroySekaiRenderers(/* … */);
 
-    B9:
+    B18:
         Core.Rendering.Loader.MysekaiRenderPipelineAssetLoader.Load(/* … */);
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Equality(/* … */);
@@ -87,7 +87,7 @@ class RenderConfig
         UnresolvedCall();
         _ = UnityEngine.Rendering.Universal.UniversalRenderPipeline.asset;
         if (x0 != 0) goto B8;
-        goto B9;
+        goto B18;
 
     B14:
         UnresolvedCall();

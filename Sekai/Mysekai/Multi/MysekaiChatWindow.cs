@@ -22,8 +22,8 @@ class MysekaiChatWindow
 
     public void AddLog(UserReportChat chatLog)
     {
-        // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 92 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -44,9 +44,9 @@ class MysekaiChatWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B40:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.MysekaiChatWindow.<>c__DisplayClass43_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B39;
         UnresolvedCall();
         if (x23 == 0) goto B39;
@@ -145,8 +145,8 @@ class MysekaiChatWindow
 
     private void AddLogToWrappedList(LobbyChatLogCell.ViewData data, int dataIndex)
     {
-        // Generated implementations: 1, 44 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 40 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -156,9 +156,9 @@ class MysekaiChatWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.MysekaiChatWindow.<>c__DisplayClass45_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
         if (x0 == 0) goto B23;
@@ -508,8 +508,8 @@ class MysekaiChatWindow
 
     public void OnClickPlayerDetail(string userId)
     {
-        // Generated implementations: 2, 244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 232 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -522,9 +522,9 @@ class MysekaiChatWindow
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.MysekaiChatWindow.<>c__DisplayClass54_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
@@ -653,14 +653,19 @@ class MysekaiChatWindow
 
     B2:
         // cmp w8, #2
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         if (x0 == 0) goto B15;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
-        if (w0 == 0) goto B12;
-        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
-        if (x0 == 0) goto B15;
+        if (w0 == 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        if (x21 == 0) goto B15;
+        UnresolvedCall();
+        if (x0 == 0) goto B24;
         if (x9 == 0) goto B11;
 
     B9:
@@ -670,17 +675,20 @@ class MysekaiChatWindow
 
     B11:
         UnresolvedCall();
-        goto B14;
+        goto B23;
 
-    B12:
+    B22:
         return;
 
     B13:
 
-    B14:
+    B23:
         TailJumpIndirect(x5);
 
     B15:
+        UnresolvedCall();
+
+    B24:
         UnresolvedCall();
     }
 
@@ -697,16 +705,16 @@ class MysekaiChatWindow
     private void SetCellClickEvent(string id, int index, LobbyChatLogCell cell)
     {
         // Generated implementations: 2, 384 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.MysekaiChatWindow.<>c__DisplayClass44_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B12;
         UnresolvedCall();
         if (x0 == 0) goto B12;
@@ -820,17 +828,17 @@ class MysekaiChatWindow
 
     private void SetupButtonList(string otherUserId, int index, Vector3 buttonRootPosition)
     {
-        // Generated implementations: 3, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.MysekaiChatWindow.<>c__DisplayClass38_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -867,15 +875,15 @@ class MysekaiChatWindow
     private void ShowReportDialog(int index, string otherUserId)
     {
         // Generated implementations: 2, 912 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.MysekaiChatWindow.<>c__DisplayClass56_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();

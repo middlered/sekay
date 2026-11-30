@@ -119,14 +119,14 @@ class ScreenLayerMysekaiTalk
 
     B29:
         UnresolvedCall();
-        goto B31;
+        goto B190;
 
     B30:
 
-    B31:
+    B190:
         CallIndirect(x8);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiTalk.<>c__DisplayClass47_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B134;
         MasterDataManager.GetMasterGameCharacterUnit(/* … */);
@@ -895,11 +895,13 @@ class ScreenLayerMysekaiTalk
 
     public static UniTask PlayAsyncInOutGame(MasterMysekaiCharacterTalk masterMysekaiTalk)
     {
-        // Async MoveNext: 5328 bytes, 335 blocks, 143 conditional branches.
+        // Async MoveNext: 5112 bytes, 329 blocks, 139 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x3
-        // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetCharacterUnitIdsFromCharacterGroupId x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.CreateAllCharacter2DModelList x1
+        // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.ResetTexts x1
+        // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.SetClickAreaInOutGame x1
+        // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.SetupOutGameCharacterList x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine..ctor x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.InitializeInOutGameAsync x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
@@ -909,11 +911,10 @@ class ScreenLayerMysekaiTalk
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.RemoveScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x5
-        // Async call: Sekai.UI.CustomTextMesh.SetText x2
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 5644 bytes total.
+        // Generated implementations: 5, 5428 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1141,8 +1142,8 @@ class ScreenLayerMysekaiTalk
 
     private void SetScreenShotMode(bool isScreenShotMode)
     {
-        // Generated implementations: 1, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 48 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1155,9 +1156,9 @@ class ScreenLayerMysekaiTalk
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiTalk.<>c__DisplayClass73_0>(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1228,8 +1229,8 @@ class ScreenLayerMysekaiTalk
 
     private void SetUIInScreenShotMode(bool shows, float delaySecond = 0)
     {
-        // Generated implementations: 1, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 48 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1238,9 +1239,9 @@ class ScreenLayerMysekaiTalk
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiTalk.<>c__DisplayClass74_0>(/* … */);
         if (x20 == 0) goto B10;
         UnresolvedCall();
         if (x0 == 0) goto B5;

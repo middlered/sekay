@@ -56,7 +56,7 @@ class FarAvatarGroup
     public void ChangePenlightColor(PenlightColorData colorData, float start, float end, float offset)
     {
         // Generated implementations: 1, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -64,9 +64,9 @@ class FarAvatarGroup
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.FarAvatarGroup.<>c__DisplayClass39_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B12;
         UnresolvedCall();
         UnityEngine.Random.InitState(/* … */);
@@ -83,7 +83,7 @@ class FarAvatarGroup
         // fcmp s0, s10
         if (ArmCondition.HI) goto B5;
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.FarAvatarGroup.<>c__DisplayClass39_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B12;
         UnresolvedCall();
         if (x0 == 0) goto B12;
@@ -104,8 +104,8 @@ class FarAvatarGroup
 
     public void ChangePenlightRandomColor(UnitType unitType, float start, float end, float offset)
     {
-        // Generated implementations: 1, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 172 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -113,9 +113,9 @@ class FarAvatarGroup
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.FarAvatarGroup.<>c__DisplayClass40_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B12;
         UnityEngine.Random.InitState(/* … */);
         if (x8 == 0) goto B12;
@@ -131,7 +131,7 @@ class FarAvatarGroup
         // fcmp s0, s10
         if (ArmCondition.HI) goto B5;
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.FarAvatarGroup.<>c__DisplayClass40_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B12;
         UnresolvedCall();
         if (x0 == 0) goto B12;
@@ -171,7 +171,7 @@ class FarAvatarGroup
         if (x8 == 0) goto B17;
         CP.GameObjectUtility.Instantiate(/* … */);
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.FarAvatarGroup.CloneAvatar>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B17;
         Core.VirtualLive.FarAvatarGroup.CloneAvatar.Setup(/* … */);
         if (x0 == 0) goto B17;
@@ -234,11 +234,14 @@ class FarAvatarGroup
         // cmp w8, w9
         if (ArmCondition.HS) goto B22;
         if (x22 == 0) goto B21;
-        Core.VirtualLive.FarBaseAvatar.Setup(/* … */);
+        _ = UnityEngine.Component.transform;
+        Utility.AvatarUtility.CreateRenderAvatar(/* … */);
+        Core.VirtualLive.FarBaseAvatar.SetupMesh(/* … */);
+        Core.VirtualLive.FarBaseAvatar.SetupAnimation(/* … */);
         if (x0 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.FarAvatarGroup.CloneAvatarGroup>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         UnresolvedCall();
@@ -260,7 +263,7 @@ class FarAvatarGroup
         UnityEngine.Transform.SetParent(/* … */);
         if (x0 == 0) goto B21;
         UnresolvedCall();
-        // cmp w23, #7
+        // cmp w24, #7
         if (ArmCondition.LT) goto B8;
         return;
 
@@ -279,20 +282,33 @@ class FarAvatarGroup
 
     B2:
         if (x0 == 0) goto B7;
+        goto B4;
+
+    B11:
+        if (w8 == 0) goto B16;
+
+    B12:
+        Core.VirtualLive.FarBaseAvatar.ChangeMotion(/* … */);
+        if (x0 == 0) goto B7;
 
     B4:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B17;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B7;
-        Core.VirtualLive.FarBaseAvatar.EndAdjustRhythm(/* … */);
-        if (x0 != 0) goto B4;
+        if (x22 == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+        goto B11;
+
+    B16:
+        UnresolvedCall();
+        goto B12;
+
+    B17:
+        return;
 
     B7:
         UnresolvedCall();
-
-    B8:
-        return;
     }
 
     public void FinishJumpMode()
@@ -438,8 +454,9 @@ class FarAvatarGroup
         if ((w8 & (1UL << 0)) != 0) goto B4;
         if (x0 == 0) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        Core.VirtualLive.FarBaseAvatar.BakeMesh(/* … */);
+        UnityEngine.SkinnedMeshRenderer.BakeMesh(/* … */);
         goto B4;
 
     B10:
@@ -710,7 +727,7 @@ class FarAvatarGroup
         // cmp w8, #1
         if (ArmCondition.NE) goto B9;
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.AutoOtherRoomAction>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B10;
         TailCall(Sekai.Core.VirtualLive.AutoOtherRoomAction.Setup);
@@ -735,8 +752,7 @@ class FarAvatarGroup
         // cmp w20, w8
         if (ArmCondition.GE) goto B8;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B7;
-        Core.VirtualLive.FarBaseAvatar.StartAdjustRhythm(/* … */);
+        if (x8 == 0) goto B7;
         if (x0 != 0) goto B4;
 
     B7:
@@ -787,8 +803,9 @@ class FarAvatarGroup
     private void Update()
     {
         Core.VirtualLive.FarAvatarGroup.UpdateJump(/* … */);
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.Core.VirtualLive.AutoOtherRoomAction.Update);
+        if (x19 == 0) goto B2;
+        Core.VirtualLive.AutoOtherRoomAction.PlayStamp(/* … */);
+        TailCall(Sekai.Core.VirtualLive.AutoOtherRoomAction.PlayItem);
 
     B2:
         return;

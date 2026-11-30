@@ -26,13 +26,13 @@ class SubmissionThumbnailView
 
     private UniTask<Texture2D> LoadThumbnailAsync(string path)
     {
-        // Async MoveNext: 1068 bytes, 51 blocks, 16 conditional branches.
+        // Async MoveNext: 1076 bytes, 51 blocks, 16 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitThumbnailTextureLoader..ctor x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitThumbnailTextureLoader.ExecuteAsync x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1160 bytes total.
+        // Generated implementations: 2, 1168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

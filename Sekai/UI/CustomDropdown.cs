@@ -144,10 +144,10 @@ class CustomDropdown
         if ((w0 & (1UL << 0)) != 0) goto B8;
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UI.CustomSelectableDefine.PlaySE(/* … */);
         TMPro.TMP_Dropdown.OnPointerClick(/* … */);
         UI.CustomDropdown.SetLayout(/* … */);

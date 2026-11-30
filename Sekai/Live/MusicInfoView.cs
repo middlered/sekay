@@ -17,9 +17,9 @@ class MusicInfoView
         UnresolvedCall();
     }
 
-    public void Play(float durationScale = 1, bool disableOnlyJacketOnFinish = false, float bgFadeoutDuration = 0, Action onFinish)
+    public void Play(float durationScale = 1, bool disableOnlyJacketOnFinish = false, float bgFadeoutDuration = 0, Action onFinish, Action onFinishViewGroupFade)
     {
-        // Generated implementations: 5, 1324 bytes total.
+        // Generated implementations: 6, 1460 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -29,6 +29,7 @@ class MusicInfoView
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B10;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B10;
@@ -54,14 +55,14 @@ class MusicInfoView
     public void PlayBackgroundAnimation(float delayTimeSec, float duration)
     {
         // Generated implementations: 1, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Live.MusicInfoView.<>c__DisplayClass17_0>(/* … */);
         if (x20 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();

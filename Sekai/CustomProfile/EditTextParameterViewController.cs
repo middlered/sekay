@@ -178,7 +178,9 @@ class EditTextParameterViewController
         UnresolvedCall();
         CallConstructor<CustomProfile.TextCommand>(/* … */);
         if (x20 == 0) goto B24;
-        CustomProfile.ScreenLayerCustomProfileCardEditor.ExecuteControlCommand(/* … */);
+        if (x0 == 0) goto B24;
+        CustomProfile.EditCommandController.Execute(/* … */);
+        CustomProfile.ScreenLayerCustomProfileCardEditor.UpdateUndoRedoStatus(/* … */);
 
     B8:
         if (x8 == 0) goto B24;

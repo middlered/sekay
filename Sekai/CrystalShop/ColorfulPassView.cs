@@ -174,7 +174,7 @@ class ColorfulPassView
         UnresolvedCall();
 
     B7:
-        if (x22 != 0) goto B11;
+        if (x22 != 0) goto B16;
         if (w9 != 0) goto B10;
         UnresolvedCall();
 
@@ -183,7 +183,7 @@ class ColorfulPassView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B16:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -393,8 +393,8 @@ class ColorfulPassView
         UnresolvedCall();
         UnresolvedCall();
         if (x21 == 0) goto B10;
-        if (x8 == 0) goto B10;
-        // cmp w8, #3
+        _ = CrystalShop.ColorfulPass.ColorfulPassCellView.SelectIndex;
+        // cmp w0, #3
         if (ArmCondition.HS) goto B11;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);

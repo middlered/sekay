@@ -5,7 +5,7 @@ class RoomIDCopyCompleteSubWindowDialog
 {
     public RoomIDCopyCompleteSubWindowDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.SubWindowDialog..ctor);
     }
 
     public static RoomIDCopyCompleteSubWindowDialog Create(Action onClose)

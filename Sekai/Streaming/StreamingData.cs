@@ -97,19 +97,54 @@ class StreamingData
 
     public virtual void Init()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if (w8 == 0) goto B13;
+
+    B7:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+
+    B8:
+        if (w9 == 0) goto B15;
+
+    B9:
+        // cmn w8, #1
+        if (ArmCondition.EQ) goto B16;
+
+    B10:
+        if (w9 == 0) goto B18;
+        return;
+
+    B12:
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B13:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B14:
+        UnresolvedCall();
+        if (w9 != 0) goto B9;
+
+    B15:
+        UnresolvedCall();
+        // cmn w8, #1
+        if (ArmCondition.NE) goto B10;
+
+    B16:
+        if (w9 != 0) goto B17;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
+    B17:
+        Streaming.StreamingCommon.InitBaseSequenceNo(/* … */);
+        return;
 
-    B4:
-        _ = Streaming.StreamingCommon.BaseSequenceNo;
+    B18:
+        UnresolvedCall();
         return;
     }
 
-    System_Object_array* Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array** values, const MethodInfo_1CA7DCC* method) // Native signature
+    System_Object_array* Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array** values, const MethodInfo_1CC4B20* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -141,7 +176,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    int32_t Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o** values, const MethodInfo_1CA7E8C* method) // Native signature
+    int32_t Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o** values, const MethodInfo_1CC4BE0* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -170,7 +205,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_1CA8028* method) // Native signature
+    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_1CC4D7C* method) // Native signature
     {
         if (x8 == 0) goto B3;
         // cmp w20, #1
@@ -217,7 +252,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array* values, const MethodInfo_1CA7F54* method) // Native signature
+    void Sekai_Streaming_StreamingData__ReadArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Object_array* values, const MethodInfo_1CC4CA8* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -321,7 +356,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, const MethodInfo_1CA8160* method) // Native signature
+    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, const MethodInfo_1CC4EB4* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -334,7 +369,7 @@ class StreamingData
         UnresolvedCall();
     }
 
-    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_1CA81B8* method) // Native signature
+    bool Sekai_Streaming_StreamingData__WriteArray_object_ (CP_Serialize_SerializableValueSet_o* valueSet, System_Collections_Generic_List_T__o* values, int32_t length, const MethodInfo_1CC4F0C* method) // Native signature
     {
         if (x8 == 0) goto B3;
         if (x22 != 0) goto B4;

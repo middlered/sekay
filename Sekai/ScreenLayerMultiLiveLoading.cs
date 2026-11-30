@@ -10,7 +10,8 @@ class ScreenLayerMultiLiveLoading
 
     private UniTask ExecuteMemberMultiLiveStartAPI()
     {
-        // Async MoveNext: 1684 bytes, 92 blocks, 36 conditional branches.
+        // Async MoveNext: 1716 bytes, 93 blocks, 36 conditional branches.
+        // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -18,10 +19,11 @@ class ScreenLayerMultiLiveLoading
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.get_IsMasterClient x1
+        // Async call: Sekai.MusicCollaborationUtility.CreateCollaborationMusicOutOfTermErrorHandler x1
         // Async call: Sekai.PostUserMultiLiveAPI..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1796 bytes total.
+        // Generated implementations: 3, 1828 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -264,7 +266,7 @@ class ScreenLayerMultiLiveLoading
 
     private void OnFinishMasterMultiLivePrepareAPI(APICore<MultiLiveRequest, MultiLiveResponse> apiCore)
     {
-        // Generated implementations: 2, 160 bytes total.
+        // Generated implementations: 2, 8 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -277,7 +279,7 @@ class ScreenLayerMultiLiveLoading
     B2:
         if (x20 == 0) goto B20;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B21;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B20;
         UnresolvedCall();
@@ -291,6 +293,12 @@ class ScreenLayerMultiLiveLoading
         if (x8 == 0) goto B20;
         if (x19 == 0) goto B20;
         TailCall(Sekai.MultiLive.MatchingRoom.SuccessPrepareAPI);
+
+    B21:
+        if (x8 == 0) goto B20;
+        MusicCollaborationUtility.IsCollaborationMusicOutOfTermError(/* … */);
+        if (w0 == 0) goto B11;
+        TailCall(Sekai.ScreenLayerMultiLiveLoading.OnInterruptionAPI);
 
     B11:
         if (w8 != 0) goto B13;
@@ -344,7 +352,7 @@ class ScreenLayerMultiLiveLoading
 
     private void OnFinishUserMultiLiveAPI(APICore<UserMultiLiveRequest, UserMultiLiveResponse> apiCore)
     {
-        // Generated implementations: 2, 160 bytes total.
+        // Generated implementations: 2, 8 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -354,11 +362,17 @@ class ScreenLayerMultiLiveLoading
     B2:
         if (x20 == 0) goto B16;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B17;
         if (x0 == 0) goto B16;
         _ = MultiLive.MultiLiveRoomMatchingController.MyPlayerStatusHandler;
         if (x0 == 0) goto B16;
         TailCall(Sekai.MultiLive.MyPlayerStatusHandler.SetPlayerStatusToInGameLiveReady);
+
+    B17:
+        if (x8 == 0) goto B16;
+        MusicCollaborationUtility.IsCollaborationMusicOutOfTermError(/* … */);
+        if (w0 == 0) goto B7;
+        TailCall(Sekai.ScreenLayerMultiLiveLoading.OnInterruptionAPI);
 
     B7:
         if (w8 != 0) goto B9;
@@ -449,10 +463,15 @@ class ScreenLayerMultiLiveLoading
 
     private void OnInterruptionAPI()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
         if (x0 == 0) goto B3;
         CallIndirect(x9);
         if (x0 == 0) goto B3;
         MultiLive.MultiLiveRoomMatchingController.LeaveRoom(/* … */);
+        Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus(/* … */);
         Multiplay.MultiLiveUtility.HideLoadScreen(/* … */);
         TailCall(Sekai.Multiplay.MultiLiveUtility.TransitionMultiRoomSelect);
 
@@ -514,6 +533,8 @@ class ScreenLayerMultiLiveLoading
         CallConstructor<System.Action>(/* … */);
         if (x21 == 0) goto B22;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        MusicCollaborationUtility.CreateCollaborationMusicOutOfTermErrorHandler(/* … */);
+        CP.API.APIUtility.SetErrorHandlingMessageChangeHandler(/* … */);
 
     B18:
         return;
@@ -531,6 +552,7 @@ class ScreenLayerMultiLiveLoading
     B22:
         UnresolvedCall();
         goto B34;
+        goto B28;
         goto B28;
         goto B28;
         goto B28;

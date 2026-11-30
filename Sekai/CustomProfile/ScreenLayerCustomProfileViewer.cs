@@ -90,8 +90,6 @@ class ScreenLayerCustomProfileViewer
 
     B9:
         if (x8 == 0) goto B20;
-
-    B10:
         if (x8 == 0) goto B107;
         if (x8 == 0) goto B70;
         if (x8 == 0) goto B70;
@@ -101,10 +99,10 @@ class ScreenLayerCustomProfileViewer
         if (x8 == 0) goto B70;
         // cmp x21, x8
         if (ArmCondition.NE) goto B34;
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B122;
         UnresolvedCall();
 
-    B19:
+    B122:
         CustomProfile.CustomProfileUtility.GetClientUserProfileData(/* … */);
         goto B33;
 
@@ -127,16 +125,17 @@ class ScreenLayerCustomProfileViewer
 
     B27:
         CP.LogUtility.LogError(/* … */);
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B123;
         UnresolvedCall();
 
-    B29:
+    B123:
         CustomProfile.CustomProfileUtility.GetClientUserProfileData(/* … */);
         UnresolvedCall();
         CallConstructor<CustomProfile.ProfileCardGroup>(/* … */);
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileViewer.BootArgs>(/* … */);
-        if (x20 == 0) goto B10;
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
 
     B30:
         if (w8 != 0) goto B32;
@@ -238,10 +237,10 @@ class ScreenLayerCustomProfileViewer
         _ = UnityEngine.RectTransform.rect;
         // fcmp s2, s0
         if (ArmCondition.PL) goto B83;
-        if (w8 != 0) goto B80;
+        if (w8 != 0) goto B125;
         UnresolvedCall();
 
-    B80:
+    B125:
         _ = UnityEngine.Screen.width;
         if (x0 == 0) goto B70;
         _ = CustomProfile.ProfileCardView.RectTransform;
@@ -311,10 +310,10 @@ class ScreenLayerCustomProfileViewer
         if (x8 == 0) goto B70;
         // cmp x22, x8
         if (ArmCondition.NE) goto B34;
-        if (w8 != 0) goto B115;
+        if (w8 != 0) goto B127;
         UnresolvedCall();
 
-    B115:
+    B127:
         CustomProfile.CustomProfileUtility.GetClientUserProfileData(/* … */);
         UnresolvedCall();
         goto B33;
@@ -342,38 +341,30 @@ class ScreenLayerCustomProfileViewer
 
     private IEnumerator OnBuildCoroutine(ProfileCardGroup source)
     {
-        // Generated implementations: 6, 1492 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 1848 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileViewer.<OnBuildCoroutine>d__40>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     private IEnumerator OnBuiltCardUnitCoroutine(int index, ProfileCardData profileCard)
     {
-        // Generated implementations: 8, 2500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 2476 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileViewer.<OnBuiltCardUnitCoroutine>d__41>(/* … */);
-        if (x22 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     protected override void OnExitScene()
@@ -564,13 +555,12 @@ class ScreenLayerCustomProfileViewer
     {
         if (x8 == 0) goto B7;
         if (x8 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileViewer.<OnBuildCoroutine>d__40>(/* … */);
-        if (x21 == 0) goto B7;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -584,7 +574,7 @@ class ScreenLayerCustomProfileViewer
 
     protected override void OnInitComponent()
     {
-        // Generated implementations: 8, 1144 bytes total.
+        // Generated implementations: 8, 1128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

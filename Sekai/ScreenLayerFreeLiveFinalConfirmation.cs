@@ -236,19 +236,20 @@ class ScreenLayerFreeLiveFinalConfirmation
         UnresolvedCall();
     }
 
-    private UniTask<bool> ExecuteAPIInternalAsync<T1, T2>(APICaller<T1, T2> api, Action<APICore<T1, T2>> onFinish, Action onSuccess)
+    private UniTask<bool> ExecuteAPIInternalAsync<T1, T2>(APICaller<T1, T2> api, Action<APICore<T1, T2>> onFinish, Action onSuccess, APICoreParam.ApiErrorHandlingMessageChangeHandler errorHandler)
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if (x8 != 0) goto B7;
         UnresolvedCall();
 
-    B5:
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -854,6 +855,7 @@ class ScreenLayerFreeLiveFinalConfirmation
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -862,14 +864,14 @@ class ScreenLayerFreeLiveFinalConfirmation
         UnresolvedCall();
         if (x21 == 0) goto B77;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B26;
+        if (ArmCondition.NE) goto B80;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B77;
         if (x8 == 0) goto B77;
         if (x8 == 0) goto B77;
         _ = TutorialManager.IsTutorial;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w24 == 0) goto B32;
+        if (w24 == 0) goto B89;
         if (x8 == 0) goto B77;
         System.Enum.ToString(/* … */);
         if (x0 == 0) goto B77;
@@ -911,28 +913,35 @@ class ScreenLayerFreeLiveFinalConfirmation
         if (x0 != 0) goto B69;
         goto B71;
 
-    B26:
-        if (w8 != 0) goto B28;
+    B80:
+        if (x8 == 0) goto B77;
+        MusicCollaborationUtility.IsCollaborationMusicOutOfTermError(/* … */);
+        if (w0 == 0) goto B26;
+        if (x8 == 0) goto B77;
+        if (x0 == 0) goto B77;
+        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
+        if (x8 == 0) goto B77;
+        if (x0 == 0) goto B77;
+        SoloLiveTransitionEffectContent.PlayButtonEffect(/* … */);
+        AutoLiveUtility.RemoveConsecutiveAutoLiveData(/* … */);
+        AutoLiveUtility.RemoveConsecutiveAutoLiveFrontScreen(/* … */);
+        if (w8 != 0) goto B87;
         UnresolvedCall();
 
-    B28:
-        LiveUtility.IsNotPublishMusicError(/* … */);
-        UnresolvedCall();
-        if (w22 == 0) goto B74;
-        CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
+    B87:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B77;
+        TailCall(Sekai.ScreenManager.ChangeUIScreen);
 
-    B31:
-        TailCall(Sekai.LiveUtility.OpenNotPublishMusicErrorDialog);
-
-    B32:
+    B89:
         if (x8 == 0) goto B77;
         System.Enum.ToString(/* … */);
         if (x0 == 0) goto B77;
         System.String.ToLower(/* … */);
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B77;
+        MusicCollaborationUtility.GetMusicCollaborationModeState(/* … */);
         UnresolvedCall();
         CallConstructor<FreeLiveBootData>(/* … */);
         if (x23 == 0) goto B77;
@@ -1021,6 +1030,21 @@ class ScreenLayerFreeLiveFinalConfirmation
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         return;
+
+    B26:
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        LiveUtility.IsNotPublishMusicError(/* … */);
+        UnresolvedCall();
+        if (w22 == 0) goto B74;
+        CallConstructor<System.Action>(/* … */);
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        TailCall(Sekai.LiveUtility.OpenNotPublishMusicErrorDialog);
 
     B74:
         CallConstructor<System.Action>(/* … */);
@@ -1423,11 +1447,11 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private UniTask<bool> PutDeckAPI(PutUserDeckRequest putUserDeckRequest, Action onSuccessCallback)
     {
-        // Async MoveNext: 804 bytes, 30 blocks, 9 conditional branches.
+        // Async MoveNext: 808 bytes, 30 blocks, 9 conditional branches.
         // Async call: Sekai.DeckListEditController.CreatePutUserDeckAPI x1
         // Async call: Sekai.ScreenLayerFreeLiveFinalConfirmation.ExecuteAPIInternalAsync<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 896 bytes total.
+        // Generated implementations: 2, 900 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1933,6 +1957,7 @@ class ScreenLayerFreeLiveFinalConfirmation
         ScreenLayerFreeLiveCellPhone.PlayTapEffect(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        MusicCollaborationUtility.CreateCollaborationMusicOutOfTermErrorHandler(/* … */);
         ScreenLayerFreeLiveFinalConfirmation.ExecuteAPIInternalAsync<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget<__Il2CppFullySharedGenericType>(/* … */);
         return;

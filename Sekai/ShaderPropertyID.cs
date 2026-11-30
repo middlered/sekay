@@ -5,7 +5,8 @@ class ShaderPropertyID
 {
     static ShaderPropertyID()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -167,7 +168,8 @@ class ShaderPropertyID
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
+        UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);
         UnityEngine.Shader.PropertyToID(/* … */);

@@ -744,14 +744,14 @@ class MysekaiMenuUIContent
         UnresolvedCall();
         // cmp w24, #2
         if (ArmCondition.NE) goto B5;
-        goto B6;
+        goto B9;
 
     B5:
 
-    B6:
+    B9:
         CallConstructor<System.Action>(/* … */);
-        if (x20 == 0) goto B8;
-        TailCall(Sekai.Mysekai.MysekaiCustomButton.RemoveAllAndAddListener);
+        if (x22 == 0) goto B8;
+        TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
     B8:
         UnresolvedCall();

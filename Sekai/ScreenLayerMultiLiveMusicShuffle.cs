@@ -1340,7 +1340,7 @@ class ScreenLayerMultiLiveMusicShuffle
 
     private IEnumerator Shuffle()
     {
-        // Generated implementations: 6, 2692 bytes total.
+        // Generated implementations: 6, 2856 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

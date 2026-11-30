@@ -37,19 +37,12 @@ class ScreenLayerRankLiveMatching
         if (ArmCondition.NE) goto B12;
         if (x0 == 0) goto B13;
         UnresolvedCall();
-        if (x19 == 0) goto B13;
+        if (x0 == 0) goto B13;
         // cmp w11, w10
         if (ArmCondition.LO) goto B13;
         // cmp x9, x8
         if (ArmCondition.NE) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        if (x0 == 0) goto B13;
-        UnresolvedCall();
-        UnresolvedCall();
-        return Result();
+        TailCall(Sekai.RankLive.Matching.MatchingState.get_CurrentState);
 
     B12:
         return Result();
@@ -80,6 +73,7 @@ class ScreenLayerRankLiveMatching
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -87,7 +81,7 @@ class ScreenLayerRankLiveMatching
         UnresolvedCall();
         if (x0 == 0) goto B57;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B11;
+        if (ArmCondition.LT) goto B60;
         // cmp x9, #8
         if (ArmCondition.HS) goto B6;
         goto B9;
@@ -96,7 +90,7 @@ class ScreenLayerRankLiveMatching
 
     B7:
         if (ArmCondition.NE) goto B7;
-        if (x11 == 0) goto B11;
+        if (x11 == 0) goto B60;
 
     B9:
 
@@ -104,7 +98,7 @@ class ScreenLayerRankLiveMatching
         // cmp x9, x10
         if (ArmCondition.NE) goto B10;
 
-    B11:
+    B60:
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -116,7 +110,7 @@ class ScreenLayerRankLiveMatching
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B57;
         if (x8 == 0) goto B57;
-        if (x27 == 0) goto B57;
+        if (x26 == 0) goto B57;
         if (x24 == 0) goto B57;
         _ = MasterMusicDifficulty.MusicDifficulty;
         System.Enum.ToString(/* … */);
@@ -125,8 +119,11 @@ class ScreenLayerRankLiveMatching
         if (x8 == 0) goto B57;
         if (x8 == 0) goto B57;
         UnresolvedCall();
+        CallConstructor<MasterMusicAllModel>(/* … */);
+        MusicCollaborationUtility.GetMusicCollaborationModeState(/* … */);
+        UnresolvedCall();
         CallConstructor<RankLiveBootData>(/* … */);
-        if (x25 == 0) goto B57;
+        if (x27 == 0) goto B57;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B57;
@@ -170,12 +167,8 @@ class ScreenLayerRankLiveMatching
         if (x0 == 0) goto B57;
         ScreenManager.AddScreen(/* … */);
         if (x8 == 0) goto B57;
-        if (x19 == 0) goto B57;
-        if (x8 == 0) goto B57;
-        Multiplay.MultiLiveUtility.RemoveStampScreen(/* … */);
-        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B57;
-        UnityEngine.GameObject.SetActive(/* … */);
+        RankLive.Matching.FinalConfirmationView.Hide(/* … */);
         if (x0 == 0) goto B57;
         RankLive.Matching.MatchingView.HideSearchView(/* … */);
         if (x8 == 0) goto B57;
@@ -210,12 +203,15 @@ class ScreenLayerRankLiveMatching
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2424 bytes, 135 blocks, 47 conditional branches.
+        // Async MoveNext: 2372 bytes, 135 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.DeckUtility.GetMainUserDeck x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.Add x4
+        // Async call: Sekai.RankLive.Matching.MatchingState..ctor x1
         // Async call: Sekai.RankLive.Matching.MatchingView.HideSearchView x1
+        // Async call: Sekai.RankLive.Matching.OtherScreenState..ctor x2
+        // Async call: Sekai.RankLive.Matching.TopState..ctor x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchSeasonImmediatelyBefore x1
         // Async call: Sekai.RankMatchUtility.GetMasterRankMatchSeasonInSession x1
         // Async call: Sekai.RankMatchUtility.TryGetPlayableTimeOf x1
@@ -228,7 +224,7 @@ class ScreenLayerRankLiveMatching
         // Async call: Sekai.TimeUtility.GetCurrentTimestamp x1
         // Async call: System.Action..ctor x2
         // Async call: System.Delegate.Combine x2
-        // Async call: System.Object..ctor x6
+        // Async call: System.Object..ctor x2
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
         // Async call: UnityEngine.CanvasGroup.set_blocksRaycasts x2
         // Async call: UnityEngine.Component.get_gameObject x2
@@ -236,7 +232,7 @@ class ScreenLayerRankLiveMatching
         // Async call: UnityEngine.Events.UnityEvent.AddListener x1
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 2516 bytes total.
+        // Generated implementations: 3, 2464 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -338,9 +334,10 @@ class ScreenLayerRankLiveMatching
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 2064 bytes, 143 blocks, 45 conditional branches.
+        // Async MoveNext: 2080 bytes, 143 blocks, 45 conditional branches.
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo x1
+        // Async call: Sekai.MusicCollaborationUtility.DownloadCollaborationToggleAssetBundleAsync x1
         // Async call: Sekai.RankLive.CommonView.Refresh x2
         // Async call: Sekai.RankLive.CommonView.RefreshForNotJoined x1
         // Async call: Sekai.RankMatchUtility.GetEventState x1
@@ -362,7 +359,7 @@ class ScreenLayerRankLiveMatching
         // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 3, 2244 bytes total.
+        // Generated implementations: 3, 2260 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -8,4 +8,9 @@ class OfficialStoreLinkValidator
         TailCall(Sekai.ClientConfig.Shop.get_IsValidOfficialStoreLinkForiOS);
     }
 
+    public static bool ShouldShowOfficialStoreLinkForHomeBanner()
+    {
+        TailCall(Sekai.ClientConfig.Shop.get_IsValidOfficialStoreLinkForHomeBanneriOS);
+    }
+
 }

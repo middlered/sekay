@@ -136,11 +136,15 @@ class LotteryResultView
 
     B47:
         if (x8 == 0) goto B69;
-        goto B53;
+        goto B75;
 
-    B49:
+    B73:
+        CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+        if (w8 == 0) goto B84;
         UnitUtility.GetUnitColor(/* … */);
-        if (x21 == 0) goto B69;
+        if (x22 == 0) goto B69;
+
+    B50:
 
     B51:
         CallIndirect(x9);
@@ -148,45 +152,53 @@ class LotteryResultView
     B52:
         if (x8 == 0) goto B69;
 
-    B53:
-        // cmp x22, x9
-        if (ArmCondition.GE) goto B68;
+    B75:
+        // cmp x23, x9
+        if (ArmCondition.GE) goto B85;
         if (w8 == 0) goto B57;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B52;
-        goto B58;
+        goto B76;
 
     B57:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B52;
 
-    B58:
-        _ = LotteryGame.MasterOmikuji.UnitType;
-        // cmp w0, #1
+    B76:
+        if ((w8 & (1UL << 0)) != 0) goto B78;
+        UnresolvedCall();
+
+    B78:
+        CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+        // cmp w8, #1
         if (ArmCondition.NE) goto B64;
         UnityEngine.ColorUtility.TryParseHtmlString(/* … */);
         if (w0 == 0) goto B64;
         if (x8 == 0) goto B69;
-        // cmp x22, x9
+        // cmp x23, x9
         if (ArmCondition.HS) goto B70;
         if (x0 == 0) goto B69;
         goto B51;
 
     B64:
         if (x8 == 0) goto B69;
-        // cmp x22, x9
+        // cmp x23, x9
         if (ArmCondition.HS) goto B70;
-        _ = LotteryGame.MasterOmikuji.UnitType;
-        if (w8 != 0) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
-        goto B49;
+        goto B73;
 
-    B68:
-        return;
+    B84:
+        UnresolvedCall();
+        UnitUtility.GetUnitColor(/* … */);
+        if (x22 != 0) goto B50;
 
     B69:
         UnresolvedCall();
+
+    B85:
+        return;
 
     B70:
         UnresolvedCall();

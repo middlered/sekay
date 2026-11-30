@@ -34,7 +34,7 @@ class VirtualLiveItemSelector
         System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<UnityEngine.MonoBehaviour>(/* … */);
+        CallConstructor<VirtualLiveSelectorBase>(/* … */);
         return Result();
 
     B4:
@@ -1563,7 +1563,7 @@ class VirtualLiveItemSelector
 
     B2:
         // cmp w8, #3
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B19;
         CallIndirect(x9);
         if (x8 == 0) goto B18;
         goto B13;
@@ -1590,7 +1590,7 @@ class VirtualLiveItemSelector
         if (ArmCondition.LT) goto B7;
         goto B16;
 
-    B15:
+    B19:
         VirtualLiveSelectorBase.RefreshList(/* … */);
 
     B16:
@@ -1704,7 +1704,7 @@ class VirtualLiveItemSelector
 
     public override void Setup()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1718,7 +1718,7 @@ class VirtualLiveItemSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();

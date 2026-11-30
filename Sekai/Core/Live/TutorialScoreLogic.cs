@@ -5,7 +5,8 @@ class TutorialScoreLogic
 {
     public TutorialScoreLogic(LiveBundleBuildData data)
     {
-        TailCall(Sekai.Core.Live.ScoreLogic..ctor);
+        CallConstructor<System.Object>(/* … */);
+        TailCall(Unresolved);
     }
 
     public override void Damage(INote noteInfo)

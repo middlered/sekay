@@ -248,7 +248,7 @@ class FriendInviteHostMissionContent
         if (x0 == 0) goto B65;
         MasterDataManager.GetMasterFriendInvitationCampaignMissionListInSession(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B67;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -257,9 +257,9 @@ class FriendInviteHostMissionContent
         if (x19 == 0) goto B65;
         TailJumpIndirect(x3);
 
-    B8:
+    B67:
         UnresolvedCall();
-        CallConstructor<FriendInviteHostMissionContent.<>c__DisplayClass11_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 == 0) goto B11;
         if (x22 != 0) goto B15;
         goto B12;
@@ -343,9 +343,12 @@ class FriendInviteHostMissionContent
         if (x0 == 0) goto B65;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x28 == 0) goto B65;
+        if (x8 == 0) goto B65;
         if (x0 == 0) goto B65;
-        // cmp w27, w8
-        FriendInviteMissionNode.Setup(/* … */);
+        _ = UnityEngine.GameObject.gameObject;
+        if (x0 == 0) goto B65;
+        // cmp w27, w21
+        UnityEngine.GameObject.SetActive(/* … */);
         if (w8 != 0) goto B43;
         UnresolvedCall();
 
@@ -362,9 +365,12 @@ class FriendInviteHostMissionContent
         if (x0 == 0) goto B65;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x28 == 0) goto B65;
+        if (x8 == 0) goto B65;
         if (x0 == 0) goto B65;
-        // cmp w27, w8
-        FriendInviteMissionNode.Setup(/* … */);
+        _ = UnityEngine.GameObject.gameObject;
+        if (x0 == 0) goto B65;
+        // cmp w27, w21
+        UnityEngine.GameObject.SetActive(/* … */);
         if (w8 != 0) goto B52;
         UnresolvedCall();
 
@@ -394,9 +400,12 @@ class FriendInviteHostMissionContent
     B61:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B65;
+        if (x9 == 0) goto B65;
         if (x0 == 0) goto B65;
-        // cmp w27, w8
-        FriendInviteMissionNode.Setup(/* … */);
+        _ = UnityEngine.GameObject.gameObject;
+        if (x0 == 0) goto B65;
+        // cmp w27, w20
+        UnityEngine.GameObject.SetActive(/* … */);
         System.Int32.ToString(/* … */);
         if (x19 == 0) goto B65;
         CallIndirect(x9);

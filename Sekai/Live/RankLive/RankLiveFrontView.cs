@@ -34,7 +34,7 @@ class RankLiveFrontView
 
     public override void CreateNotePool(Dictionary<ValueTuple<NoteCategory, NoteType>, int> notePoolCount)
     {
-        if (x8 == 0) goto B2;
+        if (x0 == 0) goto B2;
         TailCall(Sekai.Live.NotesViewManager.CreateNotePool);
 
     B2:
@@ -152,7 +152,7 @@ class RankLiveFrontView
 
     public override void MusicStart(float time)
     {
-        // Generated implementations: 7, 1684 bytes total.
+        // Generated implementations: 7, 1800 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -164,12 +164,13 @@ class RankLiveFrontView
         UnresolvedCall();
         CallConstructor<CP.Tween.Callback>(/* … */);
         CP.DelayCall.Reserve(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         Live.RankLive.RankLiveFrontView.UpdateDiffScoreColor(/* … */);
-        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B6;
+        _ = Live.MusicInfoView.AnimationDurationSec;
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(DG.Tweening.DOVirtual.DelayedCall);
@@ -208,6 +209,30 @@ class RankLiveFrontView
         TailCall(UnityEngine.Object.Destroy);
     }
 
+    private void OnFinishViewGroupFade()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x19 == 0) goto B8;
+        TailCall(Sekai.SoundManager.PlayIngameVoiceOneShot);
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
+    }
+
     public override void OnLoad()
     {
         Live.RankLive.RankLiveFrontView.SetupTapEffect(/* … */);
@@ -216,26 +241,12 @@ class RankLiveFrontView
 
     public override void OnUnload()
     {
-        if (x8 == 0) goto B7;
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 == 0) goto B6;
-
-    B3:
-        if (x19 == 0) goto B7;
-
-    B4:
-        TailCall(Sekai.AssetManager.Dispose);
-
-    B5:
-        UnresolvedCall();
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B3;
-
-    B6:
-        UnresolvedCall();
-        if (x19 != 0) goto B4;
+        if (x0 == 0) goto B7;
+        TapEffectView.Dispose(/* … */);
+        if (x0 == 0) goto B7;
+        Live.LiveResultView.Unload(/* … */);
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Core.Live.CollaborationComboVoicePlayer.Dispose);
 
     B7:
         UnresolvedCall();
@@ -421,7 +432,8 @@ class RankLiveFrontView
     public override void Setup(BaseLiveController baseController)
     {
         // Generated implementations: 2, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B66;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -441,8 +453,9 @@ class RankLiveFrontView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B66:
         Core.Live.LiveViewBase.Setup(/* … */);
+        if (x20 == 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B62;
@@ -452,7 +465,6 @@ class RankLiveFrontView
         UnresolvedCall();
         if (x0 == 0) goto B62;
         LifeView.Setup(/* … */);
-        if (x20 == 0) goto B62;
         if (x8 == 0) goto B62;
         if (x0 == 0) goto B62;
         ComboView.Setup(/* … */);
@@ -488,7 +500,7 @@ class RankLiveFrontView
         if (x0 == 0) goto B62;
         UnityEngine.Renderer.set_enabled(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Live.NotesViewManager>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B62;
         Live.NotesViewManager.Setup(/* … */);
@@ -609,6 +621,14 @@ class RankLiveFrontView
         if (x0 == 0) goto B62;
         if (x8 == 0) goto B62;
         AnotherCutInUtility.IsCutInEnable(/* … */);
+        if (x25 == 0) goto B62;
+        if (x8 == 0) goto B62;
+        UnresolvedCall();
+        // cmp w21, #1
+        CallConstructor<Core.Live.CollaborationComboVoicePlayer>(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B62;
+        // cmp w9, #1
         return;
 
     B62:
@@ -800,6 +820,8 @@ class RankLiveFrontView
 
     public override void UpdateCombo(LiveScore score)
     {
+        if (x0 == 0) goto B2;
+        Core.Live.CollaborationComboVoicePlayer.PlayComboVoice(/* … */);
         if (x0 == 0) goto B2;
         ComboView.Excute(/* … */);
         return;

@@ -123,7 +123,7 @@ class SiteEnvironmentBuilder
 
     public static UniTask SetupSiteEnvironment(SiteEnvironmentViewController viewController, SiteEnvironmentViewManager manager, MysekaiSiteView siteView, string siteName, int phenomenaId, Camera camera, CancellationToken ct)
     {
-        // Async MoveNext: 1548 bytes, 71 blocks, 30 conditional branches.
+        // Async MoveNext: 1544 bytes, 71 blocks, 30 conditional branches.
         // Async call: Sekai.Mysekai.SiteEnvironmentAssetBundleLoader.LoadEnvironmentDataAsync x1
         // Async call: Sekai.Mysekai.SiteEnvironmentBuilder.SetupRenderer x1
         // Async call: Sekai.Mysekai.SiteEnvironmentBuilder.SetupSiteEnvironment x1

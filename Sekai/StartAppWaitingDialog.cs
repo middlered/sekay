@@ -5,7 +5,7 @@ class StartAppWaitingDialog
 {
     public StartAppWaitingDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.SubWindowDialog..ctor);
     }
 
     public override void Open()

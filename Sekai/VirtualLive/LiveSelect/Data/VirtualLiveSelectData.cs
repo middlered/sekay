@@ -627,7 +627,7 @@ class VirtualLiveSelectData
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         VirtualLive.LiveSelect.Data.VirtualLiveSelectData.GetUserStreamingLiveTicket(/* … */);
         if (x21 == 0) goto B27;
-        // cmp w8, #5
+        // cmp w8, #6
         if (ArmCondition.NE) goto B23;
         if (x0 == 0) goto B26;
 

@@ -5,7 +5,7 @@ class MysekaiHousingCompetitionUtility
 {
     public static UniTask<SubmitInfoData> CreateSubmittedInfoData(int mysekaiHousingCompetitionId, CancellationToken ct)
     {
-        // Async MoveNext: 1456 bytes, 72 blocks, 22 conditional branches.
+        // Async MoveNext: 1464 bytes, 72 blocks, 22 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitInfoData.CreateEmpty x2
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitThumbnailTextureLoader..ctor x1
@@ -18,7 +18,7 @@ class MysekaiHousingCompetitionUtility
         // Async call: Sekai.UserMysekaiHousingCompetitionDataModel.get_ThumbnailPath x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1548 bytes total.
+        // Generated implementations: 2, 1556 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

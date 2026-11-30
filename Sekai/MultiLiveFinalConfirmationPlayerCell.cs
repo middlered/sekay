@@ -5,7 +5,7 @@ class MultiLiveFinalConfirmationPlayerCell
 {
     public MultiLiveFinalConfirmationPlayerCell()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.MultiLivePlayerCellBase..ctor);
     }
 
     public void PlayScreenInTween(float delay)
@@ -138,43 +138,40 @@ class MultiLiveFinalConfirmationPlayerCell
         MultiLive.PlayerInfo.PlayerEquals(/* … */);
         if (w0 == 0) goto B7;
         System.String.IsNullOrEmpty(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B24;
 
     B7:
         if (x0 == 0) goto B21;
         MultiLivePlayerCellCommonInfo.Setup(/* … */);
 
-    B9:
-        UnresolvedCall();
-        UnresolvedCall();
+    B24:
+        MultiLivePlayerCellBase.SetupPlayerInfo(/* … */);
         if (x8 == 0) goto B11;
-        goto B12;
+        goto B25;
 
     B11:
 
-    B12:
+    B25:
         MultiLivePlayerCellBase.SetupFrame(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B15;
         CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
-        if ((w21 & (1UL << 0)) != 0) goto B16;
+        if ((w21 & (1UL << 0)) != 0) goto B26;
 
     B14:
         MultiLiveFinalConfirmationPlayerCell.SetupSelectDifficulty(/* … */);
-        goto B19;
+        goto B16;
 
     B15:
         UnresolvedCall();
         CallConstructor<CardDeckCutOutViewDataBase>(/* … */);
         if ((w21 & (1UL << 0)) == 0) goto B14;
 
-    B16:
-        if (x0 == 0) goto B21;
-        UIPartsDifficultyReadyInfo.Hide(/* … */);
-        if (x0 == 0) goto B21;
-        UIPartsMultiLiveDifficulty.Hide(/* … */);
+    B26:
+        MultiLivePlayerCellBase.HideReady(/* … */);
+        MultiLivePlayerCellBase.HideSelectDifficulty(/* … */);
 
-    B19:
+    B16:
         if (x0 == 0) goto B21;
         MultiLivePlayerDeckCardView.Setup(/* … */);
         return;

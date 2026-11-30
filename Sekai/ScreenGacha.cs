@@ -267,7 +267,7 @@ class ScreenGacha
     public void ExecuteSpinGacha(int gachaBehaviorId)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -276,9 +276,9 @@ class ScreenGacha
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<ScreenGacha.<>c__DisplayClass31_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B18;
         if (x0 == 0) goto B18;
         _ = MasterGacha.GachaBehaviorsByGroupFilters;
@@ -538,7 +538,7 @@ class ScreenGacha
 
     private void OnCallBackResponcePutUserGachaAPI(APICore<UserGachaRequest, UserGachaResponse> param)
     {
-        // Async MoveNext: 2320 bytes, 138 blocks, 53 conditional branches.
+        // Async MoveNext: 2316 bytes, 138 blocks, 53 conditional branches.
         // Async call: AdjustManager.TrackEvent x1
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: CP.LogUtility.LogException x1
@@ -551,7 +551,7 @@ class ScreenGacha
         // Async call: Sekai.ScreenGacha.UpdateUserDataDisplay x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Int32.ToString x2
-        // Generated implementations: 4, 2508 bytes total.
+        // Generated implementations: 4, 2504 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -988,7 +988,7 @@ class ScreenGacha
 
     public void SetUp(MasterGachaModel model, GachaAssetMeta meta, int contentIndex)
     {
-        // Async MoveNext: 1824 bytes, 143 blocks, 47 conditional branches.
+        // Async MoveNext: 1800 bytes, 143 blocks, 47 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.AssetBundleNames.GetGachaLogoName x1
@@ -1010,7 +1010,7 @@ class ScreenGacha
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x2
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 2, 1836 bytes total.
+        // Generated implementations: 2, 1812 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1278,7 +1278,7 @@ class ScreenGacha
     private void ShowGiftNotSelectConfirmDialog()
     {
         // Generated implementations: 1, 188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1290,9 +1290,9 @@ class ScreenGacha
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<ScreenGacha.<>c__DisplayClass46_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -1315,8 +1315,8 @@ class ScreenGacha
 
     private void ShowGiftSelectConfirmationDialog(Nullable<int> selectResourceBoxId)
     {
-        // Generated implementations: 3, 644 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 640 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1340,9 +1340,9 @@ class ScreenGacha
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnresolvedCall();
-        CallConstructor<ScreenGacha.<>c__DisplayClass45_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B27;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -1360,7 +1360,7 @@ class ScreenGacha
         UnresolvedCall();
         if (w8 == 0) goto B26;
         UnresolvedCall();
-        CallConstructor<ScreenGacha.<>c__DisplayClass45_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B27;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1589,8 +1589,7 @@ class ScreenGacha
 
     public UniTask Unload()
     {
-        // Async MoveNext: 984 bytes, 60 blocks, 27 conditional branches.
-        // Async call: Sekai.ScreenGacha.Unload x1
+        // Async MoveNext: 1076 bytes, 62 blocks, 28 conditional branches.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -10,8 +10,9 @@ class MultiLivePlayerCellBase
 
     public void HideReady()
     {
+        if (x8 == 0) goto B2;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.UIPartsDifficultyReadyInfo.Hide);
+        TailCall(Sekai.UI.CustomImage.SetActive);
 
     B2:
         UnresolvedCall();

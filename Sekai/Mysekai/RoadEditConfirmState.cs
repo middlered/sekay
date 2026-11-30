@@ -105,21 +105,22 @@ class RoadEditConfirmState
 
     private UniTask DelayUpdateHUD()
     {
-        // Async MoveNext: 2004 bytes, 131 blocks, 48 conditional branches.
+        // Async MoveNext: 1928 bytes, 126 blocks, 45 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
-        // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x2
         // Async call: Sekai.Mysekai.RoadEditModel.GetSelectedFixtureCenterPosition x1
+        // Async call: Sekai.Mysekai.RoadEditModel.IsSingleTarget x1
+        // Async call: Sekai.Mysekai.RoadEditModel.get_PlanningDataList x1
         // Async call: Sekai.Mysekai.UpdateEditActionSelectorEventData..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.All<__Il2CppFullySharedGenericType> x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 3, 2076 bytes total.
+        // Generated implementations: 3, 2000 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

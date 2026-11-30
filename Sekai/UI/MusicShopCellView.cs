@@ -6,18 +6,18 @@ class MusicShopCellView
     public MusicShopCellView()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B4;
+        if (w8 == 0) goto B6;
 
-    B2:
-        TailCall(Sekai.UI.ButtonViewInteractionCellView..ctor);
+    B5:
+        TailCall(UnityEngine.MonoBehaviour..ctor);
 
     B3:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B5;
 
-    B4:
+    B6:
         UnresolvedCall();
-        TailCall(Sekai.UI.ButtonViewInteractionCellView..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void Awake()
@@ -108,29 +108,35 @@ class MusicShopCellView
 
     B2:
         if (x20 == 0) goto B14;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B15;
         if (w8 == 0) goto B12;
 
-    B5:
+    B15:
         UnresolvedCall();
-        CallConstructor<UI.UIPartsIconInfoView.ViewData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 == 0) goto B8;
-        if (x21 != 0) goto B9;
+        if (x21 != 0) goto B16;
         goto B14;
 
     B8:
         if (x21 == 0) goto B14;
 
-    B9:
+    B16:
         UnresolvedCall();
+        if (x20 == 0) goto B14;
+        UI.UIPartsIconInfoView.SetInfoText(/* … */);
         if (x0 == 0) goto B14;
-        UI.UIPartsIconInfoView.Setup(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B14;
-        TailCall(Sekai.UI.UIPartsIconInfoView.Show);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B14;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B12:
         if (x0 == 0) goto B14;
-        TailCall(Sekai.UI.UIPartsIconInfoView.Hide);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B14;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B14:
         UnresolvedCall();

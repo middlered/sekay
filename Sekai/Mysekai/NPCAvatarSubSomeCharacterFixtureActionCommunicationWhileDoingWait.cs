@@ -10,7 +10,7 @@ class NPCAvatarSubSomeCharacterFixtureActionCommunicationWhileDoingWait
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 2136 bytes, 140 blocks, 49 conditional branches.
+        // Async MoveNext: 2140 bytes, 140 blocks, 49 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: ImprovedLinq.All<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.NPCAvatarMoveExecutor.MoveAsync x1
@@ -18,7 +18,7 @@ class NPCAvatarSubSomeCharacterFixtureActionCommunicationWhileDoingWait
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.OperationCanceledException..ctor x3
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
-        // Generated implementations: 3, 2228 bytes total.
+        // Generated implementations: 3, 2232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

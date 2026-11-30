@@ -18,7 +18,7 @@ class LiveMissionPathItemData
 
     public override List<ShopBaseItemData.Setting> Create(UserShopItemResponse response)
     {
-        // Generated implementations: 2, 1672 bytes total.
+        // Generated implementations: 2, 1584 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

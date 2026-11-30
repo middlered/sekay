@@ -5,13 +5,13 @@ class BackNumberListModel
 {
     public BackNumberListModel(AssetBundleLoader assetBundleLoader)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -33,15 +33,9 @@ class BackNumberListModel
         FriendUtility.IsFriend(/* … */);
         Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListModel.IsSelf(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiHousingCompetition.BackNumber.List.CellSubmittedInfoViewData>(/* … */);
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiHousingCompetition.BackNumber.List.CellViewData>(/* … */);
         return Result();
 
     B4:
@@ -256,15 +250,9 @@ class BackNumberListModel
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B62;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiHousingCompetition.BackNumber.List.CellTopViewData>(/* … */);
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiHousingCompetition.BackNumber.List.CellViewData>(/* … */);
         if (x20 == 0) goto B62;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Insert(/* … */);
         if (w8 != 0) goto B36;
@@ -467,7 +455,7 @@ class BackNumberListModel
     B5:
         ColorUtility.Create(/* … */);
         if (x19 == 0) goto B12;
-        goto B11;
+        goto B13;
 
     B7:
         if (w8 != 0) goto B9;
@@ -478,7 +466,7 @@ class BackNumberListModel
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B12;
 
-    B11:
+    B13:
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListViewData.Refresh);
 
     B12:

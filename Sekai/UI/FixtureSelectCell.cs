@@ -171,13 +171,17 @@ class FixtureSelectCell
         Mysekai.UIPartsFixtureThumbnail.SetInnerTextColor(/* … */);
         if (w8 == 0) goto B19;
         if (x0 == 0) goto B22;
-        UI.UIPartsIconInfoView.Show(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B22;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B21;
         goto B22;
 
     B19:
         if (x0 == 0) goto B22;
-        UI.UIPartsIconInfoView.Hide(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B22;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B22;
 
     B21:
@@ -217,13 +221,17 @@ class FixtureSelectCell
         if (x19 == 0) goto B11;
         if (w8 == 0) goto B8;
         if (x0 == 0) goto B11;
-        UI.UIPartsIconInfoView.Show(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B11;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 != 0) goto B10;
         goto B11;
 
     B8:
         if (x0 == 0) goto B11;
-        UI.UIPartsIconInfoView.Hide(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B11;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B11;
 
     B10:

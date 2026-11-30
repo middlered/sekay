@@ -293,14 +293,13 @@ class InventoryPreview
 
     private UniTask SetFixture()
     {
-        // Async MoveNext: 3660 bytes, 256 blocks, 101 conditional branches.
+        // Async MoveNext: 3664 bytes, 256 blocks, 101 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterDataManager.GetMasterFixture x1
         // Async call: Sekai.MasterDataManager.GetMysekaiBlueprint x1
-        // Async call: Sekai.Mysekai.Inventory.DescriptionView.Init x1
-        // Async call: Sekai.Mysekai.Inventory.DescriptionView.SetSlideData x1
+        // Async call: Sekai.Mysekai.Inventory.DescriptionView.Setup x1
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.GenerateTagViewModels x1
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.RefreshNameText x1
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetPlant x1
@@ -315,7 +314,7 @@ class InventoryPreview
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x6
         // Async call: UnityEngine.Transform.get_parent x1
-        // Generated implementations: 2, 3672 bytes total.
+        // Generated implementations: 2, 3676 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -625,7 +624,7 @@ class InventoryPreview
 
     private UniTask SetTool()
     {
-        // Async MoveNext: 1640 bytes, 119 blocks, 46 conditional branches.
+        // Async MoveNext: 1648 bytes, 119 blocks, 46 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.MasterDataManager.GetMysekaiBlueprint x1
         // Async call: Sekai.MasterDataManager.GetMysekaiTool x1
@@ -636,7 +635,7 @@ class InventoryPreview
         // Async call: Sekai.UI.UITextureLoader.Unload x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x5
-        // Generated implementations: 2, 1652 bytes total.
+        // Generated implementations: 2, 1660 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -715,12 +714,14 @@ class InventoryPreview
 
     private UniTask SetupPreviewAsync()
     {
-        // Async MoveNext: 1816 bytes, 107 blocks, 45 conditional branches.
+        // Async MoveNext: 1596 bytes, 103 blocks, 43 conditional branches.
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
+        // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetFixture x1
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetItem x1
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetMaterial x1
-        // Generated implementations: 2, 1828 bytes total.
+        // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetTool x1
+        // Generated implementations: 2, 1608 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

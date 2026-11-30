@@ -6,7 +6,7 @@ class GeneralTalkCategoryMysekaiPageCellData
     public GeneralTalkCategoryMysekaiPageCellData(CharacterArchiveMysekaiCharacterTalkData talkData, IReadOnlyDictionary<int, Character2DModel> character2DModels)
     {
         // Generated implementations: 1, 184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -14,9 +14,9 @@ class GeneralTalkCategoryMysekaiPageCellData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Mysekai.GeneralTalkCategoryMysekaiPageCellData.<>c__DisplayClass20_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B16;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);

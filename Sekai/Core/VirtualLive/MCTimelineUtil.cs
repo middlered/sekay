@@ -3076,15 +3076,15 @@ class MCTimelineUtil
         if ((w9 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B37;
-        goto B38;
+        goto B128;
 
     B36:
-        if ((w9 & (1UL << 0)) != 0) goto B38;
+        if ((w9 & (1UL << 0)) != 0) goto B128;
 
     B37:
         UnresolvedCall();
 
-    B38:
+    B128:
         UnresolvedCall();
         UnresolvedCall();
         Core.VirtualLive.PerformerModel.SetupMotion(/* … */);
@@ -3108,15 +3108,15 @@ class MCTimelineUtil
         if ((w9 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B49;
-        goto B50;
+        goto B129;
 
     B48:
-        if ((w9 & (1UL << 0)) != 0) goto B50;
+        if ((w9 & (1UL << 0)) != 0) goto B129;
 
     B49:
         UnresolvedCall();
 
-    B50:
+    B129:
         UnresolvedCall();
         UnresolvedCall();
         Core.VirtualLive.PerformerModel.SetupFacial(/* … */);
@@ -3139,15 +3139,15 @@ class MCTimelineUtil
         if ((w9 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B60;
-        goto B61;
+        goto B130;
 
     B59:
-        if ((w9 & (1UL << 0)) != 0) goto B61;
+        if ((w9 & (1UL << 0)) != 0) goto B130;
 
     B60:
         UnresolvedCall();
 
-    B61:
+    B130:
         UnresolvedCall();
         UnresolvedCall();
         Core.VirtualLive.PerformerModel.SetupFootMotion(/* … */);

@@ -85,12 +85,12 @@ class NotFixOpponentState
 
     public void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B21;
         if (x19 == 0) goto B21;
@@ -169,13 +169,15 @@ class NotFixOpponentState
 
     private UniTask RecoverToTopState()
     {
-        // Async MoveNext: 1592 bytes, 104 blocks, 44 conditional branches.
+        // Async MoveNext: 1364 bytes, 96 blocks, 39 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
-        // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo x3
+        // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo x1
+        // Async call: Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.ChangeStateTo x2
+        // Async call: Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.PlayNotFixedOpponentNoticeView x1
         // Async call: Sekai.RankMatchUtility.IsCurrentlyPlayableInSession x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1612 bytes total.
+        // Generated implementations: 3, 1384 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -189,13 +191,19 @@ class NotFixOpponentState
 
     private void SafeDisconnect()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        _ = RankLive.Realtime.RankMatchRoomMatchingController.Exist;
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (w8 == 0) goto B21;
+
+    B17:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B22;
+
+    B18:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B13;
         UnresolvedCall();
@@ -210,14 +218,24 @@ class NotFixOpponentState
 
     B9:
         UnresolvedCall();
-        goto B12;
+        goto B23;
 
-    B10:
+    B20:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B17;
+
+    B21:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+
+    B22:
         return;
 
     B11:
 
-    B12:
+    B23:
         TailJumpIndirect(x4);
 
     B13:

@@ -5,7 +5,7 @@ class TechnicScoreLogic
 {
     public TechnicScoreLogic(LiveBundleBuildData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -13,8 +13,9 @@ class TechnicScoreLogic
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        CallConstructor<Core.Live.ScoreLogic>(/* … */);
+    B15:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -53,13 +54,14 @@ class TechnicScoreLogic
 
     public TechnicScoreLogic(LiveBundleBuildData data, Action<NoteResult, int> onCalculatedScore)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        CallConstructor<Core.Live.ScoreLogic>(/* … */);
+    B8:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -113,10 +115,10 @@ class TechnicScoreLogic
 
     public override void CalculateScore(INote note, bool dropOut = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B2:
+    B21:
         Core.Live.ScoreLogic.CalculateScore(/* … */);
         Core.Live.ScoreLogic.CalculateAddScore(/* … */);
         if (x20 == 0) goto B20;

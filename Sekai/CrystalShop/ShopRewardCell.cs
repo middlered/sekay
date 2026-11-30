@@ -28,6 +28,8 @@ class ShopRewardCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B26;
@@ -35,19 +37,21 @@ class ShopRewardCell
         UIPartsIcon.Setup(/* … */);
         if (x8 == 0) goto B26;
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B8;
-        if (x21 == 0) goto B26;
-        // cmp x8, #0
-        goto B10;
+        if ((w0 & (1UL << 0)) != 0) goto B33;
+        if (x8 == 0) goto B26;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B33;
+        if (x8 == 0) goto B26;
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B35;
 
-    B8:
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x21 == 0) goto B26;
-
-    B10:
+    B33:
+        if (x0 == 0) goto B26;
+        // cmp x9, #0
         CallIndirect(x9);
         if (x8 == 0) goto B26;
+
+    B11:
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B20;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -81,6 +85,13 @@ class ShopRewardCell
 
     B25:
         return;
+
+    B35:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x21 == 0) goto B26;
+        CallIndirect(x9);
+        if (x8 != 0) goto B11;
 
     B26:
         UnresolvedCall();

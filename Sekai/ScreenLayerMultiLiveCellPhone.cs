@@ -182,7 +182,9 @@ class ScreenLayerMultiLiveCellPhone
     protected override void OnExited()
     {
         if (x0 == 0) goto B2;
-        TailCall(Sekai.SoloLiveTransitionEffectContent.Dispose);
+        SoloLiveTransitionEffectContent.Dispose(/* … */);
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CollaborationModeToggle.Dispose);
 
     B2:
         UnresolvedCall();
@@ -195,7 +197,7 @@ class ScreenLayerMultiLiveCellPhone
 
     protected override void OnInitComponent()
     {
-        return;
+        TailCall(Sekai.MusicCollaborationUtility.DownloadCollaborationToggleAssetBundleAsync);
     }
 
     protected override void OnScreenStart()
@@ -349,6 +351,10 @@ class ScreenLayerMultiLiveCellPhone
         CallConstructor<CommonButtonContent.EnableButtonInfo>(/* … */);
         if (x0 == 0) goto B23;
         CommonButtonContent.Setup(/* … */);
+        if (x0 == 0) goto B23;
+        CollaborationModeToggle.Setup(/* … */);
+        if (x0 == 0) goto B23;
+        CollaborationModeToggle.SwitchIsTouchable(/* … */);
         TailJumpIndirect(x3);
 
     B23:
@@ -456,6 +462,15 @@ class ScreenLayerMultiLiveCellPhone
     {
         if (x0 == 0) goto B2;
         TailCall(Sekai.SoloLiveTransitionEffectContent.Setup);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void SwitchCollaborationToggleContent(bool isTouchable)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CollaborationModeToggle.SwitchIsTouchable);
 
     B2:
         UnresolvedCall();

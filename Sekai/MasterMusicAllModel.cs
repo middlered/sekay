@@ -5,13 +5,15 @@ class MasterMusicAllModel
 {
     public MasterMusicAllModel(MasterMusicAll masterMusicAll)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B4;
+        if (x20 == 0) goto B4;
+        UnresolvedCall();
+        MasterMusicAllModel.GetMasterCollaborationModeModel(/* … */);
         TailCall(Unresolved);
 
     B4:
@@ -189,6 +191,40 @@ class MasterMusicAllModel
         return Result();
     }
 
+    private MasterCollaborationModeModel GetMasterCollaborationModeModel()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B14;
+        if (w8 == 0) goto B13;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B14;
+        if (x0 == 0) goto B14;
+        MasterDataManager.GetMasterLimitedTimeMusic(/* … */);
+        if (x0 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B13;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B14;
+        MasterDataManager.GetMasterCollaborationMode(/* … */);
+        if (x0 == 0) goto B13;
+        UnresolvedCall();
+        CallConstructor<MasterCollaborationModeModel>(/* … */);
+
+    B12:
+        return Result();
+
+    B13:
+        return Result();
+
+    B14:
+        UnresolvedCall();
+    }
+
     public MasterMusicDifficultyModel GetMasterMusicDifficulty(MusicDifficulty difficulty)
     {
         // Generated implementations: 1, 40 bytes total.
@@ -281,9 +317,20 @@ class MasterMusicAllModel
         UnresolvedCall();
     }
 
+    public MasterCollaborationModeModel get_CollaborationMode()
+    {
+        return Result();
+    }
+
     public bool get_ExistsAppend()
     {
         TailCall(Sekai.MasterMusicAllModel.ExistDifficulty);
+    }
+
+    public bool get_ExistsCollaborationMode()
+    {
+        // cmp x8, #0
+        return Result();
     }
 
     public bool get_ExistsMultipleMusicVocals()

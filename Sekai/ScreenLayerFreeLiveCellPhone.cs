@@ -97,7 +97,9 @@ class ScreenLayerFreeLiveCellPhone
     protected override void OnExited()
     {
         if (x0 == 0) goto B2;
-        TailCall(Sekai.SoloLiveTransitionEffectContent.Dispose);
+        SoloLiveTransitionEffectContent.Dispose(/* … */);
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CollaborationModeToggle.Dispose);
 
     B2:
         UnresolvedCall();
@@ -114,7 +116,7 @@ class ScreenLayerFreeLiveCellPhone
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B21;
         if (x0 == 0) goto B20;
         _ = UnityEngine.Transform.position;
         if (x21 == 0) goto B20;
@@ -146,8 +148,9 @@ class ScreenLayerFreeLiveCellPhone
         UnityEngine.Transform.set_localPosition(/* … */);
         ScreenLayerFreeLiveCellPhone.ContentsFadeIn(/* … */);
 
-    B19:
+    B21:
         CallIndirect(x9);
+        MusicCollaborationUtility.DownloadCollaborationToggleAssetBundleAsync(/* … */);
         UnresolvedCall();
         return;
 
@@ -320,6 +323,8 @@ class ScreenLayerFreeLiveCellPhone
         CallConstructor<System.Action>(/* … */);
         if (x23 == 0) goto B36;
         CellPhoneTournamentContentView.Initialize(/* … */);
+        if (x0 == 0) goto B36;
+        CollaborationModeToggle.Hide(/* … */);
         // cmp w22, #4
         if (ArmCondition.HI) goto B20;
         TailJumpIndirect(x10);
@@ -373,7 +378,7 @@ class ScreenLayerFreeLiveCellPhone
     {
         if (x0 == 0) goto B13;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x20 == 0) goto B13;
+        if (x19 == 0) goto B13;
         if (x0 == 0) goto B13;
         JacketContent.SetupMusicSelect(/* … */);
         if (x8 == 0) goto B13;
@@ -391,7 +396,9 @@ class ScreenLayerFreeLiveCellPhone
         if (x0 == 0) goto B13;
         UIPartsMusicDifficultyLabel.Setup(/* … */);
         if (x0 == 0) goto B13;
-        TailCall(Sekai.UIPartsMusicDifficultyLabel.Show);
+        UIPartsMusicDifficultyLabel.Show(/* … */);
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.CollaborationModeToggle.Setup);
 
     B13:
         UnresolvedCall();
@@ -562,12 +569,14 @@ class ScreenLayerFreeLiveCellPhone
     private void SetupSoloLiveFinalConfirm(ScreenLayerFreeLiveCellPhone.MusicSelectData musicSelectData, LiveType liveType)
     {
         ScreenLayerFreeLiveCellPhone.SetupFinalConfirm(/* … */);
-        if (x20 == 0) goto B5;
+        if (x19 == 0) goto B5;
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
         ScoreRankContent.Show(/* … */);
         if (x0 == 0) goto B5;
-        TailCall(Sekai.ScoreRankContent.SetMusicData);
+        ScoreRankContent.SetMusicData(/* … */);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.CollaborationModeToggle.Setup);
 
     B5:
         UnresolvedCall();

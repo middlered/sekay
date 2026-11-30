@@ -64,10 +64,10 @@ class AvatarManager
         MasterDataManager.GetMasterPenlightColor(/* … */);
         UnresolvedCall();
         CallConstructor<MasterPenlightColorModel>(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         CallConstructor<Core.VirtualLive.PenlightColorData>(/* … */);
         if (x0 == 0) goto B7;
         Core.VirtualLive.FarAvatarGroup.ChangePenlightColor(/* … */);

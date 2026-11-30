@@ -14,7 +14,7 @@ class PaidVirtualLivePlayController
         if (x8 == 0) goto B10;
         if (x9 == 0) goto B10;
         if (x9 == 0) goto B10;
-        // cmp w9, #5
+        // cmp w9, #6
         if (ArmCondition.EQ) goto B9;
         if (x0 == 0) goto B10;
         TailCall(Sekai.Core.VirtualLive.VirtualLiveAPIManager.ExecutePaidCheerMessageAPI);
@@ -36,7 +36,7 @@ class PaidVirtualLivePlayController
         if (x8 == 0) goto B8;
         if (x9 == 0) goto B8;
         if (x9 == 0) goto B8;
-        // cmp w9, #5
+        // cmp w9, #6
         if (ArmCondition.EQ) goto B7;
         if (x0 == 0) goto B8;
         Core.VirtualLive.VirtualLiveAPIManager.ExecutePaidCheerPointAPI(/* … */);
@@ -95,7 +95,7 @@ class PaidVirtualLivePlayController
         if (x8 == 0) goto B9;
         if (x8 == 0) goto B9;
         if (x8 == 0) goto B9;
-        // cmp w8, #5
+        // cmp w8, #6
         if (ArmCondition.NE) goto B6;
 
     B5:
@@ -216,7 +216,7 @@ class PaidVirtualLivePlayController
         if (x8 == 0) goto B13;
         if (x9 == 0) goto B13;
         if (x9 == 0) goto B13;
-        // cmp w9, #5
+        // cmp w9, #6
         if (ArmCondition.EQ) goto B4;
         if (x0 == 0) goto B13;
         Core.VirtualLive.VirtualLiveAPIManager.ExecutePaidCheerPointAPI(/* … */);

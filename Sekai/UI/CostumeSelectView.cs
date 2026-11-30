@@ -5,7 +5,7 @@ class CostumeSelectView
 {
     public CostumeSelectView()
     {
-        TailCall(Sekai.UI.CostumeSelectViewBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void CreateListView(UnityAction<int, int, GameObject> onCreateCell, int count)
@@ -118,8 +118,11 @@ class CostumeSelectView
 
     public void UpdateSelectedCostumeInfo(SelectedCostumeView.ViewModel viewModel)
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.UI.SelectedCostumeView.SetUp);
+        if (x21 == 0) goto B2;
+        if (x1 == 0) goto B2;
+        UI.SelectedCostumeView.SetThumbnail(/* … */);
+        UI.SelectedCostumeView.SetThumbnail(/* … */);
+        TailCall(Sekai.UI.SelectedCostumeView.SetThumbnail);
 
     B2:
         UnresolvedCall();

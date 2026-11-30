@@ -45,7 +45,7 @@ class CustomScrollRect
         if (x0 == 0) goto B12;
         _ = UnityEngine.RectTransform.rect;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.CustomScrollRect.ReachedEdgeData>(/* … */);
         if (w8 == 0) goto B8;
         if (x20 == 0) goto B12;
         // fcmp s1, s0

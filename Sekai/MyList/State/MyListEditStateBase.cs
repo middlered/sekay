@@ -412,8 +412,9 @@ class MyListEditStateBase
         if (x0 == 0) goto B8;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         if (x8 == 0) goto B8;
+        if (x9 == 0) goto B8;
         if (x0 == 0) goto B8;
-        MyList.MusicMyListInfoContent.GetCurrentMyListName(/* … */);
+        CallIndirect(x9);
         TailCall(Sekai.UserMusicMyListService.PutMusicMyList);
 
     B8:

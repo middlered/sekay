@@ -27,14 +27,7 @@ class LobbyPlayerController
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        UnresolvedCall();
-        CallConstructor<UnityEngine.AI.NavMeshPath>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.PlayerControllerBase>(/* … */);
         UnresolvedCall();
         return Result();
 
@@ -44,17 +37,17 @@ class LobbyPlayerController
 
     private void ChangeBGMAisac(string targetAisac)
     {
-        // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 40 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.LobbyPlayerController.<>c__DisplayClass29_0>(/* … */);
         if (x20 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -101,7 +94,7 @@ class LobbyPlayerController
         if (w8 == 0) goto B12;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (w8 == 0) goto B12;
-        if (w8 == 0) goto B19;
+        if (w8 == 0) goto B22;
 
     B12:
         if ((w8 & (1UL << 0)) != 0) goto B14;
@@ -120,7 +113,7 @@ class LobbyPlayerController
         if (w8 == 0) goto B16;
         return;
 
-    B19:
+    B22:
         SuperVirtualLive.PlayerControllerBase.ChangeStatus(/* … */);
         if (x0 == 0) goto B21;
         CallIndirect(x9);
@@ -172,22 +165,15 @@ class LobbyPlayerController
 
     private bool IsAvailableSpeed()
     {
+        SuperVirtualLive.PlayerControllerBase.CalcSpeedValue(/* … */);
         // fcmp s0, s1
         return Result();
     }
 
     private bool IsBanMoveMotion()
     {
-        if (x8 == 0) goto B6;
-        if (w9 == 0) goto B3;
-        return Result();
-
-    B3:
-        if (x0 == 0) goto B5;
-        TailCall(DG.Tweening.TweenExtensions.IsPlaying);
-
-    B5:
-        return Result();
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.SuperVirtualLive.PlayerView.get_IsFloating);
 
     B6:
         UnresolvedCall();
@@ -195,19 +181,14 @@ class LobbyPlayerController
 
     protected override StateBehaviour MoveState()
     {
-        // Generated implementations: 2, 2604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 2384 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<SuperVirtualLive.StateBehaviour>(/* … */);
+    B8:
+        SuperVirtualLive.PlayerControllerBase.MoveState(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B6;
@@ -242,16 +223,16 @@ class LobbyPlayerController
 
     protected override StateBehaviour PadMoveState()
     {
-        // Generated implementations: 2, 1864 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1764 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.LobbyPlayerController.<>c__DisplayClass23_0>(/* … */);
         if (x19 == 0) goto B5;
         UnresolvedCall();
         SuperVirtualLive.PlayerControllerBase.PadMoveState(/* … */);
@@ -271,39 +252,25 @@ class LobbyPlayerController
 
     public void ReadyForLive()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B37;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        if (x8 == 0) goto B37;
+    B6:
         if (x0 == 0) goto B37;
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w8 & (1UL << 31)) != 0) goto B12;
+        _ = SuperVirtualLive.PlayerView.IsSittingBench;
+        if (w0 == 0) goto B16;
         if (x8 == 0) goto B37;
         if (x8 == 0) goto B37;
         if (x0 == 0) goto B37;
         SuperVirtualLive.PlayerNotifyProperty<__Il2CppFullySharedGenericType>.Set(/* … */);
 
-    B12:
-        if (x20 == 0) goto B37;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
-        UnresolvedCall();
-
-    B15:
-        if (x8 == 0) goto B37;
+    B16:
         if (x0 == 0) goto B37;
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w8 & (1UL << 31)) != 0) goto B22;
+        _ = SuperVirtualLive.PlayerView.IsSittingSwing;
+        if (w0 == 0) goto B22;
         if (x8 == 0) goto B37;
         if (x8 == 0) goto B37;
         if (x0 == 0) goto B37;
@@ -312,7 +279,7 @@ class LobbyPlayerController
     B22:
         if (x0 == 0) goto B37;
         _ = SuperVirtualLive.PlayerView.IsSitting;
-        if ((w0 & (1UL << 0)) != 0) goto B29;
+        if ((w0 & (1UL << 0)) != 0) goto B44;
         if (x8 == 0) goto B37;
         if (x8 == 0) goto B37;
         if (x0 == 0) goto B37;
@@ -322,13 +289,13 @@ class LobbyPlayerController
         // cmp x21, x8
         if (ArmCondition.NE) goto B31;
 
-    B29:
+    B44:
         return;
 
     B30:
         UnresolvedCall();
         // cmp x21, x8
-        if (ArmCondition.EQ) goto B29;
+        if (ArmCondition.EQ) goto B44;
 
     B31:
         if (x8 == 0) goto B37;
@@ -347,12 +314,12 @@ class LobbyPlayerController
 
     protected override StateBehaviour ReadyState()
     {
-        // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 180 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         SuperVirtualLive.PlayerControllerBase.ReadyState(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -400,11 +367,11 @@ class LobbyPlayerController
 
     public override void Setup(PlayerView playerView)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         SuperVirtualLive.PlayerControllerBase.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);

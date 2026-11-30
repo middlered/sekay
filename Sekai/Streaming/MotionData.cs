@@ -5,28 +5,37 @@ class MotionData
 {
     static MotionData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
-        CallConstructor<Streaming.Signature>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        CallConstructor<System.Object>(/* … */);
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        Streaming.Signature.AddSignature(/* … */);
         TailCall(Unresolved);
     }
 
     public MotionData(CompressType compress = (CompressType)2)
     {
-        TailCall(Sekai.Streaming.StreamingData..ctor);
+        CallConstructor<System.Object>(/* … */);
+        return Result();
     }
 
     public override void AddTime(long ticks)
     {
-        Streaming.StreamingData.AddTime(/* … */);
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B20;
         // cmp x10, #0
         // ccmp w10, #1, #8, ne
-        if (ArmCondition.LT) goto B9;
+        if (ArmCondition.LT) goto B20;
         // cmp x9, #4
         if (ArmCondition.HS) goto B4;
         goto B7;
@@ -35,35 +44,27 @@ class MotionData
 
     B5:
         if (ArmCondition.NE) goto B5;
-        if (x11 == 0) goto B9;
+        if (x11 == 0) goto B20;
 
     B7:
 
     B8:
         if (ArmCondition.NE) goto B8;
 
-    B9:
-        if (x8 == 0) goto B16;
-        // cmp x21, #0
-        // ccmp w21, #1, #8, ne
-        if (ArmCondition.LT) goto B16;
+    B20:
+        if (x9 == 0) goto B24;
+        // cmp x8, #0
+        // ccmp w8, #1, #8, ne
+        if (ArmCondition.LT) goto B24;
 
-    B12:
-        if (x8 == 0) goto B17;
-        // cmp w22, w9
-        if (ArmCondition.HS) goto B18;
-        if (x0 == 0) goto B17;
-        Streaming.CharacterData.AddTime(/* … */);
-        // cmp w21, w22
-        if (ArmCondition.NE) goto B12;
+    B22:
+        if (x10 == 0) goto B17;
+        if (ArmCondition.NE) goto B22;
 
-    B16:
+    B24:
         return;
 
     B17:
-        UnresolvedCall();
-
-    B18:
         UnresolvedCall();
     }
 
@@ -91,6 +92,7 @@ class MotionData
     {
         if (x1 == 0) goto B2;
         CP.Serialize.SerializableValueSet.WriteLongArray(/* … */);
+        if (x1 == 0) goto B2;
         TailCall(Sekai.Streaming.StreamingData.WriteArray);
 
     B2:

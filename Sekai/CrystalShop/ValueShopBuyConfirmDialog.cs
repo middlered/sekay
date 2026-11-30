@@ -8,6 +8,46 @@ class ValueShopBuyConfirmDialog
         TailCall(Sekai.Common2ButtonDialog..ctor);
     }
 
+    private string FormatAnnotationText(string originalText, out bool isNewlineAdded)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
+        if (w0 == 0) goto B4;
+        goto B13;
+
+    B4:
+        if (x19 == 0) goto B14;
+
+    B6:
+
+    B7:
+        // cmp w23, w28
+        if (ArmCondition.GT) goto B11;
+        // cmp w8, #0
+        System.String.Substring(/* … */);
+        if (x24 == 0) goto B14;
+        TMPro.TMP_Text.GetPreferredValues(/* … */);
+        // fcmp s0, s1
+        if (ArmCondition.LT) goto B7;
+        goto B6;
+
+    B11:
+        if ((w22 & (1UL << 31)) != 0) goto B13;
+        System.String.Substring(/* … */);
+        System.String.Substring(/* … */);
+        TailCall(System.String.Concat);
+
+    B13:
+        return Result();
+
+    B14:
+        UnresolvedCall();
+    }
+
     private void OnClickSpecifiedCommercialTransactionLawArticle12()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -178,7 +218,7 @@ class ValueShopBuyConfirmDialog
 
     public override void Setup(ShopBaseItemData.Setting setting)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -188,22 +228,32 @@ class ValueShopBuyConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B62:
         UnresolvedCall();
         if (x19 == 0) goto B61;
-        // cmp w8, #2
-        if (ArmCondition.NE) goto B5;
+        // cmp w8, #0xa
+        // ccmp w8, #0, #4, ls
+        if (ArmCondition.EQ) goto B66;
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
-        goto B6;
+        if (x0 != 0) goto B7;
+        goto B61;
 
-    B5:
-
-    B6:
+    B66:
         if (x0 == 0) goto B61;
+
+    B7:
         UI.CustomTextMesh.SetActive(/* … */);
         if (x0 == 0) goto B61;
         _ = UnityEngine.RectTransform.sizeDelta;
         if (w21 == 0) goto B11;
+        if (x0 == 0) goto B61;
+        TMPro.TMP_Text.set_fontSizeMax(/* … */);
+        CrystalShop.ValueShopBuyConfirmDialog.FormatAnnotationText(/* … */);
+        if (w8 != 0) goto B9;
+        if (x0 == 0) goto B61;
+        TMPro.TMP_Text.set_fontSizeMax(/* … */);
+
+    B9:
         if (x0 == 0) goto B61;
         UI.CustomTextMesh.SetText(/* … */);
         goto B12;
@@ -233,6 +283,10 @@ class ValueShopBuyConfirmDialog
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
         if (x21 == 0) goto B61;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
+        if (x0 == 0) goto B61;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B61;
+        UnityEngine.GameObject.SetActive(/* … */);
         // cmp w8, #1
         if (ArmCondition.NE) goto B33;
         if (x0 == 0) goto B61;
@@ -262,9 +316,8 @@ class ValueShopBuyConfirmDialog
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B61;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B61;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        goto B60;
+        if (x0 != 0) goto B58;
+        goto B61;
 
     B38:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -289,11 +342,7 @@ class ValueShopBuyConfirmDialog
         // cmp w22, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B61;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B61;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B61;
-        goto B59;
+        goto B76;
 
     B52:
         System.Int32.ToString(/* … */);
@@ -304,15 +353,11 @@ class ValueShopBuyConfirmDialog
         // cmp w22, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B61;
+
+    B58:
+
+    B76:
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B61;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B61;
-
-    B59:
-        UnityEngine.GameObject.SetActive(/* … */);
-
-    B60:
         CrystalShop.ValueShopBuyConfirmDialog.SetBalloon(/* … */);
         return;
 

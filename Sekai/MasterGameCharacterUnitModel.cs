@@ -6,59 +6,23 @@ class MasterGameCharacterUnitModel
     public MasterGameCharacterUnitModel(MasterGameCharacterUnit master)
     {
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B25;
+        if (x20 == 0) goto B34;
         UnresolvedCall();
-        if (x20 == 0) goto B26;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
+        if (x0 == 0) goto B8;
+        _ = MasterGameCharacterUnit.UnitType;
+        if (x0 == 0) goto B8;
+        _ = MasterGameCharacterUnit.SkinColor;
+        if (x0 == 0) goto B8;
+        _ = MasterGameCharacterUnit.SkinShadowColor1;
+        if (x0 == 0) goto B8;
+        _ = MasterGameCharacterUnit.SkinShadowColor2;
+        if (x0 == 0) goto B8;
+        _ = MasterGameCharacterUnit.Color;
 
-    B4:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (x20 == 0) goto B26;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        ColorUtility.Create(/* … */);
-        if (x20 == 0) goto B26;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        if (w8 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        ColorUtility.Create(/* … */);
-        if (x20 == 0) goto B26;
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        if (w8 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        ColorUtility.Create(/* … */);
-        if (x20 == 0) goto B26;
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        if (w8 != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
-        ColorUtility.Create(/* … */);
-
-    B25:
+    B34:
         return Result();
 
-    B26:
+    B8:
         UnresolvedCall();
     }
 

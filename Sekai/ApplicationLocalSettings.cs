@@ -74,6 +74,8 @@ class ApplicationLocalSettings
         UnresolvedCall();
         ApplicationLocalSettings.SetupCharacterCostumeFilterSettingData(/* … */);
         UnresolvedCall();
+        ApplicationLocalSettings.SetupMysekaiFixtureShopFilterSettingData(/* … */);
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
@@ -486,8 +488,11 @@ class ApplicationLocalSettings
     B8:
         if (x8 == 0) goto B41;
 
+    B111:
+        if (x8 == 0) goto B112;
+
     B9:
-        if (x8 == 0) goto B42;
+        if (x8 == 0) goto B113;
 
     B10:
         if (x8 == 0) goto B43;
@@ -609,15 +614,20 @@ class ApplicationLocalSettings
         ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B110;
-        if (x8 != 0) goto B9;
+        if (x8 != 0) goto B111;
 
     B41:
         ApplicationLocalSettings.CreateCardSortFilterSettingData(/* … */);
         UnresolvedCall();
+        if (x8 != 0) goto B9;
+
+    B112:
+        ApplicationLocalSettings.SetupCharacterCostumeFilterSettingData(/* … */);
+        UnresolvedCall();
         if (x8 != 0) goto B10;
 
-    B42:
-        ApplicationLocalSettings.SetupCharacterCostumeFilterSettingData(/* … */);
+    B113:
+        ApplicationLocalSettings.SetupMysekaiFixtureShopFilterSettingData(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B11;
 
@@ -1120,6 +1130,49 @@ class ApplicationLocalSettings
         UnresolvedCall();
     }
 
+    private MysekaiFixtureShopFilterSettingData SetupMysekaiFixtureShopFilterSettingData()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B13;
+        if (x8 == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+
+    B5:
+        if (w8 == 0) goto B11;
+
+    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B7:
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        return Result();
+
+    B9:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+
+    B10:
+        UnresolvedCall();
+        if (w8 != 0) goto B6;
+
+    B11:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        goto B8;
+
+    B13:
+        UnresolvedCall();
+    }
+
     private SortFilterSettingData SetupSupportDeckEditSortFilterSettingData()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1513,6 +1566,11 @@ class ApplicationLocalSettings
     }
 
     public Dictionary<MysekaiFixtureFilteredData.SearchTargetType, MysekaiFixtureFilteredData> get_MysekaiFixtureFilteredData()
+    {
+        return Result();
+    }
+
+    public MysekaiFixtureShopFilterSettingData get_MysekaiFixtureShopFilterConfig()
     {
         return Result();
     }
@@ -2435,6 +2493,11 @@ class ApplicationLocalSettings
     }
 
     public void set_MysekaiFixtureFilteredData(Dictionary<MysekaiFixtureFilteredData.SearchTargetType, MysekaiFixtureFilteredData> value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_MysekaiFixtureShopFilterConfig(MysekaiFixtureShopFilterSettingData value)
     {
         TailCall(Unresolved);
     }

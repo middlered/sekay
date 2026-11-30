@@ -3,10 +3,10 @@ namespace Sekai;
 
 class LiveMusicData
 {
-    public LiveMusicData(int musicId, string difficulty, int vocalId, string liveType)
+    public LiveMusicData(int musicId, string difficulty, int vocalId, string liveType, LiveMusicData.CollaborationModeState collaboModeState)
     {
         // Generated implementations: 2, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -20,10 +20,10 @@ class LiveMusicData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B42:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B11;
+        if (x23 == 0) goto B11;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -48,14 +48,16 @@ class LiveMusicData
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<MasterMusicAllModel>(/* … */);
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B9:
+    B43:
         MusicUtility.GetPlayLevelScore(/* … */);
         UnresolvedCall();
+        LiveMusicData.GetMasterCollaborationMode(/* … */);
+        UnresolvedCall();
 
-    B10:
+    B44:
         return Result();
 
     B11:
@@ -93,6 +95,7 @@ class LiveMusicData
         goto B33;
         goto B33;
         goto B33;
+        goto B33;
 
     B33:
         // cmp w1, #1
@@ -108,7 +111,7 @@ class LiveMusicData
 
     B37:
         CP.LogUtility.LogException(/* … */);
-        goto B10;
+        goto B44;
 
     B38:
         UnresolvedCall();
@@ -122,7 +125,50 @@ class LiveMusicData
         UnresolvedCall();
     }
 
+    private MasterCollaborationModeModel GetMasterCollaborationMode(MasterMusicAll musicAll)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B13;
+        if (w8 == 0) goto B12;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B13;
+        if (x0 == 0) goto B13;
+        MasterDataManager.GetMasterLimitedTimeMusic(/* … */);
+        if (x0 == 0) goto B11;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B12;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B13;
+        MasterDataManager.GetMasterCollaborationMode(/* … */);
+        if (x0 == 0) goto B12;
+        UnresolvedCall();
+        CallConstructor<MasterCollaborationModeModel>(/* … */);
+
+    B11:
+        return Result();
+
+    B12:
+        return Result();
+
+    B13:
+        UnresolvedCall();
+    }
+
+    public LiveMusicData.CollaborationModeState get_CollaboModeState()
+    {
+        return Result();
+    }
+
     public MasterMusicCollaboration get_Collaboration()
+    {
+        return Result();
+    }
+
+    public MasterCollaborationModeModel get_CollaborationMode()
     {
         return Result();
     }
@@ -153,7 +199,17 @@ class LiveMusicData
         return Result();
     }
 
+    private void set_CollaboModeState(LiveMusicData.CollaborationModeState value)
+    {
+        return;
+    }
+
     public void set_Collaboration(MasterMusicCollaboration value)
+    {
+        TailCall(Unresolved);
+    }
+
+    private void set_CollaborationMode(MasterCollaborationModeModel value)
     {
         TailCall(Unresolved);
     }

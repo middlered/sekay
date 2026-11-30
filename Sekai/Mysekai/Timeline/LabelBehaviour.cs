@@ -45,7 +45,7 @@ class LabelBehaviour
     public override void OnBehaviourPlay(Playable playable, FrameData info)
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,9 +54,9 @@ class LabelBehaviour
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Timeline.LabelBehaviour.<>c__DisplayClass6_0>(/* … */);
         UnityEngine.Playables.PlayableBehaviour.OnBehaviourPlay(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
@@ -70,7 +70,7 @@ class LabelBehaviour
 
     B6:
         if (x0 == 0) goto B11;
-        Mysekai.Timeline.LabelTrack.SetReferences(/* … */);
+        Mysekai.Timeline.LabelTrack.RefreshBindings(/* … */);
         UnityEngine.Playables.PlayableExtensions.GetGraph<__Il2CppFullySharedGenericStructType>(/* … */);
         UnityEngine.Playables.PlayableGraph.GetRootPlayable(/* … */);
         UnityEngine.Playables.PlayableExtensions.GetTime<__Il2CppFullySharedGenericStructType>(/* … */);

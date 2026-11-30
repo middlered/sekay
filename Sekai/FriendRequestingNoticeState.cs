@@ -5,31 +5,35 @@ class FriendRequestingNoticeState
 {
     public FriendRequestingNoticeState(ScreenLayerInsertNoti owner, float animeWaitTimeSec, float checkedAnimeWaitTimeSec)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<InsertNoticeStateBase>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         return Result();
     }
 
     private UniTask AnimeAsync(CancellationToken cancelToken, int createTaskCount)
     {
-        // Async MoveNext: 7028 bytes, 551 blocks, 203 conditional branches.
+        // Async MoveNext: 6372 bytes, 531 blocks, 190 conditional branches.
         // Async call: CP.Extensions.StringExtensions.ChangeNonBreakingSpace x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.FriendRequestNoticeCell.Refresh x1
+        // Async call: Sekai.FriendRequestNoticeCell.SetEnableButton x3
+        // Async call: Sekai.FriendRequestNoticeCell.get_RequestTextLength x1
+        // Async call: Sekai.InsertNoticeRoot.PlayInAnime x2
+        // Async call: Sekai.InsertNoticeRoot.PlayOutAnime x2
         // Async call: Sekai.ScreenLayerInsertNoti.GotoNextState x1
         // Async call: Sekai.ScreenLayerInsertNoti.RegisterWaitTimeSecAsync x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
-        // Async call: Sekai.UI.CustomTextMesh.get_Text x1
         // Async call: Sekai.UI.UIPartsMarquee.Init x1
         // Async call: Sekai.WordingManager.Get x2
         // Async call: System.Action..ctor x2
@@ -43,11 +47,10 @@ class FriendRequestingNoticeState
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: System.String.Trim x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x4
-        // Async call: UnityEngine.Behaviour.set_enabled x6
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.GameObject.get_activeSelf x2
-        // Generated implementations: 4, 7144 bytes total.
+        // Generated implementations: 4, 6488 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -129,9 +132,8 @@ class FriendRequestingNoticeState
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B47;
         if (x8 == 0) goto B47;
-        if (x8 == 0) goto B47;
         if (x0 == 0) goto B47;
-        UI.CustomTextMesh.SetText(/* … */);
+        OtherNoticeCountCell.Refresh(/* … */);
 
     B28:
         if (x8 == 0) goto B47;
@@ -284,12 +286,18 @@ class FriendRequestingNoticeState
 
     private void OnRequestApproveOrRejectAnime(CancellationToken cancelToken, int index, bool approve)
     {
-        // Async MoveNext: 8592 bytes, 587 blocks, 220 conditional branches.
+        // Async MoveNext: 7704 bytes, 571 blocks, 209 conditional branches.
         // Async call: CP.SystemUtility.SafeCallback x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Sekai.FriendRequestNoticeCell.EnableApproveContent x1
+        // Async call: Sekai.FriendRequestNoticeCell.EnableRejectContent x1
+        // Async call: Sekai.FriendRequestNoticeCell.SetEnableButton x1
         // Async call: Sekai.FriendUtility.ApprovalRequestAsync x1
         // Async call: Sekai.FriendUtility.RejectRequestAsync x1
         // Async call: Sekai.FriendUtility.TryFriendAPIErrorProcessAsync<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x2
+        // Async call: Sekai.InsertNoticeRoot.MoveAnime x1
+        // Async call: Sekai.InsertNoticeRoot.PlayInAnime x2
+        // Async call: Sekai.InsertNoticeRoot.PlayOutAnime x2
         // Async call: Sekai.ScreenLayerInsertNoti.CancelFriendNotice x1
         // Async call: Sekai.ScreenLayerInsertNoti.PauseCalcWaitTime x1
         // Async call: Sekai.ScreenLayerInsertNoti.RegisterWaitTimeSecAsync x1
@@ -303,11 +311,9 @@ class FriendRequestingNoticeState
         // Async call: System.Object..ctor x1
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x3
-        // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.Component.get_transform x2
-        // Async call: UnityEngine.GameObject.SetActive x4
         // Async call: UnityEngine.Transform.get_position x2
-        // Generated implementations: 3, 8792 bytes total.
+        // Generated implementations: 3, 7904 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

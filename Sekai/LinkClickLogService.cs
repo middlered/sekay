@@ -10,7 +10,7 @@ class LinkClickLogService
 
     private UniTask PostMusicLinkClickLogInternalAsync(int musicId, LinkClickLogService.MusicVideoLinkMusicType musicType)
     {
-        // Async MoveNext: 1732 bytes, 90 blocks, 37 conditional branches.
+        // Async MoveNext: 1728 bytes, 90 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -20,7 +20,7 @@ class LinkClickLogService
         // Async call: System.Enum.ToString x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 4, 1856 bytes total.
+        // Generated implementations: 4, 1908 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -57,7 +57,7 @@ class LinkClickLogService
 
     private UniTaskVoid PostRecommendStoryLinkClickLogInternalAsync(StoryType storyType, int storyId)
     {
-        // Async MoveNext: 1604 bytes, 81 blocks, 32 conditional branches.
+        // Async MoveNext: 1600 bytes, 81 blocks, 32 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -67,7 +67,7 @@ class LinkClickLogService
         // Async call: System.Enum.ToString x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 4, 1728 bytes total.
+        // Generated implementations: 4, 1780 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

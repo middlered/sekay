@@ -879,6 +879,71 @@ class MusicUtility
         UnresolvedCall();
     }
 
+    public static bool CheckLimitedTimeMusicExpiredAndShowDialog(int musicId, Action onExpired)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B19;
+        MasterDataManager.GetMasterLimitedTimeMusic(/* … */);
+        if (x0 == 0) goto B7;
+        if (w8 == 0) goto B8;
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        TimeUtility.IsWithinTime(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B9;
+
+    B6:
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        TimeUtility.IsWithinTime(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B9:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B19;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        if (w8 == 0) goto B15;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B16;
+
+    B14:
+        return Result();
+
+    B15:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B14;
+
+    B16:
+        if (x19 == 0) goto B19;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B19;
+        UnityEngine.Object.set_name(/* … */);
+        return Result();
+
+    B19:
+        UnresolvedCall();
+    }
+
     public static string ConvertNamesTextToMultiLineText(string namesStr)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -4481,6 +4546,58 @@ class MusicUtility
         return Result();
 
     B49:
+        UnresolvedCall();
+    }
+
+    public static bool IsValidRandomPickMusic(MasterMusicAll musicAll, long currentTime)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        if (w8 == 0) goto B7;
+        TimeUtility.IsPassedTime(/* … */);
+        if (w0 != 0) goto B8;
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+        TimeUtility.IsPassedTime(/* … */);
+        if (w0 == 0) goto B6;
+
+    B8:
+        if (w8 == 0) goto B18;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B20;
+        if (x0 == 0) goto B20;
+        MasterDataManager.GetMasterLimitedTimeMusic(/* … */);
+        if (x0 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B19;
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        TimeUtility.IsWithinTime(/* … */);
+        if (w0 == 0) goto B6;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B20;
+        MasterDataManager.GetMasterCollaborationMode(/* … */);
+        // cmp x0, #0
+        return Result();
+
+    B18:
+        return Result();
+
+    B19:
+        return Result();
+
+    B20:
         UnresolvedCall();
     }
 

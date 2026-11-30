@@ -29,7 +29,7 @@ class UIPartsGroupMusicDifficultyClearStatus
         if (ArmCondition.LT) goto B9;
         goto B6;
 
-    B5:
+    B11:
         MusicUtility.GetClearStatus(/* … */);
         MusicDifficultyClearStatusInfo.Setup(/* … */);
         // cmp w23, w8
@@ -37,9 +37,9 @@ class UIPartsGroupMusicDifficultyClearStatus
 
     B6:
         if (x20 == 0) goto B10;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
-        goto B5;
+        goto B11;
 
     B9:
         return;
@@ -50,18 +50,26 @@ class UIPartsGroupMusicDifficultyClearStatus
 
     public void Setup(MusicViewDataBase viewData)
     {
-        if (x20 == 0) goto B6;
+        if (x22 == 0) goto B6;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B5;
+        if (x1 == 0) goto B14;
+        if (ArmCondition.LT) goto B15;
 
-    B3:
-        if (x0 == 0) goto B6;
+    B11:
+        if (x20 == 0) goto B6;
+        MusicViewDataBase.GetClearStatus(/* … */);
         MusicDifficultyClearStatusInfo.Setup(/* … */);
-        // cmp w21, w8
-        if (ArmCondition.LT) goto B3;
+        // cmp w23, w8
+        if (ArmCondition.LT) goto B11;
+        goto B15;
 
-    B5:
+    B14:
+        if (ArmCondition.GE) goto B16;
+
+    B15:
         return;
+
+    B16:
 
     B6:
         UnresolvedCall();

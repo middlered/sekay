@@ -289,7 +289,7 @@ class ScoreLogic
 
     B2:
         // fcmp s0, s1
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B18;
         goto B7;
 
     B4:
@@ -300,34 +300,20 @@ class ScoreLogic
         UnresolvedCall();
         // fcmp s0, s1
         if (w8 == 0) goto B14;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B18;
 
     B7:
         UnresolvedCall();
 
-    B8:
+    B18:
         // fcmp s0, s1
         CallIndirect(x9);
-        if (x21 == 0) goto B13;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B13;
-
-    B11:
-        if (x0 == 0) goto B16;
-        CallIndirect(x9);
-        // cmp x22, x8
-        if (ArmCondition.LT) goto B11;
-
-    B13:
-        return;
+        TailCall(Sekai.Core.Live.LiveViewExt.UpdateScore);
 
     B14:
         UnresolvedCall();
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B18;
         goto B7;
-
-    B16:
-        UnresolvedCall();
     }
 
     public virtual void Continue(float time)
@@ -338,17 +324,7 @@ class ScoreLogic
     B2:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x8 == 0) goto B9;
-        if (x20 == 0) goto B8;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B8;
-
-    B6:
-        if (x0 == 0) goto B9;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B6;
-
-    B8:
+        Core.Live.LiveViewExt.UpdateLife(/* … */);
         return;
 
     B9:
@@ -523,7 +499,7 @@ class ScoreLogic
 
     B63:
         // cmp w23, #1
-        if (ArmCondition.GE) goto B77;
+        if (ArmCondition.GE) goto B102;
         goto B82;
 
     B65:
@@ -539,37 +515,24 @@ class ScoreLogic
 
     B70:
         UnresolvedCall();
-        goto B72;
+        goto B99;
 
     B71:
 
-    B72:
+    B99:
         CallIndirect(x8);
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (w8 == 0) goto B75;
-        // cmp w23, #1
-        if (ArmCondition.GE) goto B76;
-        goto B82;
-
-    B75:
+        if (w8 != 0) goto B101;
         UnresolvedCall();
+
+    B101:
         // cmp w23, #1
         if (ArmCondition.LT) goto B82;
-
-    B76:
         // fcmp s1, s0
         if (ArmCondition.MI) goto B82;
 
-    B77:
-        if (x19 == 0) goto B82;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B82;
-
-    B80:
-        if (x0 == 0) goto B98;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B80;
+    B102:
+        Core.Live.LiveViewExt.UpdateLife(/* … */);
 
     B82:
         return;
@@ -745,29 +708,18 @@ class ScoreLogic
 
     public virtual void LifeRecovery(int recoveryValue)
     {
-        if (x8 == 0) goto B12;
-        if (w8 == 0) goto B3;
-
-    B2:
+        if (x9 == 0) goto B12;
+        if (w9 == 0) goto B16;
         return;
 
-    B3:
-        // cmp w19, #1
-        if (ArmCondition.LT) goto B6;
-        if (x8 == 0) goto B12;
-        // cmp w9, w8
+    B16:
+        // cmp w1, #1
+        if (ArmCondition.LT) goto B19;
+        if (x9 == 0) goto B12;
+        // cmp w8, w9
 
-    B6:
-        if (x20 == 0) goto B2;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B2;
-
-    B9:
-        if (x0 == 0) goto B12;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B9;
-        goto B2;
+    B19:
+        TailCall(Sekai.Core.Live.LiveViewExt.UpdateLife);
 
     B12:
         UnresolvedCall();
@@ -852,17 +804,7 @@ class ScoreLogic
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B32;
-        if (x19 == 0) goto B31;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B31;
-
-    B29:
-        if (x0 == 0) goto B32;
-        CallIndirect(x9);
-        // cmp x20, x8
-        if (ArmCondition.LT) goto B29;
-
-    B31:
+        Core.Live.LiveViewExt.SetupScore(/* … */);
         return;
 
     B32:
@@ -1359,26 +1301,18 @@ class ScoreLogic
         _ = Live.NoteBase.Result;
         // cmp w0, #6
         if (ArmCondition.LT) goto B7;
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B16;
         goto B8;
 
     B7:
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B16;
 
     B8:
         UnresolvedCall();
 
-    B9:
+    B16:
         System.Math.Max(/* … */);
-        if (x19 == 0) goto B14;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B14;
-
-    B12:
-        if (x0 == 0) goto B15;
-        CallIndirect(x9);
-        // cmp x20, x8
-        if (ArmCondition.LT) goto B12;
+        Core.Live.LiveViewExt.UpdateCombo(/* … */);
 
     B14:
         return;
@@ -1405,17 +1339,17 @@ class ScoreLogic
     B10:
         _ = Live.NoteBase.Result;
         // cmp w0, #3
-        if (ArmCondition.LT) goto B19;
+        if (ArmCondition.LT) goto B27;
         _ = Live.NoteBase.Result;
         // cmp w0, #6
-        if (ArmCondition.GT) goto B19;
+        if (ArmCondition.GT) goto B27;
         _ = Live.NoteBase.Description;
         // cmp w0, #4
         if (ArmCondition.EQ) goto B16;
         // cmp w0, #2
         if (ArmCondition.EQ) goto B17;
         // cmp w0, #1
-        if (ArmCondition.NE) goto B19;
+        if (ArmCondition.NE) goto B27;
         goto B18;
 
     B16:
@@ -1425,19 +1359,8 @@ class ScoreLogic
 
     B18:
 
-    B19:
-        if (x20 == 0) goto B24;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B24;
-
-    B22:
-        if (x0 == 0) goto B25;
-        CallIndirect(x9);
-        // cmp x21, x8
-        if (ArmCondition.LT) goto B22;
-
-    B24:
-        return;
+    B27:
+        TailCall(Sekai.Core.Live.LiveViewExt.JudgmentNote);
 
     B25:
         UnresolvedCall();

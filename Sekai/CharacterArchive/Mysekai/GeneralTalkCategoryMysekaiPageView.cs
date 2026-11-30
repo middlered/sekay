@@ -24,7 +24,7 @@ class GeneralTalkCategoryMysekaiPageView
 
     public void HideCells()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 92 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 

@@ -44,7 +44,7 @@ class StageNode
 
     public override void OnLoad(RuntimeMusicVideoData runtimeMvData, MusicVideoData mvData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B233;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -76,7 +76,7 @@ class StageNode
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B233:
         if (x24 == 0) goto B172;
         Core.StageFactory.LoadBaseStage(/* … */);
         if (w8 == 0) goto B5;
@@ -90,7 +90,7 @@ class StageNode
         CallIndirect(x9);
         if (x0 == 0) goto B173;
         _ = UnityEngine.Object.name;
-        if (x22 == 0) goto B174;
+        if (x21 == 0) goto B174;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         Live.StageNode.BindControlGroup(/* … */);
         if (x8 == 0) goto B175;
@@ -121,7 +121,7 @@ class StageNode
         if (ArmCondition.GE) goto B34;
         UnresolvedCall();
         CallConstructor<Core.CharacterAdjuster.CharacterAdjustData>(/* … */);
-        if (x26 == 0) goto B25;
+        if (x21 == 0) goto B25;
         UnresolvedCall();
         if (x0 == 0) goto B171;
 
@@ -191,7 +191,7 @@ class StageNode
         CallIndirect(x9);
         if (x0 == 0) goto B202;
         _ = UnityEngine.Object.name;
-        if (x22 == 0) goto B203;
+        if (x21 == 0) goto B203;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B55:
@@ -266,16 +266,16 @@ class StageNode
         CallIndirect(x9);
         if (x26 == 0) goto B166;
         _ = UnityEngine.Object.name;
-        if (x22 == 0) goto B164;
+        if (x21 == 0) goto B164;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B85;
-        if (x28 != 0) goto B89;
+        if (w8 == 0) goto B240;
+        if (x21 != 0) goto B89;
         goto B86;
 
-    B85:
+    B240:
         UnresolvedCall();
-        if (x28 != 0) goto B89;
+        if (x21 != 0) goto B89;
 
     B86:
         if (w9 != 0) goto B88;
@@ -299,9 +299,9 @@ class StageNode
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B159;
         _ = UnityEngine.Object.name;
-        if (x22 == 0) goto B161;
+        if (x21 == 0) goto B161;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        // cmp w21, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B92;
 
     B96:
@@ -316,7 +316,7 @@ class StageNode
         CallIndirect(x9);
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
-        if (x22 == 0) goto B162;
+        if (x21 == 0) goto B162;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         // cmp w9, w8
         if (ArmCondition.LT) goto B99;
@@ -386,6 +386,8 @@ class StageNode
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B128;
 
+    B244:
+
     B127:
         CP.GameObjectUtility.ChangeLayer(/* … */);
 
@@ -408,7 +410,7 @@ class StageNode
         UnresolvedCall();
         if (w8 != 0) goto B127;
         UnresolvedCall();
-        goto B127;
+        goto B244;
 
     B136:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
@@ -422,41 +424,33 @@ class StageNode
         CP.GameObjectUtility.ChangeLayer(/* … */);
 
     B141:
-        if (w8 == 0) goto B145;
+        if (w8 == 0) goto B246;
         if (w8 != 0) goto B144;
         UnresolvedCall();
 
     B144:
         CP.GameObjectUtility.ChangeLayer(/* … */);
 
-    B145:
+    B246:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<Live.Model.MusicVideoStageModel>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B150;
         if (w8 != 0) goto B148;
         UnresolvedCall();
 
     B148:
         if (x0 == 0) goto B191;
-        UnresolvedCall();
+        Live.Model.MusicVideoModel.RegisterMainStageModel(/* … */);
         goto B157;
 
     B150:
-        if (w8 != 0) goto B152;
+        if (w8 != 0) goto B249;
         UnresolvedCall();
 
-    B152:
-        if (x8 == 0) goto B192;
-        if (x19 == 0) goto B193;
-        UnresolvedCall();
-        if (x0 == 0) goto B194;
-        // cmp w21, w8
-        if (ArmCondition.HS) goto B195;
-        UnresolvedCall();
+    B249:
+        if (x0 == 0) goto B192;
+        Live.Model.MusicVideoModel.RegisterCutInStageModel(/* … */);
 
     B157:
         // cmp x9, x8
@@ -598,19 +592,6 @@ class StageNode
         UnresolvedCall();
         goto B228;
 
-    B193:
-        UnresolvedCall();
-        goto B228;
-
-    B194:
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B228;
-
-    B195:
-        UnresolvedCall();
-        goto B228;
-
     B196:
         if (x8 != 0) goto B200;
 
@@ -663,7 +644,7 @@ class StageNode
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 == 0) goto B119;
+        if (x21 == 0) goto B119;
         UnresolvedCall();
         goto B228;
 
@@ -678,7 +659,7 @@ class StageNode
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 == 0) goto B77;
+        if (x21 == 0) goto B77;
         UnresolvedCall();
         goto B228;
 
@@ -694,7 +675,7 @@ class StageNode
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 == 0) goto B137;
+        if (x21 == 0) goto B137;
         UnresolvedCall();
 
     B228:

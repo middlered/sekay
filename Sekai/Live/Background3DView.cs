@@ -494,34 +494,26 @@ class Background3DView
         if (x8 == 0) goto B49;
 
     B12:
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B53;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B19;
-        if (w8 == 0) goto B19;
+        if ((w0 & (1UL << 0)) != 0) goto B53;
+        if (w8 == 0) goto B53;
         if (x8 == 0) goto B49;
         if (x8 == 0) goto B49;
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        Live.Model.MusicVideoModel.CreateInstance(/* … */);
+        if (w8 != 0) goto B54;
         goto B20;
 
-    B19:
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+    B53:
+        Live.Model.MusicVideoModel.CreateInstance(/* … */);
+        if (w8 != 0) goto B54;
 
     B20:
         UnresolvedCall();
 
-    B21:
-        UnresolvedCall();
-        CallConstructor<Live.Model.MusicVideoModel>(/* … */);
-        if (w8 != 0) goto B23;
-        UnresolvedCall();
-
-    B23:
-        UnresolvedCall();
-        if (w8 != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
-        if (x8 == 0) goto B49;
+    B54:
+        if (x0 == 0) goto B49;
+        Live.Model.MusicVideoModel.RegisterSetup3DType(/* … */);
         _ = UnityEngine.Component.transform;
         Live.MusicVideoPlayerFactory.CreateMain(/* … */);
         UnresolvedCall();
@@ -713,7 +705,7 @@ class Background3DView
     B39:
         if (x8 == 0) goto B36;
         if (x0 == 0) goto B36;
-        UnresolvedCall();
+        Live.Model.MusicVideoTimelineModel.RegisterCutInControlDirector(/* … */);
         return;
 
     B42:
@@ -807,18 +799,16 @@ class Background3DView
         _ = Rendering.Utility.System.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B57;
         Core.LiveMonitorManager.End(/* … */);
-        if (w8 != 0) goto B13;
+        _ = Live.Model.MusicVideoModel.IsExistInstance;
+        if (w0 == 0) goto B72;
+        if (w8 != 0) goto B70;
         UnresolvedCall();
 
-    B13:
-        if (x9 == 0) goto B17;
-        if (w9 != 0) goto B16;
-        UnresolvedCall();
+    B70:
+        if (x0 == 0) goto B57;
+        Live.Model.MusicVideoModel.OnDestroy(/* … */);
 
-    B16:
-        UnresolvedCall();
-
-    B17:
+    B72:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B57;
         AssetManager.Dispose(/* … */);

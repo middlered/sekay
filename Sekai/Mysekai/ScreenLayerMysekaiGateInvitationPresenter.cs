@@ -134,7 +134,7 @@ class ScreenLayerMysekaiGateInvitationPresenter
 
     private UniTask OnEndCutScene(UserMysekaiGateCharacterVisitResponse response)
     {
-        // Async MoveNext: 3284 bytes, 215 blocks, 81 conditional branches.
+        // Async MoveNext: 3320 bytes, 220 blocks, 83 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
@@ -158,7 +158,7 @@ class ScreenLayerMysekaiGateInvitationPresenter
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 5, 3576 bytes total.
+        // Generated implementations: 5, 3612 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

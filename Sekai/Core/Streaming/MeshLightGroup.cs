@@ -240,29 +240,68 @@ class MeshLightGroup
 
     public void SetNormalizedPan(float[] panArray)
     {
+        if (x20 == 0) goto B2;
+        if (x1 == 0) goto B11;
+        if (x8 == 0) goto B11;
+
+    B7:
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B11;
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B11;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Core.Streaming.LightGroupRotationController.SetNormalizedPan);
+        Core.Streaming.LightRotationController.SetPanAngle(/* … */);
+        if (x8 != 0) goto B7;
 
     B2:
         UnresolvedCall();
+
+    B11:
+        return;
     }
 
     public void SetNormalizedTilt(float[] tiltArray)
     {
+        if (x20 == 0) goto B2;
+        if (x1 == 0) goto B11;
+        if (x8 == 0) goto B11;
+
+    B7:
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B11;
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B11;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Core.Streaming.LightGroupRotationController.SetNormalizedTilt);
+        Core.Streaming.LightRotationController.SetTiltAngle(/* … */);
+        if (x8 != 0) goto B7;
 
     B2:
         UnresolvedCall();
+
+    B11:
+        return;
     }
 
     public void SetNormalizedZoom(float[] zoomArray)
     {
+        if (x20 == 0) goto B2;
+        if (x1 == 0) goto B11;
+        if (x8 == 0) goto B11;
+
+    B7:
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B11;
+        // cmp x21, x9
+        if (ArmCondition.GE) goto B11;
         if (x0 == 0) goto B2;
-        TailCall(Sekai.Core.Streaming.LightGroupRotationController.SetNormalizedZoom);
+        Core.Streaming.LightRotationController.SetNormalizedZoom(/* … */);
+        if (x8 != 0) goto B7;
 
     B2:
         UnresolvedCall();
+
+    B11:
+        return;
     }
 
     public int get_LightCount()

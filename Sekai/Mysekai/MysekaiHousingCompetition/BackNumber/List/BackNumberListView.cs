@@ -46,12 +46,12 @@ class BackNumberListView
         // cmp w8, w20
         if (ArmCondition.LE) goto B12;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.EQ) goto B16;
 
     B12:
         return;
 
-    B13:
+    B16:
         TailCall(Sekai.Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListCell.Setup);
 
     B14:
@@ -100,7 +100,7 @@ class BackNumberListView
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1592 bytes total.
+        // Generated implementations: 3, 1476 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -120,7 +120,7 @@ class BackNumberListView
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1592 bytes total.
+        // Generated implementations: 3, 1476 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -163,37 +163,29 @@ class BackNumberListView
 
     private void RefreshPageChange()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        if (x22 == 0) goto B17;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
     B5:
         if (x0 == 0) goto B17;
-        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
+        _ = Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListViewData.HasMultiPage;
         if (x20 == 0) goto B17;
-        // cmp w0, #1
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
     B9:
         if (x8 == 0) goto B17;
+        _ = Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListViewData.CurrentPage;
         if (x20 == 0) goto B17;
-        // cmp w9, w8
+        // cmp w21, w0
         UI.CustomButton.SetActive(/* … */);
-        if (x23 == 0) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
         if (x0 == 0) goto B17;
-        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        if (x19 == 0) goto B17;
-        // cmp w8, w0
+        _ = Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListViewData.CurrentPage;
+        if (x0 == 0) goto B17;
+        _ = Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListViewData.TotalPageCount;
+        if (x20 == 0) goto B17;
+        // cmp w21, w0
         TailCall(Sekai.UI.CustomButton.SetActive);
 
     B17:
@@ -206,8 +198,9 @@ class BackNumberListView
         if (x9 == 0) goto B15;
         if (x0 == 0) goto B15;
         UI.CustomTextMesh.SetText(/* … */);
-        if (x8 == 0) goto B15;
-        if (w8 != 0) goto B8;
+        if (x0 == 0) goto B15;
+        Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListViewData.IsTopPage(/* … */);
+        if (w0 == 0) goto B8;
         if (x8 == 0) goto B15;
         if (x8 == 0) goto B15;
 
@@ -329,34 +322,18 @@ class BackNumberListView
 
     private bool TryChangePage(int pageIndex)
     {
-        if (x22 == 0) goto B15;
-        if ((w1 & (1UL << 31)) != 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
         if (x0 == 0) goto B15;
-        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        // cmp w0, w20
-        if (ArmCondition.LE) goto B8;
-        if (x23 == 0) goto B15;
+        Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListViewData.IsValidPageIndex(/* … */);
+        if (w0 == 0) goto B18;
+        if (x0 == 0) goto B15;
         // cmp w8, w20
-        if (ArmCondition.NE) goto B9;
+        if (ArmCondition.NE) goto B19;
 
-    B8:
+    B18:
         return Result();
 
-    B9:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        if (x0 == 0) goto B15;
-        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
-        // cmp w0, w20
-        if (ArmCondition.LE) goto B14;
-
-    B14:
+    B19:
+        Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListViewData.SetCurrentPageIndex(/* … */);
         CallIndirect(x9);
         CallIndirect(x9);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);

@@ -24,6 +24,7 @@ class CrystalShopContent
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         return Result();
 
@@ -176,8 +177,11 @@ class CrystalShopContent
 
     private List<CrystalShopContent.TabCellData> CreateTabCellDataList()
     {
-        // Generated implementations: 6, 640 bytes total.
+        // Generated implementations: 7, 784 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -222,11 +226,39 @@ class CrystalShopContent
         if (x0 == 0) goto B76;
         MasterDataManager.GetBillingShopTabParents(/* … */);
         if (x0 == 0) goto B11;
-        if (w8 != 0) goto B6;
+        if (w8 == 0) goto B113;
+        if (x21 == 0) goto B114;
+
+    B111:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B117;
+        goto B11;
+
+    B113:
+        UnresolvedCall();
+        if (x21 != 0) goto B111;
+
+    B114:
+        if (w9 != 0) goto B116;
         UnresolvedCall();
 
-    B6:
-        if (x21 != 0) goto B10;
+    B116:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B11;
+
+    B117:
+        if (w8 == 0) goto B120;
+        if (x21 != 0) goto B121;
+        goto B7;
+
+    B120:
+        UnresolvedCall();
+        if (x21 != 0) goto B121;
+
+    B7:
         if (w9 != 0) goto B9;
         UnresolvedCall();
 
@@ -235,7 +267,7 @@ class CrystalShopContent
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B121:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 != 0) goto B12;
@@ -514,7 +546,7 @@ class CrystalShopContent
 
     private UniTask ExecuteBillingShopItemExchangeAPI(ShopBaseItemData.Setting data)
     {
-        // Async MoveNext: 2216 bytes, 123 blocks, 52 conditional branches.
+        // Async MoveNext: 2232 bytes, 124 blocks, 52 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -524,7 +556,7 @@ class CrystalShopContent
         // Async call: Sekai.PutUserBillingShopItemExchangeAPI..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2284 bytes total.
+        // Generated implementations: 4, 2440 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -726,6 +758,8 @@ class CrystalShopContent
         CrystalShop.MysekaiMissionPassView.CreateData(/* … */);
         if (x0 == 0) goto B5;
         CrystalShop.ArchivePremiumPassClothShopView.CreateData(/* … */);
+        if (x0 == 0) goto B5;
+        CrystalShop.MysekaiFixtureShopView.CreateData(/* … */);
         CrystalShop.CrystalShopContent.CheckReadHistory(/* … */);
         TailCall(Sekai.CrystalShop.CrystalShopContent.UpdateTabReadHistory);
 
@@ -888,7 +922,7 @@ class CrystalShopContent
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B82;
         System.Array.GetEnumerator(/* … */);
-        if (x0 == 0) goto B70;
+        if (x0 == 0) goto B111;
         goto B13;
 
     B10:
@@ -898,7 +932,7 @@ class CrystalShopContent
         CP.LogUtility.LogError(/* … */);
 
     B12:
-        if (x20 == 0) goto B70;
+        if (x20 == 0) goto B111;
 
     B13:
         if (x9 == 0) goto B17;
@@ -935,30 +969,33 @@ class CrystalShopContent
         CallIndirect(x8);
         if (x0 == 0) goto B71;
         // cmp x8, x9
-        if (ArmCondition.NE) goto B73;
+        if (ArmCondition.NE) goto B70;
         UnresolvedCall();
-        // cmp w8, #7
+        // cmp w8, #8
         if (ArmCondition.HI) goto B45;
         TailJumpIndirect(x9);
+        if (x0 == 0) goto B79;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B12;
         if (x0 == 0) goto B76;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B12;
         if (x0 == 0) goto B77;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B12;
-        if (x0 == 0) goto B79;
+        if (x0 == 0) goto B78;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B12;
+        if (x0 == 0) goto B80;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B12;
+        if (x0 == 0) goto B73;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B12;
         if (x0 == 0) goto B74;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B12;
         if (x0 == 0) goto B75;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B12;
-        if (x0 == 0) goto B80;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B12;
-        if (x0 == 0) goto B78;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B12;
 
@@ -1012,7 +1049,7 @@ class CrystalShopContent
 
     B64:
         if (x20 != 0) goto B83;
-        // cmp w22, #0xd
+        // cmp w22, #0xe
         if (ArmCondition.EQ) goto B67;
         if (w22 != 0) goto B69;
 
@@ -1024,6 +1061,10 @@ class CrystalShopContent
 
     B69:
         return;
+
+    B111:
+        UnresolvedCall();
+        goto B81;
 
     B70:
         UnresolvedCall();
@@ -1075,6 +1116,8 @@ class CrystalShopContent
 
     B83:
         UnresolvedCall();
+        goto B104;
+        goto B104;
         goto B104;
         goto B104;
         goto B104;
@@ -1348,32 +1391,6 @@ class CrystalShopContent
         UnresolvedCall();
     }
 
-    private void OnFinishExecute(APICore<EmptyRequest, UserShopItemResponse> apiCore)
-    {
-        // Generated implementations: 1, 216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        if (x20 == 0) goto B9;
-        if (x8 == 0) goto B9;
-        // cmp w8, #0x1d
-        if (ArmCondition.NE) goto B6;
-        return;
-
-    B6:
-        if (x0 == 0) goto B9;
-        CallIndirect(x9);
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B9;
-        TailCall(Unresolved);
-
-    B9:
-        UnresolvedCall();
-    }
-
     private UniTask OnFinishedCompletedReward()
     {
         // Async MoveNext: 1116 bytes, 62 blocks, 28 conditional branches.
@@ -1448,6 +1465,36 @@ class CrystalShopContent
         return;
     }
 
+    private void OnShopDataReady(APICore<EmptyRequest, UserShopItemResponse> apiCore)
+    {
+        // Generated implementations: 1, 216 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        // cmp w8, #0x1d
+        if (ArmCondition.NE) goto B6;
+        return;
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B9;
+        CallIndirect(x9);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B9;
+        TailCall(Unresolved);
+
+    B9:
+        UnresolvedCall();
+    }
+
     private UniTask OnShopItemBuyCallBack(ShopBaseItemData.Setting data)
     {
         // Async MoveNext: 7508 bytes, 488 blocks, 186 conditional branches.
@@ -1493,11 +1540,12 @@ class CrystalShopContent
 
     private UniTask OnShopReReflectCallBack()
     {
-        // Async MoveNext: 3616 bytes, 227 blocks, 93 conditional branches.
+        // Async MoveNext: 3492 bytes, 225 blocks, 92 conditional branches.
         // Async call: CP.LogUtility.LogError x3
         // Async call: CP.LogUtility.LogException x3
         // Async call: CP.LogUtility.WriteLog x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
+        // Async call: Sekai.CrystalShop.CrystalShopContent.ForceLoad x1
         // Async call: Sekai.Purchase.PurchaseManager.ReReflectProduct x1
         // Async call: Sekai.Purchase.PurchaseManager.ShowErrorDialog x3
         // Async call: Sekai.Purchase.PurchaseManager.ShowReReflectSuccessDialog x1
@@ -1507,7 +1555,7 @@ class CrystalShopContent
         // Async call: Sekai.ScreenManager.ShowNetworkIndicatorScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x6
         // Async call: System.String.Concat x1
-        // Generated implementations: 2, 3628 bytes total.
+        // Generated implementations: 2, 3504 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1562,16 +1610,17 @@ class CrystalShopContent
 
     private UniTask ReflectRestoredReceipt()
     {
-        // Async MoveNext: 2764 bytes, 156 blocks, 68 conditional branches.
+        // Async MoveNext: 2648 bytes, 154 blocks, 67 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
+        // Async call: Sekai.CrystalShop.CrystalShopContent.OnShopReReflectCallBack x1
+        // Async call: Sekai.CrystalShop.CrystalShopContent.<>c__DisplayClass33_0..ctor x1
         // Async call: Sekai.Purchase.PurchaseManager.GetReceiptPendingStatus x1
         // Async call: Sekai.Purchase.PurchaseManager.ShowPaymentPendingDialog x1
         // Async call: Sekai.Purchase.PurchaseManager.ShowReReflectDialog x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 2984 bytes total.
+        // Generated implementations: 6, 2868 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1841,16 +1890,21 @@ class CrystalShopContent
 
     public UniTask Setup()
     {
-        // Async MoveNext: 7484 bytes, 463 blocks, 191 conditional branches.
+        // Async MoveNext: 6804 bytes, 451 blocks, 185 conditional branches.
         // Async call: CP.LogUtility.WriteLog x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.CrystalShop.CrystalShopContent.Cache x1
+        // Async call: Sekai.CrystalShop.CrystalShopContent.ExecuteAppealReadAPI x1
+        // Async call: Sekai.CrystalShop.CrystalShopContent.ForceLoad x2
         // Async call: Sekai.CrystalShop.CrystalShopContent.GetCancelBillingProductIds x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.InitializeHeader x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.InitializeReadHistory x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.InitializeTab x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.InitializeViews x1
+        // Async call: Sekai.CrystalShop.CrystalShopContent.PreLoad x1
+        // Async call: Sekai.CrystalShop.CrystalShopContent.ReflectRestoredReceipt x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.SelectedViews x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.SetupExternalLinkButton x1
         // Async call: Sekai.Purchase.PurchaseManager.PenaltyDialog x1
@@ -1866,7 +1920,7 @@ class CrystalShopContent
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.String.Concat x1
         // Async call: System.String.Join x1
-        // Generated implementations: 5, 7812 bytes total.
+        // Generated implementations: 5, 7132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

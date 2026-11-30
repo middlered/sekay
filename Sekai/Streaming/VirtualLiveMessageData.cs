@@ -188,19 +188,11 @@ class VirtualLiveMessageData
 
     public override void Init()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        _ = Streaming.StreamingCommon.BaseSequenceNo;
+    B12:
+        Streaming.StreamingData.Init(/* … */);
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();

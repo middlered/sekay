@@ -141,15 +141,18 @@ class UIPartsIcon
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UIPartsIcon.Setup(/* … */);
         if (x0 == 0) goto B9;
         UIPartsThumbnail.set_VisibleInnerText(/* … */);
         if (x8 == 0) goto B6;
+        // cmp x9, x10
+        if (ArmCondition.EQ) goto B6;
         // cmp w12, w11
         if (ArmCondition.LO) goto B6;
-        // cmp x10, x9
+        // cmp x9, x10
         if (ArmCondition.EQ) goto B7;
 
     B6:

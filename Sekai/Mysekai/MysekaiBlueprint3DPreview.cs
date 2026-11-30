@@ -1333,10 +1333,10 @@ class MysekaiBlueprint3DPreview
 
     private UniTask SetShader(CancellationToken ct)
     {
-        // Async MoveNext: 2504 bytes, 180 blocks, 64 conditional branches.
+        // Async MoveNext: 2540 bytes, 184 blocks, 66 conditional branches.
         // Async call: CP.GameObjectUtility.GetHierarchyPath x1
         // Async call: CP.LogUtility.LogError x1
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Extensions.TransformExtensions.FindDeep x1
         // Async call: Sekai.Mysekai.FixtureController.get_ViewObject x2
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.LoadShader x1
@@ -1357,7 +1357,7 @@ class MysekaiBlueprint3DPreview
         // Async call: UnityEngine.Renderer.get_materials x1
         // Async call: UnityEngine.Renderer.get_sharedMaterials x2
         // Async call: UnityEngine.Renderer.set_materials x1
-        // Generated implementations: 2, 2516 bytes total.
+        // Generated implementations: 2, 2552 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

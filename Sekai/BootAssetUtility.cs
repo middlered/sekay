@@ -703,12 +703,12 @@ class BootAssetUtility
         if (x22 == 0) goto B83;
         UnresolvedCall();
         if (w8 == 0) goto B6;
-        if (x23 != 0) goto B10;
+        if (x23 != 0) goto B85;
         goto B7;
 
     B6:
         UnresolvedCall();
-        if (x23 != 0) goto B10;
+        if (x23 != 0) goto B85;
 
     B7:
         if (w9 != 0) goto B9;
@@ -719,22 +719,22 @@ class BootAssetUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B85:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
     B12:
-        if (x24 != 0) goto B16;
-        if (w9 != 0) goto B15;
+        if (x24 != 0) goto B87;
+        if (w9 != 0) goto B86;
         UnresolvedCall();
 
-    B15:
+    B86:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B87:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -742,7 +742,7 @@ class BootAssetUtility
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B83;
-        if (x19 == 0) goto B63;
+        if (x27 == 0) goto B63;
         if (x20 == 0) goto B70;
         goto B22;
 
@@ -770,23 +770,23 @@ class BootAssetUtility
         if (ArmCondition.HS) goto B79;
         if (x8 != 0) goto B21;
         if (w8 == 0) goto B33;
-        if (x25 != 0) goto B37;
+        if (x25 != 0) goto B92;
         goto B34;
 
     B33:
         UnresolvedCall();
-        if (x25 != 0) goto B37;
+        if (x25 != 0) goto B92;
 
     B34:
-        if (w9 != 0) goto B36;
+        if (w9 != 0) goto B43;
         UnresolvedCall();
 
-    B36:
+    B43:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B37:
+    B92:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B40;
         if (x26 != 0) goto B44;
@@ -797,10 +797,10 @@ class BootAssetUtility
         if (x26 != 0) goto B44;
 
     B41:
-        if (w9 != 0) goto B43;
+        if (w9 != 0) goto B94;
         UnresolvedCall();
 
-    B43:
+    B94:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -809,31 +809,31 @@ class BootAssetUtility
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B50;
+        if ((w0 & (1UL << 0)) == 0) goto B96;
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<LiveCharacterModelData>(/* … */);
-        if (x25 == 0) goto B47;
+        if (x25 == 0) goto B95;
         UnresolvedCall();
         if (x0 == 0) goto B62;
 
-    B47:
-        // cmp w28, w8
+    B95:
+        // cmp w23, w8
         if (ArmCondition.HS) goto B79;
         UnresolvedCall();
         if (x0 != 0) goto B20;
         goto B83;
 
-    B50:
+    B96:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<LiveCharacterModelData>(/* … */);
-        if (x25 == 0) goto B52;
+        if (x25 == 0) goto B97;
         UnresolvedCall();
         if (x0 == 0) goto B62;
 
-    B52:
-        // cmp w28, w8
+    B97:
+        // cmp w23, w8
         if (ArmCondition.HS) goto B79;
         UnresolvedCall();
         goto B21;
@@ -920,6 +920,7 @@ class BootAssetUtility
     private static List<string> GetDownloadAssetBundleNameList(LiveBootDataBase liveBootData)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1069,7 +1070,10 @@ class BootAssetUtility
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         AssetBundleNames.GetLiveSEBundleName(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        AssetBundleNames.GetLiveNoteSeAssetPathName(/* … */);
+        if (x8 == 0) goto B56;
+        UnresolvedCall();
+        CallConstructor<Live.Model.LiveSEAssetBundleModel>(/* … */);
+        if (x20 == 0) goto B56;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         _ = EventUtility.CheckPlayableInSession;

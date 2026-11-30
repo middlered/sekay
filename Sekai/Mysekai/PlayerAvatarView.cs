@@ -357,6 +357,16 @@ class PlayerAvatarView
         UnresolvedCall();
     }
 
+    public Transform GetAvatarHead()
+    {
+        return Result();
+    }
+
+    public Transform GetAvatarHip()
+    {
+        return Result();
+    }
+
     public float GetCurrentAnimationDuration()
     {
         if (x0 == 0) goto B2;
@@ -410,6 +420,21 @@ class PlayerAvatarView
     }
 
     private void GetHead()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        _ = UnityEngine.Component.transform;
+        Extensions.TransformExtensions.FindDeep(/* … */);
+        TailCall(Unresolved);
+
+    B4:
+        UnresolvedCall();
+    }
+
+    private void GetHip()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -817,9 +842,9 @@ class PlayerAvatarView
 
     public UniTask SetupAsync(string uuid, MysekaiAudienceAvatarInfo avatarInfo, CancellationToken ct)
     {
-        // Async MoveNext: 2120 bytes, 126 blocks, 49 conditional branches.
+        // Async MoveNext: 2220 bytes, 131 blocks, 51 conditional branches.
         // Async call: Sekai.Avatar.AvatarInfoBase.get_NickName x1
-        // Async call: Sekai.Extensions.TransformExtensions.FindDeep x2
+        // Async call: Sekai.Extensions.TransformExtensions.FindDeep x3
         // Async call: Sekai.Mysekai.MysekaiCollisionBox2D..ctor x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetMysekaiAgentTypeId x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.CreateHeadTopObject x1
@@ -830,12 +855,12 @@ class PlayerAvatarView
         // Async call: UnityEngine.AI.NavMeshAgent.set_agentTypeID x1
         // Async call: UnityEngine.AI.NavMeshAgent.set_height x1
         // Async call: UnityEngine.Component.get_gameObject x3
-        // Async call: UnityEngine.Component.get_transform x3
+        // Async call: UnityEngine.Component.get_transform x4
         // Async call: UnityEngine.GameObject.AddComponent<object> x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.set_name x1
         // Async call: UnityEngine.TextMesh.set_text x1
-        // Generated implementations: 2, 2132 bytes total.
+        // Generated implementations: 2, 2232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

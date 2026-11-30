@@ -39,17 +39,21 @@ class OptionSystemSetting
 
     private UniTask DeleteExtraMusicVocalAssetBundle(MusicCacheNumType musicCacheNumType)
     {
-        // Async MoveNext: 1360 bytes, 87 blocks, 35 conditional branches.
+        // Async MoveNext: 1460 bytes, 88 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
+        // Async call: Sekai.CacheMusicVocalAssetDeleter.CreateCacheTargetMusicVocalIds x1
+        // Async call: Sekai.CacheMusicVocalAssetDeleter.CreateDeleteTargetMusicVocals x1
         // Async call: Sekai.CacheMusicVocalAssetDeleter.DeleteExtraMusicVocalAssetBundle x1
-        // Async call: Sekai.CacheMusicVocalAssetDeleter.SetCacheNumType x1
-        // Async call: Sekai.CacheMusicVocalAssetDeleter.SetMusicCacheSetting x1
+        // Async call: Sekai.CacheMusicVocalAssetDeleter.GetTotalDeleteAssetBundleSize x1
+        // Async call: Sekai.CacheMusicVocalAssetDeleter.UpdateCachedMusicVocalAssets x1
         // Async call: Sekai.MusicCacheSettingData.SaveToStorage x1
         // Async call: Sekai.MusicCacheSettingDataModel..ctor x1
+        // Async call: Sekai.MusicCacheSettingDataModel.get_CacheNumType x1
+        // Async call: Sekai.MusicCacheSettingDataModel.get_CachedMusicIds x1
         // Async call: Sekai.OptionSystemSetting.HideNetworkIndicator x1
         // Async call: Sekai.OptionSystemSetting.ShowNetworkIndicator x1
         // Async call: Sekai.OptionSystemSetting.UpdateMusicBulkDownloadButton x1
-        // Generated implementations: 2, 1372 bytes total.
+        // Generated implementations: 2, 1472 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -880,7 +884,7 @@ class OptionSystemSetting
 
     private void OnClickMusicBulkDownload()
     {
-        // Generated implementations: 2, 768 bytes total.
+        // Generated implementations: 2, 820 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1231,7 +1235,7 @@ class OptionSystemSetting
 
     private void ShowMusicSaveNumSettingConfirmDialog(MusicCacheNumType cacheNumType)
     {
-        // Generated implementations: 2, 296 bytes total.
+        // Generated implementations: 2, 344 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1290,7 +1294,7 @@ class OptionSystemSetting
 
     private void ShowMusicSaveNumSettingDialog()
     {
-        // Generated implementations: 2, 168 bytes total.
+        // Generated implementations: 2, 276 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

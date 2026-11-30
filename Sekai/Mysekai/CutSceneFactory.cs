@@ -127,12 +127,12 @@ class CutSceneFactory
 
     public static UniTask<CutSceneView> InstantiateAndSetUpViewAsync(GameObject cutScenePrefab, Transform parent, Transform startTransform)
     {
-        // Async MoveNext: 436 bytes, 22 blocks, 7 conditional branches.
+        // Async MoveNext: 440 bytes, 22 blocks, 7 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: Sekai.Mysekai.CutSceneView.Setup x1
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 528 bytes total.
+        // Generated implementations: 2, 532 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

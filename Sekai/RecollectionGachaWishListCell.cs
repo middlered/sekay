@@ -28,9 +28,8 @@ class RecollectionGachaWishListCell
 
     public void SetObtainedLabel(bool active)
     {
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.RecollectionGachaSelectCellThumbnail.SetActiveObtainedLabel);
 
     B3:
         UnresolvedCall();
@@ -38,9 +37,8 @@ class RecollectionGachaWishListCell
 
     public void SetSelectedLabel(bool active)
     {
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.RecollectionGachaSelectCellThumbnail.SetActiveSelectedLabel);
 
     B3:
         UnresolvedCall();
@@ -48,9 +46,8 @@ class RecollectionGachaWishListCell
 
     public void SetSelecting(bool active)
     {
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.UIPartsCardThumbnail.set_IsCheck);
+        TailCall(Sekai.RecollectionGachaSelectCellThumbnail.SetSelecting);
 
     B3:
         UnresolvedCall();
@@ -58,9 +55,8 @@ class RecollectionGachaWishListCell
 
     public void SetThumbnailCover(bool active)
     {
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.RecollectionGachaSelectCellThumbnail.SetActiveThumbnailCover);
 
     B3:
         UnresolvedCall();
@@ -78,18 +74,12 @@ class RecollectionGachaWishListCell
         if (x20 == 0) goto B16;
         if (x0 == 0) goto B16;
         RecollectionGachaSelectCellThumbnail.Setup(/* … */);
-        if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
-        // cmp w8, #0
-        UIPartsCardThumbnail.set_IsCheck(/* … */);
-        if (x8 == 0) goto B16;
+        RecollectionGachaSelectCellThumbnail.SetSelecting(/* … */);
         if (x0 == 0) goto B16;
-        // cmp w8, #0
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B16;
+        RecollectionGachaSelectCellThumbnail.SetActiveObtainedLabel(/* … */);
         if (x0 == 0) goto B16;
-        // cmp w8, #0
-        UnityEngine.GameObject.SetActive(/* … */);
+        RecollectionGachaSelectCellThumbnail.SetActiveSelectedLabel(/* … */);
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);

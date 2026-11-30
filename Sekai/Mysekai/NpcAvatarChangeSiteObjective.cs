@@ -10,7 +10,7 @@ class NpcAvatarChangeSiteObjective
 
     public override UniTask ExecuteAsync()
     {
-        // Async MoveNext: 2600 bytes, 163 blocks, 76 conditional branches.
+        // Async MoveNext: 2596 bytes, 163 blocks, 76 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.Mysekai.EventDispatcher.Register x2
         // Async call: Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateObjective x3
@@ -19,7 +19,7 @@ class NpcAvatarChangeSiteObjective
         // Async call: Sekai.Mysekai.NpcAvatarChangeSiteObjective.TryWaitForFirstVisitRoom x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 2, 2612 bytes total.
+        // Generated implementations: 2, 2608 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

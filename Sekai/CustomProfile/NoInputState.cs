@@ -11,16 +11,17 @@ class NoInputState
 
     public void OnEnter()
     {
-        if (x0 == 0) goto B7;
-        _ = CustomProfile.EditContentState.FrameViewController;
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
         CustomProfile.FrameViewController.Refresh(/* … */);
-        if (x0 == 0) goto B7;
-        _ = CustomProfile.EditContentState.EditButtonGroup;
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
         CustomProfile.EditTargetUtilityButtonGroup.Refresh(/* … */);
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        CustomProfile.EditContentState.UpdateSelectStatus(/* … */);
+        CustomProfile.ScreenLayerCustomProfileCardEditor.UpdateSelectContentStatus(/* … */);
         if (x0 == 0) goto B7;
         TailCall(Sekai.CustomProfile.EditContentState.UpdateCachedFontSizeIfEditTargetIsText);
 

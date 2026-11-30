@@ -5,7 +5,7 @@ class CharacterRankAndChallengeStageContentView
 {
     public CharacterRankAndChallengeStageContentView()
     {
-        TailCall(Sekai.CustomProfile.GeneralContentViewBase..ctor);
+        TailCall(Sekai.CustomProfile.ProfileContentViewBase..ctor);
     }
 
     private void OnChangeTab(int tabIndex)

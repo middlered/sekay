@@ -10,7 +10,7 @@ class SampleReuseScrollController
 
     private void Start()
     {
-        // Generated implementations: 1, 132 bytes total.
+        // Generated implementations: 1, 172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

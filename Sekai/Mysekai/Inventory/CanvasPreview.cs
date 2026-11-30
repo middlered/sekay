@@ -11,7 +11,7 @@ class CanvasPreview
     private int GetMaterialCost()
     {
         // Generated implementations: 3, 256 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,9 +24,9 @@ class CanvasPreview
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnresolvedCall();
-        CallConstructor<Mysekai.Inventory.CanvasPreview.<>c__DisplayClass52_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B26;
         UnresolvedCall();
         if (x8 == 0) goto B8;
@@ -214,8 +214,8 @@ class CanvasPreview
 
     private void OnClickApplyButton()
     {
-        // Generated implementations: 2, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 208 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -224,9 +224,9 @@ class CanvasPreview
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<Mysekai.Inventory.CanvasPreview.<>c__DisplayClass41_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B15;
         UnresolvedCall();
         MysekaiUserDataUtility.IsFirstCraft(/* … */);
@@ -299,7 +299,7 @@ class CanvasPreview
 
     private UniTask OnCraftExecuted(int beforeMysekaiRankTotalExp, bool isFirstCraft)
     {
-        // Async MoveNext: 4164 bytes, 265 blocks, 99 conditional branches.
+        // Async MoveNext: 4384 bytes, 272 blocks, 103 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -308,21 +308,19 @@ class CanvasPreview
         // Async call: Sekai.HeaderUtility.ShowBackUIScreen x1
         // Async call: Sekai.Mysekai.FieldCamera.ChangeState x2
         // Async call: Sekai.Mysekai.FieldCamera.get_CurrentState x1
-        // Async call: Sekai.Mysekai.Inventory.CanvasPreview.OnCloseCreateResponseDialog x1
         // Async call: Sekai.Mysekai.Inventory.CanvasPreview.OnFinishedCardTotalPowerBonusDialog x1
-        // Async call: Sekai.Mysekai.Inventory.CanvasPreview.OpenCreateResponseDialog x1
-        // Async call: Sekai.Mysekai.Inventory.CanvasPreview.SetActiveScreenButton x2
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeState x2
         // Async call: Sekai.Mysekai.PlayerAvatarView.ClearAvatarItem x1
         // Async call: Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag x2
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
+        // Async call: Sekai.UI.CustomButton.SetActive x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.TimeSpan.FromSeconds x2
         // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.UI.Selectable.set_interactable x2
-        // Generated implementations: 3, 4184 bytes total.
+        // Generated implementations: 3, 4404 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -416,7 +414,7 @@ class CanvasPreview
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x6
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
-        // Generated implementations: 4, 2820 bytes total.
+        // Generated implementations: 4, 2984 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -439,14 +437,12 @@ class CanvasPreview
 
     private UniTask SetCanvas()
     {
-        // Async MoveNext: 1660 bytes, 109 blocks, 47 conditional branches.
+        // Async MoveNext: 1912 bytes, 113 blocks, 49 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterFixture x1
-        // Async call: Sekai.Mysekai.Inventory.CanvasPreview.SetupCanvasAsync x1
-        // Async call: Sekai.Mysekai.Inventory.CanvasPreview.SetupCanvasSampleAsync x1
         // Async call: Sekai.Mysekai.Inventory.CanvasPreview.SetupMaterialCostList x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1672 bytes total.
+        // Generated implementations: 2, 1924 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -632,7 +628,7 @@ class CanvasPreview
 
     private void SetupMaterialCostList(int craftTargetId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -646,9 +642,9 @@ class CanvasPreview
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UnresolvedCall();
-        CallConstructor<Mysekai.Inventory.CanvasPreview.<>c__DisplayClass53_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B25;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
@@ -737,12 +733,11 @@ class CanvasPreview
 
     public UniTask UpdateView(object obj, ContentListType contentListType)
     {
-        // Async MoveNext: 1352 bytes, 85 blocks, 39 conditional branches.
-        // Async call: Sekai.Mysekai.Inventory.CanvasPreview.OnCanvasTabSelected x1
-        // Async call: Sekai.Mysekai.Inventory.CanvasPreview.SetCanvas x1
+        // Async MoveNext: 1484 bytes, 89 blocks, 41 conditional branches.
+        // Async call: Sekai.UI.CustomButton.SetActive x1
         // Async call: Sekai.UIPartsBalloon.set_Enable x1
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Generated implementations: 2, 1364 bytes total.
+        // Generated implementations: 2, 1496 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

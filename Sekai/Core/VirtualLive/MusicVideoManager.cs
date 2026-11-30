@@ -1303,6 +1303,9 @@ class MusicVideoManager
         System.String.Format(/* … */);
         if (x0 == 0) goto B247;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        Core.Setup3DUtility.TimelineTrackNames.GetSpringBoneControlTrackName(/* … */);
+        if (x0 == 0) goto B247;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w23, w0
         if (ArmCondition.LT) goto B66;

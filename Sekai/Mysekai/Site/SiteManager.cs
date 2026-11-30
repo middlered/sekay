@@ -697,11 +697,11 @@ class SiteManager
         _ = Mysekai.MysekaiSiteModel.SiteId;
         if (w8 == 0) goto B7;
         Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B12;
 
     B5:
         ApiData.UserMysekaiSiteHousingLayout.GetFloorAppearanceData(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B15;
         TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceFloorId);
 
     B7:
@@ -709,15 +709,29 @@ class SiteManager
         Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
         if (x0 != 0) goto B5;
 
-    B8:
+    B12:
         _ = Mysekai.MysekaiSiteModel.SiteType;
-        // cmp w0, #1
-        if (ArmCondition.NE) goto B10;
-        _ = ClientConfig.Mysekai.MyRoomDefaultFloorAppearanceId;
-        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceFloorId);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
+        if (w9 == 0) goto B19;
+        TailCall(Sekai.Mysekai.SiteLayoutUtility.SetDefaultFloorAppearanceId);
 
-    B10:
-        TailCall(Sekai.Mysekai.Site.SiteManager.SetFloorAppearanceIdFromFirstFloor);
+    B15:
+        if (w8 == 0) goto B18;
+
+    B16:
+        TailCall(Sekai.Mysekai.SiteLayoutUtility.SetFloorAppearanceIdFromFirstFloor);
+
+    B17:
+        if (w9 != 0) goto B16;
+
+    B18:
+        UnresolvedCall();
+        TailCall(Sekai.Mysekai.SiteLayoutUtility.SetFloorAppearanceIdFromFirstFloor);
+
+    B19:
+        UnresolvedCall();
+        TailCall(Sekai.Mysekai.SiteLayoutUtility.SetDefaultFloorAppearanceId);
 
     B11:
         UnresolvedCall();
@@ -753,11 +767,11 @@ class SiteManager
         _ = Mysekai.MysekaiSiteModel.SiteId;
         if (w8 == 0) goto B7;
         Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B12;
 
     B5:
         ApiData.UserMysekaiSiteHousingLayout.GetWallAppearanceData(/* … */);
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B15;
         TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceWallId);
 
     B7:
@@ -765,121 +779,31 @@ class SiteManager
         Mysekai.SiteLayoutUtility.GetUserMysekaiSiteHousingLayout(/* … */);
         if (x0 != 0) goto B5;
 
-    B8:
+    B12:
         _ = Mysekai.MysekaiSiteModel.SiteType;
-        // cmp w0, #1
-        if (ArmCondition.NE) goto B10;
-        _ = ClientConfig.Mysekai.MyRoomDefaultWallAppearanceId;
-        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceWallId);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B17;
+        if (w9 == 0) goto B19;
+        TailCall(Sekai.Mysekai.SiteLayoutUtility.SetDefaultWallAppearanceId);
 
-    B10:
-        TailCall(Sekai.Mysekai.Site.SiteManager.SetWallAppearanceIdFromFirstFloor);
-
-    B11:
-        UnresolvedCall();
-    }
-
-    private static void SetDefaultFloorAppearanceId(MysekaiSiteModel siteModel)
-    {
-        _ = ClientConfig.Mysekai.MyRoomDefaultFloorAppearanceId;
-        if (x19 == 0) goto B2;
-        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceFloorId);
-
-    B2:
-        UnresolvedCall();
-    }
-
-    private static void SetDefaultWallAppearanceId(MysekaiSiteModel siteModel)
-    {
-        _ = ClientConfig.Mysekai.MyRoomDefaultWallAppearanceId;
-        if (x19 == 0) goto B2;
-        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceWallId);
-
-    B2:
-        UnresolvedCall();
-    }
-
-    private static void SetFloorAppearanceIdFromFirstFloor(MysekaiSiteModel siteModel)
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-
-    B2:
-        _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B16;
-        Mysekai.Site.SiteManager.GetSite(/* … */);
-        if (x0 == 0) goto B14;
-        if (x9 == 0) goto B8;
-
-    B6:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
-        if (ArmCondition.NE) goto B6;
-
-    B8:
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B11;
-        goto B16;
-
-    B10:
-        CallIndirect(x8);
-        if (x0 == 0) goto B16;
-
-    B11:
-        _ = Mysekai.MysekaiSiteModel.SurfaceAppearanceFloorData;
-        if (x0 == 0) goto B14;
-        if (x19 == 0) goto B16;
-        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceFloorId);
-
-    B14:
-        _ = ClientConfig.Mysekai.MyRoomDefaultFloorAppearanceId;
-        if (x19 == 0) goto B16;
-        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceFloorId);
+    B15:
+        if (w8 == 0) goto B18;
 
     B16:
+        TailCall(Sekai.Mysekai.SiteLayoutUtility.SetWallAppearanceIdFromFirstFloor);
+
+    B17:
+        if (w9 != 0) goto B16;
+
+    B18:
         UnresolvedCall();
-    }
+        TailCall(Sekai.Mysekai.SiteLayoutUtility.SetWallAppearanceIdFromFirstFloor);
 
-    private static void SetWallAppearanceIdFromFirstFloor(MysekaiSiteModel siteModel)
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+    B19:
         UnresolvedCall();
-
-    B2:
-        _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B16;
-        Mysekai.Site.SiteManager.GetSite(/* … */);
-        if (x0 == 0) goto B14;
-        if (x9 == 0) goto B8;
-
-    B6:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B10;
-        if (ArmCondition.NE) goto B6;
-
-    B8:
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B11;
-        goto B16;
-
-    B10:
-        CallIndirect(x8);
-        if (x0 == 0) goto B16;
+        TailCall(Sekai.Mysekai.SiteLayoutUtility.SetDefaultWallAppearanceId);
 
     B11:
-        _ = Mysekai.MysekaiSiteModel.SurfaceAppearanceWallData;
-        if (x0 == 0) goto B14;
-        if (x19 == 0) goto B16;
-        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceWallId);
-
-    B14:
-        _ = ClientConfig.Mysekai.MyRoomDefaultWallAppearanceId;
-        if (x19 == 0) goto B16;
-        TailCall(Sekai.Mysekai.MysekaiSiteModel.SetSurfaceAppearanceWallId);
-
-    B16:
         UnresolvedCall();
     }
 

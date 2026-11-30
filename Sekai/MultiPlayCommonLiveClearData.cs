@@ -28,16 +28,16 @@ class MultiPlayCommonLiveClearData
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
         // cmp w0, #1
         if (ArmCondition.LT) goto B22;
-        goto B7;
+        goto B25;
 
     B6:
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
         // cmp x28, w0, sxtw
         if (ArmCondition.GE) goto B22;
 
-    B7:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MultiPlayCommonLiveClearData.<>c__DisplayClass1_0>(/* … */);
         if (x8 == 0) goto B23;
         // cmp x28, x9
         if (ArmCondition.HS) goto B24;

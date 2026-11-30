@@ -12,7 +12,7 @@ class DrawState
 
     private IEnumerator FinishProcess()
     {
-        // Generated implementations: 7, 1244 bytes total.
+        // Generated implementations: 7, 1272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

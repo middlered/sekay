@@ -5,18 +5,18 @@ class MusicMyListSelectContent
 {
     public MusicMyListSelectContent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.BaseMusicSelectContent..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected override Dictionary<int, MusicViewDataBase> CreateAllMusicViewDataBases()
@@ -58,7 +58,11 @@ class MusicMyListSelectContent
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
         MasterDataManager.GetMasterMusicAllMap(/* … */);
-        _ = BaseMusicSelectContent._allMusicViewDataBases;
+        if (x22 != 0) goto B9;
+        CallIndirect(x9);
+        UnresolvedCall();
+
+    B9:
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -185,8 +189,10 @@ class MusicMyListSelectContent
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B30;
         MasterDataManager.GetMasterMusicAllMap(/* … */);
-        _ = BaseMusicSelectContent._allMusicViewDataBases;
+        if (x23 == 0) goto B33;
         if (x8 == 0) goto B26;
+
+    B8:
         if ((w8 & (1UL << 0)) == 0) goto B27;
 
     B9:
@@ -235,6 +241,11 @@ class MusicMyListSelectContent
     B25:
         return;
 
+    B33:
+        CallIndirect(x9);
+        UnresolvedCall();
+        if (x8 != 0) goto B8;
+
     B26:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B9;
@@ -254,7 +265,10 @@ class MusicMyListSelectContent
 
     protected override void UpdateSelectedDataDisplay(MusicItemData data)
     {
-        BaseMusicSelectContent.PlayBgm(/* … */);
+        if (x8 == 0) goto B5;
+        CallIndirect(x9);
+
+    B5:
         if (x8 == 0) goto B2;
         TailJumpIndirect(x3);
 

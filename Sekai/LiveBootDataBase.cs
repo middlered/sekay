@@ -3,7 +3,7 @@ namespace Sekai;
 
 class LiveBootDataBase
 {
-    public LiveBootDataBase(int musicId, string difficulty, int vocalId, LiveType liveType)
+    public LiveBootDataBase(int musicId, string difficulty, int vocalId, LiveType liveType, LiveMusicData.CollaborationModeState collaboModeState)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -28,7 +28,7 @@ class LiveBootDataBase
         return Result();
     }
 
-    public LiveBootDataBase(int musicId, string difficulty, int vocalId, int deckId, LiveType liveType, bool is6MemberMv = false)
+    public LiveBootDataBase(int musicId, string difficulty, int vocalId, int deckId, LiveType liveType, LiveMusicData.CollaborationModeState collaboModeState, bool is6MemberMv = false)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

@@ -1405,25 +1405,27 @@ class ScreenLayerChallengeLiveFinalConfirm
         if (x0 == 0) goto B31;
         _ = MasterMusicVocalModel.Id;
         if (w8 == 0) goto B10;
-        goto B11;
+        goto B33;
 
     B10:
         UnresolvedCall();
 
-    B11:
-        if (x26 != 0) goto B15;
-        if (w9 != 0) goto B14;
+    B33:
+        if (x26 != 0) goto B36;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B14:
+    B35:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B15:
+    B36:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Cast<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B31;
+        MusicCollaborationUtility.GetMusicCollaborationModeState(/* … */);
         UnresolvedCall();
         CallConstructor<ChallengeLiveBootData>(/* … */);
         if (x20 == 0) goto B31;
@@ -1464,6 +1466,8 @@ class ScreenLayerChallengeLiveFinalConfirm
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B31;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        MusicCollaborationUtility.CreateCollaborationMusicOutOfTermErrorHandler(/* … */);
+        CP.API.APIUtility.SetErrorHandlingMessageChangeHandler(/* … */);
         return;
 
     B31:

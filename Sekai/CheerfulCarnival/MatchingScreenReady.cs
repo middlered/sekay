@@ -15,14 +15,18 @@ class MatchingScreenReady
     private IEnumerator BlinkVsTeamThumbnailCoroutine()
     {
         // Generated implementations: 6, 572 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenReady.<BlinkVsTeamThumbnailCoroutine>d__71>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void CloseReadyScreenUI()
@@ -593,8 +597,9 @@ class MatchingScreenReady
         if (x1 == 0) goto B171;
         if (x8 == 0) goto B172;
         if (x0 == 0) goto B169;
-        CheerfulCarnival.MatchingRoom.IsPartyReady(/* … */);
+        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
         if (x20 == 0) goto B170;
+        // cmp w0, #3
         CheerfulCarnival.MatchingRoomPartyView.SetupReady(/* … */);
         goto B136;
 
@@ -764,16 +769,20 @@ class MatchingScreenReady
 
     private IEnumerator MatchingStartAnimation(Action onFinished)
     {
-        // Generated implementations: 6, 684 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 644 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenReady.<MatchingStartAnimation>d__70>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void OnChangeRoomName(PartyNameLotteryResult roomNameData)
@@ -880,17 +889,25 @@ class MatchingScreenReady
         if (x8 == 0) goto B18;
         if (x20 == 0) goto B18;
         _ = CP.Realtime.Room.MyPlayer;
-        CheerfulCarnival.MatchingRoom.IsPartyReady(/* … */);
-        if (w0 == 0) goto B8;
+        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
+        // cmp w0, #4
+        if (ArmCondition.LT) goto B8;
         if (x8 == 0) goto B18;
-        if (x0 == 0) goto B18;
-        CheerfulCarnival.MatchingRoom.CancelPartyReady(/* … */);
-        goto B11;
+        if (x20 == 0) goto B18;
+        CheerfulCarnival.CarnivalRoomBase.GetRoomStep(/* … */);
+        // cmp w0, #3
+        if (ArmCondition.GT) goto B11;
+        goto B26;
 
     B8:
         if (x8 == 0) goto B18;
-        if (x0 == 0) goto B18;
-        CheerfulCarnival.MatchingRoom.PartyReady(/* … */);
+        if (x20 == 0) goto B18;
+        CheerfulCarnival.CarnivalRoomBase.GetRoomStep(/* … */);
+        // cmp w0, #3
+        if (ArmCondition.GT) goto B11;
+
+    B26:
+        CheerfulCarnival.CarnivalRoomBase.SetPlayerStatus(/* … */);
 
     B11:
         CheerfulCarnival.MatchingScreenReady.UpdateReadyButton(/* … */);
@@ -901,8 +918,9 @@ class MatchingScreenReady
         if (x8 == 0) goto B18;
         if (x21 == 0) goto B18;
         _ = CP.Realtime.Room.MyPlayer;
-        CheerfulCarnival.MatchingRoom.IsPartyReady(/* … */);
+        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
         if (x0 == 0) goto B18;
+        // cmp w8, #3
         TailCall(Sekai.CheerfulCarnival.MatchingRoomPartyView.SetupReady);
 
     B18:
@@ -943,14 +961,15 @@ class MatchingScreenReady
         if (w0 != 0) goto B10;
 
     B3:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
 
     B4:
         UnresolvedCall();
 
-    B5:
+    B14:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenReady.<ToVersusMatchingReady>d__60>(/* … */);
+        if (x20 == 0) goto B13;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         if (x8 == 0) goto B13;
@@ -976,7 +995,7 @@ class MatchingScreenReady
         if (x0 == 0) goto B13;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        goto B5;
+        goto B14;
 
     B13:
         UnresolvedCall();
@@ -984,8 +1003,8 @@ class MatchingScreenReady
 
     private void OnReceiveLiveBonusPresent(string senderUserId, LiveBonusPresentPayload receiveData)
     {
-        // Generated implementations: 1, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 92 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -997,9 +1016,9 @@ class MatchingScreenReady
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenReady.<>c__DisplayClass54_0>(/* … */);
         if (x20 == 0) goto B21;
         UnresolvedCall();
         if (x8 == 0) goto B21;
@@ -1055,8 +1074,8 @@ class MatchingScreenReady
 
     private void OnSelectPresentUser(string userId, MasterBoostPresent boostPresent)
     {
-        // Generated implementations: 2, 440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 312 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1070,9 +1089,9 @@ class MatchingScreenReady
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenReady.<>c__DisplayClass51_0>(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
@@ -1128,8 +1147,15 @@ class MatchingScreenReady
         if (x0 == 0) goto B14;
         if (w8 == 0) goto B11;
         if (x8 == 0) goto B14;
+        if (x20 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B7:
         if (x0 == 0) goto B14;
-        CheerfulCarnival.MatchingRoom.GetParyId(/* … */);
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         CheerfulCarnival.CarnivalRoomBase.GetTeamNameData(/* … */);
@@ -1138,14 +1164,15 @@ class MatchingScreenReady
     B11:
         CheerfulCarnival.MatchingScreenReady.CloseReadyScreenUI(/* … */);
         CheerfulCarnival.MatchingScreenReady.PlayMatchingStartAnimation(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B13:
+    B22:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Multiplay.MultiLiveUtility.StartCountDown(/* … */);
-        TailCall(Unresolved);
+        UnresolvedCall();
+        return;
 
     B14:
         UnresolvedCall();
@@ -1203,6 +1230,9 @@ class MatchingScreenReady
         UnresolvedCall();
 
     B8:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B36;
+        ScreenManager.CloseDialogs(/* … */);
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B36;
         ScreenManager.AddScreen(/* … */);
@@ -1389,15 +1419,15 @@ class MatchingScreenReady
 
     private UniTask PlayAnnounceSameTeamMatch(CancellationToken ctx)
     {
-        // Async MoveNext: 1300 bytes, 83 blocks, 34 conditional branches.
+        // Async MoveNext: 1232 bytes, 81 blocks, 33 conditional branches.
         // Async call: CP.SystemUtility.StopRefCoroutine x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
-        // Async call: System.Object..ctor x1
+        // Async call: Sekai.CheerfulCarnival.MatchingScreenReady.BlinkVsTeamThumbnailCoroutine x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x3
         // Async call: UnityEngine.GameObject.get_activeSelf x1
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
-        // Generated implementations: 2, 1312 bytes total.
+        // Generated implementations: 2, 1244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1413,16 +1443,20 @@ class MatchingScreenReady
     private void PlayMatchingStartAnimation()
     {
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenReady.<MatchingStartAnimation>d__70>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B5:
+        UnresolvedCall();
     }
 
     public void Reset()
@@ -1432,28 +1466,36 @@ class MatchingScreenReady
 
     private IEnumerator SendPresentAfterProcess(string userId, MasterBoostPresent boostPresent)
     {
-        // Generated implementations: 6, 424 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 356 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenReady.<SendPresentAfterProcess>d__53>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private IEnumerator ToVersusMatchingReady()
     {
-        // Generated implementations: 6, 700 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 704 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.MatchingScreenReady.<ToVersusMatchingReady>d__60>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void UpdateLiveBonusPresentView(MatchingScreenReady.LiveBonusPresentViewMode viewMode)
@@ -1525,11 +1567,12 @@ class MatchingScreenReady
         if (x8 == 0) goto B7;
         if (x20 == 0) goto B7;
         _ = CP.Realtime.Room.MyPlayer;
-        CheerfulCarnival.MatchingRoom.IsPartyReady(/* … */);
+        CheerfulCarnival.CarnivalRoomBase.GetPlayerStatus(/* … */);
         if (x0 == 0) goto B7;
-        // cmp w20, #0
+        // cmp w20, #4
         UI.UIPartsCommonButton.SetWordingKey(/* … */);
         if (x0 == 0) goto B7;
+        // cmp w20, #4
         TailCall(Sekai.UI.UIPartsCommonButton.SetImage);
 
     B7:

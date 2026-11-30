@@ -38,28 +38,41 @@ class UIPartsMarqueeGroup
     {
         if (x8 == 0) goto B10;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B6;
+        if (ArmCondition.LT) goto B13;
 
     B3:
         if (x12 == 0) goto B10;
         // cmp w12, #0
         if (ArmCondition.NE) goto B3;
-        if (w10 == 0) goto B11;
+        if (w10 == 0) goto B22;
 
-    B6:
+    B13:
+        goto B15;
 
-    B7:
-        // cmp w20, w9
-        if (ArmCondition.GE) goto B11;
+    B14:
+        if (x8 == 0) goto B10;
+
+    B15:
+        // cmp w21, w9
+        if (ArmCondition.GE) goto B22;
+        if (x20 == 0) goto B10;
+        UI.UIPartsMarquee.NeedsMarqueeMoveWidth(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+        if (w8 == 0) goto B14;
+
+    B8:
         if (x0 == 0) goto B10;
-        UI.UIPartsMarquee.Restart(/* … */);
-        if (x8 != 0) goto B7;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        if (x0 == 0) goto B10;
+        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
+        if (w8 == 0) goto B14;
+        goto B14;
+
+    B22:
+        return;
 
     B10:
         UnresolvedCall();
-
-    B11:
-        return;
     }
 
     public bool get_EnableMarquee()

@@ -241,7 +241,10 @@ class OneWordCategoryVoicePageController
         if (x0 == 0) goto B15;
         _ = MasterCharacterArchiveVoiceModel.IsNextGrade;
         UnresolvedCall();
-        CallConstructor<CharacterArchive.ScreenLayerCharacterArchiveLive2DVoicePlayer.Configuration>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B15;
         ScreenManager.FadeOutLayer(/* … */);
@@ -256,7 +259,10 @@ class OneWordCategoryVoicePageController
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B15;
-        TailCall(Sekai.CharacterArchive.ScreenLayerCharacterArchiveLive2DVoicePlayer.Initialize);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B15;
+        TailCall(Sekai.TalkWindow.Init);
 
     B15:
         UnresolvedCall();

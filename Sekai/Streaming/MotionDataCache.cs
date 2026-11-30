@@ -19,12 +19,12 @@ class MotionDataCache
 
     public MotionDataCache()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<Streaming.StreamingData>(/* … */);
+        CallConstructor<Streaming.MotionData>(/* … */);
         UnresolvedCall();
         TailCall(System.Object..ctor);
     }

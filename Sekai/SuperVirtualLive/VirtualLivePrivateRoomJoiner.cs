@@ -187,16 +187,16 @@ class VirtualLivePrivateRoomJoiner
 
     public void Join(int roomNumber, Action OnJoin, Action<ErrorReason> OnFailed, Action<IRoomIdJoinable.ProgressReason> OnProgress, MonoBehaviour parentObject)
     {
-        // Generated implementations: 2, 528 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 400 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.VirtualLivePrivateRoomJoiner.<>c__DisplayClass1_0>(/* … */);
         if (x23 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();

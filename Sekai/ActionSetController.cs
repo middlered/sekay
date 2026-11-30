@@ -520,7 +520,7 @@ class ActionSetController
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ActionSetController.<>c__DisplayClass20_0>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;

@@ -825,9 +825,60 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         UnresolvedCall();
     }
 
+    private void OnExpiredLimitedTimeMusic()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B10;
+        if (x9 == 0) goto B7;
+
+    B5:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.NE) goto B5;
+
+    B7:
+        UnresolvedCall();
+        goto B9;
+
+    B8:
+
+    B9:
+        CallIndirect(x8);
+
+    B10:
+        Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus(/* … */);
+        if (w8 == 0) goto B13;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B14;
+
+    B12:
+        TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalMatchingRoom.OnErrorCleanup);
+
+    B13:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B12;
+
+    B14:
+        if (x0 == 0) goto B17;
+        CallIndirect(x9);
+        if (x0 == 0) goto B17;
+        CheerfulCarnival.MultiplayControllerBase<object>.Destroy(/* … */);
+        TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalMatchingRoom.OnErrorCleanup);
+
+    B17:
+        UnresolvedCall();
+    }
+
     private void OnFinishScreen()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B42;
         if (w8 == 0) goto B6;
 
     B2:
@@ -836,12 +887,18 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
 
     B3:
         Multiplay.MultiLiveUtility.IsActiveDisconnectDialog(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B43;
 
-    B4:
+    B41:
         return;
 
-    B5:
+    B42:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         if (w8 != 0) goto B2;
@@ -855,7 +912,41 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         if (x0 == 0) goto B38;
         ScreenLayerInsertNoti.CancelLiveBonusNotice(/* … */);
         Multiplay.MultiLiveUtility.IsActiveDisconnectDialog(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B4;
+        if ((w0 & (1UL << 0)) != 0) goto B41;
+
+    B43:
+        if (x8 == 0) goto B47;
+        if (x0 == 0) goto B46;
+        CheerfulCarnival.CarnivalRoomBase.GetMusicId(/* … */);
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B47;
+
+    B46:
+
+    B47:
+        if ((w9 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B51;
+        goto B52;
+
+    B50:
+        if ((w9 & (1UL << 0)) != 0) goto B52;
+
+    B51:
+        UnresolvedCall();
+
+    B52:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w20 == 0) goto B9;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (w8 != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        MusicUtility.CheckLimitedTimeMusicExpiredAndShowDialog(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B41;
 
     B9:
         if (x21 == 0) goto B38;
@@ -869,33 +960,34 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
     B14:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B58;
 
-    B15:
-        if (x20 == 0) goto B38;
-        if (x9 == 0) goto B20;
+    B56:
+        if (x19 == 0) goto B38;
+        if (x9 == 0) goto B57;
 
     B18:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.EQ) goto B59;
         if (ArmCondition.NE) goto B18;
 
-    B20:
+    B57:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x20 != 0) goto B25;
+        if (x19 != 0) goto B25;
         goto B38;
 
     B22:
         CallIndirect(x8);
-        if (x0 != 0) goto B15;
+        if (x0 != 0) goto B56;
 
-    B23:
-        TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalMatchingRoom.ShowMultiLiveLoading);
+    B58:
+        CheerfulCarnival.ScreenLayerCheerfulCarnivalMatchingRoom.ShowMultiLiveLoading(/* … */);
+        return;
 
-    B24:
+    B59:
         CallIndirect(x8);
-        if (x20 == 0) goto B38;
+        if (x19 == 0) goto B38;
 
     B25:
         if (x9 == 0) goto B29;
@@ -915,19 +1007,22 @@ class ScreenLayerCheerfulCarnivalMatchingRoom
         CallIndirect(x8);
         UnresolvedCall();
         if (x19 == 0) goto B38;
-        if (x9 == 0) goto B36;
+        if (x9 == 0) goto B60;
 
     B34:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B61;
         if (ArmCondition.NE) goto B34;
 
-    B36:
+    B60:
         UnresolvedCall();
-        TailJumpIndirect(x2);
+        goto B62;
 
-    B37:
-        TailJumpIndirect(x2);
+    B61:
+
+    B62:
+        CallIndirect(x8);
+        return;
 
     B38:
         UnresolvedCall();

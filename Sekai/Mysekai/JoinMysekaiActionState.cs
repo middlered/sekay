@@ -273,11 +273,14 @@ class JoinMysekaiActionState
 
     private UniTask Refresh()
     {
-        // Async MoveNext: 2280 bytes, 139 blocks, 51 conditional branches.
+        // Async MoveNext: 2064 bytes, 135 blocks, 49 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
+        // Async call: Sekai.Mysekai.JoinMysekaiActionState.HideSiteEnvironment x1
+        // Async call: Sekai.Mysekai.JoinMysekaiActionState.RefreshStaminaOnJoin x1
+        // Async call: Sekai.Mysekai.JoinMysekaiActionState.<>c__DisplayClass15_0..ctor x1
         // Async call: Sekai.Mysekai.MysekaiMissionUtility.ShowMissionStart x1
         // Async call: Sekai.Mysekai.MysekaiTopicsManager.HasTopic x1
         // Async call: Sekai.Mysekai.MysekaiTopicsManager.RemoveTopic x1
@@ -287,9 +290,8 @@ class JoinMysekaiActionState
         // Async call: Sekai.UserDataManager.ContainsTemporaryCache x1
         // Async call: Sekai.UserDataManager.RemoveTemporaryCache x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
-        // Generated implementations: 3, 2336 bytes total.
+        // Generated implementations: 3, 2120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -322,7 +324,7 @@ class JoinMysekaiActionState
 
     private UniTask ReturnMysekaiAction(CancellationToken token)
     {
-        // Async MoveNext: 2168 bytes, 121 blocks, 46 conditional branches.
+        // Async MoveNext: 1988 bytes, 117 blocks, 44 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.LiveTransitioner.SafeFinish x1
@@ -332,6 +334,8 @@ class JoinMysekaiActionState
         // Async call: Sekai.Mysekai.FixtureManager.GetGateFixture x1
         // Async call: Sekai.Mysekai.JoinMysekaiActionState.Finish x1
         // Async call: Sekai.Mysekai.JoinMysekaiActionState.PlayWarpAction x1
+        // Async call: Sekai.Mysekai.JoinMysekaiActionState.ShowSiteEnvironment x1
+        // Async call: Sekai.Mysekai.JoinMysekaiActionState.StartMysekaiTransition x1
         // Async call: Sekai.Mysekai.JoinMysekaiActionState.WarpMoveToStartPoint x1
         // Async call: Sekai.Mysekai.MysekaiTransitioner.SafeFinish x1
         // Async call: Sekai.Mysekai.MysekaiUtility.EnableGestureLayer x1
@@ -340,7 +344,7 @@ class JoinMysekaiActionState
         // Async call: Sekai.Mysekai.PlayerAvatarView.SetVisible x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 2, 2180 bytes total.
+        // Generated implementations: 2, 2000 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

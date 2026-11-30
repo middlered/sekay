@@ -817,7 +817,7 @@ class ModelUtility
         if (x20 == 0) goto B57;
         // cmp w8, #1
         if (x23 == 0) goto B45;
-        if (ArmCondition.LT) goto B44;
+        if (ArmCondition.LT) goto B63;
 
     B29:
         if (x0 == 0) goto B57;
@@ -852,10 +852,13 @@ class ModelUtility
         // cmp w27, w8
         if (ArmCondition.LT) goto B29;
 
-    B44:
+    B63:
         UnityEngine.Texture2D.Apply(/* … */);
         UnresolvedCall();
-        CallConstructor<Live.ModelUtility.CombinedTextureInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         return Result();
 
     B45:
@@ -938,16 +941,16 @@ class ModelUtility
         _ = UnityEngine.Animations.RotationConstraint.sourceCount;
         // cmp w0, #1
         if (ArmCondition.LT) goto B6;
-        goto B11;
+        goto B47;
 
     B10:
         _ = UnityEngine.Animations.RotationConstraint.sourceCount;
         // cmp w23, w0
         if (ArmCondition.GE) goto B6;
 
-    B11:
+    B47:
         UnresolvedCall();
-        CallConstructor<Live.ModelUtility.<>c__DisplayClass17_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnityEngine.Animations.RotationConstraint.GetSource(/* … */);
         _ = UnityEngine.Animations.ConstraintSource.sourceTransform;
         if (x24 == 0) goto B46;
@@ -986,16 +989,16 @@ class ModelUtility
         _ = UnityEngine.Animations.ParentConstraint.sourceCount;
         // cmp w0, #1
         if (ArmCondition.LT) goto B20;
-        goto B25;
+        goto B48;
 
     B24:
         _ = UnityEngine.Animations.ParentConstraint.sourceCount;
         // cmp w23, w0
         if (ArmCondition.GE) goto B20;
 
-    B25:
+    B48:
         UnresolvedCall();
-        CallConstructor<Live.ModelUtility.<>c__DisplayClass17_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnityEngine.Animations.ParentConstraint.GetSource(/* … */);
         _ = UnityEngine.Animations.ConstraintSource.sourceTransform;
         if (x24 == 0) goto B46;
@@ -1036,16 +1039,16 @@ class ModelUtility
         _ = UnityEngine.Animations.AimConstraint.sourceCount;
         // cmp w0, #1
         if (ArmCondition.LT) goto B34;
-        goto B39;
+        goto B49;
 
     B38:
         _ = UnityEngine.Animations.AimConstraint.sourceCount;
         // cmp w22, w0
         if (ArmCondition.GE) goto B34;
 
-    B39:
+    B49:
         UnresolvedCall();
-        CallConstructor<Live.ModelUtility.<>c__DisplayClass17_2>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnityEngine.Animations.AimConstraint.GetSource(/* … */);
         _ = UnityEngine.Animations.ConstraintSource.sourceTransform;
         if (x23 == 0) goto B46;
@@ -1309,19 +1312,19 @@ class ModelUtility
 
     B2:
         if (x22 == 0) goto B48;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B62;
         UnresolvedCall();
 
-    B5:
+    B62:
         Live.ModelUtility.CreateCharacterModelPartsGroup(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x24 == 0) goto B48;
         if (x0 == 0) goto B48;
         MasterDataManager.GetMasterGameCharacterUnit(/* … */);
         UnresolvedCall();
-        CallConstructor<Live.CharacterSetupSignals>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         // cmp x8, #0
-        // cmp w27, #5
+        // cmp w28, #5
         if (ArmCondition.HI) goto B40;
         TailJumpIndirect(x10);
         if (x8 == 0) goto B48;
@@ -1524,15 +1527,15 @@ class ModelUtility
         Live.ModelUtility.CreateCharacterModelPartsGroup(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B24;
-        goto B26;
+        goto B91;
 
     B24:
         if (x0 == 0) goto B82;
         System.String.Substring(/* … */);
 
-    B26:
+    B91:
         UnresolvedCall();
-        CallConstructor<Live.CharacterSetupSignals>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 != 0) goto B28;
         UnresolvedCall();
 
@@ -2790,13 +2793,13 @@ class ModelUtility
         goto B17;
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B74;
         UnresolvedCall();
 
-    B24:
+    B74:
         UnityEngine.Object.DestroyImmediate(/* … */);
         UnresolvedCall();
-        CallConstructor<Live.CharacterSetupSignals>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x24 == 0) goto B35;
         _ = MasterGameCharacterUnit.SkinColor;
@@ -2918,7 +2921,7 @@ class ModelUtility
 
     public static CharacterModel UpdateCharacterModel(CharacterModel characterModel, LiveCharacterModelData modelData, CharacterInfo characterInfo, Vector3 position, Transform parent, float heightRate = 1, bool immediateAssetBundle = true, bool combineMesh = true, CharacterLightData lightData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2928,11 +2931,11 @@ class ModelUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B40:
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B4:
+    B41:
         Live.ModelUtility.CreateCharacterModelPartsGroup(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B32;

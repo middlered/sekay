@@ -90,7 +90,7 @@ class ScreenLayerMultiLiveFinalConfirmation
     private void HandleError(ErrorReason errorReason)
     {
         // Generated implementations: 1, 272 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
         if (w8 == 0) goto B7;
 
     B2:
@@ -103,9 +103,18 @@ class ScreenLayerMultiLiveFinalConfirmation
     B4:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B11;
-        goto B15;
 
-    B6:
+    B17:
+        if (w8 == 0) goto B21;
+
+    B18:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B22;
+        goto B16;
+
+    B19:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,7 +137,7 @@ class ScreenLayerMultiLiveFinalConfirmation
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B17;
 
     B11:
         if (x0 == 0) goto B16;
@@ -137,6 +146,17 @@ class ScreenLayerMultiLiveFinalConfirmation
         CallIndirect(x9);
         if (x0 == 0) goto B16;
         CheerfulCarnival.MultiplayControllerBase<object>.Destroy(/* … */);
+        if (w8 != 0) goto B18;
+
+    B21:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B16;
+
+    B22:
+        ScreenManager.IsActiveDialog(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+        return;
 
     B15:
         // cmp w19, #0x197
@@ -670,6 +690,37 @@ class ScreenLayerMultiLiveFinalConfirmation
         UnresolvedCall();
     }
 
+    private void OnExpiredLimitedTimeMusic()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        MultiLive.MultiLiveRoomBase.StopDisconnectCountDownTimer(/* … */);
+        UI.BoostRecoveryDialog.CancelBoostRecoveryDialog(/* … */);
+        Multiplay.MultiLiveUtility.HideCountDown(/* … */);
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B10;
+        ScreenManager.RemoveScreen(/* … */);
+        if (x0 == 0) goto B10;
+        CallIndirect(x9);
+        if (x0 == 0) goto B10;
+        MultiLive.MultiLiveRoomMatchingController.LeaveRoom(/* … */);
+        Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus(/* … */);
+        TailCall(Sekai.Multiplay.MultiLiveUtility.TransitionMultiRoomSelect);
+
+    B10:
+        UnresolvedCall();
+    }
+
     protected override void OnFinishStartAnimation()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1011,30 +1062,56 @@ class ScreenLayerMultiLiveFinalConfirmation
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (w8 == 0) goto B4;
+
+    B16:
         return;
 
     B4:
         ScreenLayerMultiLiveFinalConfirmation.CloseDialog(/* … */);
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B27;
         UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        MultiLive.MultiLiveRoomBase.StopCountDownTimer(/* … */);
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        MultiLive.MultiLiveRoomBase.StopDisconnectCountDownTimer(/* … */);
+        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        MultiLive.MyPlayerStatusHandler.SetPlayerStatusToLoading(/* … */);
+        if (x8 == 0) goto B27;
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        Multiplay.MultiLiveUtility.IsActiveDisconnectDialog(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        MusicUtility.CheckLimitedTimeMusicExpiredAndShowDialog(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+
+    B24:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         CP.SystemUtility.DelayCall(/* … */);
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
-        MultiLive.MultiLiveRoomBase.StopCountDownTimer(/* … */);
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
-        MultiLive.MultiLiveRoomBase.StopDisconnectCountDownTimer(/* … */);
-        if (x8 == 0) goto B13;
-        if (x8 == 0) goto B13;
-        if (x0 == 0) goto B13;
-        TailCall(Sekai.MultiLive.MyPlayerStatusHandler.SetPlayerStatusToLoading);
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B27;
+        CollaborationModeToggle.SwitchIsTouchable(/* … */);
+        return;
 
-    B13:
+    B27:
         UnresolvedCall();
     }
 
@@ -1637,7 +1714,7 @@ class ScreenLayerMultiLiveFinalConfirmation
 
     private void TransitionLoading()
     {
-        // Async MoveNext: 2568 bytes, 197 blocks, 66 conditional branches.
+        // Async MoveNext: 2616 bytes, 201 blocks, 67 conditional branches.
         // Async call: CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: CP.SystemUtility.DelayCall x1
@@ -1658,6 +1735,7 @@ class ScreenLayerMultiLiveFinalConfirmation
         // Async call: Sekai.Multiplay.MultiLiveUtility.CreateFormationDatas x1
         // Async call: Sekai.Multiplay.MultiLiveUtility.GetLiveType x1
         // Async call: Sekai.Multiplay.MultiLiveUtility.HideCountDown x1
+        // Async call: Sekai.MusicCollaborationUtility.GetMusicCollaborationModeState x1
         // Async call: Sekai.OriginalMemberButton.get_IsCheckOn x2
         // Async call: Sekai.ScreenLayerMultiLiveFinalConfirmation.SaveSelectedConfig x1
         // Async call: Sekai.ScreenManager.RemoveScreen x1
@@ -1669,7 +1747,7 @@ class ScreenLayerMultiLiveFinalConfirmation
         // Async call: System.Enum.ToString x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.get_activeSelf x1
-        // Generated implementations: 2, 2580 bytes total.
+        // Generated implementations: 2, 2628 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

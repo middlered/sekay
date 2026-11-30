@@ -10,15 +10,15 @@ class LimitedTimeMusicService
 
     public bool ExistsOpenedLimitedTimeMusic(int musicId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         Service.LimitedTimeMusicService.GetOpenedLimitedTimeMusicIds(/* … */);
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B7;
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
 
-    B4:
+    B7:
         return Result();
     }
 
@@ -112,14 +112,106 @@ class LimitedTimeMusicService
         UnresolvedCall();
     }
 
-    public IReadOnlyList<int> GetOpenedLimitedTimeMusicIds(DateTime dateTime)
+    public IReadOnlyList<int> GetOpenedCollaborationLimitedTimeMusics(DateTime dateTime)
     {
-        // Generated implementations: 2, 156 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Service.LimitedTimeMusicService.GetOpenedLimitedTimeMusics(/* … */);
+        if (x0 == 0) goto B18;
+        if (w8 == 0) goto B6;
+        if (x20 != 0) goto B10;
+        goto B7;
+
+    B6:
+        UnresolvedCall();
+        if (x20 != 0) goto B10;
+
+    B7:
+        if (w9 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        if (x20 != 0) goto B16;
+        if (w9 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B16:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B18;
+        return Result();
+
+    B18:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        return Result();
+    }
+
+    public IReadOnlyList<int> GetOpenedLimitedTimeMusicIds(DateTime dateTime)
+    {
+        // Generated implementations: 1, 28 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B25:
+        Service.LimitedTimeMusicService.GetOpenedLimitedTimeMusics(/* … */);
+        if (x0 == 0) goto B21;
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if (x20 != 0) goto B20;
+        if (w9 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B20:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
+
+    B21:
+        return Result();
+    }
+
+    private IReadOnlyList<MasterLimitedTimeMusic> GetOpenedLimitedTimeMusics(DateTime dateTime)
+    {
+        // Generated implementations: 1, 128 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -142,8 +234,8 @@ class LimitedTimeMusicService
 
     B6:
         TimeUtility.DateTimeToTimestamp(/* … */);
-        if (x20 != 0) goto B12;
-        goto B22;
+        if (x19 != 0) goto B12;
+        goto B16;
 
     B8:
         if (w8 != 0) goto B10;
@@ -156,37 +248,22 @@ class LimitedTimeMusicService
     B11:
         UnresolvedCall();
         TimeUtility.DateTimeToTimestamp(/* … */);
-        if (x20 == 0) goto B22;
+        if (x19 == 0) goto B16;
 
     B12:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B16;
         MasterDataManager.GetAllMasterLimitedTimeMusics(/* … */);
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B15;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        if (x20 != 0) goto B20;
-        if (w9 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B20:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
 
-    B21:
+    B15:
         return Result();
 
-    B22:
+    B16:
         UnresolvedCall();
     }
 

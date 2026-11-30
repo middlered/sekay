@@ -21,10 +21,10 @@ class UserOfflineEventService
         UnresolvedCall();
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         _ = APIExecutor.Instance;
         if (x0 == 0) goto B8;

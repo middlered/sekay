@@ -19,7 +19,7 @@ class MysekaiGridManager
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -28,9 +28,19 @@ class MysekaiGridManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B4;
-        Mysekai.HUD.MysekaiGridSettings.DisposeMaterialClone(/* … */);
+    B35:
+        if (x20 == 0) goto B4;
+        if (w8 == 0) goto B4;
+        if (x0 == 0) goto B39;
+        Mysekai.HUD.MaterialLibrary.DestroyMaterials(/* … */);
+
+    B39:
+        if (x0 == 0) goto B41;
+        Mysekai.HUD.MaterialLibrary.DestroyMaterials(/* … */);
+
+    B41:
+        UnresolvedCall();
+        UnresolvedCall();
 
     B4:
         Mysekai.HUD.MysekaiGridManager.DisposeEvents(/* … */);
@@ -75,7 +85,12 @@ class MysekaiGridManager
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         if (x19 == 0) goto B24;
-        Mysekai.HUD.MysekaiGridController.Dispose(/* … */);
+        if (x0 == 0) goto B44;
+        Mysekai.HUD.FloorGridController.Dispose(/* … */);
+
+    B44:
+        if (x0 == 0) goto B6;
+        Mysekai.HUD.WallGridController.Dispose(/* … */);
         goto B6;
 
     B22:
@@ -325,7 +340,12 @@ class MysekaiGridManager
         if (x0 == 0) goto B9;
         Mysekai.HUD.MysekaiGridManager.GetController(/* … */);
         if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetHide);
+        if (x0 == 0) goto B9;
+        Mysekai.HUD.FloorGridController.SetHide(/* … */);
+        if (x0 == 0) goto B9;
+        Mysekai.HUD.WallGridController.SetHide(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetHide);
 
     B9:
         UnresolvedCall();
@@ -351,7 +371,14 @@ class MysekaiGridManager
         if (x0 == 0) goto B9;
         Mysekai.HUD.MysekaiGridManager.GetController(/* … */);
         if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.UpdateLightPole);
+        Mysekai.HUD.MysekaiGridController.GetLightPoleShow(/* … */);
+        if (w8 == 0) goto B13;
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetShow);
+
+    B13:
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetHide);
 
     B9:
         UnresolvedCall();
@@ -441,8 +468,15 @@ class MysekaiGridManager
         if (w0 == 0) goto B8;
         if (x0 == 0) goto B9;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
-        if (x0 == 0) goto B9;
-        Mysekai.HUD.MysekaiGridController.Dispose(/* … */);
+        if (x19 == 0) goto B9;
+        if (x0 == 0) goto B13;
+        Mysekai.HUD.FloorGridController.Dispose(/* … */);
+
+    B13:
+        if (x0 == 0) goto B15;
+        Mysekai.HUD.WallGridController.Dispose(/* … */);
+
+    B15:
         if (x0 == 0) goto B9;
         _ = UnityEngine.Component.gameObject;
         CP.GameObjectUtility.Destroy(/* … */);
@@ -459,10 +493,24 @@ class MysekaiGridManager
         UnresolvedCall();
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
         if (x0 == 0) goto B3;
-        Mysekai.HUD.MysekaiGridSettings.CreateMaterialClone(/* … */);
+        if (w8 != 0) goto B6;
+        Mysekai.HUD.GridMaterialFactory.CreateMaterialLibrary(/* … */);
+        UnresolvedCall();
+        Mysekai.HUD.GridMaterialFactory.CreateMaterialLibrary(/* … */);
+        UnresolvedCall();
+
+    B6:
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.Mysekai.HUD.MysekaiGridSettings.SetColor);
+        if (x0 == 0) goto B9;
+        Mysekai.HUD.ColorProfileExtension.SetColor(/* … */);
+
+    B9:
+        if (x0 == 0) goto B11;
+        TailCall(Sekai.Mysekai.HUD.ColorProfileExtension.SetColor);
+
+    B11:
+        return;
 
     B3:
         UnresolvedCall();

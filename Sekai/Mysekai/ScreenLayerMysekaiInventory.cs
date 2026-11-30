@@ -272,7 +272,7 @@ class ScreenLayerMysekaiInventory
     private object OnFixtureContentDisassemble(SuiteUser updatedResources, FixtureInventoryContentList fixtureInventoryContentList, object disassembleObj)
     {
         // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B111;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -286,9 +286,9 @@ class ScreenLayerMysekaiInventory
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B111:
         UnresolvedCall();
-        CallConstructor<Mysekai.ScreenLayerMysekaiInventory.<>c__DisplayClass29_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B106;
         if (x22 == 0) goto B16;
         // cmp w10, w8
@@ -925,17 +925,17 @@ class ScreenLayerMysekaiInventory
 
     private void SelectContent(ContentListBase contentListBase, object obj, int selectIndex)
     {
-        // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B23:
         UnresolvedCall();
-        CallConstructor<Mysekai.ScreenLayerMysekaiInventory.<>c__DisplayClass34_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B21;
         UnresolvedCall();
         if (x0 == 0) goto B21;
@@ -1311,7 +1311,7 @@ class ScreenLayerMysekaiInventory
     private object UserResourceContentDisassemble(SuiteUser suiteUser, UserResourceContentList userResourceContentList, object disassembleObj)
     {
         // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B133;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1329,9 +1329,9 @@ class ScreenLayerMysekaiInventory
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B133:
         UnresolvedCall();
-        CallConstructor<Mysekai.ScreenLayerMysekaiInventory.<>c__DisplayClass31_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B11;
         if (x23 == 0) goto B128;
         if (x22 == 0) goto B16;

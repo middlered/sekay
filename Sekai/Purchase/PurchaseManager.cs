@@ -1126,16 +1126,19 @@ class PurchaseManager
 
     B2:
         if (x20 == 0) goto B48;
-        // cmp w8, #9
+        // cmp w8, #0xa
         if (ArmCondition.HI) goto B12;
         TailJumpIndirect(x10);
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
 
-    B7:
+    B50:
         WordingManager.Get(/* … */);
         System.String.Format(/* … */);
-        goto B20;
+
+    B51:
+        if (w8 != 0) goto B38;
+        goto B37;
         if (x8 == 0) goto B48;
         if (x8 == 0) goto B48;
         if (w8 != 0) goto B36;
@@ -1157,15 +1160,12 @@ class PurchaseManager
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B53;
         UnresolvedCall();
 
-    B19:
+    B53:
         CP.LogUtility.LogError(/* … */);
-
-    B20:
-        if (w8 != 0) goto B38;
-        goto B37;
+        goto B51;
         if (x8 == 0) goto B48;
         if (x8 == 0) goto B48;
         if (w8 != 0) goto B36;

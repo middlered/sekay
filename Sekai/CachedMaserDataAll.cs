@@ -50,7 +50,14 @@ class CachedMaserDataAll
     public void Create(SuiteMaster masterDataAll)
     {
         // Generated implementations: 15, 912 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3059;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1337,7 +1344,7 @@ class CachedMaserDataAll
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3059:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1640,9 +1647,9 @@ class CachedMaserDataAll
     B121:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B2908;
+        if (x0 == 0) goto B3195;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (x22 == 0) goto B2909;
+        if (x22 == 0) goto B3196;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B105;
 
@@ -1657,9 +1664,9 @@ class CachedMaserDataAll
         // cmp w8, #1
         if (ArmCondition.LT) goto B182;
 
-    B128:
+    B3060:
         UnresolvedCall();
-        CallConstructor<CachedMaserDataAll.<>c__DisplayClass266_0>(/* … */);
+        CallConstructor<CachedMaserDataAll.<>c__DisplayClass267_0>(/* … */);
         // cmp x28, x8
         if (ArmCondition.HS) goto B2907;
         if (x22 == 0) goto B2691;
@@ -1798,7 +1805,7 @@ class CachedMaserDataAll
         if (x0 == 0) goto B2691;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         // cmp x28, x8
-        if (ArmCondition.LT) goto B128;
+        if (ArmCondition.LT) goto B3060;
 
     B182:
         UnresolvedCall();
@@ -1961,9 +1968,9 @@ class CachedMaserDataAll
     B244:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B2910;
+        if (x0 == 0) goto B2908;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (x22 == 0) goto B2911;
+        if (x22 == 0) goto B2909;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B228;
 
@@ -2076,9 +2083,9 @@ class CachedMaserDataAll
     B288:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B2912;
+        if (x0 == 0) goto B2910;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (x22 == 0) goto B2913;
+        if (x22 == 0) goto B2911;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B272;
 
@@ -2511,9 +2518,9 @@ class CachedMaserDataAll
         // cmp w8, #1
         if (ArmCondition.LT) goto B481;
 
-    B475:
+    B3061:
         UnresolvedCall();
-        CallConstructor<CachedMaserDataAll.<>c__DisplayClass266_1>(/* … */);
+        CallConstructor<CachedMaserDataAll.<>c__DisplayClass267_1>(/* … */);
         if (x23 == 0) goto B2691;
         MasterUnitStory.GetUnitStoryEpisodeGroupId(/* … */);
         if (x24 == 0) goto B2691;
@@ -2526,7 +2533,7 @@ class CachedMaserDataAll
         if (x25 == 0) goto B2691;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         // cmp w20, w8
-        if (ArmCondition.LT) goto B475;
+        if (ArmCondition.LT) goto B3061;
 
     B481:
         UnresolvedCall();
@@ -2680,9 +2687,9 @@ class CachedMaserDataAll
     B539:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B2914;
+        if (x0 == 0) goto B2912;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (x22 == 0) goto B2915;
+        if (x22 == 0) goto B2913;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B523;
 
@@ -2775,9 +2782,9 @@ class CachedMaserDataAll
     B574:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B2916;
+        if (x0 == 0) goto B2914;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (x22 == 0) goto B2917;
+        if (x22 == 0) goto B2915;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B558;
 
@@ -2956,7 +2963,7 @@ class CachedMaserDataAll
         UnresolvedCall();
 
     B650:
-        if (x22 == 0) goto B2922;
+        if (x22 == 0) goto B2920;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         goto B631;
 
@@ -4954,7 +4961,7 @@ class CachedMaserDataAll
         UnresolvedCall();
 
     B1466:
-        if (x21 == 0) goto B2923;
+        if (x21 == 0) goto B2921;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
         goto B1453;
 
@@ -5038,9 +5045,9 @@ class CachedMaserDataAll
     B1505:
         UnresolvedCall();
         UnresolvedCall();
-        if (x23 == 0) goto B2920;
+        if (x23 == 0) goto B2918;
         _ = CustomProfile.MasterResource.ResourceType;
-        if (x24 == 0) goto B2921;
+        if (x24 == 0) goto B2919;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B1510;
         _ = CustomProfile.MasterResource.ResourceType;
@@ -5051,9 +5058,9 @@ class CachedMaserDataAll
 
     B1510:
         _ = CustomProfile.MasterResource.ResourceType;
-        if (x24 == 0) goto B2918;
+        if (x24 == 0) goto B2916;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B2919;
+        if (x0 == 0) goto B2917;
         UnresolvedCall();
         goto B1499;
 
@@ -6254,11 +6261,6 @@ class CachedMaserDataAll
         if (x19 == 0) goto B2691;
         // cmp w8, #1
         if (ArmCondition.LT) goto B2062;
-        goto B2055;
-
-    B2054:
-        // cmp w20, w8
-        if (ArmCondition.GE) goto B2062;
 
     B2055:
         if (x22 == 0) goto B2691;
@@ -6267,12 +6269,15 @@ class CachedMaserDataAll
         if ((w8 & (1UL << 0)) == 0) goto B2060;
         if (x0 == 0) goto B2691;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B2054;
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B2055;
+        goto B2062;
 
     B2060:
         if (x0 == 0) goto B2691;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B2054;
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B2055;
 
     B2062:
         if (x19 == 0) goto B2074;
@@ -6441,6 +6446,11 @@ class CachedMaserDataAll
         if (x19 == 0) goto B2691;
         // cmp w8, #1
         if (ArmCondition.LT) goto B2138;
+        goto B2130;
+
+    B3067:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B2138;
 
     B2130:
         if (x22 == 0) goto B2691;
@@ -6449,15 +6459,12 @@ class CachedMaserDataAll
         if ((w8 & (1UL << 0)) == 0) goto B2136;
         if (x0 == 0) goto B2691;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2130;
-        goto B2138;
+        goto B3067;
 
     B2136:
         if (x0 == 0) goto B2691;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2130;
+        goto B3067;
 
     B2138:
         if (x19 == 0) goto B2150;
@@ -6493,6 +6500,11 @@ class CachedMaserDataAll
         if (x19 == 0) goto B2691;
         // cmp w8, #1
         if (ArmCondition.LT) goto B2162;
+        goto B2154;
+
+    B3071:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B2162;
 
     B2154:
         if (x22 == 0) goto B2691;
@@ -6501,15 +6513,12 @@ class CachedMaserDataAll
         if ((w8 & (1UL << 0)) == 0) goto B2160;
         if (x0 == 0) goto B2691;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2154;
-        goto B2162;
+        goto B3071;
 
     B2160:
         if (x0 == 0) goto B2691;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2154;
+        goto B3071;
 
     B2162:
         if (x19 == 0) goto B2174;
@@ -6784,88 +6793,6 @@ class CachedMaserDataAll
         if (ArmCondition.LT) goto B2274;
 
     B2282:
-        if (x19 == 0) goto B2294;
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (x19 == 0) goto B2691;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B2294;
-        goto B2287;
-
-    B2286:
-        // cmp w20, w8
-        if (ArmCondition.GE) goto B2294;
-
-    B2287:
-        if (x22 == 0) goto B2691;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B2292;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B2286;
-
-    B2292:
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B2286;
-
-    B2294:
-        if (x19 == 0) goto B2306;
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (x19 == 0) goto B2691;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B2306;
-
-    B2298:
-        if (x22 == 0) goto B2691;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B2304;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2298;
-        goto B2306;
-
-    B2304:
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2298;
-
-    B2306:
-        if (x19 == 0) goto B2318;
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (x19 == 0) goto B2691;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B2318;
-        goto B2311;
-
-    B2310:
-        // cmp w20, w8
-        if (ArmCondition.GE) goto B2318;
-
-    B2311:
-        if (x22 == 0) goto B2691;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B2316;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B2310;
-
-    B2316:
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B2310;
-
-    B2318:
         if (x19 == 0) goto B2330;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -6918,157 +6845,6 @@ class CachedMaserDataAll
         if (ArmCondition.LT) goto B2334;
 
     B2342:
-        if (x19 == 0) goto B2349;
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (x19 == 0) goto B2691;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B2349;
-
-    B2346:
-        if (x2 == 0) goto B2691;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2346;
-
-    B2349:
-        if (x19 == 0) goto B2361;
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (x19 == 0) goto B2691;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B2361;
-
-    B2353:
-        if (x22 == 0) goto B2691;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B2359;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2353;
-        goto B2361;
-
-    B2359:
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2353;
-
-    B2361:
-        if (x19 == 0) goto B2373;
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (x19 == 0) goto B2691;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B2373;
-        goto B2366;
-
-    B2365:
-        // cmp w20, w8
-        if (ArmCondition.GE) goto B2373;
-
-    B2366:
-        if (x22 == 0) goto B2691;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B2371;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B2365;
-
-    B2371:
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B2365;
-
-    B2373:
-        if (x19 == 0) goto B2385;
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (x19 == 0) goto B2691;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B2385;
-
-    B2377:
-        if (x22 == 0) goto B2691;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B2383;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2377;
-        goto B2385;
-
-    B2383:
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2377;
-
-    B2385:
-        if (x19 == 0) goto B2397;
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (x19 == 0) goto B2691;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B2397;
-        goto B2390;
-
-    B2389:
-        // cmp w20, w8
-        if (ArmCondition.GE) goto B2397;
-
-    B2390:
-        if (x22 == 0) goto B2691;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B2395;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        goto B2389;
-
-    B2395:
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B2389;
-
-    B2397:
-        if (x8 == 0) goto B2409;
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (x19 == 0) goto B2691;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B2409;
-
-    B2401:
-        if (x22 == 0) goto B2691;
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B2406;
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
-
-    B2406:
-        if (x0 == 0) goto B2691;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B2691;
-        UnresolvedCall();
-        // cmp w20, w8
-        if (ArmCondition.LT) goto B2401;
-
-    B2409:
         if (x19 == 0) goto B2421;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -7153,18 +6929,34 @@ class CachedMaserDataAll
         goto B2437;
 
     B2445:
-        if (x19 == 0) goto B2457;
+        if (x19 == 0) goto B3078;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x19 == 0) goto B2691;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B2457;
+        if (ArmCondition.LT) goto B3078;
+
+    B3075:
+        if (x2 == 0) goto B2691;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3075;
+
+    B3078:
+        if (x19 == 0) goto B2463;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x19 == 0) goto B2691;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B2463;
         goto B2450;
 
     B2449:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B2457;
+        if (ArmCondition.GE) goto B2463;
 
     B2450:
         if (x22 == 0) goto B2691;
@@ -7179,18 +6971,6 @@ class CachedMaserDataAll
         if (x0 == 0) goto B2691;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B2449;
-
-    B2457:
-        if (x1 == 0) goto B2459;
-        UnresolvedCall();
-
-    B2459:
-        if (x1 == 0) goto B2461;
-        UnresolvedCall();
-
-    B2461:
-        if (x1 == 0) goto B2463;
-        UnresolvedCall();
 
     B2463:
         if (x19 == 0) goto B2475;
@@ -7247,18 +7027,18 @@ class CachedMaserDataAll
         goto B2479;
 
     B2487:
-        if (x19 == 0) goto B2499;
+        if (x19 == 0) goto B3081;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x19 == 0) goto B2691;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B2499;
+        if (ArmCondition.LT) goto B3081;
         goto B2492;
 
     B2491:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B2499;
+        if (ArmCondition.GE) goto B3081;
 
     B2492:
         if (x22 == 0) goto B2691;
@@ -7273,6 +7053,231 @@ class CachedMaserDataAll
         if (x0 == 0) goto B2691;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B2491;
+
+    B3081:
+        if (x8 == 0) goto B3093;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x19 == 0) goto B2691;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B3093;
+
+    B3085:
+        if (x22 == 0) goto B2691;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3090;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x23 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+
+    B3090:
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B2691;
+        UnresolvedCall();
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3085;
+
+    B3093:
+        if (x19 == 0) goto B3105;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x19 == 0) goto B2691;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B3105;
+
+    B3097:
+        if (x22 == 0) goto B2691;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B3103;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3097;
+        goto B3105;
+
+    B3103:
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3097;
+
+    B3105:
+        if (x19 == 0) goto B3117;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x19 == 0) goto B2691;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B3117;
+
+    B3109:
+        if (x22 == 0) goto B2691;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B3115;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3109;
+        goto B3117;
+
+    B3115:
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3109;
+
+    B3117:
+        if (x19 == 0) goto B3129;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x19 == 0) goto B2691;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B3129;
+        goto B3122;
+
+    B3121:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B3129;
+
+    B3122:
+        if (x22 == 0) goto B2691;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B3127;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B3121;
+
+    B3127:
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B3121;
+
+    B3129:
+        if (x19 == 0) goto B3141;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x19 == 0) goto B2691;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B3141;
+
+    B3133:
+        if (x22 == 0) goto B2691;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B3139;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3133;
+        goto B3141;
+
+    B3139:
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3133;
+
+    B3141:
+        if (x1 == 0) goto B3143;
+        UnresolvedCall();
+
+    B3143:
+        if (x1 == 0) goto B3145;
+        UnresolvedCall();
+
+    B3145:
+        if (x1 == 0) goto B3147;
+        UnresolvedCall();
+
+    B3147:
+        if (x19 == 0) goto B3159;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x19 == 0) goto B2691;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B3159;
+        goto B3152;
+
+    B3151:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B3159;
+
+    B3152:
+        if (x22 == 0) goto B2691;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B3157;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B3151;
+
+    B3157:
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B3151;
+
+    B3159:
+        if (x19 == 0) goto B3171;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x19 == 0) goto B2691;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B3171;
+
+    B3163:
+        if (x22 == 0) goto B2691;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B3169;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3163;
+        goto B3171;
+
+    B3169:
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3163;
+
+    B3171:
+        if (x19 == 0) goto B2499;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x19 == 0) goto B2691;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B2499;
+
+    B3175:
+        if (x22 == 0) goto B2691;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B3181;
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3175;
+        goto B2499;
+
+    B3181:
+        if (x0 == 0) goto B2691;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3175;
 
     B2499:
         if (x19 == 0) goto B2506;
@@ -8162,8 +8167,8 @@ class CachedMaserDataAll
     B2890:
         UnresolvedCall();
         UnresolvedCall();
-        if (x2 == 0) goto B2924;
-        if (x0 == 0) goto B2925;
+        if (x2 == 0) goto B2922;
+        if (x0 == 0) goto B2923;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B2884;
 
@@ -8174,7 +8179,7 @@ class CachedMaserDataAll
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B2906;
+        if (x0 == 0) goto B3183;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B2896:
@@ -8194,12 +8199,44 @@ class CachedMaserDataAll
     B2902:
         UnresolvedCall();
         UnresolvedCall();
-        if (x2 == 0) goto B2926;
-        if (x0 == 0) goto B2927;
+        if (x2 == 0) goto B2924;
+        if (x0 == 0) goto B2925;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         goto B2896;
 
     B2905:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B3183:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B2906;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B3185:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B3194;
+        if ((w9 & (1UL << 0)) != 0) goto B3189;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B3190;
+        goto B3191;
+
+    B3189:
+        if ((w9 & (1UL << 0)) != 0) goto B3191;
+
+    B3190:
+        UnresolvedCall();
+
+    B3191:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x2 == 0) goto B2926;
+        if (x0 == 0) goto B2927;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B3185;
+
+    B3194:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B2906:
@@ -8207,6 +8244,14 @@ class CachedMaserDataAll
 
     B2907:
         UnresolvedCall();
+
+    B3195:
+        UnresolvedCall();
+        goto B2932;
+
+    B3196:
+        UnresolvedCall();
+        goto B2932;
 
     B2908:
         UnresolvedCall();
@@ -8339,11 +8384,15 @@ class CachedMaserDataAll
         goto B2997;
         goto B3001;
         goto B3001;
+        goto B3201;
+        goto B3201;
         goto B2997;
         goto B3001;
+        goto B3201;
         goto B3007;
         goto B2997;
         goto B3001;
+        goto B3201;
         goto B3007;
         goto B3013;
         goto B3013;
@@ -8408,10 +8457,23 @@ class CachedMaserDataAll
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B2894;
+        if (x21 == 0) goto B3183;
         goto B3055;
 
     B3005:
+        UnresolvedCall();
+        goto B3057;
+
+    B3201:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B3205;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x21 == 0) goto B2894;
+        goto B3055;
+
+    B3205:
         UnresolvedCall();
         goto B3057;
         goto B3013;

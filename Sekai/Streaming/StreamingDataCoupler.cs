@@ -5,15 +5,26 @@ class StreamingDataCoupler
 {
     public StreamingDataCoupler()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
-        CallConstructor<Streaming.SplitInfo>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -43,10 +54,10 @@ class StreamingDataCoupler
         Streaming.StreamingDataCoupler.SplitData.Combine(/* … */);
         if (w0 == 0) goto B13;
         if (x8 == 0) goto B15;
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B10:
+    B17:
         Streaming.StreamingCommon.SetSplit(/* … */);
         if (x8 == 0) goto B15;
         Streaming.StreamingCommon.SetEncodedLength(/* … */);

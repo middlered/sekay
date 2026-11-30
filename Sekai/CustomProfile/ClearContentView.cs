@@ -5,12 +5,12 @@ class ClearContentView
 {
     public ClearContentView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        TailCall(Sekai.CustomProfile.GeneralContentViewBase..ctor);
+        TailCall(Sekai.CustomProfile.ProfileContentViewBase..ctor);
     }
 
     private bool IsMusicClear(UserMusicResult result, MusicDifficulty difficulty)
@@ -234,7 +234,7 @@ class ClearContentView
 
     public override void Setup(GetUserProfileResponse source)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -248,9 +248,9 @@ class ClearContentView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
-        CallConstructor<CustomProfile.ClearContentView.<>c__DisplayClass7_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B31;
         UnresolvedCall();
         if (x21 == 0) goto B31;

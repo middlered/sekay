@@ -59,7 +59,7 @@ class HarvestPresenter
     private bool CanContinueAction()
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,9 +72,9 @@ class HarvestPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B63:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.HarvestPresenter.<>c__DisplayClass40_0>(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
 
@@ -481,7 +481,7 @@ class HarvestPresenter
 
     private bool CheckNeedHideTool(ToolDataModel selectTool)
     {
-        // Generated implementations: 1, 44 bytes total.
+        // Generated implementations: 1, 40 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -522,7 +522,7 @@ class HarvestPresenter
     private void CreateHarvestLogData(MysekaiEventDataBase obj)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -535,9 +535,9 @@ class HarvestPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B40:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.HarvestPresenter.<>c__DisplayClass50_0>(/* … */);
         if (x19 == 0) goto B5;
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
@@ -639,17 +639,18 @@ class HarvestPresenter
 
     private UniTask DecreaseStaminaAnimation(float awaitTime)
     {
-        // Async MoveNext: 2636 bytes, 189 blocks, 79 conditional branches.
+        // Async MoveNext: 2572 bytes, 179 blocks, 72 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Mysekai.HarvestPlayerHeadUpDisplay.DecreaseStaminaAnimation x1
-        // Async call: Sekai.Mysekai.StaminaData.get_Zero x1
-        // Async call: Sekai.Mysekai.StaminaData.op_Addition x1
-        // Async call: Sekai.Mysekai.UserStaminaLocalData.GetStamina x1
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.GetActiveStamina x1
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.ResetActiveStamina x1
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.get_UserMysekaiStamina x1
+        // Async call: Sekai.Mysekai.HarvestPresenter.get__harvestPlayerPresenter x3
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 2648 bytes total.
+        // Generated implementations: 2, 2584 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1479,11 +1480,11 @@ class HarvestPresenter
 
     private UniTask OnHarvestAction(HarvestToolState harvestToolState = (HarvestToolState)3)
     {
-        // Async MoveNext: 1036 bytes, 52 blocks, 20 conditional branches.
+        // Async MoveNext: 832 bytes, 45 blocks, 16 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
-        // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
-        // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1048 bytes total.
+        // Async call: Sekai.Mysekai.HarvestPresenter.PlayHarvestAction x1
+        // Async call: Sekai.Mysekai.HarvestPresenter.get_ScreenLayerMysekaiHarvest x1
+        // Generated implementations: 2, 844 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1497,11 +1498,10 @@ class HarvestPresenter
 
     private UniTask OnHarvestActionCannot()
     {
-        // Async MoveNext: 2532 bytes, 165 blocks, 63 conditional branches.
+        // Async MoveNext: 2252 bytes, 145 blocks, 51 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x2
-        // Async call: Sekai.ScreenManager.GetLayerComponent<object> x4
-        // Async call: Sekai.ScreenManager.get_Instance x4
+        // Async call: Sekai.Mysekai.HarvestPresenter.get_ScreenLayerMysekaiHarvest x4
         // Async call: Sekai.TweenAwaiter.GetAwaiter x2
         // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x2
         // Async call: Sekai.UIPartsBalloon.set_Enable x2
@@ -1514,7 +1514,7 @@ class HarvestPresenter
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x2
         // Async call: UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 2544 bytes total.
+        // Generated implementations: 2, 2264 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1529,7 +1529,7 @@ class HarvestPresenter
     private void OnOpenToolSelector()
     {
         // Generated implementations: 2, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1541,9 +1541,9 @@ class HarvestPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B42:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.HarvestPresenter.<>c__DisplayClass24_0>(/* … */);
         if (x8 == 0) goto B41;
         if (x8 == 0) goto B41;
         if (x0 == 0) goto B41;
@@ -1739,18 +1739,18 @@ class HarvestPresenter
 
     private UniTask PlayAnimationHarvestUI(ToolDataModel selectTool, HarvestToolState harvestToolState = (HarvestToolState)3)
     {
-        // Async MoveNext: 1772 bytes, 132 blocks, 60 conditional branches.
-        // Async call: Sekai.Mysekai.HarvestObjectDataManager..ctor x1
-        // Async call: Sekai.Mysekai.HarvestObjectDataManager.GetHarvestObjectPresenter x1
+        // Async MoveNext: 1432 bytes, 106 blocks, 42 conditional branches.
+        // Async call: Sekai.Mysekai.HarvestObjectDataManager.GetHarvestObjectModel x1
+        // Async call: Sekai.Mysekai.HarvestObjectDataManager.get_Instance x1
+        // Async call: Sekai.Mysekai.HarvestPlayerModel.get_ExistsTargetHarvestBase x1
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.HidePlayerToolModel x1
         // Async call: Sekai.Mysekai.HarvestPlayerPresenter.TargetHarvestObjectUid x1
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.get_UserMysekaiStamina x1
+        // Async call: Sekai.Mysekai.HarvestPresenter.get_ScreenLayerMysekaiHarvest x1
+        // Async call: Sekai.Mysekai.HarvestPresenter.get__harvestPlayerPresenter x4
         // Async call: Sekai.Mysekai.MysekaiUniqueID.op_Equality x1
-        // Async call: Sekai.Mysekai.PlayerAvatarHarvestView.HideToolModel x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiHarvest.ClickHarvestButton x1
-        // Async call: Sekai.Mysekai.UserStaminaLocalData.GetStamina x1
-        // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
-        // Async call: Sekai.ScreenManager.get_Instance x1
-        // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1784 bytes total.
+        // Generated implementations: 2, 1444 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1817,56 +1817,54 @@ class HarvestPresenter
 
     private UniTask PlayHarvestAction()
     {
-        // Async MoveNext: 8784 bytes, 640 blocks, 255 conditional branches.
+        // Async MoveNext: 7516 bytes, 557 blocks, 202 conditional branches.
         // Async call: CP.LogUtility.LogError x5
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x13
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x12
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
-        // Async call: Sekai.ClientConfig.Mysekai.get_BoostStaminaAnimationSpeed x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSiteHarvestFixtures x1
         // Async call: Sekai.Mysekai.EffectManager.Emit x1
-        // Async call: Sekai.Mysekai.FieldCamera.ChangeState x1
         // Async call: Sekai.Mysekai.GameStateManager.ChangeState x2
-        // Async call: Sekai.Mysekai.HarvestObjectDataManager..ctor x3
-        // Async call: Sekai.Mysekai.HarvestObjectDataManager.GetHarvestObjectPresenter x3
+        // Async call: Sekai.Mysekai.HarvestObjectDataManager.GetHarvestObjectModel x2
+        // Async call: Sekai.Mysekai.HarvestObjectDataManager.GetHarvestObjectPresenter x1
+        // Async call: Sekai.Mysekai.HarvestObjectDataManager.get_Instance x3
         // Async call: Sekai.Mysekai.HarvestObjectPresenter.OnPlayerActionStart x1
         // Async call: Sekai.Mysekai.HarvestObjectPresenter.get_MysekaiSiteHarvestFixtureType x1
         // Async call: Sekai.Mysekai.HarvestPlayerHeadUpDisplay.LackOfStamina x1
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.ChangeCameraMode x1
         // Async call: Sekai.Mysekai.HarvestPlayerPresenter.ChangeCameraModeFromFixtureType x1
-        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.GetAnimationSpeed x1
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.GetAnimationSpeed x2
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.HidePlayerToolModel x1
         // Async call: Sekai.Mysekai.HarvestPlayerPresenter.PlayHarvestEndMotion x1
-        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.PlayHarvestMotion x1
-        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.PrePlayerHarvestMotion x1
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.PlayHarvestMotion x2
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.PrePlayerHarvestMotion x2
         // Async call: Sekai.Mysekai.HarvestPlayerPresenter.SelectToolDataModel x1
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.SetAnimationSpeed x3
         // Async call: Sekai.Mysekai.HarvestPlayerPresenter.TargetHarvestObjectUid x3
         // Async call: Sekai.Mysekai.HarvestPlayerPresenter.get_UserMysekaiStamina x1
+        // Async call: Sekai.Mysekai.HarvestPlayerPresenter.set_IsAutoChangedTool x1
         // Async call: Sekai.Mysekai.HarvestPresenter.CanAttackRemainStamina x1
         // Async call: Sekai.Mysekai.HarvestPresenter.CanContinueAction x1
         // Async call: Sekai.Mysekai.HarvestPresenter.CanTutorialHarvest x1
         // Async call: Sekai.Mysekai.HarvestPresenter.ChangeStaminaAisac x1
         // Async call: Sekai.Mysekai.HarvestPresenter.ChangeTool x2
         // Async call: Sekai.Mysekai.HarvestPresenter.CheckNeedHideTool x1
+        // Async call: Sekai.Mysekai.HarvestPresenter.PlayAnimationHarvestUI x2
         // Async call: Sekai.Mysekai.HarvestPresenter.UpdateHarvestUI x1
-        // Async call: Sekai.Mysekai.HarvestPresenter.get_ScreenLayerMysekaiHarvest x3
+        // Async call: Sekai.Mysekai.HarvestPresenter.get_ScreenLayerMysekaiHarvest x5
+        // Async call: Sekai.Mysekai.HarvestPresenter.get__harvestPlayerPresenter x20
         // Async call: Sekai.Mysekai.HarvestUtility.IsSustainableTool x1
         // Async call: Sekai.Mysekai.MysekaiUniqueID.op_Equality x1
         // Async call: Sekai.Mysekai.ObjectCollisionManager.TriggerOnEnterCollisions x1
-        // Async call: Sekai.Mysekai.PlayerAvatarHarvestView.HideToolModel x1
-        // Async call: Sekai.Mysekai.PlayerAvatarHarvestView.SetAnimationSpeed x3
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeState x2
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.get_Position x1
         // Async call: Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag x3
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiHarvest.EnableMysekaiHarvestButton x2
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiHarvest.HideHarvestUI x1
-        // Async call: Sekai.Mysekai.StaminaData.get_IsEmptyStamina x1
-        // Async call: Sekai.Mysekai.StaminaData.get_IsHasBoostStaminaOrEnhanceStamina x1
         // Async call: Sekai.Mysekai.ToolSelectorViewController.GetCurrentTool x1
-        // Async call: Sekai.Mysekai.UserStaminaLocalData.GetStamina x3
-        // Async call: Sekai.ScreenManager.GetLayerComponent<object> x2
-        // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: Sekai.SoundManager.PlaySE x1
         // Async call: System.Array.Clear x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -1874,7 +1872,7 @@ class HarvestPresenter
         // Async call: System.String.Format x3
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 3, 8852 bytes total.
+        // Generated implementations: 3, 7584 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

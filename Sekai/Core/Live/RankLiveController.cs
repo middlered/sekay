@@ -88,19 +88,15 @@ class RankLiveController
 
     private IEnumerator MultiLiveReady()
     {
-        // Generated implementations: 6, 1836 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 1748 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Core.Live.RankLiveController.<MultiLiveReady>d__23>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     protected override void OnAwake()
@@ -329,13 +325,12 @@ class RankLiveController
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B81;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
         UnresolvedCall();
 
-    B81:
+    B88:
         UnresolvedCall();
-        CallConstructor<Core.Live.RankLiveController.<MultiLiveReady>d__23>(/* … */);
-        if (x20 == 0) goto B86;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         return;
@@ -368,8 +363,18 @@ class RankLiveController
 
     B2:
         if (x8 == 0) goto B5;
-        // cmp w8, #0
-        Core.Live.LiveViewExt.UpdateRankLiveScore(/* … */);
+        if (x22 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B12;
+
+    B10:
+        if (x0 == 0) goto B5;
+        // cmp w24, #0
+        CallIndirect(x9);
+        // cmp x23, x8
+        if (ArmCondition.LT) goto B10;
+
+    B12:
         if (x19 == 0) goto B5;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -381,15 +386,29 @@ class RankLiveController
 
     private void OnDestroy()
     {
-        TailCall(Sekai.Core.Live.LiveViewExt.OnUnload);
+        if (x19 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B6;
+
+    B4:
+        if (x0 == 0) goto B7;
+        CallIndirect(x9);
+        // cmp x20, x8
+        if (ArmCondition.LT) goto B4;
+
+    B6:
+        return;
+
+    B7:
+        UnresolvedCall();
     }
 
     private void OnDisconnect()
     {
-        // Async MoveNext: 1264 bytes, 81 blocks, 32 conditional branches.
+        // Async MoveNext: 1180 bytes, 73 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.APIExecutor.get_Instance x1
-        // Async call: Sekai.Core.Live.BaseLiveController.get_currentAudioLatencyMusicTimeMs x1
+        // Async call: Sekai.Core.Live.LiveLogic.remove_OnFinished x1
         // Async call: Sekai.LiveOutUIController.CloseMultiLiveWaitingDialog x1
         // Async call: Sekai.LiveOutUIController.ShowDisconnectDialog x1
         // Async call: Sekai.RankMatchUtility.ExecuteReportPenaltyApiForLive x1
@@ -397,12 +416,11 @@ class RankLiveController
         // Async call: Sekai.SoundManager.PauseIngame x1
         // Async call: Sekai.SoundManager.TryGetAudioSyncedUnityTimer x1
         // Async call: System.Action..ctor x3
-        // Async call: System.Delegate.Remove x1
         // Async call: UnityEngine.Application.get_internetReachability x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 4, 1440 bytes total.
+        // Generated implementations: 4, 1356 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -463,7 +481,7 @@ class RankLiveController
 
     protected override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -472,9 +490,19 @@ class RankLiveController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B46:
         Core.Live.BaseLiveController.OnExit(/* … */);
-        Core.Live.LiveViewExt.Finish3D(/* … */);
+        if (x20 == 0) goto B51;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B51;
+
+    B49:
+        if (x0 == 0) goto B45;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B49;
+
+    B51:
         if (x0 == 0) goto B4;
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
@@ -696,18 +724,28 @@ class RankLiveController
         if (ArmCondition.NE) goto B7;
         if (x20 == 0) goto B42;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B6;
         // cmp w8, #1
         if (ArmCondition.NE) goto B7;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.NE) goto B7;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B7;
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        System.Math.Max(/* … */);
+        TailCall(Sekai.Core.Live.RankLiveController.OnMasterStartLive);
+
+    B6:
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B9;
 
     B7:
         return;
 
-    B8:
-        // cmp x9, x8
-        if (ArmCondition.NE) goto B7;
+    B9:
         if (x8 == 0) goto B42;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B42;
@@ -731,27 +769,17 @@ class RankLiveController
     B20:
         if (x0 == 0) goto B42;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        goto B41;
-
-    B22:
-        // cmp w8, #6
-        if (ArmCondition.NE) goto B7;
-        if (w8 != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
-        System.Math.Max(/* … */);
-        TailCall(Sekai.Core.Live.RankLiveController.OnMasterStartLive);
+        goto B44;
 
     B26:
         if (x8 == 0) goto B42;
         // cmp w20, #1
         if (ArmCondition.PL) goto B30;
-        goto B41;
+        goto B44;
 
     B29:
         // cmp w20, #0
-        if (ArmCondition.LE) goto B41;
+        if (ArmCondition.LE) goto B44;
 
     B30:
         if (x8 == 0) goto B42;
@@ -774,9 +802,17 @@ class RankLiveController
         if (x0 == 0) goto B42;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
 
-    B41:
-        Core.Live.LiveViewExt.UpdateRankLiveScore(/* … */);
-        return;
+    B44:
+        if (x20 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B7;
+
+    B47:
+        if (x0 == 0) goto B42;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B47;
+        goto B7;
 
     B42:
         UnresolvedCall();
@@ -794,7 +830,17 @@ class RankLiveController
     B2:
         if (x0 == 0) goto B6;
         Core.Live.LiveLogic.RefreshInput(/* … */);
-        Core.Live.LiveViewExt.RhythmGameStart(/* … */);
+        if (x20 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B12;
+
+    B10:
+        if (x0 == 0) goto B6;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B10;
+
+    B12:
         _ = ClientConfig.RankLive.CheckSendPlayerInfoPerSec;
         if (x0 == 0) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
@@ -822,11 +868,11 @@ class RankLiveController
         _ = UnityEngine.Time.realtimeSinceStartupAsDouble;
         Core.BaseController.OnUpdate(/* … */);
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B21;
         Core.Live.BaseLiveController.ApplyShaderPerformanceTime(/* … */);
         _ = UnityEngine.Time.unscaledDeltaTime;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B12;
+        if (ArmCondition.NE) goto B21;
         CallIndirect(x9);
         if (x8 == 0) goto B13;
         if (x8 == 0) goto B13;
@@ -843,9 +889,30 @@ class RankLiveController
     B10:
         if (x0 == 0) goto B13;
         Core.Live.LiveLogic.OnInput(/* … */);
+        if (x20 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B26;
 
-    B12:
-        TailCall(Sekai.Core.Live.LiveViewExt.OnUpdate);
+    B18:
+        if (x0 == 0) goto B13;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B18;
+        goto B26;
+
+    B21:
+        if (x20 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B26;
+
+    B24:
+        if (x0 == 0) goto B13;
+        CallIndirect(x9);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B24;
+
+    B26:
+        return;
 
     B13:
         UnresolvedCall();
@@ -853,16 +920,16 @@ class RankLiveController
 
     protected override void PreExit(float delay = 0, float waitTime = 4)
     {
-        // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 152 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<Core.Live.RankLiveController.<>c__DisplayClass33_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B10;
         UnresolvedCall();
         // cmp w8, #6
@@ -889,19 +956,15 @@ class RankLiveController
 
     private IEnumerator ResultAnim(float waitTime = 4)
     {
-        // Generated implementations: 6, 612 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 608 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Core.Live.RankLiveController.<ResultAnim>d__34>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     private void SendCurrentScoreInfo(bool isReliable)

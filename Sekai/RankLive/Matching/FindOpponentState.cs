@@ -32,21 +32,26 @@ class FindOpponentState
 
     private void OnClickFixOpponentButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B27;
         _ = RankLive.Realtime.RankMatchRoomMatchingController.IsMasterClient;
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B35;
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B27;
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.DecideMusicDifficultyRequest>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B34:
+        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x20 == 0) goto B27;
         if (x9 == 0) goto B10;
 
@@ -64,7 +69,7 @@ class FindOpponentState
     B12:
         CallIndirect(x8);
 
-    B13:
+    B35:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B27;
         if (x8 == 0) goto B27;
@@ -73,7 +78,11 @@ class FindOpponentState
         if (x8 == 0) goto B27;
         System.Int64.ToString(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.UpdatePlayerStatusRequest>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x20 == 0) goto B27;
         if (x9 == 0) goto B23;
 
@@ -178,7 +187,7 @@ class FindOpponentState
     B18:
         if (x0 == 0) goto B67;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
-        goto B66;
+        return;
 
     B20:
         // cmp w8, #0
@@ -221,7 +230,7 @@ class FindOpponentState
     B35:
         UnresolvedCall();
         // cmp x0, x22
-        if (ArmCondition.EQ) goto B39;
+        if (ArmCondition.EQ) goto B70;
 
     B36:
         System.Delegate.Combine(/* … */);
@@ -232,7 +241,7 @@ class FindOpponentState
     B38:
         UnresolvedCall();
 
-    B39:
+    B70:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B67;
         if (x20 == 0) goto B67;
@@ -273,37 +282,16 @@ class FindOpponentState
     B55:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x8 != 0) goto B58;
+        if (x8 != 0) goto B62;
         goto B67;
 
     B57:
         CallIndirect(x8);
         if (x8 == 0) goto B67;
 
-    B58:
-        if (x20 == 0) goto B67;
-        if ((w8 & (1UL << 0)) == 0) goto B64;
-        if (w8 == 0) goto B65;
-
-    B61:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B66;
-
     B62:
         if (x0 == 0) goto B67;
-        TailJumpIndirect(x2);
-
-    B64:
-        UnresolvedCall();
-        if (w8 != 0) goto B61;
-
-    B65:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B62;
-
-    B66:
-        return;
+        TailCall(Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.StopNotFixedOpponentNoticeView);
 
     B67:
         UnresolvedCall();
@@ -377,16 +365,16 @@ class FindOpponentState
         if (x8 == 0) goto B62;
         if (x8 == 0) goto B62;
         if (x20 == 0) goto B62;
-        if (x0 == 0) goto B29;
+        if (x0 == 0) goto B64;
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) != 0) goto B29;
+        if ((w0 & (1UL << 0)) != 0) goto B64;
         if (x0 == 0) goto B62;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
         if (x0 == 0) goto B62;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
         UnresolvedCall();
 
-    B29:
+    B64:
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B62;
         if (x20 == 0) goto B62;

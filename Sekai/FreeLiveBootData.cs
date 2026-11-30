@@ -3,7 +3,7 @@ namespace Sekai;
 
 class FreeLiveBootData
 {
-    public FreeLiveBootData(int musicId, string difficulty, int vocalId, int deckId, LivePlayMode playMode, MusicCategory category = (MusicCategory)4)
+    public FreeLiveBootData(int musicId, string difficulty, int vocalId, int deckId, LivePlayMode playMode, LiveMusicData.CollaborationModeState collaboModeState, MusicCategory category = (MusicCategory)4)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -29,7 +29,7 @@ class FreeLiveBootData
         UnresolvedCall();
     }
 
-    public FreeLiveBootData(int musicId, string difficulty, int vocalId, int deckId, int[] formationIndexes, bool isOriginalMember = false, LiveScoreMode liveScoreMode = (LiveScoreMode)0, LiveTournamentMode liveTournamentMode = (LiveTournamentMode)0)
+    public FreeLiveBootData(int musicId, string difficulty, int vocalId, int deckId, int[] formationIndexes, LiveMusicData.CollaborationModeState collaboModeState, bool isOriginalMember = false, LiveScoreMode liveScoreMode = (LiveScoreMode)0, LiveTournamentMode liveTournamentMode = (LiveTournamentMode)0)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -40,11 +40,11 @@ class FreeLiveBootData
         UnresolvedCall();
         if (x0 == 0) goto B12;
         LiveDeckData.AttachFormationInfo(/* … */);
-        if (w21 == 0) goto B6;
+        if (w20 == 0) goto B6;
         UnresolvedCall();
         CallConstructor<LiveModelData>(/* … */);
         UnresolvedCall();
-        // cmp w23, #1
+        // cmp w22, #1
         if (ArmCondition.EQ) goto B7;
         goto B11;
 
@@ -52,7 +52,7 @@ class FreeLiveBootData
         UnresolvedCall();
         CallConstructor<LiveModelData>(/* … */);
         UnresolvedCall();
-        // cmp w23, #1
+        // cmp w22, #1
         if (ArmCondition.NE) goto B11;
 
     B7:

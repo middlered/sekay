@@ -364,7 +364,7 @@ class VoiceState
 
     private IReadOnlyList<MasterCharacterArchiveVoiceModel> CreateMasterCharacterArchiveVoiceModels()
     {
-        // Generated implementations: 2, 284 bytes total.
+        // Generated implementations: 2, 288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -570,13 +570,13 @@ class VoiceState
         UnresolvedCall();
         if (x0 == 0) goto B11;
         CharacterArchive.CharacterArchiveUnitTabController.SetEnableTabs(/* … */);
-        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B12;
         CallIndirect(x9);
 
-    B6:
+    B12:
+        if (x8 == 0) goto B11;
+        if (x9 == 0) goto B11;
         if (x0 == 0) goto B11;
-        _ = CharacterArchive.ScreenLayerCharacterArchive.CharacterId;
-        if (x20 == 0) goto B11;
         CharacterArchive.MissionNotice.Setup(/* … */);
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
@@ -834,25 +834,27 @@ class VoiceState
         if (x0 == 0) goto B35;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x19 == 0) goto B35;
-        if (x9 == 0) goto B32;
+        if (x9 == 0) goto B36;
 
     B30:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B34;
+        if (ArmCondition.EQ) goto B38;
         if (ArmCondition.NE) goto B30;
 
-    B32:
+    B36:
         UnresolvedCall();
+        CallIndirect(x8);
+        if (x20 != 0) goto B39;
+        goto B35;
+
+    B38:
         CallIndirect(x8);
         if (x20 == 0) goto B35;
 
-    B33:
-        CharacterArchive.ScreenLayerCharacterArchive.SetActiveNoContentsMessage(/* … */);
+    B39:
+        if (x8 == 0) goto B35;
+        UnityEngine.GameObject.SetActive(/* … */);
         return;
-
-    B34:
-        CallIndirect(x8);
-        if (x20 != 0) goto B33;
 
     B35:
         UnresolvedCall();

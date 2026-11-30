@@ -2312,8 +2312,9 @@ class MultiLiveUtility
 
     public static int[] GetValidMusicIdArray(MusicDifficulty[] allowedDifficulties)
     {
-        // Generated implementations: 3, 444 bytes total.
+        // Generated implementations: 2, 64 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2330,6 +2331,11 @@ class MultiLiveUtility
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B12;
         UnresolvedCall();
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        TimeUtility.GetCurrentTimestamp(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         if (x8 == 0) goto B12;
@@ -2513,15 +2519,16 @@ class MultiLiveUtility
 
     public static bool IsActiveDisconnectDialog()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
         if (w8 == 0) goto B5;
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B18;
         goto B16;
 
-    B4:
+    B17:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2533,7 +2540,15 @@ class MultiLiveUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B16;
 
-    B6:
+    B18:
+        ScreenManager.IsActiveDialog(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B16;
         ScreenManager.IsActiveDialog(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
         if (w8 != 0) goto B9;
@@ -2597,6 +2612,48 @@ class MultiLiveUtility
         // cmp w0, #4
         // ccmp w0, #1, #4, ne
         return Result();
+    }
+
+    private static bool IsValidRandomMusic(int musicId, MusicDifficulty[] allowedDifficulties, long currentTime)
+    {
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        MasterDataManager.GetMasterMusicAll(/* … */);
+        if (x22 == 0) goto B11;
+        UnresolvedCall();
+        if (x8 == 0) goto B10;
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B10;
+
+    B7:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        TailCall(Sekai.MusicUtility.IsValidRandomPickMusic);
+
+    B10:
+        return Result();
+
+    B11:
+        UnresolvedCall();
     }
 
     public static Dictionary<long, int> RankRowsByCompetition(List<MultiLiveUtility.MemberRankRow> rows)

@@ -458,7 +458,7 @@ class FenceEditPlanningState
 
     private UniTask DelayUpdateHUD()
     {
-        // Async MoveNext: 1628 bytes, 105 blocks, 39 conditional branches.
+        // Async MoveNext: 1648 bytes, 105 blocks, 39 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -472,7 +472,7 @@ class FenceEditPlanningState
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: System.TimeSpan.FromSeconds x1
-        // Generated implementations: 2, 1640 bytes total.
+        // Generated implementations: 2, 1660 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1184,16 +1184,16 @@ class FenceEditPlanningState
 
     private UniTask OnTapEndPoint(Ray ray)
     {
-        // Async MoveNext: 1328 bytes, 83 blocks, 34 conditional branches.
+        // Async MoveNext: 1216 bytes, 82 blocks, 34 conditional branches.
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.ShowActionSelector x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.ShowTapNavigationDecideButton x1
+        // Async call: Sekai.Mysekai.FenceEditPlanningState.SimulateTapPutAsync x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.UpdatePlanningData x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.UpdateStartEndMarker x1
         // Async call: Sekai.Mysekai.FenceEditState.UpdateConnectPreview x1
-        // Async call: Sekai.Mysekai.FenceEditState.get_TutorialGuideController x1
         // Async call: Sekai.Mysekai.TutorialGuideController.IsTutorialGuid x1
-        // Generated implementations: 2, 1340 bytes total.
+        // Generated implementations: 2, 1228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1207,14 +1207,15 @@ class FenceEditPlanningState
 
     private UniTask OnTapFirstPoint(Ray ray)
     {
-        // Async MoveNext: 1360 bytes, 99 blocks, 40 conditional branches.
+        // Async MoveNext: 1400 bytes, 99 blocks, 40 conditional branches.
+        // Async call: Sekai.Mysekai.FenceEditModel.get_SelectedTileList x2
         // Async call: Sekai.Mysekai.FenceEditPlanningState.SetupTouchStartInfo x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.UpdatePlacedCountHeadUpDisplay x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.UpdatePlanningData x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.UpdatePlanningUI x1
         // Async call: Sekai.Mysekai.FenceEditState.UpdateConnectPreview x1
         // Async call: Sekai.Mysekai.FenceEditView.UpdatePlannedFixtureList x1
-        // Generated implementations: 2, 1372 bytes total.
+        // Generated implementations: 2, 1412 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1233,23 +1234,24 @@ class FenceEditPlanningState
 
     private UniTask PutFence()
     {
-        // Async MoveNext: 1748 bytes, 125 blocks, 47 conditional branches.
+        // Async MoveNext: 1752 bytes, 133 blocks, 53 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.ClearPlanningData x1
+        // Async call: Sekai.Mysekai.FenceEditPlanningState.CreateFence x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.HideStartEndMarker x1
         // Async call: Sekai.Mysekai.FenceEditState.RemoveOverlapFence x1
-        // Async call: Sekai.Mysekai.FenceEditState.UpdateConnectFence x1
         // Async call: Sekai.Mysekai.FenceEditState.UpdatePlacedFenceList x1
-        // Async call: Sekai.Mysekai.FenceEditState.get_TutorialGuideController x1
-        // Async call: Sekai.Mysekai.LayoutEditorStateBase.SetFocus x1
+        // Async call: Sekai.Mysekai.HUD.MysekaiGridController.SetFocus x1
+        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
         // Async call: Sekai.Mysekai.SiteEditModeUtility.UpdateRemainCount x1
+        // Async call: Sekai.Mysekai.SiteLayoutUtility.UpdateConnectFence x1
         // Async call: Sekai.Mysekai.TutorialGuideController.UpdateGuideStatus x1
         // Async call: Sekai.Mysekai.UpdateFixtureEventData..ctor x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x4
-        // Generated implementations: 2, 1760 bytes total.
+        // Generated implementations: 2, 1764 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1490,26 +1492,27 @@ class FenceEditPlanningState
 
     private UniTask SimulateDragPutAsync(Ray ray)
     {
-        // Async MoveNext: 3020 bytes, 189 blocks, 81 conditional branches.
+        // Async MoveNext: 2592 bytes, 167 blocks, 68 conditional branches.
         // Async call: ImprovedLinq.First<__Il2CppFullySharedGenericType> x1
         // Async call: ImprovedLinq.Last<__Il2CppFullySharedGenericType> x3
+        // Async call: Sekai.Mysekai.FenceEditModel.ClearSelectedTile x1
+        // Async call: Sekai.Mysekai.FenceEditModel.get_SelectedTileList x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.SimulateHorizontal x2
         // Async call: Sekai.Mysekai.FenceEditPlanningState.SimulateVertical x2
         // Async call: Sekai.Mysekai.FenceEditPlanningState.UpdateDragTileList x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.UpdatePlacedCountHeadUpDisplay x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.UpdatePlanningData x1
+        // Async call: Sekai.Mysekai.FenceEditPlanningState.UpdatePlanningUI x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.UpdateStartEndMarker x1
         // Async call: Sekai.Mysekai.FenceEditState.UpdateConnectPreview x1
+        // Async call: Sekai.Mysekai.FenceEditView.UpdatePlannedFixtureList x1
         // Async call: Sekai.Mysekai.GridPosition..ctor x2
         // Async call: Sekai.Mysekai.GridPosition.op_Addition x7
         // Async call: Sekai.Mysekai.GridPosition.op_Equality x1
         // Async call: Sekai.Mysekai.GridPosition.op_Subtraction x6
-        // Async call: Sekai.Mysekai.SiteEditModeUtility.UpdateLayoutCountWithPlanning x1
-        // Async call: Sekai.Mysekai.SiteEditModeUtility.UpdateRemainCount x1
-        // Async call: System.Array.Clear x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x5
         // Async call: System.Math.ThrowAbsOverflow x2
-        // Generated implementations: 2, 3032 bytes total.
+        // Generated implementations: 2, 2604 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1662,18 +1665,19 @@ class FenceEditPlanningState
 
     private UniTask SimulateTapPutAsync(Ray ray)
     {
-        // Async MoveNext: 1748 bytes, 124 blocks, 54 conditional branches.
+        // Async MoveNext: 1668 bytes, 117 blocks, 50 conditional branches.
         // Async call: ImprovedLinq.First<__Il2CppFullySharedGenericType> x1
         // Async call: ImprovedLinq.Last<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.Mysekai.FenceEditModel.ClearSelectedTile x1
+        // Async call: Sekai.Mysekai.FenceEditModel.get_SelectedTileList x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.SetupSimulateEndPointInfo x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.SimulateHorizontal x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.SimulateVertical x1
         // Async call: Sekai.Mysekai.FenceEditPlanningState.UpdatePlanningUI x1
         // Async call: Sekai.Mysekai.FenceEditView.UpdatePlannedFixtureList x1
         // Async call: Sekai.Mysekai.GridPosition.op_Subtraction x1
-        // Async call: System.Array.Clear x1
         // Async call: System.Math.ThrowAbsOverflow x2
-        // Generated implementations: 2, 1760 bytes total.
+        // Generated implementations: 2, 1680 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

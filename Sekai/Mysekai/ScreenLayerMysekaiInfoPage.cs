@@ -52,9 +52,8 @@ class ScreenLayerMysekaiInfoPage
 
     public UniTask FadeInAsync(float fadeTime, CancellationToken ct)
     {
-        // Async MoveNext: 992 bytes, 60 blocks, 27 conditional branches.
-        // Async call: Sekai.Mysekai.ScreenLayerMysekaiInfoPage.FadeAsync x1
-        // Generated implementations: 2, 1004 bytes total.
+        // Async MoveNext: 1128 bytes, 62 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -69,9 +68,8 @@ class ScreenLayerMysekaiInfoPage
 
     public UniTask FadeInOnNextAsync(float fadeTime, float interval, CancellationToken ct)
     {
-        // Async MoveNext: 996 bytes, 60 blocks, 27 conditional branches.
-        // Async call: Sekai.Mysekai.ScreenLayerMysekaiInfoPage.FadeAsync x1
-        // Generated implementations: 2, 1008 bytes total.
+        // Async MoveNext: 1136 bytes, 62 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -86,9 +84,8 @@ class ScreenLayerMysekaiInfoPage
 
     public UniTask FadeInOnPrevAsync(float fadeTime, float interval, CancellationToken ct)
     {
-        // Async MoveNext: 996 bytes, 60 blocks, 27 conditional branches.
-        // Async call: Sekai.Mysekai.ScreenLayerMysekaiInfoPage.FadeAsync x1
-        // Generated implementations: 2, 1008 bytes total.
+        // Async MoveNext: 1136 bytes, 62 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -103,9 +100,8 @@ class ScreenLayerMysekaiInfoPage
 
     public UniTask FadeOutAsync(float fadeTime, CancellationToken ct)
     {
-        // Async MoveNext: 992 bytes, 60 blocks, 27 conditional branches.
-        // Async call: Sekai.Mysekai.ScreenLayerMysekaiInfoPage.FadeAsync x1
-        // Generated implementations: 2, 1004 bytes total.
+        // Async MoveNext: 1124 bytes, 62 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -120,9 +116,8 @@ class ScreenLayerMysekaiInfoPage
 
     public UniTask FadeOutOnNextAsync(float fadeTime, float interval, CancellationToken ct)
     {
-        // Async MoveNext: 996 bytes, 60 blocks, 27 conditional branches.
-        // Async call: Sekai.Mysekai.ScreenLayerMysekaiInfoPage.FadeAsync x1
-        // Generated implementations: 2, 1008 bytes total.
+        // Async MoveNext: 1136 bytes, 62 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1148 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -137,9 +132,8 @@ class ScreenLayerMysekaiInfoPage
 
     public UniTask FadeOutOnPrevAsync(float fadeTime, float interval, CancellationToken ct)
     {
-        // Async MoveNext: 996 bytes, 60 blocks, 27 conditional branches.
-        // Async call: Sekai.Mysekai.ScreenLayerMysekaiInfoPage.FadeAsync x1
-        // Generated implementations: 2, 1008 bytes total.
+        // Async MoveNext: 1132 bytes, 62 blocks, 28 conditional branches.
+        // Generated implementations: 2, 1144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

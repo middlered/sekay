@@ -24,15 +24,26 @@ class StreamingDataSplitter
 
     public StreamingDataSplitter()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
-        CallConstructor<Streaming.SplitInfo>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<CP.ExpandableByteBuffer>(/* … */);
@@ -120,10 +131,10 @@ class StreamingDataSplitter
         CP.TExpandableBuffer<__Il2CppFullySharedGenericType>.CopyFrom(/* … */);
         if (x8 == 0) goto B20;
         if (x8 == 0) goto B20;
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B16:
+    B21:
         Streaming.StreamingCommon.SetSplit(/* … */);
         if (x8 == 0) goto B20;
         Streaming.StreamingCommon.SetEncodedLength(/* … */);

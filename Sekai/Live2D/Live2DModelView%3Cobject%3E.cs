@@ -130,7 +130,7 @@ class Live2DModelView<object>
         UnresolvedCall();
     }
 
-    void Sekai_Live2D_Live2DModelView_object___FadeOpacity (Sekai_Live2D_Live2DModelView_T__o* __this, float target, float duration, System_Action_o* callback, const MethodInfo_1ED160C* method) // Native signature
+    void Sekai_Live2D_Live2DModelView_object___FadeOpacity (Sekai_Live2D_Live2DModelView_T__o* __this, float target, float duration, System_Action_o* callback, const MethodInfo_1EEEFF8* method) // Native signature
     {
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B3;
@@ -150,7 +150,7 @@ class Live2DModelView<object>
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
     }
 
-    void Sekai_Live2D_Live2DModelView_object___FadeOpacity (Sekai_Live2D_Live2DModelView_T__o* __this, float target, float duration, float delay, System_Action_o* callback, const MethodInfo_1ED16F0* method) // Native signature
+    void Sekai_Live2D_Live2DModelView_object___FadeOpacity (Sekai_Live2D_Live2DModelView_T__o* __this, float target, float duration, float delay, System_Action_o* callback, const MethodInfo_1EEF0DC* method) // Native signature
     {
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B3;

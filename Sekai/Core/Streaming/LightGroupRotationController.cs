@@ -19,7 +19,7 @@ class LightGroupRotationController
         // cmp w21, w9
         if (ArmCondition.GE) goto B8;
         if (x0 == 0) goto B7;
-        Core.Streaming.LightRotationController.SetNormalizedPan(/* … */);
+        Core.Streaming.LightRotationController.SetPanAngle(/* … */);
         if (x8 != 0) goto B3;
 
     B7:
@@ -40,7 +40,7 @@ class LightGroupRotationController
         // cmp w21, w9
         if (ArmCondition.GE) goto B8;
         if (x0 == 0) goto B7;
-        Core.Streaming.LightRotationController.SetNormalizedTilt(/* … */);
+        Core.Streaming.LightRotationController.SetTiltAngle(/* … */);
         if (x8 != 0) goto B3;
 
     B7:
