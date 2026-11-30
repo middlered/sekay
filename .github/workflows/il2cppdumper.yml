@@ -11,6 +11,9 @@ on:
         type: string
   
   workflow_call:
+    secrets:
+      IMAGE_URL:
+        required: true
     inputs:
       artifact_name:
         required: true

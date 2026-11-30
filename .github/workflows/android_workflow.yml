@@ -74,7 +74,8 @@ jobs:
     permissions:
       contents: write
     uses: ./.github/workflows/analyze.yml
-    secrets: inherit
+    secrets:
+      IMAGE_URL: ${{ secrets.IMAGE_URL }}
     with:
       artifact_name: application.apk
       binary_name: libil2cpp.so
@@ -86,7 +87,8 @@ jobs:
       actions: write
       contents: write
     uses: ./.github/workflows/il2cppdumper.yml
-    secrets: inherit
+    secrets:
+      IMAGE_URL: ${{ secrets.IMAGE_URL }}
     with:
       artifact_name: initial_analysis
       binary_name: libil2cpp.so
