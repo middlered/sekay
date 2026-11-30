@@ -1,139 +1,206 @@
 name: iOS Package Workflow
+
 on:
   repository_dispatch:
     types: [ios-fetch]
   workflow_dispatch:
     inputs:
       app_version:
-        description: 'App Version'
-        required: true
-        type: string
-      download_url:
+        description: Expected version (defaults to the current Japanese App Store version)
         required: false
         type: string
-        default: ''
-      enable_vnc:
-        required: false
-        default: false
-        type: boolean
       run_analyze:
-        required: false
+        type: boolean
         default: true
-        type: boolean
       force_analyze:
-        required: false
-        default: false
+        description: Reprocess a published version
         type: boolean
+        default: false
+
+permissions:
+  contents: read
+concurrency:
+  group: ios-package
+  cancel-in-progress: false
 
 jobs:
-  uni_env:
+  plan:
     runs-on: ubuntu-latest
     outputs:
-      app_version: ${{ steps.combiner.outputs.app_version }}
-      enable_vnc: ${{ steps.combiner.outputs.enable_vnc }}
-      run_analyze: ${{ steps.combiner.outputs.run_analyze }}
-      download_url: ${{ steps.combiner.outputs.download_url }}
+      version: ${{ steps.plan.outputs.version }}
+      fetch: ${{ steps.plan.outputs.fetch }}
+      analyze: ${{ steps.plan.outputs.analyze }}
+      reuse: ${{ steps.plan.outputs.reuse }}
     steps:
-      - id: combiner
+      - uses: actions/checkout@v5
+      - id: plan
+        env:
+          EXPECTED: ${{ inputs.app_version || github.event.client_payload.app_version }}
+          PAYLOAD: ${{ toJSON(github.event.client_payload) }}
+          MANUAL_ANALYZE: ${{ inputs.run_analyze }}
+          MANUAL_FORCE: ${{ inputs.force_analyze }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          VERSION="${{ github.event.inputs.app_version || github.event.client_payload.app_version }}"
-          VNC="${{ github.event.inputs.enable_vnc || github.event.client_payload.enable_vnc || 'false' }}"
-          ANALYZE="${{ github.event.inputs.run_analyze || github.event.client_payload.run_analyze || 'true' }}"
-          DOWNLOAD_URL="${{ github.event.inputs.download_url || github.event.client_payload.download_url || '' }}"
-          
-          echo "app_version=$VERSION" >> $GITHUB_OUTPUT
-          echo "enable_vnc=$VNC" >> $GITHUB_OUTPUT
-          echo "run_analyze=$ANALYZE" >> $GITHUB_OUTPUT
-          echo "download_url=$DOWNLOAD_URL" >> $GITHUB_OUTPUT
+          set -euo pipefail
+          version="$EXPECTED"
+          if [[ -z "$version" ]]; then
+            version=$(curl -fsS --retry 3 "https://itunes.apple.com/lookup?id=1489932710&country=jp&request=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" |
+              jq -er '.results[] | select(.bundleId == "com.sega.pjsekai") | .version')
+          fi
+          [[ "$version" =~ ^[0-9]+(\.[0-9]+){1,3}$ ]]
+          force="$MANUAL_FORCE"
+          analyze="$MANUAL_ANALYZE"
+          if [[ "$GITHUB_EVENT_NAME" == repository_dispatch ]]; then
+            force=$(jq -r 'if .force_analyze == null then false else .force_analyze end' <<< "$PAYLOAD")
+            analyze=$(jq -r 'if .run_analyze == null then true else .run_analyze end' <<< "$PAYLOAD")
+          fi
+          fetch=true
+          reuse=false
+          if [[ "$version" == "$(cat ios_version)" ]]; then
+            if gh release view "v${version}_ios" --json assets --jq '.assets[].name' |
+              grep -Fx "${version}.ipa" >/dev/null; then
+              if [[ "$force" == true ]]; then reuse=true; else fetch=false; fi
+            fi
+          fi
+          printf 'version=%s\nfetch=%s\nanalyze=%s\nreuse=%s\n' "$version" "$fetch" "$analyze" "$reuse" >> "$GITHUB_OUTPUT"
 
   get-package:
-    needs: uni_env
+    needs: plan
+    if: needs.plan.outputs.fetch == 'true'
+    runs-on: ubuntu-latest
+    env:
+      EXPECTED_VERSION: ${{ needs.plan.outputs.version }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Retrieve verified release for reanalysis
+        if: needs.plan.outputs.reuse == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download "v${EXPECTED_VERSION}_ios" -p "${EXPECTED_VERSION}.ipa" -D package
+      - uses: actions/checkout@v5
+        if: needs.plan.outputs.reuse != 'true'
+        with:
+          repository: middlered/ipatool
+          ref: a2158771ee0c678e71c551f12f617804a58816a1
+          path: ipatool-src
+          persist-credentials: false
+      - uses: actions/setup-go@v6
+        if: needs.plan.outputs.reuse != 'true'
+        with:
+          go-version-file: ipatool-src/go.mod
+          cache: false
+      - name: Build ipatool and install unfairplay
+        if: needs.plan.outputs.reuse != 'true'
+        working-directory: ipatool-src
+        run: |
+          mkdir -p "$RUNNER_TEMP/tools"
+          go build -o "$RUNNER_TEMP/tools/ipatool" .
+          cd "$RUNNER_TEMP/tools"
+          curl -fsSLO --retry 3 https://github.com/DrWhax/unfairplay/releases/download/v0.4.0/unfairplay-v0.4.0-linux-amd64.tar.gz
+          echo '9f842e6553f38a218968e09776a17cf00d30ff07e7feaef8186e143fa121f024  unfairplay-v0.4.0-linux-amd64.tar.gz' | sha256sum -c -
+          tar xzf unfairplay-v0.4.0-linux-amd64.tar.gz --strip-components=1 unfairplay-v0.4.0-linux-amd64/unfairplay
+          echo "$RUNNER_TEMP/tools" >> "$GITHUB_PATH"
+      - name: Download and verify stripped IPA
+        if: needs.plan.outputs.reuse != 'true'
+        env:
+          IPATOOL_SESSION: ${{ secrets.IPATOOL_SESSION }}
+          FAIRPLAY_MODEL_B64: ${{ secrets.FAIRPLAY_MODEL_B64 }}
+        run: python3 scripts/ios_package.py
+      - uses: actions/upload-artifact@v6
+        with:
+          name: application.ipa
+          path: package/*.ipa
+          if-no-files-found: error
+
+  release:
+    needs: [plan, get-package]
+    if: needs.plan.outputs.reuse != 'true'
+    runs-on: ubuntu-latest
     permissions:
-      actions: write
       contents: write
-    uses: ./.github/workflows/chrome_pw.yml
-    with:
-      app_version: ${{ needs.uni_env.outputs.app_version }}
-      enable_vnc: ${{ needs.uni_env.outputs.enable_vnc == 'true' }}
-      update_version: true
-      download_url: ${{ needs.uni_env.outputs.download_url }}
-  
-  inital-analysis:
-    needs: [uni_env, get-package]
-    if: |
-      needs.uni_env.outputs.run_analyze == 'true' && 
-      (needs.get-package.outputs.flow_skip != 'true' || inputs.force_analyze)
-    permissions:
-      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/download-artifact@v7
+        with:
+          name: application.ipa
+          path: package
+      - name: Record version
+        id: version
+        env:
+          VERSION: ${{ needs.plan.outputs.version }}
+        run: |
+          if [[ "$VERSION" != "$(cat ios_version)" ]]; then
+            echo "$VERSION" > ios_version
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            git fetch --unshallow
+            echo "commit=$(git log -1 --format=%H -- ios_version)" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Commit version update
+        id: update
+        if: steps.version.outputs.changed == 'true'
+        uses: iarekylew00t/verified-bot-commit@v2
+        with:
+          message: Update iOS version to ${{ needs.plan.outputs.version }}
+          files: ios_version
+      - name: Publish IPA
+        env:
+          VERSION: ${{ needs.plan.outputs.version }}
+          VERSION_COMMIT: ${{ steps.update.outputs.commit || steps.version.outputs.commit }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v${VERSION}_ios"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" package/*.ipa --clobber
+          else
+            gh release create "$tag" package/*.ipa --target "$VERSION_COMMIT" --title "$VERSION iOS" --notes '' --latest
+          fi
+
+  initial-analysis:
+    needs: [plan, get-package]
+    if: needs.plan.outputs.analyze == 'true'
     uses: ./.github/workflows/analyze.yml
     secrets:
       IMAGE_URL: ${{ secrets.IMAGE_URL }}
     with:
       artifact_name: application.ipa
       binary_name: UnityFramework
-      app_version: ${{ inputs.app_version }}
-  
+      app_version: ${{ needs.plan.outputs.version }}
+
   il2cpp-dumper:
-    needs: [uni_env, inital-analysis]
-    if: needs.uni_env.outputs.run_analyze == 'true'
-    permissions:
-      contents: write
+    needs: initial-analysis
     uses: ./.github/workflows/il2cppdumper.yml
     secrets:
       IMAGE_URL: ${{ secrets.IMAGE_URL }}
     with:
       artifact_name: initial_analysis
       binary_name: UnityFramework
-  
+
   analysis-release:
+    needs: [plan, release, il2cpp-dumper]
+    if: |
+      !cancelled() && needs.il2cpp-dumper.result == 'success' &&
+      (needs.release.result == 'success' || needs.plan.outputs.reuse == 'true')
     runs-on: ubuntu-latest
-    needs: [uni_env, get-package, inital-analysis, il2cpp-dumper]
     permissions:
       contents: write
-    
-    steps:    
-      - name: Download ipa artifact
-        uses: actions/download-artifact@v7
-        with:
-          name: application.ipa
-          path: release
-      
-      - name: Download initial analysis
-        uses: actions/download-artifact@v7
+    steps:
+      - uses: actions/download-artifact@v7
         with:
           name: initial_analysis
           path: initial_analysis
-      
-      - name: Download il2cpp analysis
-        uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v7
         with:
           name: il2cpp_analysis
           path: il2cpp_analysis
-
-      - name: Prepare for release
-        env:
-          APP_VERSION: ${{ needs.get-package.outputs.app_version }}
+      - env:
+          VERSION: ${{ needs.plan.outputs.version }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          PLATFORM="ios"
-          TITLE="iOS"
-
-          VERSION=$APP_VERSION
-          RELEASE_TAG="v${VERSION}_${PLATFORM}"
-          RELEASE_TITLE="${VERSION} ${TITLE}"
-
-          echo "RELEASE_TAG=$RELEASE_TAG" >> $GITHUB_ENV
-          echo "RELEASE_TITLE=$RELEASE_TITLE" >> $GITHUB_ENV
-
-          (cd initial_analysis && zip -r ../release/initial_analysis.zip .)
-          (cd il2cpp_analysis && zip -r ../release/il2cpp_analysis.zip .)
-
-      - name: Publish Release
-        uses: softprops/action-gh-release@v3
-        with:
-          name: ${{ env.RELEASE_TITLE }}
-          tag_name: ${{ env.RELEASE_TAG }}
-          files: release/*  
-
-          overwrite_files: true
-          make_latest: false
-          fail_on_unmatched_files: false
+          (cd initial_analysis && zip -qr ../initial_analysis.zip .)
+          (cd il2cpp_analysis && zip -qr ../il2cpp_analysis.zip .)
+          gh release upload "v${VERSION}_ios" initial_analysis.zip il2cpp_analysis.zip --clobber --repo "$GITHUB_REPOSITORY"
