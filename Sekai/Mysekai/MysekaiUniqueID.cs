@@ -5,25 +5,21 @@ class MysekaiUniqueID
 {
     static MysekaiUniqueID()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         System.Guid.NewGuid(/* … */);
-        System.Guid.GetHashCode(/* … */);
-        System.Guid.GetHashCode(/* … */);
-        UnresolvedCall();
-        return Result();
+        TailCall(Unresolved);
     }
 
     public MysekaiUniqueID()
     {
         CallConstructor<System.Object>(/* … */);
         System.Guid.NewGuid(/* … */);
-        System.Guid.GetHashCode(/* … */);
         return Result();
     }
 
@@ -31,20 +27,18 @@ class MysekaiUniqueID
     {
         CallConstructor<System.Object>(/* … */);
         System.Guid.Parse(/* … */);
-        System.Guid.GetHashCode(/* … */);
         return Result();
     }
 
     public static MysekaiUniqueID Build(string uniqueId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         System.Guid.Parse(/* … */);
-        System.Guid.GetHashCode(/* … */);
         return Result();
     }
 
@@ -110,7 +104,7 @@ class MysekaiUniqueID
         TailCall(System.Guid.ToString);
     }
 
-    public int get_HashCode()
+    public Guid get_Guid()
     {
         return Result();
     }

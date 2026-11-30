@@ -279,8 +279,13 @@ class MysekaiMissionView
         if (x0 == 0) goto B9;
         UnresolvedCall();
         CallIndirect(x8);
-        if (x19 == 0) goto B10;
-        TailCall(Sekai.Mysekai.MysekaiMissionCell.SetupCompleteLabelTexture);
+        if (x21 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        UnityEngine.UI.RawImage.set_texture(/* … */);
+        if (x0 == 0) goto B10;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B10;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B9:
         return;

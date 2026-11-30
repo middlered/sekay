@@ -959,7 +959,7 @@ class ScreenLayerEventTop
 
     private UniTask SetupScreenAsync(CancellationToken ct)
     {
-        // Async MoveNext: 3220 bytes, 228 blocks, 76 conditional branches.
+        // Async MoveNext: 3196 bytes, 225 blocks, 75 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -967,6 +967,7 @@ class ScreenLayerEventTop
         // Async call: Sekai.AssetBundleNames.GetEventLogoBundleName x1
         // Async call: Sekai.AssetBundleNames.GetEventScreenBundleName x1
         // Async call: Sekai.AssetManager.LoadAssetBundle x2
+        // Async call: Sekai.EventBreakTimeController.Initialize x1
         // Async call: Sekai.EventUtility.ConvertEventSoundBundleName x1
         // Async call: Sekai.EventUtility.ConvertEventSoundName x1
         // Async call: Sekai.EventUtility.GetClosedAtText x1
@@ -979,7 +980,6 @@ class ScreenLayerEventTop
         // Async call: Sekai.ScreenLayerEventTop.SetupNextStoryText x1
         // Async call: Sekai.ScreenLayerEventTop.ShowExtensionHeader x1
         // Async call: Sekai.UI.CustomButton.SetActive x2
-        // Async call: Sekai.UI.CustomImage.SetActive x2
         // Async call: Sekai.UI.CustomTextMesh.SetText x2
         // Async call: Sekai.UIPartsWorldBloomEventTopGroup.Hide x2
         // Async call: Sekai.UIUtility.GetHoldedAspectScaleSize x1
@@ -996,7 +996,7 @@ class ScreenLayerEventTop
         // Async call: UnityEngine.Transform.set_localScale x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Async call: UnityEngine.UI.RawImage.set_texture x1
-        // Generated implementations: 3, 3268 bytes total.
+        // Generated implementations: 3, 3244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

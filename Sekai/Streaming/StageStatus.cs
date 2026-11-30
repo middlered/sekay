@@ -5,7 +5,7 @@ class StageStatus
 {
     public StageStatus()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Streaming.ISerializableArrayElement..ctor);
     }
 
     public void AddTime(long ticks)
@@ -15,12 +15,12 @@ class StageStatus
 
     public object Clone()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.ISerializableArrayElement>(/* … */);
         TailCall(Sekai.Streaming.StageStatus.Copy);
     }
 

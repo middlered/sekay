@@ -342,7 +342,7 @@ class AreaController
 
     private IEnumerator ChangeAreaProcess(int areaId, Vector3 cameraPosition, bool changeBGM, AreaTimeType areaTimeType, bool isFirst = false, bool enableFadeIn = true)
     {
-        // Generated implementations: 7, 2040 bytes total.
+        // Generated implementations: 7, 2036 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -691,7 +691,7 @@ class AreaController
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_int__T__o* map, int32_t id, const MethodInfo_1C260E4* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_int__T__o* map, int32_t id, const MethodInfo_1C394E4* method) // Native signature
     {
         if (x8 == 0) goto B13;
         if ((w9 & (1UL << 0)) != 0) goto B3;
@@ -738,7 +738,7 @@ class AreaController
         UnresolvedCall();
     }
 
-    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_string__T__o* map, System_String_o* id, const MethodInfo_1C262E4* method) // Native signature
+    Unity_IL2CPP_Metadata___Il2CppFullySharedGenericType_o Sekai_AreaController__GetResourceCache___Il2CppFullySharedGenericType_ (System_Collections_Generic_Dictionary_string__T__o* map, System_String_o* id, const MethodInfo_1C396E4* method) // Native signature
     {
         if (x8 == 0) goto B13;
         if ((w9 & (1UL << 0)) != 0) goto B3;
@@ -1498,7 +1498,7 @@ class AreaController
 
     private IEnumerator LoadActionSetAndCharacters(Action onError)
     {
-        // Generated implementations: 6, 292 bytes total.
+        // Generated implementations: 6, 408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1512,7 +1512,7 @@ class AreaController
 
     private IEnumerator LoadActionSetAndCharactersAsync(Action onError)
     {
-        // Generated implementations: 6, 292 bytes total.
+        // Generated implementations: 6, 408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -3915,20 +3915,21 @@ class AreaController
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B6;
-        goto B8;
+        goto B64;
 
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B64;
 
     B6:
         if (x0 == 0) goto B50;
         CallIndirect(x9);
 
-    B8:
-        if (x0 == 0) goto B50;
-        ActionSetController.UnloadAll(/* … */);
+    B64:
+        if (x20 == 0) goto B50;
+        ActionSetController.CleanPlans(/* … */);
+        ActionSetController.DestroyCurrentPlayer(/* … */);
         if (x0 == 0) goto B23;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         if (x0 == 0) goto B50;

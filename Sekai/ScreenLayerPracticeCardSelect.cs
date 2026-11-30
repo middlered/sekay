@@ -928,51 +928,39 @@ class ScreenLayerPracticeCardSelect
 
     B5:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B7:
+    B30:
         WordingManager.Get(/* … */);
         UnresolvedCall();
-        CallConstructor<ScreenLayerPracticeCardSelect.TabCellData>(/* … */);
+        CallConstructor<UI.UIPartsLeftTabListTextCell.TextViewData>(/* … */);
         if (x21 == 0) goto B27;
-        if (x22 == 0) goto B10;
         UnresolvedCall();
         if (x0 == 0) goto B29;
-
-    B10:
         if (w8 == 0) goto B28;
         UnresolvedCall();
         WordingManager.Get(/* … */);
         UnresolvedCall();
-        CallConstructor<ScreenLayerPracticeCardSelect.TabCellData>(/* … */);
-        if (x22 == 0) goto B13;
+        CallConstructor<UI.UIPartsLeftTabListTextCell.TextViewData>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B29;
-
-    B13:
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B28;
         UnresolvedCall();
         WordingManager.Get(/* … */);
         UnresolvedCall();
-        CallConstructor<ScreenLayerPracticeCardSelect.TabCellData>(/* … */);
-        if (x22 == 0) goto B16;
+        CallConstructor<UI.UIPartsLeftTabListTextCell.TextViewData>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B29;
-
-    B16:
         // cmp w8, #2
         if (ArmCondition.LS) goto B28;
         UnresolvedCall();
         WordingManager.Get(/* … */);
         UnresolvedCall();
-        CallConstructor<ScreenLayerPracticeCardSelect.TabCellData>(/* … */);
-        if (x22 == 0) goto B19;
+        CallConstructor<UI.UIPartsLeftTabListTextCell.TextViewData>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B29;
-
-    B19:
         // tst w8, #0xfffffffc
         if (ArmCondition.EQ) goto B28;
         UnresolvedCall();

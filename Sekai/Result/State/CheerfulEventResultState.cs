@@ -27,11 +27,13 @@ class CheerfulEventResultState
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B10;
         CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.HideStamp(/* … */);
-        if (x8 == 0) goto B10;
-        if (w8 == 0) goto B9;
+        if (x0 == 0) goto B10;
+        if (w8 == 0) goto B13;
         DialogUtility.ShowLiveResultEventMaintenanceDialog(/* … */);
+        if (x0 == 0) goto B10;
 
-    B9:
+    B13:
+        CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.ShowEventBreakTimeGauge(/* … */);
         TailCall(Sekai.Result.State.CheerfulResultBaseState.OnEnter);
 
     B10:
@@ -46,16 +48,17 @@ class CheerfulEventResultState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1816 bytes, 121 blocks, 50 conditional branches.
+        // Async MoveNext: 1844 bytes, 124 blocks, 51 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.SetActivePublicRoomOnceAgainButton x1
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.SetActiveToEventTopButton x1
+        // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.ShowDialogIfEventBreakPointMaxed x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowInheritLimitStartDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowRewardDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.UpdateProgressButtonText x1
-        // Generated implementations: 2, 1828 bytes total.
+        // Generated implementations: 2, 1856 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -19,13 +19,16 @@ class FriendInvitingNoticeState
 
     private UniTask AnimeAsync(CancellationToken cancelToken, int createTaskCount)
     {
-        // Async MoveNext: 6508 bytes, 479 blocks, 182 conditional branches.
+        // Async MoveNext: 5940 bytes, 465 blocks, 172 conditional branches.
         // Async call: CP.Extensions.StringExtensions.ChangeNonBreakingSpace x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x2
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.FriendInviteNoticeCell.Refresh x1
+        // Async call: Sekai.FriendInviteNoticeCell.SetEnableButton x3
+        // Async call: Sekai.InsertNoticeRoot.PlayInAnime x2
+        // Async call: Sekai.InsertNoticeRoot.PlayOutAnime x2
         // Async call: Sekai.ScreenLayerInsertNoti.GotoNextState x1
         // Async call: Sekai.ScreenLayerInsertNoti.RegisterWaitTimeSecAsync x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
@@ -40,11 +43,10 @@ class FriendInvitingNoticeState
         // Async call: System.String.Format x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x3
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Async call: UnityEngine.Behaviour.set_enabled x6
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.GameObject.get_activeSelf x2
-        // Generated implementations: 4, 6632 bytes total.
+        // Generated implementations: 4, 6056 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -287,9 +289,14 @@ class FriendInvitingNoticeState
 
     private void OnRequestApproveOrRejectAnime(CancellationToken cancelToken, int index, bool approve, bool viewOnly = false)
     {
-        // Async MoveNext: 7084 bytes, 511 blocks, 198 conditional branches.
+        // Async MoveNext: 6256 bytes, 493 blocks, 184 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Async call: Sekai.InvitationJoinOrganizer..ctor x1
+        // Async call: Sekai.FriendInviteNoticeCell.EnableApproveContent x2
+        // Async call: Sekai.FriendInviteNoticeCell.EnableRejectContent x2
+        // Async call: Sekai.FriendInviteNoticeCell.SetEnableButton x1
+        // Async call: Sekai.InsertNoticeRoot.MoveAnime x1
+        // Async call: Sekai.InsertNoticeRoot.PlayInAnime x1
+        // Async call: Sekai.InsertNoticeRoot.PlayOutAnime x2
         // Async call: Sekai.InvitationJoinOrganizer.Join x1
         // Async call: Sekai.InvitationUtility.Delete x1
         // Async call: Sekai.ScreenLayerInsertNoti.CancelFriendNotice x1
@@ -304,14 +311,12 @@ class FriendInvitingNoticeState
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x14
-        // Async call: System.Object..ctor x2
+        // Async call: System.Object..ctor x3
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x3
-        // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.Component.get_transform x2
-        // Async call: UnityEngine.GameObject.SetActive x8
         // Async call: UnityEngine.Transform.get_position x2
-        // Generated implementations: 5, 7580 bytes total.
+        // Generated implementations: 5, 6752 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

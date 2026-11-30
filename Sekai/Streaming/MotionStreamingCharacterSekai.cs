@@ -813,7 +813,7 @@ class MotionStreamingCharacterSekai
         // cmp x21, x8
         if (ArmCondition.GE) goto B132;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.MotionStreamingCharacterSekai.<>c__DisplayClass29_0>(/* … */);
         if (x8 == 0) goto B140;
         // cmp x21, x9
         if (ArmCondition.HS) goto B130;
@@ -839,7 +839,7 @@ class MotionStreamingCharacterSekai
 
     B131:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B175;
+        if (ArmCondition.GE) goto B188;
 
     B132:
         if (x8 == 0) goto B140;
@@ -949,9 +949,9 @@ class MotionStreamingCharacterSekai
     B174:
         UnresolvedCall();
 
-    B175:
+    B188:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.MotionStreamingCharacterSekai.<>c__DisplayClass29_0>(/* … */);
         if (x8 == 0) goto B140;
         if (w9 == 0) goto B130;
         if (x19 == 0) goto B140;

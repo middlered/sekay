@@ -1879,6 +1879,77 @@ class HarvestUtility
         UnresolvedCall();
     }
 
+    private static void IfNeedShowBreakTimeNotification(bool wasInBreakTime, int eventPoint)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (w8 == 0) goto B9;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B30;
+        ScreenManager.IsActiveScreen(/* … */);
+        if (w0 == 0) goto B25;
+
+    B9:
+        if (w19 == 0) goto B20;
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B30;
+        ScreenManager.IsActiveScreen(/* … */);
+        if (w0 == 0) goto B26;
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        _ = ScreenManager.Instance;
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        WordingManager.Get(/* … */);
+        if (x19 == 0) goto B30;
+        TailCall(Sekai.ScreenManager.ShowSubWindowDialog<object>);
+
+    B20:
+        EventBreakTimeUtility.IsBreakTimeOverMaxWithLocal(/* … */);
+        if (w0 == 0) goto B25;
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        if (x0 == 0) goto B30;
+        TailCall(Sekai.Mysekai.EventBreakTimeNotificationManager.ShowBreakTimeNotification);
+
+    B25:
+        return;
+
+    B26:
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        if (x0 == 0) goto B30;
+        TailCall(Sekai.Mysekai.EventBreakTimeNotificationManager.ShowNoPointNotificationIfNeeded);
+
+    B30:
+        UnresolvedCall();
+    }
+
     public static bool IsSustainableTool(int toolId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -2062,7 +2133,7 @@ class HarvestUtility
 
     B2:
         Mysekai.HarvestUtility.GetHarvestPoint(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B54;
         if (x0 == 0) goto B10;
         if (ArmCondition.MI) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
@@ -2071,26 +2142,36 @@ class HarvestUtility
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B36;
         if (x0 != 0) goto B11;
-        goto B15;
+        goto B39;
 
     B10:
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B39;
 
     B11:
-        if (ArmCondition.MI) goto B15;
+        if (ArmCondition.MI) goto B39;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B36;
-        // cmp w8, #0
-        if (ArmCondition.LE) goto B16;
-        goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        goto B40;
 
-    B15:
+    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+
+    B40:
+        UnresolvedCall();
+
+    B41:
+        if (x23 != 0) goto B43;
+        UnresolvedCall();
+        CallConstructor<Mysekai.HarvestUserDataManager>(/* … */);
+        if (x23 == 0) goto B36;
+
+    B43:
+        Mysekai.HarvestUtility.IfNeedShowBreakTimeNotification(/* … */);
         // cmp w8, #0
         if (ArmCondition.GT) goto B17;
-
-    B16:
         // cmp w20, #1
-        if (ArmCondition.LT) goto B30;
+        if (ArmCondition.LT) goto B54;
 
     B17:
         if (w8 != 0) goto B19;
@@ -2119,24 +2200,37 @@ class HarvestUtility
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (w8 == 0) goto B31;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B32;
-
-    B30:
-        return;
+        if ((w0 & (1UL << 0)) == 0) goto B45;
+        goto B54;
 
     B31:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B30;
+        if ((w0 & (1UL << 0)) != 0) goto B54;
 
-    B32:
-        if (x23 == 0) goto B36;
+    B45:
+        if (x24 == 0) goto B36;
         ScreenLayerMysekaiHarvestSummary.Play(/* … */);
-        if (w8 != 0) goto B35;
+        if (w23 == 0) goto B52;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
 
-    B35:
+    B49:
+        if (x19 != 0) goto B51;
+        UnresolvedCall();
+        CallConstructor<Mysekai.HarvestUserDataManager>(/* … */);
+        if (x19 == 0) goto B36;
+
+    B51:
+
+    B52:
+        if (w8 != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
         PersistentDataUtility.Delete<__Il2CppFullySharedGenericType>(/* … */);
+
+    B54:
         return;
 
     B36:

@@ -336,7 +336,7 @@ class PaidVirtualLiveUtility
     public static int[] GetCharacterIds(MasterPaidVirtualLive paidVirtualLive)
     {
         // Generated implementations: 2, 212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -350,9 +350,9 @@ class PaidVirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<PaidVirtualLiveUtility.<>c__DisplayClass7_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B13;
@@ -388,8 +388,8 @@ class PaidVirtualLiveUtility
 
     public static List<MasterPaidVirtualLiveShopItem> GetFilteredPaidVirtualLiveShopItems(List<MasterPaidVirtualLiveShopItem> masterList, PaidVirtualLiveType currentSelectPaidVirtualLiveType, ScreenLayerLiveArchiveShop.TabType tabType, PaidVirtualLiveShopItemFilterData paidVirtualLiveShopItemFilterData)
     {
-        // Generated implementations: 7, 2512 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 7, 2496 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -397,9 +397,9 @@ class PaidVirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<PaidVirtualLiveUtility.<>c__DisplayClass4_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -474,7 +474,7 @@ class PaidVirtualLiveUtility
     private static bool IsAddPaidVirtualLive(MasterVirtualLive virtualLive, PaidVirtualLiveShopItemFilterData data, MasterPaidVirtualLive master)
     {
         // Generated implementations: 2, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B38;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -489,9 +489,9 @@ class PaidVirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B38:
+    B39:
         UnresolvedCall();
-        CallConstructor<PaidVirtualLiveUtility.<>c__DisplayClass5_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B36;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

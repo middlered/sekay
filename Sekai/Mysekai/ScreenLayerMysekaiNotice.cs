@@ -319,6 +319,50 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
     }
 
+    public void NoticeEventBreakTimeMaxPoint()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        WordingManager.Get(/* … */);
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        TailCall(Sekai.Mysekai.MysekaiUtility.DefaultNotice);
+    }
+
+    public void NoticeEventBreakTimeReachBorder()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        WordingManager.Get(/* … */);
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        TailCall(Sekai.Mysekai.MysekaiUtility.DefaultNotice);
+    }
+
     public UniTask NoticeMissionProgress(MasterMysekaiNormalMission mission, int before, int after)
     {
         // Async MoveNext: 1736 bytes, 108 blocks, 41 conditional branches.

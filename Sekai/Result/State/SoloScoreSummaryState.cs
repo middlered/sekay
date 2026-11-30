@@ -5,7 +5,8 @@ class SoloScoreSummaryState
 {
     public SoloScoreSummaryState(ScreenLayerFreeLiveResult result)
     {
-        CallConstructor<Result.State.SoloResultBaseState>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         TailCall(Unresolved);
     }
 
@@ -33,12 +34,13 @@ class SoloScoreSummaryState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        Result.State.SoloResultBaseState.OnExit(/* … */);
+    B7:
+        CallIndirect(x9);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
@@ -55,11 +57,10 @@ class SoloScoreSummaryState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 300 bytes, 14 blocks, 4 conditional branches.
+        // Async MoveNext: 408 bytes, 16 blocks, 5 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
-        // Async call: Sekai.Result.State.SoloResultBaseState.OnFinishStartAnimationAsync x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
-        // Generated implementations: 2, 312 bytes total.
+        // Generated implementations: 2, 420 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

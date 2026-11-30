@@ -30,16 +30,12 @@ class FrictionNote
 
     B6:
         CallIndirect(x9);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B23;
         CallIndirect(x9);
 
-    B8:
-        System.Single.Equals(/* … */);
-        if (w0 == 0) goto B10;
-        goto B12;
-
-    B10:
-        // fcmp s8, #0.0
+    B23:
+        Live.NoteBase.CalcProgress(/* … */);
+        // fcmp s0, #0.0
         if (ArmCondition.PL) goto B12;
         // cmp w8, #1
         if (ArmCondition.NE) goto B22;
@@ -166,28 +162,15 @@ class FrictionNote
     protected override void set_State(NoteState value)
     {
         CallIndirect(x9);
-        // cmp w20, #6
-        if (ArmCondition.NE) goto B5;
+        // cmp w19, #6
+        if (ArmCondition.NE) goto B11;
         // cmp w0, #6
-        if (ArmCondition.EQ) goto B5;
-        if (x0 == 0) goto B4;
+        if (ArmCondition.EQ) goto B11;
+        if (x0 == 0) goto B11;
         CallIndirect(x9);
 
-    B4:
-        goto B8;
-
-    B5:
-        // cmp w20, #6
-        if (ArmCondition.EQ) goto B8;
-        // cmp w20, #1
-        if (ArmCondition.NE) goto B9;
-        TailJumpIndirect(x2);
-
-    B8:
-        TailJumpIndirect(x2);
-
-    B9:
-        return;
+    B11:
+        TailCall(Sekai.Live.NoteBase.set_State);
     }
 
 }

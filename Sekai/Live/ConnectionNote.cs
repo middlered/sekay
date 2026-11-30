@@ -48,23 +48,13 @@ class ConnectionNote
 
     B5:
         CallIndirect(x9);
-        if (w0 != 0) goto B7;
+        if (w0 != 0) goto B33;
         CallIndirect(x9);
 
-    B7:
-        System.Single.Equals(/* … */);
-        if (w0 == 0) goto B10;
-        // fcmp s0, s1
-        if (ArmCondition.LS) goto B11;
-
-    B9:
-        return;
-
-    B10:
+    B33:
+        Live.NoteBase.CalcProgress(/* … */);
         // fcmp s0, s1
         if (ArmCondition.HI) goto B9;
-
-    B11:
         if (x8 == 0) goto B32;
         if (x20 == 0) goto B32;
         if (x9 == 0) goto B17;
@@ -107,8 +97,10 @@ class ConnectionNote
     B28:
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
 
-    B29:
+    B34:
         CallIndirect(x9);
+
+    B9:
         return;
 
     B30:
@@ -117,7 +109,7 @@ class ConnectionNote
         if (ArmCondition.EQ) goto B27;
 
     B31:
-        goto B29;
+        goto B34;
 
     B32:
         UnresolvedCall();

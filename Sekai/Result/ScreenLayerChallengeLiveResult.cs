@@ -437,12 +437,12 @@ class ScreenLayerChallengeLiveResult
 
     B119:
         if (x27 == 0) goto B173;
-        goto B123;
+        goto B175;
 
     B121:
         if (x27 == 0) goto B173;
 
-    B123:
+    B175:
         UnresolvedCall();
         CallConstructor<Result.EventResult.Data>(/* … */);
         if (x0 == 0) goto B173;

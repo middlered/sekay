@@ -30,16 +30,12 @@ class FrictionHideNote
 
     B6:
         CallIndirect(x9);
-        if (w0 != 0) goto B8;
+        if (w0 != 0) goto B23;
         CallIndirect(x9);
 
-    B8:
-        System.Single.Equals(/* … */);
-        if (w0 == 0) goto B10;
-        goto B12;
-
-    B10:
-        // fcmp s8, #0.0
+    B23:
+        Live.NoteBase.CalcProgress(/* … */);
+        // fcmp s0, #0.0
         if (ArmCondition.PL) goto B12;
         // cmp w8, #1
         if (ArmCondition.NE) goto B22;

@@ -215,7 +215,7 @@ class MyRoomToHomeActionState
 
     public UniTask OnMoveActionCore(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 3888 bytes, 227 blocks, 90 conditional branches.
+        // Async MoveNext: 3676 bytes, 223 blocks, 88 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.LiveTransitioner.SafeFinish x1
@@ -225,7 +225,9 @@ class MyRoomToHomeActionState
         // Async call: Sekai.Mysekai.MyRoomToHomeActionState.ChangeEnvironment x1
         // Async call: Sekai.Mysekai.MyRoomToHomeActionState.Finish x1
         // Async call: Sekai.Mysekai.MyRoomToHomeActionState.MoveToEntrance x1
+        // Async call: Sekai.Mysekai.MyRoomToHomeActionState.PlayExitMyRoomAction x1
         // Async call: Sekai.Mysekai.MyRoomToHomeActionState.ShowFadeInAnimation x1
+        // Async call: Sekai.Mysekai.MyRoomToHomeActionState.StartMysekaiTransition x1
         // Async call: Sekai.Mysekai.MysekaiBGMManager.PlayBGMAsync x1
         // Async call: Sekai.Mysekai.MysekaiTransitioner.SafeFinish x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.TryExecuteProcess x1
@@ -236,7 +238,7 @@ class MyRoomToHomeActionState
         // Async call: Sekai.Mysekai.SiteEnvironmentUtility.GetSiteEnvironmentId x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 3900 bytes total.
+        // Generated implementations: 2, 3688 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

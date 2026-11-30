@@ -5,7 +5,7 @@ class AreaJewelElement
 {
     public AreaJewelElement()
     {
-        TailCall(Sekai.AreaExpElementBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private IEnumerator AddJewelAnimation(Vector2 targetPosition, Action onFinished)
@@ -51,7 +51,7 @@ class AreaJewelElement
 
     private IEnumerator PlayCore(Action onFinished)
     {
-        // Generated implementations: 7, 1024 bytes total.
+        // Generated implementations: 7, 1020 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -71,13 +71,13 @@ class AreaJewelElement
     B2:
         UnresolvedCall();
         // cmp w21, #1
-        if (ArmCondition.LT) goto B5;
+        if (ArmCondition.LT) goto B20;
         AreaExpElementBase.SetupExp(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 != 0) goto B6;
         goto B18;
 
-    B5:
+    B20:
         AreaExpElementBase.CloseExpForce(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;

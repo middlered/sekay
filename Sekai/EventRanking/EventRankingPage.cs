@@ -733,7 +733,7 @@ class EventRankingPage
     public void SetupCharacterTabGroup(List<UIPartsCharacterSelectorCell.ViewData> viewDataList, Action onSelectCharacterTab, bool initialize)
     {
         // Generated implementations: 1, 576 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -748,9 +748,9 @@ class EventRankingPage
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B30:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventRanking.EventRankingPage.<>c__DisplayClass36_0>(/* … */);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
@@ -848,7 +848,7 @@ class EventRankingPage
 
     public void SetupTween()
     {
-        // Generated implementations: 1, 140 bytes total.
+        // Generated implementations: 1, 136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

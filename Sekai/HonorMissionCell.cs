@@ -5,7 +5,7 @@ class HonorMissionCell
 {
     public HonorMissionCell()
     {
-        TailCall(Sekai.UI.ListViewItem..ctor);
+        TailCall(Sekai.MissionCellBase..ctor);
     }
 
     public void Setup(HonorMissionCell.ViewData viewData)
@@ -26,24 +26,23 @@ class HonorMissionCell
         if (x9 == 0) goto B7;
         if (x8 == 0) goto B44;
         // cmp w21, w22
-        if (x9 != 0) goto B9;
-        goto B44;
+        goto B47;
 
     B7:
         if (x8 == 0) goto B44;
-        if (x9 == 0) goto B44;
 
-    B9:
+    B47:
+        _ = MissionCellBase.RewardThumbnailRoot;
         CP.GameObjectUtility.DestroyInTransform(/* … */);
         if (x8 == 0) goto B44;
         if (x26 == 0) goto B44;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B39;
+        if (ArmCondition.LT) goto B49;
         goto B14;
 
     B13:
         // cmp w27, w8
-        if (ArmCondition.GE) goto B39;
+        if (ArmCondition.GE) goto B49;
 
     B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -119,15 +118,10 @@ class HonorMissionCell
         UnresolvedCall();
         goto B33;
 
-    B39:
-        if (x0 == 0) goto B44;
-        MissionCellView.SetProgress(/* … */);
-        if (x8 == 0) goto B44;
-        CP.Extensions.StringExtensions.ChangeNonBreakingSpace(/* … */);
-        if (x21 == 0) goto B44;
-        CallIndirect(x9);
-        if (x0 == 0) goto B44;
-        MissionCellView.SetCompleteLabel(/* … */);
+    B49:
+        MissionCellBase.SetProgress(/* … */);
+        MissionCellBase.SetMissionContent(/* … */);
+        MissionCellBase.SetCompleteLabel(/* … */);
         return;
 
     B44:
@@ -145,7 +139,7 @@ class HonorMissionCell
         if (x0 == 0) goto B9;
         MasterDataManager.GetGachaTicket(/* … */);
         if (x0 == 0) goto B8;
-        if (x8 == 0) goto B9;
+        _ = MissionCellBase.RewardThumbnailRoot;
         Utility.ResourceBoxUtility.CreateThumbnail(/* … */);
         if (x0 == 0) goto B9;
         TailCall(Sekai.UIPartsThumbnail.set_VisibleInnerText);
@@ -159,26 +153,25 @@ class HonorMissionCell
 
     private void SetupHonorReward(UserResource ur)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B15;
+        if (x20 == 0) goto B15;
         if (x0 == 0) goto B15;
         MasterDataManager.GetMasterHonor(/* … */);
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B22;
         if (x8 == 0) goto B15;
-        if (x8 == 0) goto B9;
-        if (x8 != 0) goto B10;
-        goto B15;
+        if (x8 == 0) goto B20;
+        goto B21;
 
-    B9:
-        if (x8 == 0) goto B15;
+    B20:
 
-    B10:
+    B21:
+        _ = MissionCellBase.RewardThumbnailRoot;
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
@@ -188,7 +181,7 @@ class HonorMissionCell
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         Extensions.RectTransformExtensions.Stretch(/* … */);
 
-    B14:
+    B22:
         return;
 
     B15:

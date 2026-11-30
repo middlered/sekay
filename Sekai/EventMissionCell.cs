@@ -5,16 +5,12 @@ class EventMissionCell
 {
     public EventMissionCell()
     {
-        TailCall(Sekai.UI.ListViewItem..ctor);
+        TailCall(Sekai.MissionCellBase..ctor);
     }
 
     public void SetAllProgress(int currentProgress, int maxProgress)
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.MissionCellView.SetProgress);
-
-    B2:
-        UnresolvedCall();
+        TailCall(Sekai.MissionCellBase.SetProgress);
     }
 
     public void Setup(EventMissionCellViewData viewData)
@@ -37,31 +33,25 @@ class EventMissionCell
         _ = MasterEventMissionModel.Requirement1;
         if (x0 == 0) goto B18;
         _ = MasterEventMissionModel.Sentence;
-        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B22;
         if (x0 == 0) goto B18;
         _ = MasterEventMissionModel.Requirement1;
-        // cmp w22, w0
-        EventMissionCell.SetupColorfulPass(/* … */);
-        if (x8 != 0) goto B13;
-        goto B18;
-
-    B12:
+        // cmp w24, w0
         EventMissionCell.SetupColorfulPass(/* … */);
         if (x8 == 0) goto B18;
 
-    B13:
+    B21:
         EventMissionCell.SetupView(/* … */);
-        if (x0 == 0) goto B18;
-        MissionCellView.SetProgress(/* … */);
-        if (x8 == 0) goto B18;
-        CP.Extensions.StringExtensions.ChangeNonBreakingSpace(/* … */);
-        if (x20 == 0) goto B18;
-        CallIndirect(x9);
-        if (x0 == 0) goto B18;
-        MissionCellView.SetCompleteLabel(/* … */);
+        MissionCellBase.SetProgress(/* … */);
+        MissionCellBase.SetMissionContent(/* … */);
+        MissionCellBase.SetCompleteLabel(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
+
+    B22:
+        EventMissionCell.SetupColorfulPass(/* … */);
+        if (x8 != 0) goto B21;
 
     B18:
         UnresolvedCall();

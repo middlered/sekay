@@ -11,23 +11,7 @@ class MysekaiGridController
     public void ChangeLayoutType(MysekaiLayoutType layoutType)
     {
         Mysekai.HUD.MysekaiGridController.SetShowGrid(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        Mysekai.BitUtility.HasAnyFlag<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 == 0) goto B6;
-        if (x0 == 0) goto B8;
-        Mysekai.HUD.GridPoleController.SetShow(/* … */);
-        return;
-
-    B6:
-        if (x0 == 0) goto B8;
-        Mysekai.HUD.GridPoleController.SetHide(/* … */);
-        return;
-
-    B8:
-        UnresolvedCall();
+        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetShowLightPole);
     }
 
     public static MysekaiGridController Create(MysekaiSiteType siteType, Transform parent, GridBound bound)
@@ -89,11 +73,7 @@ class MysekaiGridController
     {
         if (x0 == 0) goto B2;
         Mysekai.HUD.GridModel.ResetFill(/* … */);
-        if (x0 == 0) goto B2;
-        Mysekai.HUD.GridModel.SetFocus(/* … */);
-        Mysekai.HUD.MysekaiGridController.RefreshGridView(/* … */);
-        if (x0 == 0) goto B2;
-        Mysekai.HUD.GridPoleController.SetHide(/* … */);
+        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
         TailCall(Sekai.Mysekai.HUD.MysekaiGridController.RefreshGridView);
 
     B2:
@@ -219,8 +199,11 @@ class MysekaiGridController
         if (x0 == 0) goto B5;
         Mysekai.HUD.GridModel.SetFocus(/* … */);
         Mysekai.HUD.MysekaiGridController.RefreshGridView(/* … */);
+        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetHide);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B5;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B5:
         UnresolvedCall();
@@ -234,7 +217,7 @@ class MysekaiGridController
     B2:
         if (x0 == 0) goto B22;
         Mysekai.HUD.GridModel.SetFocus(/* … */);
-        if (x22 == 0) goto B24;
+        if (x22 == 0) goto B27;
         if (x21 == 0) goto B22;
         if (x0 == 0) goto B22;
         _ = Mysekai.MysekaiSiteModel.SiteType;
@@ -248,10 +231,13 @@ class MysekaiGridController
         if (x0 != 0) goto B16;
         goto B22;
 
-    B24:
+    B27:
         Mysekai.HUD.MysekaiGridController.RefreshGridView(/* … */);
+        if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
-        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetHide);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B22;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B14:
         UnresolvedCall();
@@ -286,8 +272,11 @@ class MysekaiGridController
         Mysekai.HUD.FloorGridController.SetHide(/* … */);
         if (x0 == 0) goto B6;
         Mysekai.HUD.WallGridController.SetHide(/* … */);
+        if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
-        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetHide);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B6;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B6:
         UnresolvedCall();
@@ -296,23 +285,7 @@ class MysekaiGridController
     public void SetShow(MysekaiLayoutType layoutType)
     {
         Mysekai.HUD.MysekaiGridController.SetShowGrid(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        Mysekai.BitUtility.HasAnyFlag<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 == 0) goto B6;
-        if (x0 == 0) goto B8;
-        Mysekai.HUD.GridPoleController.SetShow(/* … */);
-        return;
-
-    B6:
-        if (x0 == 0) goto B8;
-        Mysekai.HUD.GridPoleController.SetHide(/* … */);
-        return;
-
-    B8:
-        UnresolvedCall();
+        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetShowLightPole);
     }
 
     private void SetShowGrid(MysekaiLayoutType layoutType)
@@ -352,19 +325,26 @@ class MysekaiGridController
 
     private void SetShowLightPole(MysekaiLayoutType layoutType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B13:
+    B18:
         Mysekai.BitUtility.HasAnyFlag<__Il2CppFullySharedGenericStructType>(/* … */);
-        if (w8 == 0) goto B16;
+        if (w0 == 0) goto B23;
+        if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
-        Mysekai.HUD.GridPoleController.SetShow(/* … */);
-        return;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B12;
+        goto B27;
 
-    B16:
+    B23:
+        if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
-        Mysekai.HUD.GridPoleController.SetHide(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B12;
+
+    B27:
+        UnityEngine.GameObject.SetActive(/* … */);
         return;
 
     B12:
@@ -390,8 +370,11 @@ class MysekaiGridController
         Mysekai.HUD.FloorGridController.SetHide(/* … */);
         if (x0 == 0) goto B10;
         Mysekai.HUD.WallGridController.SetHide(/* … */);
+        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetHide);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B10;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B10:
         UnresolvedCall();
@@ -459,13 +442,19 @@ class MysekaiGridController
     public void UpdateLightPole(LayoutEditEventData data)
     {
         Mysekai.HUD.MysekaiGridController.GetLightPoleShow(/* … */);
-        if (w8 == 0) goto B13;
+        if (w0 == 0) goto B20;
+        if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
-        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetShow);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.GameObject.SetActive);
 
-    B13:
+    B20:
+        if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
-        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetHide);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B9:
         UnresolvedCall();

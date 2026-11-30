@@ -11,7 +11,7 @@ class MusicShopSortDropdown
     public void Setup(SortType sortType, Action<SortType> onCallback)
     {
         // Generated implementations: 3, 600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -26,9 +26,9 @@ class MusicShopSortDropdown
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<MusicShop.MusicShopSortDropdown.<>c__DisplayClass1_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
         if (x0 == 0) goto B18;

@@ -55,14 +55,14 @@ class MusicInfoView
     public void PlayBackgroundAnimation(float delayTimeSec, float duration)
     {
         // Generated implementations: 1, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<Live.MusicInfoView.<>c__DisplayClass17_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();

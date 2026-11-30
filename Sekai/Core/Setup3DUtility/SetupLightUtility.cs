@@ -345,6 +345,7 @@ class SetupLightUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         // cmp w22, #0xc
@@ -356,20 +357,9 @@ class SetupLightUtility
         if (ArmCondition.LT) goto B112;
         goto B11;
 
-    B5:
-        if (w8 == 0) goto B9;
-        if (x0 == 0) goto B130;
-
-    B7:
-        Live.Model.MusicVideoModel.RegisterMainLightModel(/* … */);
+    B134:
         // cmp x19, x8
-        if (ArmCondition.LT) goto B11;
-        goto B112;
-
-    B9:
-        UnresolvedCall();
-        if (x0 != 0) goto B7;
-        goto B130;
+        if (ArmCondition.GE) goto B112;
 
     B11:
         // cmp w8, #9
@@ -380,21 +370,7 @@ class SetupLightUtility
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B130;
         if (x24 == 0) goto B130;
-        goto B103;
-        Core.Setup3DUtility.SetupLightUtility.LoadSekaiAmbientLight(/* … */);
-        if (x0 == 0) goto B130;
-        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 == 0) goto B130;
-        goto B103;
-        Core.Setup3DUtility.SetupLightUtility.LoadSekaiDirectionalLight(/* … */);
-        if (x0 == 0) goto B130;
-        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 == 0) goto B130;
-        goto B103;
-        Core.Setup3DUtility.SetupLightUtility.LoadSekaiGlobalSpotLight(/* … */);
-        if (x0 == 0) goto B130;
-        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        goto B104;
+        goto B142;
         UnresolvedCall();
         // cmp w22, #1
         if (ArmCondition.LT) goto B104;
@@ -424,7 +400,7 @@ class SetupLightUtility
         Core.Setup3DUtility.SetupLightUtility.LoadSekaiCharacterRimLight(/* … */);
         if (x0 == 0) goto B130;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x27 == 0) goto B39;
+        if (x26 == 0) goto B39;
         UnresolvedCall();
         if (x0 == 0) goto B113;
 
@@ -438,6 +414,21 @@ class SetupLightUtility
         // cmp x8, x23
         if (ArmCondition.NE) goto B28;
         goto B104;
+        Core.Setup3DUtility.SetupLightUtility.LoadSekaiAmbientLight(/* … */);
+        if (x0 == 0) goto B130;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x24 == 0) goto B130;
+        goto B142;
+        Core.Setup3DUtility.SetupLightUtility.LoadSekaiDirectionalLight(/* … */);
+        if (x0 == 0) goto B130;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x24 == 0) goto B130;
+        goto B142;
+        Core.Setup3DUtility.SetupLightUtility.LoadSekaiGlobalSpotLight(/* … */);
+        if (x0 == 0) goto B130;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x24 == 0) goto B130;
+        goto B143;
         UnresolvedCall();
         // cmp w22, #1
         if (ArmCondition.LT) goto B104;
@@ -597,7 +588,9 @@ class SetupLightUtility
 
     B102:
 
-    B103:
+    B142:
+
+    B143:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B104:
@@ -609,15 +602,23 @@ class SetupLightUtility
     B106:
         if (x0 == 0) goto B130;
         Live.Model.MusicVideoModel.RegisterMainLightModel(/* … */);
-        if ((w9 & (1UL << 0)) == 0) goto B5;
+        if ((w9 & (1UL << 0)) != 0) goto B146;
         if (w8 != 0) goto B110;
         UnresolvedCall();
 
     B110:
         if (x0 == 0) goto B130;
+        Live.Model.MusicVideoModel.RegisterMainLightModel(/* … */);
+        goto B134;
+
+    B146:
+        if (w8 != 0) goto B148;
+        UnresolvedCall();
+
+    B148:
+        if (x0 == 0) goto B130;
         Live.Model.MusicVideoModel.RegisterCutInLightModel(/* … */);
-        // cmp x19, x8
-        if (ArmCondition.LT) goto B11;
+        goto B134;
 
     B112:
         return;

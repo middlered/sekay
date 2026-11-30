@@ -5,10 +5,10 @@ class LongNote
 {
     public LongNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, LiveBundleBuildData bundleBuildData, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         CallConstructor<Live.NoteBase>(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -223,18 +223,15 @@ class LongNote
     B4:
         CallIndirect(x9);
         // cmp w0, #5
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B61;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         CallIndirect(x9);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
 
-    B6:
-        System.Single.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-
-    B8:
+    B61:
+        Live.NoteBase.CalcProgress(/* … */);
         if (x0 == 0) goto B60;
 
     B10:
@@ -519,13 +516,14 @@ class LongNote
         if (ArmCondition.EQ) goto B35;
         CallIndirect(x9);
         // cmp w0, #1
-        if (ArmCondition.EQ) goto B5;
+        if (ArmCondition.EQ) goto B37;
         CallIndirect(x9);
         // cmp w0, #5
         if (ArmCondition.NE) goto B11;
 
-    B5:
-        if (w8 != 0) goto B10;
+    B37:
+        _ = Live.NoteBase.Result;
+        if (w0 != 0) goto B10;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -624,7 +622,7 @@ class LongNote
     B6:
         // fcmp s9, s0
         if (ArmCondition.PL) goto B11;
-        goto B13;
+        goto B18;
 
     B8:
         UnresolvedCall();
@@ -637,22 +635,20 @@ class LongNote
     B10:
         UnresolvedCall();
         // fcmp s9, s0
-        if (ArmCondition.MI) goto B13;
+        if (ArmCondition.MI) goto B18;
 
     B11:
         if (w9 == 0) goto B14;
         // fcmp s0, s9
         if (ArmCondition.PL) goto B15;
 
-    B13:
-        CallIndirect(x9);
-        CallIndirect(x9);
-        return Result();
+    B18:
+        TailCall(Sekai.Live.NoteBase.LaneDistance);
 
     B14:
         UnresolvedCall();
         // fcmp s0, s9
-        if (ArmCondition.MI) goto B13;
+        if (ArmCondition.MI) goto B18;
 
     B15:
         if (x0 == 0) goto B17;
@@ -1048,39 +1044,26 @@ class LongNote
     B2:
         CallIndirect(x9);
         // cmp w0, #1
-        if (ArmCondition.NE) goto B5;
-        // cmp w20, #2
-        if (ArmCondition.EQ) goto B7;
-        goto B8;
+        if (ArmCondition.NE) goto B15;
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B16;
+        goto B17;
 
-    B5:
+    B15:
         CallIndirect(x9);
-        // cmp w20, #2
-        if (ArmCondition.NE) goto B8;
+        // cmp w19, #2
+        if (ArmCondition.NE) goto B17;
         // cmp w0, #5
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B17;
 
-    B7:
+    B16:
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
-        goto B11;
 
-    B8:
-        // cmp w20, #6
-        if (ArmCondition.EQ) goto B12;
-        // cmp w20, #1
-        if (ArmCondition.NE) goto B11;
-        goto B13;
-
-    B11:
-        return;
-
-    B12:
-
-    B13:
-        TailJumpIndirect(x2);
+    B17:
+        TailCall(Sekai.Live.NoteBase.set_State);
     }
 
 }

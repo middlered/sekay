@@ -162,7 +162,7 @@ class LiveMissionCellComponent
     public void Setup(LiveMissionViewData viewData, Action<LiveMissionViewData> onClickCell)
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B73;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -173,9 +173,9 @@ class LiveMissionCellComponent
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B73:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<LiveMissionCellComponent.<>c__DisplayClass13_0>(/* … */);
         if (x21 == 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();

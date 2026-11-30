@@ -1324,7 +1324,7 @@ class ScreenLayerHonorSetting
     private bool ExecuteHonorAPI()
     {
         // Generated implementations: 2, 76 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B74;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1347,9 +1347,9 @@ class ScreenLayerHonorSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B74:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass53_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B73;
         if (x8 == 0) goto B6;
@@ -1632,17 +1632,17 @@ class ScreenLayerHonorSetting
 
     private void OnClickFilter()
     {
-        // Generated implementations: 1, 160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass32_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -2235,8 +2235,8 @@ class ScreenLayerHonorSetting
 
     private void OnSelectHonor(HonorSettingCell cell)
     {
-        // Generated implementations: 6, 1140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 1128 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B68;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2258,9 +2258,9 @@ class ScreenLayerHonorSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B68:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass44_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B67;
         UnresolvedCall();
         UnresolvedCall();
@@ -2274,7 +2274,7 @@ class ScreenLayerHonorSetting
         // cmp w8, #2
         if (ArmCondition.NE) goto B42;
         UnresolvedCall();
-        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass44_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 != 0) goto B11;
         UnresolvedCall();
 

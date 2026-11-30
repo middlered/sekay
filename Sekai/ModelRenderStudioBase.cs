@@ -68,14 +68,18 @@ class ModelRenderStudioBase
     public virtual IEnumerator Destroy()
     {
         // Generated implementations: 6, 472 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ModelRenderStudioBase.<Destroy>d__36>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void Initialize(ModelRenderStudioConfig.CameraSettingData data)
@@ -255,14 +259,18 @@ class ModelRenderStudioBase
     protected virtual IEnumerator UnloadModel()
     {
         // Generated implementations: 6, 408 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ModelRenderStudioBase.<UnloadModel>d__29>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void Zoom(float zoomValue, float moveValue, bool isSetUp = false)

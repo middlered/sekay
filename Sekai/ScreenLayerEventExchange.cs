@@ -415,22 +415,22 @@ class ScreenLayerEventExchange
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2032 bytes, 139 blocks, 52 conditional branches.
+        // Async MoveNext: 1996 bytes, 137 blocks, 51 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource..ctor x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource.TrySetResult x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCompletionSource.get_Task x2
         // Async call: Sekai.AssetBundleManager.InitBundleListDownloadInfo x1
+        // Async call: Sekai.ScreenLayerEventExchange.<>n__0 x1
         // Async call: Sekai.ScreenLayerEventExchange.PostProcessDownload x1
         // Async call: Sekai.ScreenLayerEventExchange.SetUserAssetBundleNames x1
-        // Async call: Sekai.ScreenLayerExchangeBase<object>.OnBoot x1
         // Async call: Sekai.ScreenLayerLoading.SetupFileListDownload x1
         // Async call: Sekai.ScreenLayerLoading.StartDownload x1
         // Async call: Sekai.ScreenManager.ShowLoadingScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2160 bytes total.
+        // Generated implementations: 4, 2132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -445,7 +445,7 @@ class ScreenLayerEventExchange
 
     private void OnClickCell(EventExchangeCell cell)
     {
-        // Async MoveNext: 1784 bytes, 113 blocks, 40 conditional branches.
+        // Async MoveNext: 1792 bytes, 113 blocks, 40 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AdRewardManager.DisplayAd x1
         // Async call: Sekai.EventExchangeCardConfirmDialog.Setup x1
@@ -458,7 +458,7 @@ class ScreenLayerEventExchange
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 3, 2100 bytes total.
+        // Generated implementations: 3, 2108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -660,7 +660,7 @@ class ScreenLayerEventExchange
         MasterEvent.IsWorldBloomEvent(/* … */);
         if (w0 == 0) goto B14;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerEventExchange.<>c__DisplayClass17_0>(/* … */);
         WorldBloomChapterUtility.GetCurrentChapterCharacterId(/* … */);
         if (x20 == 0) goto B15;
         if (x8 == 0) goto B15;

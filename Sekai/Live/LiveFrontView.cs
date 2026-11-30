@@ -173,7 +173,7 @@ class LiveFrontView
 
     public override void MusicStart(float time)
     {
-        // Generated implementations: 2, 336 bytes total.
+        // Generated implementations: 2, 340 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();

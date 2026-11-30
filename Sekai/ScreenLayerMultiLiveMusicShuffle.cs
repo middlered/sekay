@@ -197,19 +197,15 @@ class ScreenLayerMultiLiveMusicShuffle
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMultiLiveMusicShuffle.<Shuffle>d__64>(/* … */);
-        if (x21 == 0) goto B6;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         TailCall(Unresolved);
-
-    B6:
-        UnresolvedCall();
     }
 
     private bool FinishedLoadJacket()
@@ -973,13 +969,12 @@ class ScreenLayerMultiLiveMusicShuffle
 
     B4:
         _ = ScreenManager.Instance;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B6:
+    B10:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMultiLiveMusicShuffle.<PlayerSelectMusic>d__60>(/* … */);
-        if (x22 == 0) goto B9;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x21 == 0) goto B9;
@@ -1034,20 +1029,16 @@ class ScreenLayerMultiLiveMusicShuffle
 
     private IEnumerator PlayerSelectMusic(string userId, int musicId)
     {
-        // Generated implementations: 6, 328 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 324 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMultiLiveMusicShuffle.<PlayerSelectMusic>d__60>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     private void PrepareToShuffle()
@@ -1340,19 +1331,15 @@ class ScreenLayerMultiLiveMusicShuffle
 
     private IEnumerator Shuffle()
     {
-        // Generated implementations: 6, 2856 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 2836 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMultiLiveMusicShuffle.<Shuffle>d__64>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     private void UpdateRandomFixedMusic()

@@ -137,15 +137,16 @@ class JoinMysekaiActionState
 
     public UniTask JoinMysekaiEndAction(CancellationToken token)
     {
-        // Async MoveNext: 2092 bytes, 127 blocks, 54 conditional branches.
+        // Async MoveNext: 1988 bytes, 125 blocks, 53 conditional branches.
         // Async call: CP.SystemUtility.DelayCall x1
         // Async call: Sekai.Mysekai.JoinMysekaiActionState.IsRefresh x1
+        // Async call: Sekai.Mysekai.JoinMysekaiActionState.Refresh x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
-        // Generated implementations: 3, 2248 bytes total.
+        // Generated implementations: 3, 2144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -184,8 +185,10 @@ class JoinMysekaiActionState
 
     public UniTask OnJoinMysekaiActionCore(CancellationToken token)
     {
-        // Async MoveNext: 1824 bytes, 104 blocks, 47 conditional branches.
-        // Generated implementations: 2, 1836 bytes total.
+        // Async MoveNext: 1544 bytes, 100 blocks, 45 conditional branches.
+        // Async call: Sekai.Mysekai.JoinMysekaiActionState.JoinMysekaiActionCore x1
+        // Async call: Sekai.Mysekai.JoinMysekaiActionState.ReturnMysekaiAction x1
+        // Generated implementations: 2, 1556 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -79,12 +79,20 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     public void Dispose()
     {
-        if (x0 == 0) goto B3;
-        Mysekai.MysekaiPhotoShotState.Dispose(/* … */);
+        if (x20 == 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
 
     B3:
-        if (x0 == 0) goto B10;
-        Mysekai.MysekaiPhotoFrameSelectState.Dispose(/* … */);
+        if (x0 == 0) goto B15;
+        FSM.StateMachine<__Il2CppFullySharedGenericType>.Exit(/* … */);
+        if (x0 == 0) goto B15;
+        Mysekai.MysekaiPhotoShotView.Dispose(/* … */);
+
+    B24:
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B15;
+        Mysekai.MysekaiSelectFrameView.Dispose(/* … */);
 
     B10:
         UnresolvedCall();
@@ -123,20 +131,10 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     private void HideAll()
     {
-        if (x20 == 0) goto B9;
         if (x0 == 0) goto B9;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        Mysekai.MysekaiPhotoShotView.Hide(/* … */);
         if (x0 == 0) goto B9;
-        UnityEngine.CanvasGroup.set_interactable(/* … */);
-        if (x0 == 0) goto B9;
-        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        if (x19 == 0) goto B9;
-        if (x0 == 0) goto B9;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B9;
-        UnityEngine.CanvasGroup.set_interactable(/* … */);
-        if (x0 == 0) goto B9;
-        TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
+        TailCall(Sekai.Mysekai.MysekaiSelectFrameView.Hide);
 
     B9:
         UnresolvedCall();
@@ -144,11 +142,11 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     public UniTask HidePhotoSaveAnimationAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1116 bytes, 56 blocks, 22 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async MoveNext: 860 bytes, 48 blocks, 17 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
-        // Async call: Sekai.AssetManager.Dispose x1
-        // Generated implementations: 2, 1128 bytes total.
+        // Async call: Sekai.Mysekai.MysekaiPhotoSaveAnimation.Dispose x1
+        // Async call: Sekai.Mysekai.MysekaiPhotoSaveAnimation.HideAsync x1
+        // Generated implementations: 2, 872 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -163,10 +161,11 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     public UniTask InitializeAsync(Action<int> onSelectAvatarMotion, Action onShowSelectPhotoEffectDialog, Action<float> onAdjustDof, Action<int, string> onSavePhoto)
     {
-        // Async MoveNext: 1208 bytes, 69 blocks, 29 conditional branches.
-        // Async call: Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.HideAll x1
+        // Async MoveNext: 1232 bytes, 71 blocks, 31 conditional branches.
+        // Async call: Sekai.Mysekai.MysekaiPhotoShotView.Hide x1
+        // Async call: Sekai.Mysekai.MysekaiSelectFrameView.Hide x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.LoadAssetBundle x1
-        // Generated implementations: 2, 1220 bytes total.
+        // Generated implementations: 2, 1244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -259,8 +258,9 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     private void OnPhotoShot(Texture2D texture)
     {
+        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        Mysekai.MysekaiPhotoFrameSelectState.SetPhotoTexture(/* … */);
+        UnresolvedCall();
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.ChangeView);
 
     B3:
@@ -296,13 +296,16 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     public UniTask PlayPhotoSaveAnimationAsync(CancellationToken ct)
     {
-        // Async MoveNext: 3748 bytes, 213 blocks, 84 conditional branches.
+        // Async MoveNext: 3816 bytes, 248 blocks, 123 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x2
         // Async call: Sekai.Mysekai.MysekaiPhotoSaveAnimation.Hide x1
+        // Async call: Sekai.Mysekai.MysekaiPhotoSaveAnimation.PlayAsync x1
+        // Async call: Sekai.Mysekai.MysekaiPhotoSaveAnimation.SetupAsync x1
+        // Async call: Sekai.Mysekai.MysekaiPhotoSaveAnimation.ShowAsync x1
         // Async call: System.TimeSpan.FromSeconds x2
-        // Generated implementations: 2, 3760 bytes total.
+        // Generated implementations: 2, 3828 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -350,15 +353,16 @@ class ScreenLayerMysekaiPhotoShotPresenter
         if (w0 == 0) goto B3;
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B10;
 
     B3:
         return;
 
-    B8:
+    B10:
         ApplicationLocalSettings.SaveToStorage(/* … */);
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        TailCall(Sekai.Mysekai.MysekaiPhotoShotState.ShowCallCharacterTutorialGuide);
+        TailCall(Sekai.Mysekai.MysekaiPhotoShotView.ShowCallCharacterTutorialGuide);
 
     B7:
         UnresolvedCall();
@@ -369,12 +373,12 @@ class ScreenLayerMysekaiPhotoShotPresenter
         // Async MoveNext: 1208 bytes, 51 blocks, 17 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.<>c__DisplayClass28_0..ctor x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1240 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

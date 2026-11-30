@@ -880,7 +880,19 @@ class MysekaiMenuUIContent
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
-        TailCall(Sekai.Mysekai.MysekaiMenuUIContent.SetupUseTutorialUIParts);
+        Mysekai.MysekaiMenuUIContent.SetupUseTutorialUIParts(/* … */);
+        _ = Mysekai.Site.SiteManager.Instance;
+        if (x0 == 0) goto B33;
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B38;
+        if (x0 == 0) goto B33;
+        TailCall(Sekai.EventBreakTimeController.Initialize);
+
+    B38:
+        if (x0 == 0) goto B33;
+        EventBreakTimeController.HideGauge(/* … */);
+        if (x0 == 0) goto B33;
+        TailCall(Sekai.EventBreakTimeController.StopUpdate);
 
     B33:
         UnresolvedCall();

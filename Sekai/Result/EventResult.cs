@@ -66,7 +66,7 @@ class EventResult
         if (x0 == 0) goto B18;
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B18;
+        if (x20 == 0) goto B18;
         if (x8 == 0) goto B18;
         if (w8 != 0) goto B8;
         UnresolvedCall();
@@ -323,6 +323,11 @@ class EventResult
 
     B26:
         UnresolvedCall();
+    }
+
+    public bool get_IsMaxPointBeforeLive()
+    {
+        return Result();
     }
 
 }

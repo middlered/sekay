@@ -85,7 +85,7 @@ class GetUserEventRankingAPI
         UnresolvedCall();
         if (x8 == 0) goto B11;
         if (x21 == 0) goto B11;
-        UserDataManager.UpdateAll(/* … */);
+        UserDataManager.UpdateUserEventBreakTime(/* … */);
 
     B8:
         if (x8 == 0) goto B10;

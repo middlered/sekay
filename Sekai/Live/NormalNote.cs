@@ -16,18 +16,18 @@ class NormalNote
 
     B2:
         if (x9 == 0) goto B6;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         Live.LiveConfig.CalculateLongEndNoteResult(/* … */);
         return Result();
 
     B6:
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B8:
+    B10:
         Live.LiveConfig.CalculateDefaultNoteResult(/* … */);
         return Result();
     }
@@ -108,10 +108,10 @@ class NormalNote
 
     B9:
         if (x9 == 0) goto B15;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B12:
+    B19:
         Live.LiveConfig.CalculateLongEndNoteResult(/* … */);
         if (x21 == 0) goto B18;
 
@@ -124,10 +124,10 @@ class NormalNote
         return Result();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B17:
+    B20:
         Live.LiveConfig.CalculateDefaultNoteResult(/* … */);
         if (x21 != 0) goto B13;
 

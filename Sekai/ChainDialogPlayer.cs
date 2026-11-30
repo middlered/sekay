@@ -16,7 +16,7 @@ class ChainDialogPlayer
         TailCall(Unresolved);
     }
 
-    Il2CppObject* Sekai_ChainDialogPlayer__Chain1ButtonDialog_object_ (Sekai_ChainDialogPlayer_o* __this, int32_t dialogType, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1C37024* method) // Native signature
+    Il2CppObject* Sekai_ChainDialogPlayer__Chain1ButtonDialog_object_ (Sekai_ChainDialogPlayer_o* __this, int32_t dialogType, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1C4A424* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -56,7 +56,7 @@ class ChainDialogPlayer
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_ChainDialogPlayer__Chain1ButtonDialog_object_ (Sekai_ChainDialogPlayer_o* __this, int32_t dialogType, System_String_o* titleKey, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1C3718C* method) // Native signature
+    Il2CppObject* Sekai_ChainDialogPlayer__Chain1ButtonDialog_object_ (Sekai_ChainDialogPlayer_o* __this, int32_t dialogType, System_String_o* titleKey, System_String_o* messageBodyKey, System_String_o* okButtonLabelKey, System_Action_o* onClickOK, int32_t layerType, int32_t dialogSize, bool allowCloseExternal, const MethodInfo_1C4A58C* method) // Native signature
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();
@@ -95,7 +95,7 @@ class ChainDialogPlayer
         UnresolvedCall();
     }
 
-    public T ChainSubWindowDialog<T>(string messageBody, Action onClose, bool allowCloseExternal = true, DialogType dialogType = (DialogType)240, DisplayLayerType layerType = (DisplayLayerType)4)
+    public T ChainSubWindowDialog<T>(string messageBody, Action onClose, bool allowCloseExternal = true, DialogType dialogType = (DialogType)242, DisplayLayerType layerType = (DisplayLayerType)4)
     {
         if (x8 != 0) goto B2;
         UnresolvedCall();

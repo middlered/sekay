@@ -117,20 +117,21 @@ class SceneMysekai
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         Mysekai.SceneMysekai.SaveCharacterPositions(/* … */);
         if (x0 == 0) goto B7;
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
         if ((w0 & (1UL << 0)) != 0) goto B7;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
 
     B7:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         Mysekai.HUD.MysekaiGridManager.DisposeEvents(/* … */);
         if (x0 == 0) goto B10;
         Mysekai.MysekaiGateController.Dispose(/* … */);
@@ -142,18 +143,18 @@ class SceneMysekai
     B12:
         Mysekai.NPCAvatarChangeSiteController.Dispose(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         Mysekai.AvatarDataStore.DisposeNPCAll(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         Mysekai.AvatarDataStore.DisposeAvatarAll(/* … */);
         Mysekai.SceneMysekai.DisposeSingletonInstances(/* … */);
         Scripts.Mysekai.Site.DoorTransitionerManager.Dispose(/* … */);
         _ = Mysekai.HarvestObjectDataManager.Instance;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         Mysekai.HarvestObjectDataManager.Dispose(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         Mysekai.MysekaiMultiplayController.Dispose(/* … */);
         if (w8 != 0) goto B18;
         UnresolvedCall();
@@ -162,14 +163,19 @@ class SceneMysekai
         Mysekai.Talk.MySekaiTalkEngine.DisposeEnv(/* … */);
         Mysekai.Talk.MySekaiTalkEngine.DisposeFixture(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
-        if (w0 == 0) goto B21;
+        if (w0 == 0) goto B35;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         Mysekai.MysekaiTutorialManager.ExitMysekai(/* … */);
 
-    B21:
+    B35:
+        _ = Mysekai.HarvestUserDataManager.Instance;
+        if (x0 == 0) goto B42;
+        Mysekai.HarvestUserDataManager.ResetLocalBreakTimePointIncrease(/* … */);
+        _ = Mysekai.HarvestUserDataManager.Instance;
+        if (x0 == 0) goto B42;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         Mysekai.FixtureManager.DisposeAll(/* … */);
         if (w8 != 0) goto B24;
         UnresolvedCall();
@@ -177,26 +183,33 @@ class SceneMysekai
     B24:
         Mysekai.SomeCharacterCommunication.NPCAvatarSomeCharacterCommunicationLuaController.DisposeEnv(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         AssetManager.ForceDisposeMysekaiAll(/* … */);
         _ = MagicaCloth.CreateSingleton<object>.Instance;
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         UnityEngine.Behaviour.set_enabled(/* … */);
         Mysekai.SceneMysekai.RestoreTextureMipmapStreaming(/* … */);
         if (w8 != 0) goto B28;
         UnresolvedCall();
 
     B28:
-        if (x0 == 0) goto B32;
+        if (x0 == 0) goto B42;
         Mysekai.TileDataPool.Dispose(/* … */);
-        if (w8 == 0) goto B31;
-        TailCall(Sekai.Core.Rendering.RenderConfig.ApplyURP);
-
-    B31:
+        if (w8 != 0) goto B39;
         UnresolvedCall();
-        TailCall(Sekai.Core.Rendering.RenderConfig.ApplyURP);
 
-    B32:
+    B39:
+        Core.Rendering.RenderConfig.ApplyURP(/* … */);
+        UnityEngine.Resources.UnloadUnusedAssets(/* … */);
+        if (w8 != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
+        System.GC.Collect(/* … */);
+        System.GC.WaitForPendingFinalizers(/* … */);
+        TailCall(System.GC.Collect);
+
+    B42:
         UnresolvedCall();
     }
 
@@ -215,6 +228,7 @@ class SceneMysekai
         _ = Mysekai.HarvestUserDataManager.Instance;
         if (x0 == 0) goto B32;
         Mysekai.HarvestUserDataManager.Dispose(/* … */);
+        Mysekai.EventBreakTimeNotificationManager.Dispose(/* … */);
         Mysekai.Notification.NotificationStore.ResetInstanceIfNeeded(/* … */);
         Mysekai.SceneMysekai.UnloadCommonSe(/* … */);
         if (w8 == 0) goto B29;
@@ -687,7 +701,7 @@ class SceneMysekai
 
     private UniTask SetupAsync(CancellationToken ct)
     {
-        // Async MoveNext: 9664 bytes, 607 blocks, 235 conditional branches.
+        // Async MoveNext: 9672 bytes, 607 blocks, 235 conditional branches.
         // Async call: CP.LogUtility.WriteLog x10
         // Async call: CP.SingletonMonoBehaviour<object>.SetupInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x14
@@ -698,6 +712,7 @@ class SceneMysekai
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
         // Async call: Sekai.Core.Rendering.RenderConfig.ApplyMysekaiRP x1
         // Async call: Sekai.Mysekai.EffectManager.Setup x1
+        // Async call: Sekai.Mysekai.EventBreakTimeNotificationManager.Initialize x1
         // Async call: Sekai.Mysekai.GameStateManager.ChangeState x1
         // Async call: Sekai.Mysekai.HarvestSiteResourceManager.Preload x1
         // Async call: Sekai.Mysekai.HarvestUserDataManager.StartProcess x1
@@ -740,7 +755,7 @@ class SceneMysekai
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject..ctor x1
         // Async call: UnityEngine.Object.set_name x1
-        // Generated implementations: 4, 10016 bytes total.
+        // Generated implementations: 4, 10024 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -755,7 +770,7 @@ class SceneMysekai
 
     private UniTask SetupForTutorialAsync(CancellationToken ct)
     {
-        // Async MoveNext: 6180 bytes, 387 blocks, 154 conditional branches.
+        // Async MoveNext: 6188 bytes, 387 blocks, 154 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.SetupInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x14
         // Async call: CP.SystemUtility.GCCollect x1
@@ -764,6 +779,7 @@ class SceneMysekai
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Core.Rendering.RenderConfig.ApplyMysekaiRP x1
         // Async call: Sekai.Mysekai.EffectManager.Setup x1
+        // Async call: Sekai.Mysekai.EventBreakTimeNotificationManager.Initialize x1
         // Async call: Sekai.Mysekai.GameStateManager.ChangeState x1
         // Async call: Sekai.Mysekai.HarvestSiteResourceManager.Preload x1
         // Async call: Sekai.Mysekai.HarvestUserDataManager.StartProcess x1
@@ -799,7 +815,7 @@ class SceneMysekai
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject..ctor x1
         // Async call: UnityEngine.Object.set_name x1
-        // Generated implementations: 3, 6320 bytes total.
+        // Generated implementations: 3, 6328 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1083,6 +1099,9 @@ class SceneMysekai
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B54;
         MasterDataManager.DeleteMasterResourceBoxExceptMysekai(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B54;
+        MasterDataManager.DeleteCostumeMastersForMysekai(/* … */);
         CP.SystemUtility.GCCollect(/* … */);
         if (x8 == 0) goto B43;
         if ((w8 & (1UL << 0)) == 0) goto B44;

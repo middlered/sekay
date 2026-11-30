@@ -33,7 +33,7 @@ class ScreenMaskInOut
 
     public override void Play(Action callback)
     {
-        // Generated implementations: 2, 64 bytes total.
+        // Generated implementations: 2, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -177,21 +177,27 @@ class ScreenMaskInOut
         if (w8 == 0) goto B34;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B35;
-        goto B37;
+        goto B41;
 
     B34:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B37;
+        if (w0 == 0) goto B41;
 
     B35:
         if (x0 == 0) goto B40;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
 
-    B37:
-        if (x0 == 0) goto B40;
-        ScreenLayerMask.UpdateMaterial(/* … */);
+    B41:
+        if (x20 == 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
+        UnresolvedCall();
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
         if (x0 == 0) goto B40;
         ScreenLayerMask.set_Weight(/* … */);
         return;
@@ -202,7 +208,7 @@ class ScreenMaskInOut
 
     private IEnumerator play()
     {
-        // Generated implementations: 6, 544 bytes total.
+        // Generated implementations: 6, 660 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

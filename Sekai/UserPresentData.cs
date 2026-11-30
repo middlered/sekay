@@ -18,15 +18,14 @@ class UserPresentData
 
     private void MessagePack.IMessagePackSerializationCallbackReceiver.OnAfterDeserialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<UserResource>(/* … */);
         UnresolvedCall();
         if (w8 != 0) goto B4;
         UnresolvedCall();

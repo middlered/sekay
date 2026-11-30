@@ -10,12 +10,12 @@ class ScreenLayerCollectionGachaResaleShopTop
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<ScreenLayerCollectionGachaResaleShopTopPresenter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B4;
         ScreenLayerCollectionGachaResaleShopTopPresenter.Setup(/* … */);
@@ -37,22 +37,21 @@ class ScreenLayerCollectionGachaResaleShopTop
 
     protected override void OnExited()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B14;
-        ScreenLayerCollectionGachaResaleShopTopPresenter.Dispose(/* … */);
+    B16:
+        if (x8 == 0) goto B14;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B7;
-        goto B11;
+        goto B18;
 
     B6:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
+        if (w0 == 0) goto B18;
 
     B7:
         if (w8 != 0) goto B9;
@@ -65,7 +64,7 @@ class ScreenLayerCollectionGachaResaleShopTop
         // cmp w0, #0xd4
         if (ArmCondition.NE) goto B12;
 
-    B11:
+    B18:
         return;
 
     B12:

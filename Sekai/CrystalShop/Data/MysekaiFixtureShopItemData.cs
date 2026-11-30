@@ -536,14 +536,7 @@ class MysekaiFixtureShopItemData
 
     private static List<UserShopItemData> FilterFixtureItems(IEnumerable<UserShopItemData> allItems)
     {
-        // Generated implementations: 1, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -556,12 +549,12 @@ class MysekaiFixtureShopItemData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B89:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B53;
+        if (x20 == 0) goto B107;
         if (x9 == 0) goto B7;
 
     B5:
@@ -571,17 +564,17 @@ class MysekaiFixtureShopItemData
 
     B7:
         UnresolvedCall();
-        goto B9;
+        goto B90;
 
     B8:
 
-    B9:
+    B90:
         CallIndirect(x8);
-        if (x0 == 0) goto B45;
+        if (x0 == 0) goto B47;
         goto B12;
 
-    B11:
-        if (x21 == 0) goto B45;
+    B92:
+        if (x20 == 0) goto B47;
 
     B12:
         if (x9 == 0) goto B16;
@@ -599,8 +592,8 @@ class MysekaiFixtureShopItemData
 
     B18:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B76;
-        if (x21 == 0) goto B47;
+        if ((w0 & (1UL << 0)) == 0) goto B99;
+        if (x20 == 0) goto B50;
         if (x9 == 0) goto B24;
 
     B22:
@@ -610,59 +603,47 @@ class MysekaiFixtureShopItemData
 
     B24:
         UnresolvedCall();
-        goto B26;
+        goto B94;
 
     B25:
 
-    B26:
+    B94:
         CallIndirect(x8);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B48;
-        if (x0 == 0) goto B46;
+        if (x20 == 0) goto B48;
+        if (x0 == 0) goto B49;
         MasterDataManager.GetMasterBillingShopItem(/* … */);
-        if (x0 == 0) goto B11;
-        if (x20 == 0) goto B49;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B33;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B50;
-        MasterDataManager.GetMasterResourceBox(/* … */);
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-
-    B33:
-        if (x8 == 0) goto B11;
-        if (x22 == 0) goto B11;
-        if (w8 == 0) goto B38;
-        if (x23 != 0) goto B42;
-        goto B39;
-
-    B38:
+        if (x0 == 0) goto B92;
+        System.Enum.ToString(/* … */);
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B92;
+        if (x19 == 0) goto B51;
         UnresolvedCall();
-        if (x23 != 0) goto B42;
+        goto B92;
 
-    B39:
-        if (w9 != 0) goto B41;
-        UnresolvedCall();
+    B99:
+        if (x21 == 0) goto B106;
 
-    B41:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
+    B100:
+        if (x9 == 0) goto B104;
 
-    B42:
-        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
-        if (x24 == 0) goto B51;
-        UnresolvedCall();
-        goto B11;
+    B102:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B105;
+        if (ArmCondition.NE) goto B102;
 
-    B45:
+    B104:
         UnresolvedCall();
-        goto B52;
+        goto B83;
 
-    B46:
-        UnresolvedCall();
-        goto B52;
+    B105:
+
+    B83:
+        CallIndirect(x8);
+
+    B106:
+        if (x20 != 0) goto B108;
+        return Result();
 
     B47:
         UnresolvedCall();
@@ -685,63 +666,30 @@ class MysekaiFixtureShopItemData
 
     B52:
 
-    B53:
+    B107:
         UnresolvedCall();
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B71;
-        goto B73;
-        goto B71;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B71;
-        goto B73;
-        goto B71;
-        goto B73;
-        goto B71;
-        goto B73;
-        goto B71;
-        goto B71;
 
-    B71:
-        goto B74;
-        goto B73;
+    B108:
+        UnresolvedCall();
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
 
-    B73:
-
-    B74:
+    B109:
         // cmp w1, #1
         if (ArmCondition.NE) goto B87;
         UnresolvedCall();
         UnresolvedCall();
-
-    B76:
-        if (x20 == 0) goto B84;
-        if (x9 == 0) goto B81;
-
-    B79:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B82;
-        if (ArmCondition.NE) goto B79;
-
-    B81:
-        UnresolvedCall();
-        goto B83;
-
-    B82:
-
-    B83:
-        CallIndirect(x8);
-
-    B84:
-        if (x0 != 0) goto B86;
-        return Result();
-
-    B86:
-        UnresolvedCall();
+        if (x21 != 0) goto B100;
+        goto B106;
 
     B87:
         UnresolvedCall();

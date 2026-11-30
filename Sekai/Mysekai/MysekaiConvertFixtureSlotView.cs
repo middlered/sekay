@@ -11,11 +11,8 @@ class MysekaiConvertFixtureSlotView
     public void Dispose()
     {
         Mysekai.MysekaiConvertFixtureSlotView.DisposeImage(/* … */);
-        if (x19 == 0) goto B4;
         if (x0 == 0) goto B4;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B4;
-        TailCall(Sekai.UIPartsThumbnail.Unload);
+        TailCall(Sekai.Mysekai.UIPartsMysekaiConvertItem.Dispose);
 
     B4:
         UnresolvedCall();
@@ -70,16 +67,8 @@ class MysekaiConvertFixtureSlotView
     {
         Mysekai.MysekaiConvertFixtureSlotView.SetupImage(/* … */);
         Mysekai.MysekaiConvertFixtureSlotView.SetupSlotNumber(/* … */);
-        if (x20 == 0) goto B6;
-        if (x19 == 0) goto B4;
-        Mysekai.UIPartsMysekaiConvertItem.SetupImage(/* … */);
-        Mysekai.UIPartsMysekaiConvertItem.SetupThumbnail(/* … */);
         if (x0 == 0) goto B6;
-        TailCall(UnityEngine.CanvasGroup.set_alpha);
-
-    B4:
-        if (x0 == 0) goto B6;
-        TailCall(UnityEngine.CanvasGroup.set_alpha);
+        TailCall(Sekai.Mysekai.UIPartsMysekaiConvertItem.Setup);
 
     B6:
         UnresolvedCall();
@@ -89,13 +78,8 @@ class MysekaiConvertFixtureSlotView
     {
         Mysekai.MysekaiConvertFixtureSlotView.SetupImage(/* … */);
         Mysekai.MysekaiConvertFixtureSlotView.SetupSlotNumber(/* … */);
-        if (x19 == 0) goto B5;
         if (x0 == 0) goto B5;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B5;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.UIPartsThumbnail.Hide);
+        TailCall(Sekai.Mysekai.UIPartsMysekaiConvertItem.SetupEmpty);
 
     B5:
         UnresolvedCall();

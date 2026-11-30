@@ -275,9 +275,10 @@ class MysekaiBGMPlayerView
 
     public UniTask PlayResumeAsync(CancellationToken token)
     {
-        // Async MoveNext: 1988 bytes, 118 blocks, 52 conditional branches.
+        // Async MoveNext: 1852 bytes, 116 blocks, 51 conditional branches.
+        // Async call: Sekai.Mysekai.MysekaiBGMPlayerView.PlayInAsync x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
-        // Generated implementations: 2, 2000 bytes total.
+        // Generated implementations: 2, 1864 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

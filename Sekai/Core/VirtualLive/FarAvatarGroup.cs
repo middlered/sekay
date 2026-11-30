@@ -588,6 +588,8 @@ class FarAvatarGroup
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B51;
@@ -681,24 +683,50 @@ class FarAvatarGroup
     B38:
         CallIndirect(x8);
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B45;
+        if (w0 == 0) goto B53;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B51;
         _ = UnityEngine.Transform.position;
         if (x22 == 0) goto B51;
         Core.VirtualLive.VirtualLiveStageSettings.CheckAvatarPositionIsActive(/* … */);
-        if (w0 == 0) goto B45;
+        if (w0 == 0) goto B53;
         if (x0 == 0) goto B51;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x23 == 0) goto B51;
+        UnresolvedCall();
+
+    B53:
+        if ((w8 & (1UL << 0)) != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        UnresolvedCall();
+        if (w8 == 0) goto B59;
+        if ((w9 & (1UL << 0)) != 0) goto B61;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B62;
+        goto B63;
+
+    B59:
+        if (x22 == 0) goto B51;
+        goto B45;
+
+    B61:
+        if ((w9 & (1UL << 0)) != 0) goto B63;
+
+    B62:
+        UnresolvedCall();
+
+    B63:
+        UnresolvedCall();
         UnresolvedCall();
 
     B45:
         if (x0 == 0) goto B51;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B51;
-        if (x22 == 0) goto B51;
         if (x0 == 0) goto B51;
+        // cmp w22, #0
         UnityEngine.Renderer.set_enabled(/* … */);
         _ = UnityEngine.GameObject.transform;
 
@@ -706,6 +734,213 @@ class FarAvatarGroup
         return Result();
 
     B51:
+        UnresolvedCall();
+    }
+
+    public void ResetPenlightVisibleOverride()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B39;
+        CallIndirect(x9);
+        if (x0 == 0) goto B39;
+        CallIndirect(x9);
+        if (x0 == 0) goto B39;
+        if (x9 == 0) goto B9;
+
+    B7:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.NE) goto B7;
+
+    B9:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x0 != 0) goto B12;
+        goto B39;
+
+    B11:
+        CallIndirect(x8);
+        if (x0 == 0) goto B39;
+
+    B12:
+        if (x20 == 0) goto B39;
+        if (x9 == 0) goto B17;
+
+    B15:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.NE) goto B15;
+
+    B17:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x0 != 0) goto B20;
+        goto B39;
+
+    B19:
+        CallIndirect(x8);
+        if (x0 == 0) goto B39;
+
+    B20:
+        if (x0 == 0) goto B39;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B22:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B33;
+        if ((w9 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B27;
+        goto B28;
+
+    B26:
+        if ((w9 & (1UL << 0)) != 0) goto B28;
+
+    B27:
+        UnresolvedCall();
+
+    B28:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B35;
+        if (x0 == 0) goto B36;
+        _ = UnityEngine.GameObject.activeSelf;
+        if ((w0 & (1UL << 0)) == 0) goto B22;
+        if (x0 == 0) goto B37;
+        // cmp w23, #0
+        UnityEngine.Renderer.set_enabled(/* … */);
+        goto B22;
+
+    B33:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B34:
+        return;
+
+    B35:
+        UnresolvedCall();
+        goto B38;
+
+    B36:
+        UnresolvedCall();
+        goto B38;
+
+    B37:
+        UnresolvedCall();
+
+    B38:
+
+    B39:
+        UnresolvedCall();
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+
+    B45:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B48;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B34;
+        UnresolvedCall();
+
+    B48:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public void SetPenlightVisible(bool visible)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        if (x0 == 0) goto B21;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B4:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B17;
+        if (x0 == 0) goto B18;
+        _ = UnityEngine.GameObject.activeSelf;
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if (x0 == 0) goto B19;
+        UnityEngine.Renderer.set_enabled(/* … */);
+        goto B4;
+
+    B15:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B16:
+        return;
+
+    B17:
+        UnresolvedCall();
+        goto B20;
+
+    B18:
+        UnresolvedCall();
+        goto B20;
+
+    B19:
+        UnresolvedCall();
+
+    B20:
+
+    B21:
+        UnresolvedCall();
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
+        goto B27;
+
+    B27:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B30;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B16;
+        UnresolvedCall();
+
+    B30:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 

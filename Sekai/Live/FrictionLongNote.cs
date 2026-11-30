@@ -5,10 +5,10 @@ class FrictionLongNote
 {
     public FrictionLongNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, LiveBundleBuildData bundleBuildData, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         CallConstructor<Live.NoteBase>(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -39,18 +39,15 @@ class FrictionLongNote
     B4:
         CallIndirect(x9);
         // cmp w0, #5
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B66;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         CallIndirect(x9);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
 
-    B6:
-        System.Single.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-
-    B8:
+    B66:
+        Live.NoteBase.CalcProgress(/* … */);
         if (x0 == 0) goto B65;
 
     B10:

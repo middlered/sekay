@@ -304,7 +304,8 @@ class MysekaiGridManager
         if (x0 == 0) goto B11;
         Mysekai.HUD.MysekaiGridManager.GetController(/* … */);
         if (x0 == 0) goto B7;
-        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.ChangeLayoutType);
+        Mysekai.HUD.MysekaiGridController.SetShowGrid(/* … */);
+        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetShowLightPole);
 
     B11:
         UnresolvedCall();
@@ -340,12 +341,7 @@ class MysekaiGridManager
         if (x0 == 0) goto B9;
         Mysekai.HUD.MysekaiGridManager.GetController(/* … */);
         if (x0 == 0) goto B5;
-        if (x0 == 0) goto B9;
-        Mysekai.HUD.FloorGridController.SetHide(/* … */);
-        if (x0 == 0) goto B9;
-        Mysekai.HUD.WallGridController.SetHide(/* … */);
-        if (x0 == 0) goto B9;
-        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetHide);
+        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetHide);
 
     B9:
         UnresolvedCall();
@@ -371,14 +367,7 @@ class MysekaiGridManager
         if (x0 == 0) goto B9;
         Mysekai.HUD.MysekaiGridManager.GetController(/* … */);
         if (x0 == 0) goto B5;
-        Mysekai.HUD.MysekaiGridController.GetLightPoleShow(/* … */);
-        if (w8 == 0) goto B13;
-        if (x0 == 0) goto B9;
-        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetShow);
-
-    B13:
-        if (x0 == 0) goto B9;
-        TailCall(Sekai.Mysekai.HUD.GridPoleController.SetHide);
+        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.UpdateLightPole);
 
     B9:
         UnresolvedCall();
@@ -404,7 +393,8 @@ class MysekaiGridManager
         if (x0 == 0) goto B9;
         Mysekai.HUD.MysekaiGridManager.GetController(/* … */);
         if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetShow);
+        Mysekai.HUD.MysekaiGridController.SetShowGrid(/* … */);
+        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetShowLightPole);
 
     B9:
         UnresolvedCall();

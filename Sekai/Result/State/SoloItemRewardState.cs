@@ -5,8 +5,7 @@ class SoloItemRewardState
 {
     public SoloItemRewardState(ScreenLayerFreeLiveResult result)
     {
-        CallConstructor<System.Object>(/* … */);
-        TailCall(Unresolved);
+        TailCall(Sekai.Result.State.SoloResultBaseState..ctor);
     }
 
     public override void OnEnter()
@@ -27,16 +26,15 @@ class SoloItemRewardState
 
     public override void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
         UnresolvedCall();
-        CallIndirect(x9);
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        Result.State.SoloResultBaseState.OnExit(/* … */);
         if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
         _ = System.Threading.CancellationTokenSource.Token;
@@ -52,14 +50,15 @@ class SoloItemRewardState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1136 bytes, 72 blocks, 29 conditional branches.
+        // Async MoveNext: 1044 bytes, 70 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
-        // Async call: Sekai.AutoLiveUtility.IsRunningConsecutiveAutoLive x1
+        // Async call: Sekai.Result.State.SoloResultBaseState.OnFinishStartAnimationAsync x1
+        // Async call: Sekai.Result.State.SoloResultBaseState.get_IsAutoLive x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveMusicAchievementButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowRankUpSubWindow x1
-        // Generated implementations: 2, 1148 bytes total.
+        // Generated implementations: 2, 1056 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

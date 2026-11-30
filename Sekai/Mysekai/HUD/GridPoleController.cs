@@ -17,15 +17,27 @@ class GridPoleController
         if (x20 == 0) goto B10;
         if (w8 == 0) goto B7;
         if (x9 == 0) goto B10;
-        if (x0 != 0) goto B9;
+        if (x20 != 0) goto B15;
         goto B10;
 
     B7:
         if (x9 == 0) goto B10;
-        if (x0 == 0) goto B10;
+        if (x20 == 0) goto B10;
 
-    B9:
-        Mysekai.HUD.FloorGridLightPole.SetMaterial(/* … */);
+    B15:
+        if (x0 == 0) goto B10;
+        UnityEngine.Renderer.set_sharedMaterial(/* … */);
+        if (x20 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B21;
+
+    B19:
+        if (x0 == 0) goto B10;
+        UnityEngine.Renderer.set_sharedMaterial(/* … */);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B19;
+
+    B21:
         return;
 
     B10:

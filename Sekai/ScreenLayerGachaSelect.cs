@@ -1217,7 +1217,7 @@ class ScreenLayerGachaSelect
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 1228 bytes, 70 blocks, 23 conditional branches.
+        // Async MoveNext: 1232 bytes, 69 blocks, 22 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: ImprovedLinq.First<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.AssetBundleManager.InitBundleListDownloadInfo x1
@@ -1225,6 +1225,7 @@ class ScreenLayerGachaSelect
         // Async call: Sekai.OutGameController.PlayBgm x1
         // Async call: Sekai.ScreenLayerGachaSelect.CreateData x1
         // Async call: Sekai.ScreenLayerGachaSelect.PostProcessDownload x1
+        // Async call: Sekai.ScreenLayerGachaSelect.GachaSelectTabViewData.get_MasterGacha x1
         // Async call: Sekai.ScreenLayerHeader.UpdateExtensionHeader x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
@@ -1233,7 +1234,7 @@ class ScreenLayerGachaSelect
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 3, 1360 bytes total.
+        // Generated implementations: 3, 1364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1728,9 +1729,8 @@ class ScreenLayerGachaSelect
         if (x8 == 0) goto B83;
         if (x0 == 0) goto B84;
         ScreenGacha.SetUp(/* … */);
-        if (x8 == 0) goto B57;
         if (x0 == 0) goto B57;
-        CallIndirect(x9);
+        ScreenLayerHeader.InitializeExtension(/* … */);
 
     B57:
         _ = MasterGacha.ExistsGachaBonus;

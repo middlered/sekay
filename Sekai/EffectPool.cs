@@ -49,11 +49,25 @@ class EffectPool
         ParticleSystemController.Play(/* … */);
         if (x8 == 0) goto B20;
         if (w9 == 0) goto B21;
+        if (x19 == 0) goto B20;
+        if (x0 == 0) goto B26;
+        UnityEngine.ParticleSystem.Stop(/* … */);
+
+    B26:
+        if (x8 == 0) goto B20;
+
+    B28:
+        // cmp x20, x9
+        if (ArmCondition.GE) goto B31;
         if (x0 == 0) goto B20;
-        TailCall(Sekai.ParticleSystemController.Stop);
+        UnityEngine.ParticleSystem.Stop(/* … */);
+        if (x8 != 0) goto B28;
 
     B20:
         UnresolvedCall();
+
+    B31:
+        return;
 
     B21:
         UnresolvedCall();

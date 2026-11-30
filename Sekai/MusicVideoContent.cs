@@ -5,7 +5,7 @@ class MusicVideoContent
 {
     public MusicVideoContent()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.BaseMusicSelectLayer..ctor);
     }
 
     private void Awake()

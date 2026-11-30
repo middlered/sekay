@@ -146,8 +146,11 @@ class MysekaiConvertFurnitureItemSelectDetailView
 
     B2:
         if (x8 == 0) goto B22;
+        if (x20 == 0) goto B22;
+        Mysekai.MysekaiConvertFixtureSlotView.SetupImage(/* … */);
+        Mysekai.MysekaiConvertFixtureSlotView.SetupSlotNumber(/* … */);
         if (x0 == 0) goto B22;
-        Mysekai.MysekaiConvertFixtureSlotView.SetupEmpty(/* … */);
+        Mysekai.UIPartsMysekaiConvertItem.SetupEmpty(/* … */);
         if (x0 == 0) goto B22;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B22;
@@ -159,9 +162,7 @@ class MysekaiConvertFurnitureItemSelectDetailView
         if (x0 == 0) goto B22;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B22;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B22;
-        UnityEngine.GameObject.SetActive(/* … */);
+        Mysekai.MysekaiRecordRandomBoxCategoryGroup.Hide(/* … */);
         Extensions.TransformExtensions.DestroyAllChildren(/* … */);
         if (x0 == 0) goto B22;
         UI.CustomTextMesh.SetText(/* … */);
@@ -397,30 +398,16 @@ class MysekaiConvertFurnitureItemSelectDetailView
     B12:
         UI.CustomTextMesh.SetText(/* … */);
         if (x8 == 0) goto B46;
-        if (x20 == 0) goto B46;
-        if (x21 == 0) goto B18;
-        Mysekai.UIPartsMysekaiConvertItem.SetupImage(/* … */);
-        Mysekai.UIPartsMysekaiConvertItem.SetupThumbnail(/* … */);
         if (x0 == 0) goto B46;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 != 0) goto B20;
-        goto B46;
-
-    B18:
-        if (x0 == 0) goto B46;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B46;
-
-    B20:
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B46;
-        _ = UnityEngine.Component.gameObject;
+        Mysekai.UIPartsMysekaiConvertItem.Setup(/* … */);
         if (x0 == 0) goto B46;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B46;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B46;
         UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B46;
+        Mysekai.MysekaiRecordRandomBoxCategoryGroup.Hide(/* … */);
         if (x8 == 0) goto B46;
         if (x20 == 0) goto B29;
         // cmp x8, x9
@@ -462,9 +449,7 @@ class MysekaiConvertFurnitureItemSelectDetailView
 
     B42:
         if (x0 == 0) goto B46;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B46;
-        UnityEngine.GameObject.SetActive(/* … */);
+        Mysekai.MysekaiRecordRandomBoxCategoryGroup.Show(/* … */);
         if (x0 == 0) goto B46;
         TailCall(Sekai.Mysekai.MysekaiRecordRandomBoxCategoryGroup.Setup);
 
@@ -681,9 +666,12 @@ class MysekaiConvertFurnitureItemSelectDetailView
     private void SetupView()
     {
         if (x8 == 0) goto B9;
-        if (x2 == 0) goto B8;
+        if (x20 == 0) goto B16;
+        if (x21 == 0) goto B9;
+        Mysekai.MysekaiConvertFixtureSlotView.SetupImage(/* … */);
+        Mysekai.MysekaiConvertFixtureSlotView.SetupSlotNumber(/* … */);
         if (x0 == 0) goto B9;
-        Mysekai.MysekaiConvertFixtureSlotView.Setup(/* … */);
+        Mysekai.UIPartsMysekaiConvertItem.Setup(/* … */);
         Mysekai.MysekaiConvertFurnitureItemSelectDetailView.SetupObtainedResource(/* … */);
         Mysekai.MysekaiConvertFurnitureItemSelectDetailView.SetupConsumedResource(/* … */);
         Mysekai.MysekaiConvertFurnitureItemSelectDetailView.SetupSelectConvertCount(/* … */);
@@ -699,7 +687,7 @@ class MysekaiConvertFurnitureItemSelectDetailView
         Mysekai.MysekaiConvertFurnitureItemSelectDetailView.SetupInfo(/* … */);
         TailCall(Sekai.Mysekai.MysekaiConvertFurnitureItemSelectDetailView.SetupBalloon);
 
-    B8:
+    B16:
         TailCall(Sekai.Mysekai.MysekaiConvertFurnitureItemSelectDetailView.SetupEmpty);
 
     B9:

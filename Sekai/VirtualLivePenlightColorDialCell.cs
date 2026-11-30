@@ -5,7 +5,7 @@ class VirtualLivePenlightColorDialCell
 {
     public VirtualLivePenlightColorDialCell()
     {
-        TailCall(Sekai.UI.ListViewItem..ctor);
+        TailCall(Sekai.VirtualLivePenlightColorCell..ctor);
     }
 
     public override void UpdateCell(PenlightColorData colorData)

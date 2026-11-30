@@ -10,13 +10,14 @@ class UserVirtualLivePamphlet
 
     public UserResource CreateUserResourceFromThis()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
-        CallConstructor<UserResource>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         return Result();
     }
 

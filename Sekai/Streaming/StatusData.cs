@@ -229,39 +229,37 @@ class StatusData
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B13;
+        if (x20 == 0) goto B24;
         if (x21 == 0) goto B14;
         // cmp w1, w8
-        if (ArmCondition.GE) goto B7;
+        if (ArmCondition.GE) goto B19;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B14;
+        if (x0 == 0) goto B14;
         Streaming.StageStatus.Copy(/* … */);
-        goto B12;
+        goto B23;
 
-    B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        Streaming.StageStatus.Copy(/* … */);
+    B19:
+        Streaming.StageStatus.Clone(/* … */);
+        if (x0 == 0) goto B21;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B15;
+        if (ArmCondition.HS) goto B22;
+
+    B21:
+        goto B11;
+
+    B22:
         // cmp x9, x8
-        if (ArmCondition.NE) goto B15;
+
+    B11:
         UnresolvedCall();
 
-    B12:
+    B23:
+        if (x20 == 0) goto B14;
 
-    B13:
+    B24:
         return;
 
     B14:
-        UnresolvedCall();
-
-    B15:
-        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -278,7 +276,8 @@ class StatusData
     B4:
         if (x0 == 0) goto B30;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B30;
+        if (x0 == 0) goto B30;
+        Streaming.StageStatus.AddTime(/* … */);
         // cmp w22, w21
         if (ArmCondition.NE) goto B4;
 
@@ -338,7 +337,7 @@ class StatusData
 
     public StatusData Copy(StatusData src)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B85;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -349,47 +348,44 @@ class StatusData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x24 == 0) goto B82;
+    B85:
+        if (x25 == 0) goto B82;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B18;
-        goto B6;
+        if (ArmCondition.LT) goto B96;
+        goto B90;
 
-    B5:
+    B88:
+
+    B89:
         UnresolvedCall();
         // cmp w21, w8
-        if (ArmCondition.GE) goto B18;
+        if (ArmCondition.GE) goto B96;
 
-    B6:
-        if (x23 == 0) goto B82;
+    B90:
+        if (x22 == 0) goto B82;
         // cmp w21, w8
         if (ArmCondition.GE) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B82;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B82;
+        if (x22 == 0) goto B82;
         Streaming.StageStatus.Copy(/* … */);
         // cmp w21, w8
-        if (ArmCondition.LT) goto B6;
-        goto B18;
+        if (ArmCondition.LT) goto B90;
+        goto B96;
 
     B12:
         if (x0 == 0) goto B82;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 == 0) goto B82;
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        Streaming.StageStatus.Copy(/* … */);
+        if (x0 == 0) goto B82;
+        Streaming.StageStatus.Clone(/* … */);
+        if (x0 == 0) goto B88;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B5;
+        if (ArmCondition.LO) goto B88;
         // cmp x9, x8
-        goto B5;
+        goto B89;
 
-    B18:
+    B96:
         // cmp w8, #1
         if (ArmCondition.LT) goto B49;
         goto B22;
@@ -470,7 +466,7 @@ class StatusData
 
     B49:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B80;
+        if (ArmCondition.LT) goto B97;
         goto B53;
 
     B51:
@@ -479,7 +475,7 @@ class StatusData
 
     B52:
         // cmp w22, w8
-        if (ArmCondition.GE) goto B80;
+        if (ArmCondition.GE) goto B97;
 
     B53:
         if (x0 == 0) goto B82;
@@ -547,7 +543,7 @@ class StatusData
         UnresolvedCall();
         goto B64;
 
-    B80:
+    B97:
         return Result();
 
     B81:

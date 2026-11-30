@@ -271,15 +271,15 @@ class ScreenLayerHome
 
     public void ChangeAreaAndFocusShop(MenuScreenType screenType, int areaId, int shopId = 0, object commonValue, bool open = false)
     {
-        // Generated implementations: 2, 312 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 420 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass164_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -307,19 +307,15 @@ class ScreenLayerHome
     private IEnumerator ChangeScreen(MenuScreenType targetScreenType, object commonValue)
     {
         // Generated implementations: 6, 1204 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<ChangeScreen>d__166>(/* … */);
-        if (x22 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     private static UniTask CheckChallengeLivePlayDayReward()
@@ -339,12 +335,12 @@ class ScreenLayerHome
 
     private UniTask CheckExistAchievedMission()
     {
-        // Async MoveNext: 984 bytes, 55 blocks, 20 conditional branches.
+        // Async MoveNext: 980 bytes, 55 blocks, 20 conditional branches.
         // Async call: Sekai.ScreenLayerHome.CheckExistAchievedMissionCore x1
         // Async call: System.Int32.ToString x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Equality x2
-        // Generated implementations: 2, 996 bytes total.
+        // Generated implementations: 2, 992 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -358,7 +354,7 @@ class ScreenLayerHome
 
     private UniTask<int> CheckExistAchievedMissionCore()
     {
-        // Async MoveNext: 1668 bytes, 86 blocks, 31 conditional branches.
+        // Async MoveNext: 1660 bytes, 86 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
         // Async call: Sekai.ScreenLayerHome.IsTargetArchivedMissionBadge x1
@@ -367,7 +363,7 @@ class ScreenLayerHome
         // Async call: System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x2
         // Async call: System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Values x1
-        // Generated implementations: 2, 1760 bytes total.
+        // Generated implementations: 2, 1752 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -388,7 +384,7 @@ class ScreenLayerHome
 
     private UniTask CheckExistHomeRefresh()
     {
-        // Async MoveNext: 1192 bytes, 69 blocks, 23 conditional branches.
+        // Async MoveNext: 1184 bytes, 69 blocks, 23 conditional branches.
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.HomeUtility.GetHomeAPIRefreshableTypes x1
         // Async call: Sekai.HomeUtility.GetUserHomeRefreshRequestAsync x1
@@ -398,7 +394,7 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenManager.ReleaseLoadingScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1204 bytes total.
+        // Generated implementations: 2, 1196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -795,7 +791,7 @@ class ScreenLayerHome
     private void CheckUnreadStory()
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -805,9 +801,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass132_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         System.Enum.ToString(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
@@ -1378,12 +1374,12 @@ class ScreenLayerHome
 
     private UniTask FadeInAreaInfo()
     {
-        // Async MoveNext: 1096 bytes, 64 blocks, 28 conditional branches.
+        // Async MoveNext: 1092 bytes, 64 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.HomeAreaInfo.FadeInAndOut x1
         // Async call: Sekai.ScreenLayerHome.SetAreaName x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1256 bytes total.
+        // Generated implementations: 3, 1252 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1495,13 +1491,14 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHome.ShowBondRankRewardDialogIfNeeded x1
         // Async call: Sekai.ScreenLayerHome.ShowNewsDialogAsync x1
         // Async call: Sekai.ScreenLayerHome.ShowSerialCodeCampaign x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass78_0..ctor x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass78_1..ctor x1
         // Async call: Sekai.ScreenManager.PushScreenStack x1
         // Async call: Sekai.ScreenManager.PushUIScreen x1
         // Async call: Sekai.ScreenManager.ShowBackground x1
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: Sekai.StreamingLive.Utility.StreamingLiveUtility.ShowKickoutMessage x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x6
-        // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Inequality x3
@@ -1533,6 +1530,10 @@ class ScreenLayerHome
         // Async call: Sekai.MaterialExchangeUtility.GetHasUserMaterialFrom x1
         // Async call: Sekai.MaterialExchangeUtility.SaveShowPreTimeLimit x1
         // Async call: Sekai.MaterialExchangeUtility.ShouldShowPreTimeLimit x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass168_0..ctor x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass168_1..ctor x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass168_2..ctor x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass168_3..ctor x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.TimeUtility.GetCurrentTime x1
@@ -1549,7 +1550,6 @@ class ScreenLayerHome
         // Async call: System.DateTime.op_Subtraction x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x4
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Format x1
         // Async call: System.TimeSpan.get_TotalHours x1
@@ -2055,8 +2055,8 @@ class ScreenLayerHome
 
     private void OnClickPlayStoryButton(int lastOpenedSpecialStoryCellViewDataId, int specialStoryId, UniTaskCompletionSource<MasterSpecialStoryEpisode> uniTaskCompletionSource)
     {
-        // Generated implementations: 3, 184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2069,9 +2069,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass177_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
@@ -2725,20 +2725,16 @@ class ScreenLayerHome
 
     B2:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B4:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<ChangeScreen>d__166>(/* … */);
-        if (x22 == 0) goto B6;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         return;
-
-    B6:
-        UnresolvedCall();
     }
 
     private NewsDialog OpenUnreadNews(UniTaskCompletionSource<MasterSpecialStoryEpisode> uniTaskCompletionSource)
@@ -2771,8 +2767,8 @@ class ScreenLayerHome
 
     private void PlayTopicDialog(List<MasterTopic> topicList, Action<bool> onFinish)
     {
-        // Generated implementations: 10, 536 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 10, 520 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B102;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2824,9 +2820,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B102:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass105_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B101;
         UnresolvedCall();
         UnresolvedCall();
@@ -2912,7 +2908,7 @@ class ScreenLayerHome
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B50;
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass105_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B101;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
@@ -2935,7 +2931,7 @@ class ScreenLayerHome
         // cmp w0, #0x15
         if (ArmCondition.NE) goto B63;
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass105_2>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x28 == 0) goto B101;
         UnresolvedCall();
         UnresolvedCall();
@@ -3757,12 +3753,12 @@ class ScreenLayerHome
         // Async call: Sekai.MasterEventMissionSelectableRewardModel.get_Id x1
         // Async call: Sekai.MissionUtility.GetEventMissionViewData x1
         // Async call: Sekai.ScreenLayerHome.ReceiveRewardProcess x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass180_0..ctor x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.TimeUtility.IsWithinCurrentTime x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 3136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -3783,8 +3779,8 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHome.GetCompleteBonusMissions x1
         // Async call: Sekai.ScreenLayerHome.ShowBonusMissionSelectableRewardDialog x1
         // Async call: Sekai.ScreenLayerHome.ShowReceivedEventMissionRewardsSubWindowDialog x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass96_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 3, 1888 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -3803,6 +3799,7 @@ class ScreenLayerHome
         // Async MoveNext: 2364 bytes, 134 blocks, 52 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Common1ButtonDialog.SetMessageBodyText x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass86_0..ctor x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.Service.TargetOfflineEventService..ctor x1
@@ -3810,9 +3807,8 @@ class ScreenLayerHome
         // Async call: Sekai.WordingManager.GetFormat x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 4, 2464 bytes total.
+        // Generated implementations: 4, 2460 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -3826,8 +3822,8 @@ class ScreenLayerHome
 
     private void ShowEverydayPassAlert(Action<bool> onFinish)
     {
-        // Generated implementations: 2, 272 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 268 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3836,9 +3832,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B27:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass173_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
@@ -4005,6 +4001,8 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHome.ShowLoginBonus x1
         // Async call: Sekai.ScreenLayerHome.ShowReceivedFriendInvitationCampaignMissionRewardDialog x1
         // Async call: Sekai.ScreenLayerHome.ShowReleaseDialog x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass79_0..ctor x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass79_1..ctor x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x2
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: Sekai.ShowStampCardLayerButton.Setup x1
@@ -4016,7 +4014,6 @@ class ScreenLayerHome
         // Async call: System.Action..ctor x6
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x7
-        // Async call: System.Object..ctor x2
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x2
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
         // Generated implementations: 17, 14520 bytes total.
@@ -4076,13 +4073,13 @@ class ScreenLayerHome
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ScreenLayerHome.ShowLoginStory x1
         // Async call: Sekai.ScreenLayerHome.ShowUICover x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass139_0..ctor x1
         // Async call: Sekai.SoundManager.StopBGM x1
         // Async call: System.Action..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2156 bytes total.
+        // Generated implementations: 3, 2152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -4134,6 +4131,9 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHome.DisableAreaOperation x1
         // Async call: Sekai.ScreenLayerHome.EnableAreaOperation x1
         // Async call: Sekai.ScreenLayerHome.HideUICover x2
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass140_0..ctor x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass140_1..ctor x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass140_2..ctor x1
         // Async call: Sekai.ScreenLayerScenario.SetupScenario x1
         // Async call: Sekai.ScreenManager.AddScreen x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x2
@@ -4144,7 +4144,6 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenManager.get_Instance x8
         // Async call: System.Action..ctor x4
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x5
-        // Async call: System.Object..ctor x3
         // Async call: UnityEngine.Object.op_Inequality x2
         // Generated implementations: 12, 8548 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -4171,10 +4170,10 @@ class ScreenLayerHome
     {
         // Async MoveNext: 1304 bytes, 73 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass138_0..ctor x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Generated implementations: 4, 1336 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -4210,8 +4209,8 @@ class ScreenLayerHome
 
     private NewsDialog ShowNewsDialog(int lastOpenedSpecialStoryCellViewDataId, UniTaskCompletionSource<MasterSpecialStoryEpisode> uniTaskCompletionSource)
     {
-        // Generated implementations: 2, 260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 280 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4220,9 +4219,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass178_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -4414,11 +4413,11 @@ class ScreenLayerHome
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.FriendInviteRewardDialog.Setup x1
         // Async call: Sekai.FriendUtility.ExecuteForApprovalStatus x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass98_0..ctor x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 2360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -4570,6 +4569,7 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHeader.ShowScreen x1
         // Async call: Sekai.ScreenLayerHome.DisableAreaOperation x1
         // Async call: Sekai.ScreenLayerHome.EnableAreaOperation x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass143_0..ctor x1
         // Async call: Sekai.ScreenLayerSerialCodeStampRally.WaitFinish x1
         // Async call: Sekai.ScreenLayerSerialCodeStampRallyBootData..ctor x1
         // Async call: Sekai.ScreenManager.AddScreen x1
@@ -4579,7 +4579,6 @@ class ScreenLayerHome
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Generated implementations: 7, 3676 bytes total.
@@ -4675,13 +4674,13 @@ class ScreenLayerHome
         // Async call: Sekai.CommonVerticalTextListDialog.Setup x1
         // Async call: Sekai.ScreenLayerHeader.UpdatePlayerInfo x1
         // Async call: Sekai.ScreenLayerHome.CreateWebPurchaseListViewDataArray x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass84_0..ctor x1
         // Async call: Sekai.ScreenManager.CreateChainDialogPlayer x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 5, 2096 bytes total.
@@ -4704,10 +4703,10 @@ class ScreenLayerHome
         // Async call: Sekai.ChainDialogPlayer.ChainSubWindowDialog<object> x1
         // Async call: Sekai.ChainDialogPlayer.Play x1
         // Async call: Sekai.ItemPurchasedSubWindowDialog.Setup x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass83_0..ctor x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
         // Generated implementations: 4, 1704 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;

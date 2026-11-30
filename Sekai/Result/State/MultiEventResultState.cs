@@ -22,11 +22,13 @@ class MultiEventResultState
         ScreenLayerLiveResultBase.SetActiveOverlayButton(/* … */);
         if (x0 == 0) goto B7;
         ScreenLayerLiveResultBase.SetActiveMusicAchievementButton(/* … */);
-        if (x8 == 0) goto B7;
-        if (w8 == 0) goto B6;
+        if (x0 == 0) goto B7;
+        if (w8 == 0) goto B10;
         DialogUtility.ShowLiveResultEventMaintenanceDialog(/* … */);
+        if (x0 == 0) goto B7;
 
-    B6:
+    B10:
+        Result.ScreenLayerMultiLiveResult.ShowEventBreakTimeGauge(/* … */);
         TailCall(Sekai.Result.State.MultiResultBaseState.OnEnter);
 
     B7:
@@ -41,15 +43,16 @@ class MultiEventResultState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1756 bytes, 114 blocks, 48 conditional branches.
+        // Async MoveNext: 1784 bytes, 117 blocks, 49 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.Result.ScreenLayerMultiLiveResult.SetActiveToEventTopButton x1
+        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.ShowDialogIfEventBreakPointMaxed x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowInheritLimitStartDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowRewardDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.UpdateProgressButtonText x1
-        // Generated implementations: 2, 1768 bytes total.
+        // Generated implementations: 2, 1796 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -5,13 +5,13 @@ class MusicMyListContent
 {
     public MusicMyListContent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.BaseMusicSelectContent..ctor);
     }
 
     protected override Dictionary<int, MusicViewDataBase> CreateAllMusicViewDataBases()
@@ -57,31 +57,23 @@ class MusicMyListContent
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         MasterDataManager.GetMasterMusicAllMap(/* … */);
-        if (x23 != 0) goto B12;
-        CallIndirect(x9);
+        _ = BaseMusicSelectContent._allMusicViewDataBases;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B12:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
+    B18:
         MusicUtility.CreateMyListCellDataList(/* … */);
         UnresolvedCall();
-        if (x23 != 0) goto B15;
-        CallIndirect(x9);
-        UnresolvedCall();
-
-    B15:
+        _ = BaseMusicSelectContent._allMusicViewDataBases;
         MusicUtility.GetMusicIds(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B16:
+    B19:
         // cmp w19, #0
         WordingManager.Get(/* … */);
-        if (x22 == 0) goto B9;
+        if (x21 == 0) goto B9;
         TailJumpIndirect(x3);
 
     B9:
@@ -133,15 +125,18 @@ class MusicMyListContent
 
     public void SetSortFilterType(MusicSelectSortFilterData sortFilterData)
     {
-        if (x1 == 0) goto B10;
-        _ = MusicSelectSortFilterData.ClearFilterType;
-        _ = MusicSelectSortFilterData.MusicFilterType;
-        _ = MusicSelectSortFilterData.UnCheckedFilterMVTypes;
+        if (x1 == 0) goto B17;
+        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B18;
         UnresolvedCall();
-        _ = MusicSelectSortFilterData.SortType;
+        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B18;
 
-    B10:
+    B17:
         return;
+
+    B18:
+        UnresolvedCall();
     }
 
     protected override void SortMusicItemList()
@@ -189,10 +184,8 @@ class MusicMyListContent
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B30;
         MasterDataManager.GetMasterMusicAllMap(/* … */);
-        if (x23 == 0) goto B33;
+        _ = BaseMusicSelectContent._allMusicViewDataBases;
         if (x8 == 0) goto B26;
-
-    B8:
         if ((w8 & (1UL << 0)) == 0) goto B27;
 
     B9:
@@ -241,11 +234,6 @@ class MusicMyListContent
     B25:
         return;
 
-    B33:
-        CallIndirect(x9);
-        UnresolvedCall();
-        if (x8 != 0) goto B8;
-
     B26:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B9;
@@ -265,10 +253,7 @@ class MusicMyListContent
 
     protected override void UpdateSelectedDataDisplay(MusicItemData data)
     {
-        if (x8 == 0) goto B5;
-        CallIndirect(x9);
-
-    B5:
+        BaseMusicSelectContent.PlayBgm(/* … */);
         if (x8 == 0) goto B2;
         TailJumpIndirect(x3);
 

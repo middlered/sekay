@@ -103,7 +103,7 @@ class ScreenLayerCheerfulCarnivalLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 4264 bytes, 305 blocks, 106 conditional branches.
+        // Async MoveNext: 4312 bytes, 309 blocks, 108 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
@@ -115,6 +115,7 @@ class ScreenLayerCheerfulCarnivalLiveResult
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.DestroyObject x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.get_InRoom x1
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.OnCatchErrorDisconnected x1
+        // Async call: Sekai.EventBreakTimeController.Initialize x1
         // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x2
         // Async call: Sekai.MultiLive.MultiLiveRoomBase.get_MyPlayerIsPurePrivateRoomMember x1
         // Async call: Sekai.Multiplay.MultiLiveUtility.UpdateMultiLivePlayStatus x1
@@ -137,7 +138,7 @@ class ScreenLayerCheerfulCarnivalLiveResult
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 4480 bytes total.
+        // Generated implementations: 3, 4528 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -696,7 +697,7 @@ class ScreenLayerCheerfulCarnivalLiveResult
     private void SetScreenData(PutUserLiveResultResponce result)
     {
         // Generated implementations: 1, 120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B75;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -718,8 +719,8 @@ class ScreenLayerCheerfulCarnivalLiveResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x27 == 0) goto B74;
+    B75:
+        if (x20 == 0) goto B74;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -835,26 +836,26 @@ class ScreenLayerCheerfulCarnivalLiveResult
         CallConstructor<Result.ExpReward.Data>(/* … */);
         if (x0 == 0) goto B74;
         Result.ExpReward.SetData(/* … */);
-        if (x0 == 0) goto B65;
+        if (x0 == 0) goto B86;
         MasterEvent.IsPlayableEvent(/* … */);
-        if (w0 == 0) goto B65;
+        if (w0 == 0) goto B86;
         if (x8 == 0) goto B74;
         UnresolvedCall();
         CallConstructor<Result.EventResult.Data>(/* … */);
         if (x0 == 0) goto B74;
         Result.EventResult.SetData(/* … */);
 
-    B65:
+    B86:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B74;
         if (x8 == 0) goto B74;
-        if (w8 == 0) goto B73;
+        if (w8 == 0) goto B87;
         _ = EventUtility.CheckExistInSession;
-        if (w0 == 0) goto B73;
+        if (w0 == 0) goto B87;
         EventUtility.GetMasterEventInSession(/* … */);
         EventUtility.GetEventState(/* … */);
         // cmp w8, #1
-        if (ArmCondition.HI) goto B73;
+        if (ArmCondition.HI) goto B87;
         UnresolvedCall();
         CallConstructor<EventLiveResult.EventResultContent.ViewData>(/* … */);
         UnresolvedCall();
@@ -868,11 +869,21 @@ class ScreenLayerCheerfulCarnivalLiveResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B73:
+    B87:
         CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.SetupResultCharacter3D(/* … */);
+        CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.SetupInheritLimitData(/* … */);
         return;
 
     B74:
+        UnresolvedCall();
+    }
+
+    public void SetupEventBreakTimeGauge()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.EventBreakTimeController.Initialize);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -1040,6 +1051,26 @@ class ScreenLayerCheerfulCarnivalLiveResult
         Multiplay.MultiLiveUtility.ShowStampScreen(/* … */);
         UnresolvedCall();
         TailCall(Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.UpdateStampPosition);
+    }
+
+    public void ShowDialogIfEventBreakPointMaxed()
+    {
+        if (x8 == 0) goto B2;
+        TailCall(Sekai.ScreenLayerLiveResultBase.ShowDialogIfEventBreakPointMaxed);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void ShowEventBreakTimeGauge()
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        // cmp w8, #0
+        TailCall(Sekai.EventBreakTimeController.ShowGaugeWithRefresh);
+
+    B3:
+        UnresolvedCall();
     }
 
     private void TransitionMatchingRoom()

@@ -5,7 +5,7 @@ class VirtualLivePenlightSelector
 {
     public VirtualLivePenlightSelector()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.VirtualLiveDialSelectorBase..ctor);
     }
 
     private void Awake()
@@ -643,8 +643,8 @@ class VirtualLivePenlightSelector
 
     public override void Drop(int index)
     {
-        // Generated implementations: 2, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        // Generated implementations: 2, 100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -656,9 +656,9 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<VirtualLivePenlightSelector.<>c__DisplayClass76_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
         // cmp w8, #0
@@ -843,7 +843,7 @@ class VirtualLivePenlightSelector
         if (x19 == 0) goto B22;
         if (w8 == 0) goto B15;
         UnresolvedCall();
-        CallConstructor<VirtualLivePenlightSelector.<>c__DisplayClass92_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = MasterSubGameCharacterPenlightColorModel.PenlightColorDisplayPositionTypeId;
         if (x20 == 0) goto B22;
         _ = MasterSubGameCharacterPenlightColorModel.GroupId;
@@ -939,7 +939,7 @@ class VirtualLivePenlightSelector
 
     private void Hide(Action onCompleted, bool shouldCloseCanvas = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -954,9 +954,9 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B33:
+    B34:
         UnresolvedCall();
-        CallConstructor<VirtualLivePenlightSelector.<>c__DisplayClass98_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
@@ -1411,15 +1411,8 @@ class VirtualLivePenlightSelector
     B44:
         if (x0 == 0) goto B75;
         UnitIconFancyScroll.FindIndex(/* … */);
-        if (x22 == 0) goto B75;
-        if ((w8 & (1UL << 0)) != 0) goto B48;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B48:
-        if (x8 == 0) goto B75;
         if (x0 == 0) goto B75;
-        FancyScrollView.Scroller.ScrollTo(/* … */);
+        UnitIconFancyScroll.ScrollImmediate(/* … */);
         goto B68;
 
     B51:
@@ -1498,8 +1491,8 @@ class VirtualLivePenlightSelector
 
     public override void Pickup(int index, float offsetRadius = 50)
     {
-        // Generated implementations: 2, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        // Generated implementations: 2, 100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1511,9 +1504,9 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<VirtualLivePenlightSelector.<>c__DisplayClass75_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
         // cmp w8, #0
@@ -1563,10 +1556,7 @@ class VirtualLivePenlightSelector
 
     protected override void RefreshList()
     {
-        CallIndirect(x9);
-        CallIndirect(x9);
-        if (x20 == 0) goto B4;
-        UI.DialListView.CreateViewItem(/* … */);
+        VirtualLiveDialSelectorBase.RefreshList(/* … */);
         // cmp w8, #0
         CallIndirect(x9);
         if (x20 == 0) goto B4;
@@ -2273,7 +2263,7 @@ class VirtualLivePenlightSelector
     public override void Setup()
     {
         // Generated implementations: 1, 8 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2281,7 +2271,7 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         VirtualLiveDialSelectorBase.Setup(/* … */);
         if (x0 == 0) goto B24;
         UnitIconFancyScroll.Setup(/* … */);
@@ -2573,7 +2563,7 @@ class VirtualLivePenlightSelector
 
     private void Show(bool shouldShowUnitListButton, Action onCompleted)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2588,9 +2578,9 @@ class VirtualLivePenlightSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B24:
         UnresolvedCall();
-        CallConstructor<VirtualLivePenlightSelector.<>c__DisplayClass96_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();

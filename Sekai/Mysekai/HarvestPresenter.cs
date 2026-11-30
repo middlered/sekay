@@ -20,6 +20,172 @@ class HarvestPresenter
         UnresolvedCall();
     }
 
+    private int CalculateBreakTimePointIncrease(StaminaData staminaCost, MysekaiSiteHarvestFixtureType fixtureType)
+    {
+        // Generated implementations: 1, 156 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B50;
+        if (x22 == 0) goto B24;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B50;
+        MasterDataManager.GetMasterEvent(/* … */);
+        if (x0 == 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        if (w8 == 0) goto B24;
+        // cmp w21, #9
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x21 == 0) goto B50;
+        MasterDataManager.GetMasterEventBreakTimeMysekaiStaminas(/* … */);
+        UnresolvedCall();
+        if (x21 == 0) goto B27;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B12:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B17;
+        goto B18;
+
+    B16:
+        if ((w9 & (1UL << 0)) != 0) goto B18;
+
+    B17:
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 == 0) goto B48;
+        // cmp w8, w23
+        if (ArmCondition.NE) goto B12;
+        if (x0 == 0) goto B49;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if (x0 == 0) goto B51;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B12;
+
+    B24:
+
+    B25:
+        return Result();
+
+    B26:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B27:
+        // cmp w20, #1
+        if (ArmCondition.LT) goto B33;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        if (x0 == 0) goto B35;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w0, #0
+        // cmp w23, #1
+        if (ArmCondition.GE) goto B36;
+        goto B41;
+
+    B33:
+        // cmp w23, #1
+        if (ArmCondition.GE) goto B36;
+        goto B41;
+
+    B35:
+        // cmp w23, #1
+        if (ArmCondition.LT) goto B41;
+
+    B36:
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        if (x0 == 0) goto B40;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w0, #0
+
+    B40:
+
+    B41:
+        // cmp w19, #1
+        if (ArmCondition.LT) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
+        if (x0 == 0) goto B46;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w0, #0
+        goto B47;
+
+    B46:
+
+    B47:
+        goto B25;
+
+    B48:
+        UnresolvedCall();
+        goto B52;
+
+    B49:
+        UnresolvedCall();
+        goto B52;
+
+    B50:
+        UnresolvedCall();
+
+    B51:
+        UnresolvedCall();
+
+    B52:
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+
+    B58:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B61;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x21 == 0) goto B27;
+        UnresolvedCall();
+
+    B61:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     private bool CanAttackRemainStamina(ToolDataModel selectTool, MasterMysekaiSiteHarvestFixture targetObjectMaster, HarvestObjectModel targetObjectModel)
     {
         if (x8 == 0) goto B15;
@@ -59,7 +225,7 @@ class HarvestPresenter
     private bool CanContinueAction()
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B63;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -72,9 +238,9 @@ class HarvestPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B63:
+    B64:
         UnresolvedCall();
-        CallConstructor<Mysekai.HarvestPresenter.<>c__DisplayClass40_0>(/* … */);
+        CallConstructor<Mysekai.HarvestPresenter.<>c__DisplayClass42_0>(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
 
@@ -522,7 +688,7 @@ class HarvestPresenter
     private void CreateHarvestLogData(MysekaiEventDataBase obj)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -535,9 +701,9 @@ class HarvestPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B40:
+    B41:
         UnresolvedCall();
-        CallConstructor<Mysekai.HarvestPresenter.<>c__DisplayClass50_0>(/* … */);
+        CallConstructor<Mysekai.HarvestPresenter.<>c__DisplayClass52_0>(/* … */);
         if (x19 == 0) goto B5;
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
@@ -1088,6 +1254,21 @@ class HarvestPresenter
         UnresolvedCall();
     }
 
+    private bool NeedsShowEventBreakTimeNotification(bool wasUnderMaxBeforeHarvest)
+    {
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #0
+        // ccmp w19, #0, #4, eq
+        if (ArmCondition.NE) goto B4;
+        return Result();
+
+    B4:
+        TailCall(Sekai.EventBreakTimeUtility.IsBreakTimeOverMaxWithLocal);
+    }
+
     private void NoticeTool(CreateHarvestLogEventData data)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1258,6 +1439,50 @@ class HarvestPresenter
         if (x0 == 0) goto B52;
         _ = Mysekai.HarvestPlayerPresenter.BeforeUserMysekaiStamina;
         Mysekai.StaminaData.op_Subtraction(/* … */);
+        EventBreakTimeUtility.IsBreakTimeOverMaxWithLocal(/* … */);
+        _ = Mysekai.HarvestUserDataManager.Instance;
+        if (x0 == 0) goto B52;
+        Mysekai.HarvestUserDataManager.GetLocalBreakTimePointIncrease(/* … */);
+        _ = Mysekai.HarvestObjectPresenter.MysekaiSiteHarvestFixtureType;
+        Mysekai.HarvestPresenter.CalculateBreakTimePointIncrease(/* … */);
+        _ = Mysekai.HarvestUserDataManager.Instance;
+        if (x0 == 0) goto B52;
+        Mysekai.HarvestUserDataManager.GetServerBreakTimePoint(/* … */);
+        EventBreakTimeUtility.CalculateUpdatedLocalIncrease(/* … */);
+        // cmp w26, #1
+        if (ArmCondition.LT) goto B58;
+        _ = Mysekai.HarvestUserDataManager.Instance;
+        if (x0 == 0) goto B52;
+        Mysekai.HarvestUserDataManager.AddBreakTimeLocalIncreaseStack(/* … */);
+
+    B58:
+        _ = Mysekai.HarvestUserDataManager.Instance;
+        if (x0 == 0) goto B52;
+        Mysekai.HarvestUserDataManager.GetLocalBreakTimePointIncrease(/* … */);
+        EventBreakTimeUtility.CheckCrossedBorder(/* … */);
+        if (w0 == 0) goto B64;
+        if (w8 != 0) goto B62;
+        UnresolvedCall();
+
+    B62:
+        if (x0 == 0) goto B52;
+        Mysekai.EventBreakTimeNotificationManager.ShowBorderNotification(/* … */);
+
+    B64:
+        Mysekai.HarvestPresenter.NeedsShowEventBreakTimeNotification(/* … */);
+        if (w0 == 0) goto B71;
+        if (w8 != 0) goto B67;
+        UnresolvedCall();
+
+    B67:
+        if (x0 == 0) goto B52;
+        Mysekai.EventBreakTimeNotificationManager.ShowBreakTimeNotification(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B52;
+        Mysekai.PlayerAvatarPresenter.ChangeState(/* … */);
+
+    B71:
         if (x8 == 0) goto B52;
         if (x0 == 0) goto B52;
         Mysekai.HarvestPlayerPresenter.AddActiveStamina(/* … */);

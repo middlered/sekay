@@ -5,11 +5,11 @@ class FrictionFlickNote
 {
     public FrictionFlickNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, LiveBundleBuildData bundleBuildData, float speedRatio, NoteType type, NoteDirection direction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Live.NoteBase>(/* … */);
@@ -87,13 +87,10 @@ class FrictionFlickNote
         Live.NoteBase.Excute(/* … */);
         if (w8 == 0) goto B4;
 
-    B1:
-        System.Single.Equals(/* … */);
-        if (w0 != 0) goto B3;
+    B8:
+        Live.NoteBase.CalcProgress(/* … */);
         // fcmp s0, s1
         if (ArmCondition.MI) goto B6;
-
-    B3:
         Live.FrictionFlickNote.JudgmentFlick(/* … */);
         return;
 
@@ -103,7 +100,7 @@ class FrictionFlickNote
         if (ArmCondition.NE) goto B6;
         _ = UnityEngine.Time.frameCount;
         // cmp w8, w0
-        if (ArmCondition.LT) goto B1;
+        if (ArmCondition.LT) goto B8;
 
     B6:
         return;
@@ -399,28 +396,15 @@ class FrictionFlickNote
     protected override void set_State(NoteState value)
     {
         CallIndirect(x9);
-        // cmp w20, #6
-        if (ArmCondition.NE) goto B5;
+        // cmp w19, #6
+        if (ArmCondition.NE) goto B11;
         // cmp w0, #6
-        if (ArmCondition.EQ) goto B5;
-        if (x0 == 0) goto B4;
+        if (ArmCondition.EQ) goto B11;
+        if (x0 == 0) goto B11;
         CallIndirect(x9);
 
-    B4:
-        goto B8;
-
-    B5:
-        // cmp w20, #6
-        if (ArmCondition.EQ) goto B8;
-        // cmp w20, #1
-        if (ArmCondition.NE) goto B9;
-        TailJumpIndirect(x2);
-
-    B8:
-        TailJumpIndirect(x2);
-
-    B9:
-        return;
+    B11:
+        TailCall(Sekai.Live.NoteBase.set_State);
     }
 
 }

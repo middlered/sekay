@@ -41,7 +41,7 @@ class LruAssetCacheHandle.Result<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    bool Sekai_LruAssetCacheHandle_Result___Il2CppFullySharedGenericType___Equals (Sekai_LruAssetCacheHandle_Result_TAsset__o __this, Il2CppObject* obj, const MethodInfo_1F418B8* method) // Native signature
+    bool Sekai_LruAssetCacheHandle_Result___Il2CppFullySharedGenericType___Equals (Sekai_LruAssetCacheHandle_Result_TAsset__o __this, Il2CppObject* obj, const MethodInfo_1F54CB8* method) // Native signature
     {
         if ((w9 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -111,7 +111,7 @@ class LruAssetCacheHandle.Result<__Il2CppFullySharedGenericType>
         UnresolvedCall();
     }
 
-    bool Sekai_LruAssetCacheHandle_Result___Il2CppFullySharedGenericType___Equals (Sekai_LruAssetCacheHandle_Result_TAsset__o __this, Sekai_LruAssetCacheHandle_Result_TAsset__o other, const MethodInfo_1F415F0* method) // Native signature
+    bool Sekai_LruAssetCacheHandle_Result___Il2CppFullySharedGenericType___Equals (Sekai_LruAssetCacheHandle_Result_TAsset__o __this, Sekai_LruAssetCacheHandle_Result_TAsset__o other, const MethodInfo_1F549F0* method) // Native signature
     {
         if ((w9 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();

@@ -17,11 +17,13 @@ class RankLiveEventResultState
         ScreenLayerLiveResultBase.SetActiveProgressButton(/* … */);
         if (x0 == 0) goto B7;
         ScreenLayerLiveResultBase.SetActiveOverlayButton(/* … */);
-        if (x8 == 0) goto B7;
-        if (w8 == 0) goto B6;
+        if (x0 == 0) goto B7;
+        if (w8 == 0) goto B10;
         DialogUtility.ShowLiveResultEventMaintenanceDialog(/* … */);
+        if (x0 == 0) goto B7;
 
-    B6:
+    B10:
+        RankLive.Result.ScreenLayerRankLiveResult.ShowEventBreakTimeGauge(/* … */);
         TailCall(Sekai.Result.State.RankLiveResultBaseState.OnEnter);
 
     B7:
@@ -36,16 +38,17 @@ class RankLiveEventResultState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1788 bytes, 117 blocks, 49 conditional branches.
+        // Async MoveNext: 1816 bytes, 120 blocks, 50 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.SetActiveGoToEventButton x1
         // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.SetActiveToRankTopButton x1
+        // Async call: Sekai.RankLive.Result.ScreenLayerRankLiveResult.ShowDialogIfEventBreakPointMaxed x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveMusicAchievementButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowInheritLimitStartDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowRewardDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.UpdateProgressButtonText x1
-        // Generated implementations: 2, 1800 bytes total.
+        // Generated implementations: 2, 1828 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

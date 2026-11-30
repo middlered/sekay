@@ -452,17 +452,30 @@ class NPCFixtureTimelineController
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         Mysekai.Timeline.NPCFixtureTimelineController.DisposeTweet(/* … */);
         Mysekai.Timeline.NPCFixtureTimelineController.SetCharacterEnableTalk(/* … */);
         Mysekai.Timeline.NPCFixtureTimelineController.SetParentBefore(/* … */);
         Mysekai.Timeline.NPCFixtureTimelineController.SetEnableNavMeshAgent(/* … */);
         Mysekai.Timeline.NPCFixtureTimelineController.DisposeSound(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        if (x8 == 0) goto B25;
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        AssetBundleUtility.UnloadAssetBundle(/* … */);
+        UnresolvedCall();
+
+    B25:
         if (x8 == 0) goto B4;
         CallIndirect(x9);
 
@@ -2494,21 +2507,23 @@ class NPCFixtureTimelineController
 
     public UniTask SetupAsync(string timelineAssetBundleName, string timelineFileName, FixtureController fixture, ICollection<NPCAvatarPresenter> characters, NPCAvatarPresenter mainCharacter, List<FixtureNpcActionLocateData> fixtureNpcActionLocateDataList, Action onEndCallback, CancellationToken ct)
     {
-        // Async MoveNext: 2816 bytes, 159 blocks, 58 conditional branches.
+        // Async MoveNext: 3232 bytes, 178 blocks, 65 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsset_Old<object> x1
+        // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsync x1
+        // Async call: Sekai.AssetBundleUtility.UnloadAssetBundle x1
         // Async call: Sekai.Mysekai.FixtureController.add_FixtureTimelineDispose x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetIKEnabled x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.CanPlayFixtureTimeline x1
-        // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.Dispose x2
+        // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.Dispose x3
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.SetCharacterEnableTalk x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.SetUpView x1
+        // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.UnloadExistingAssetBundle x1
         // Async call: System.Action..ctor x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x3
         // Async call: System.Object..ctor x1
-        // Async call: System.String.Concat x1
+        // Async call: System.String.Concat x2
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 2828 bytes total.
+        // Generated implementations: 2, 3244 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -2530,14 +2545,16 @@ class NPCFixtureTimelineController
 
     public UniTask SetupWithoutNPCAsync(string timelineAssetBundleName, string timelineFileName, FixtureController fixture, Action onEndCallback, CancellationToken ct)
     {
-        // Async MoveNext: 1480 bytes, 74 blocks, 25 conditional branches.
-        // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsset_Old<object> x1
+        // Async MoveNext: 1872 bytes, 92 blocks, 31 conditional branches.
+        // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsync x1
+        // Async call: Sekai.AssetBundleUtility.UnloadAssetBundle x1
         // Async call: Sekai.Mysekai.FixtureController.add_FixtureTimelineDispose x1
         // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.SetUpView x1
+        // Async call: Sekai.Mysekai.Timeline.NPCFixtureTimelineController.UnloadExistingAssetBundle x1
         // Async call: System.Action..ctor x1
-        // Async call: System.String.Concat x1
+        // Async call: System.String.Concat x2
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1492 bytes total.
+        // Generated implementations: 2, 1884 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -2581,6 +2598,24 @@ class NPCFixtureTimelineController
 
     B8:
         UnresolvedCall();
+    }
+
+    private void UnloadExistingAssetBundle()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B6;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        AssetBundleUtility.UnloadAssetBundle(/* … */);
+        TailCall(Unresolved);
+
+    B6:
+        return;
     }
 
     public MysekaiUniqueID get_FixtureUID()

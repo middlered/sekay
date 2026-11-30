@@ -137,10 +137,17 @@ class ScreenLayerMysekaiHarvestSummary
 
     private void SetupEventBadge(int eventId, int badge)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
+        _ = Mysekai.HarvestUserDataManager.Instance;
+        if (x0 == 0) goto B11;
+        // cmp w8, #0
+        // ccmp w21, #0, #0, ne
+        if (ArmCondition.LE) goto B17;
         // cmp w21, #0
         if (ArmCondition.LE) goto B9;
         if (x0 == 0) goto B11;
@@ -154,6 +161,24 @@ class ScreenLayerMysekaiHarvestSummary
         Utility.EventItemUtility.GetMasterEventItem(/* … */);
         if (x0 == 0) goto B8;
         EventUtility.GetIconTextureLoader(/* … */);
+        goto B8;
+
+    B17:
+        if (x0 == 0) goto B11;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        WordingManager.Get(/* … */);
+        if (x21 == 0) goto B11;
+        CallIndirect(x9);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        MasterDataManager.GetMasterEvent(/* … */);
+        Utility.EventItemUtility.GetMasterEventItem(/* … */);
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.EventUtility.GetIconTextureLoader);
 
     B8:
         return;
@@ -168,8 +193,17 @@ class ScreenLayerMysekaiHarvestSummary
 
     private void SetupEventPoint(int point)
     {
-        // cmp w1, #0
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        _ = Mysekai.HarvestUserDataManager.Instance;
+        if (x0 == 0) goto B6;
+        // cmp w8, #0
+        // ccmp w20, #0, #0, ne
         if (ArmCondition.LE) goto B4;
+        // cmp w20, #0
+        if (ArmCondition.LE) goto B15;
         if (x0 == 0) goto B6;
         UnityEngine.GameObject.SetActive(/* … */);
         System.Int32.ToString(/* … */);
@@ -178,6 +212,12 @@ class ScreenLayerMysekaiHarvestSummary
         return;
 
     B4:
+        if (x0 == 0) goto B6;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B6;
+        TailJumpIndirect(x3);
+
+    B15:
         if (x0 == 0) goto B6;
         TailCall(UnityEngine.GameObject.SetActive);
 

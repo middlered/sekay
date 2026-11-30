@@ -243,8 +243,8 @@ class MasterMusicVocalModel
     B18:
         UnityEngine.Debug.LogError(/* … */);
 
-    B19:
-        if (x21 == 0) goto B83;
+    B118:
+        if (x20 == 0) goto B83;
 
     B20:
         if (x9 == 0) goto B24;
@@ -263,7 +263,7 @@ class MasterMusicVocalModel
     B26:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B55;
-        if (x21 == 0) goto B85;
+        if (x20 == 0) goto B85;
         if (x9 == 0) goto B32;
 
     B30:
@@ -286,7 +286,7 @@ class MasterMusicVocalModel
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // cmp x8, #0
         // ccmp x0, #0, #4, ne
-        if (ArmCondition.EQ) goto B87;
+        if (ArmCondition.EQ) goto B88;
         MasterDataManager.GetMasterOutsideCharacter(/* … */);
         if (x0 == 0) goto B48;
         goto B46;
@@ -295,14 +295,10 @@ class MasterMusicVocalModel
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         // cmp x8, #0
         // ccmp x0, #0, #4, ne
-        if (ArmCondition.EQ) goto B88;
+        if (ArmCondition.EQ) goto B87;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B51;
-        if ((w8 & (1UL << 0)) != 0) goto B44;
-        UnresolvedCall();
-
-    B44:
-        System.String.Format(/* … */);
+        _ = MasterGameCharacter.FullName;
         goto B46;
 
     B45:
@@ -310,7 +306,7 @@ class MasterMusicVocalModel
     B46:
         if (x19 == 0) goto B86;
         System.Text.StringBuilder.AppendFormat(/* … */);
-        goto B19;
+        goto B118;
 
     B48:
         if (x8 == 0) goto B90;
@@ -329,7 +325,7 @@ class MasterMusicVocalModel
 
     B54:
         UnityEngine.Debug.LogError(/* … */);
-        goto B19;
+        goto B118;
 
     B55:
         if (x21 == 0) goto B63;
@@ -440,35 +436,35 @@ class MasterMusicVocalModel
 
     B93:
         UnresolvedCall();
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
+        goto B124;
 
-    B112:
+    B124:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B116;
+        if (ArmCondition.NE) goto B126;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B56;
         goto B63;
 
-    B116:
+    B126:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

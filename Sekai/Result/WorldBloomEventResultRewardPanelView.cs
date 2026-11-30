@@ -45,7 +45,7 @@ class WorldBloomEventResultRewardPanelView
         UnresolvedCall();
     }
 
-    public void Setup(int getPoint, int totalPoint, int getBadge, int totalBadge, MasterEvent masterEvent, MasterWorldBloom masterWorldBloom)
+    public void Setup(int getPoint, int totalPoint, int getBadge, int totalBadge, bool isInBreakTime, MasterEvent masterEvent, MasterWorldBloom masterWorldBloom)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

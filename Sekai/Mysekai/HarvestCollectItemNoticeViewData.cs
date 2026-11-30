@@ -5,7 +5,7 @@ class HarvestCollectItemNoticeViewData
 {
     public HarvestCollectItemNoticeViewData()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Mysekai.NoticeViewDataBase..ctor);
     }
 
     public int get_GetCount()

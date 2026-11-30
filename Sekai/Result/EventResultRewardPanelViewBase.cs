@@ -246,15 +246,33 @@ class EventResultRewardPanelViewBase
         UnresolvedCall();
     }
 
-    protected void SetupInternal(int getPoint, int totalPoint, int getBadge, int totalBadge, MasterEvent masterEvent, Nullable<int> gameCharacterId)
+    protected void SetupInternal(int getPoint, int totalPoint, int getBadge, int totalBadge, bool isInBreakTime, MasterEvent masterEvent, Nullable<int> gameCharacterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+
+    B24:
+        if (w22 == 0) goto B2;
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        WordingManager.Get(/* … */);
+        if (x0 == 0) goto B21;
+        CallIndirect(x9);
+        if (x0 == 0) goto B21;
+        goto B32;
 
     B2:
         System.Int32.ToString(/* … */);
         if (x22 == 0) goto B21;
+        CallIndirect(x9);
+        System.Int32.ToString(/* … */);
+        if (x22 == 0) goto B21;
+
+    B32:
         CallIndirect(x9);
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -263,9 +281,6 @@ class EventResultRewardPanelViewBase
         WordingManager.Get(/* … */);
         System.Int32.ToString(/* … */);
         System.String.Format(/* … */);
-        if (x22 == 0) goto B21;
-        CallIndirect(x9);
-        System.Int32.ToString(/* … */);
         if (x22 == 0) goto B21;
         CallIndirect(x9);
         System.Int32.ToString(/* … */);

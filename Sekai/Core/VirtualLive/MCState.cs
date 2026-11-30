@@ -1521,19 +1521,48 @@ class MCState
         if (x0 == 0) goto B21;
         CallIndirect(x9);
         if (x0 == 0) goto B21;
-        if (x9 == 0) goto B19;
+        if (x9 == 0) goto B22;
 
     B17:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B24;
         if (ArmCondition.NE) goto B17;
 
-    B19:
+    B22:
         UnresolvedCall();
-        TailJumpIndirect(x2);
+        CallIndirect(x8);
+        if (x8 != 0) goto B25;
+        goto B21;
 
-    B20:
-        TailJumpIndirect(x2);
+    B24:
+        CallIndirect(x8);
+        if (x8 == 0) goto B21;
+
+    B25:
+        if (x8 == 0) goto B21;
+        if (x0 == 0) goto B21;
+        Core.VirtualLive.FarAvatarGroup.ResetPenlightVisibleOverride(/* … */);
+        if (x0 == 0) goto B21;
+        CallIndirect(x9);
+        if (x0 == 0) goto B21;
+        if (x9 == 0) goto B33;
+
+    B31:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.NE) goto B31;
+
+    B33:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x0 == 0) goto B21;
+
+    B34:
+        TailCall(Sekai.SekaiGlobalSpotLight.Reset);
+
+    B35:
+        CallIndirect(x8);
+        if (x0 != 0) goto B34;
 
     B21:
         UnresolvedCall();

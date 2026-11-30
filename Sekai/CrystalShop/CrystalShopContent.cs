@@ -175,39 +175,40 @@ class CrystalShopContent
         UnresolvedCall();
     }
 
-    private List<CrystalShopContent.TabCellData> CreateTabCellDataList()
+    private CrystalShopContent.TabCellData CreateTabCellData(MasterBillingShopTabParentsModel parentTab, List<CrystalShopContent.TabCellData> subTabDataList)
     {
-        // Generated implementations: 7, 784 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B9;
+        goto B7;
+
+    B6:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
+
+    B7:
+        if (x19 == 0) goto B9;
+        _ = MasterBillingShopTabParentsModel.Name;
+        _ = MasterBillingShopTabParentsModel.Seq;
         UnresolvedCall();
+        CallConstructor<CrystalShop.CrystalShopContent.TabCellData>(/* … */);
+        return Result();
+
+    B9:
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+    }
+
+    private List<CrystalShopContent.TabCellData> CreateTabCellDataFromParents(List<MasterBillingShopTabParentsModel> parentTabs, List<MasterBillingShopTabChildrenModel> childTabs)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -222,291 +223,159 @@ class CrystalShopContent
         UnresolvedCall();
 
     B2:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B76;
-        MasterDataManager.GetBillingShopTabParents(/* … */);
-        if (x0 == 0) goto B11;
-        if (w8 == 0) goto B113;
-        if (x21 == 0) goto B114;
-
-    B111:
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B117;
-        goto B11;
-
-    B113:
         UnresolvedCall();
-        if (x21 != 0) goto B111;
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B33;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B6;
 
-    B114:
-        if (w9 != 0) goto B116;
-        UnresolvedCall();
+    B4:
+        if (w8 == 0) goto B26;
 
-    B116:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B11;
+    B5:
+        CP.LogUtility.LogError(/* … */);
 
-    B117:
-        if (w8 == 0) goto B120;
-        if (x21 != 0) goto B121;
-        goto B7;
-
-    B120:
+    B6:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B27;
+        if ((w9 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
-        if (x21 != 0) goto B121;
+        if ((w9 & (1UL << 0)) == 0) goto B11;
+        goto B12;
 
-    B7:
-        if (w9 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B121:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B12;
+    B10:
+        if ((w9 & (1UL << 0)) != 0) goto B12;
 
     B11:
         UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
 
     B12:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B76;
-        MasterDataManager.GetBillingShopTabChildren(/* … */);
-        if (x0 == 0) goto B16;
-        if (w8 == 0) goto B17;
-        goto B18;
+        UnresolvedCall();
+        UnresolvedCall();
+        CrystalShop.CrystalShopContent.GetSubTabDataForParent(/* … */);
+        if (x0 == 0) goto B29;
+        if (w8 == 0) goto B16;
+        CrystalShop.CrystalShopContent.CreateTabCellData(/* … */);
+        if (x19 == 0) goto B30;
+        UnresolvedCall();
+        goto B6;
 
     B16:
-        goto B23;
-
-    B17:
-        UnresolvedCall();
-
-    B18:
-        if (x22 != 0) goto B22;
-        if (w9 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B22:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-
-    B23:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B76;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        goto B27;
-
-    B25:
-        if (w8 == 0) goto B39;
-
-    B26:
-        CP.LogUtility.LogError(/* … */);
-
-    B27:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B65;
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if ((w9 & (1UL << 0)) != 0) goto B31;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B32;
-        goto B33;
-
-    B31:
-        if ((w9 & (1UL << 0)) != 0) goto B33;
-
-    B32:
-        UnresolvedCall();
-
-    B33:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x22 == 0) goto B74;
-        UnresolvedCall();
-        if (x20 == 0) goto B50;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B50;
-        if (w8 == 0) goto B40;
-        if (x23 != 0) goto B44;
-        goto B41;
-
-    B39:
-        UnresolvedCall();
-        goto B26;
-
-    B40:
-        UnresolvedCall();
-        if (x23 != 0) goto B44;
-
-    B41:
-        if (w9 != 0) goto B43;
-        UnresolvedCall();
-
-    B43:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B44:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B50;
-        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B50;
-        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B50;
-        // cmp x27, #1
-        if (ArmCondition.NE) goto B60;
-        if (x8 == 0) goto B80;
-        goto B61;
-
-    B50:
-        if (x0 == 0) goto B75;
+        if (x21 == 0) goto B31;
         _ = MasterBillingShopTabParentsModel.Id;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B54;
-        if ((w8 & (1UL << 0)) == 0) goto B55;
-        goto B56;
+        if (x8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        goto B22;
 
-    B54:
+    B20:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B56;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
 
-    B55:
-        UnresolvedCall();
-
-    B56:
-        if (w8 != 0) goto B58;
+    B21:
         UnresolvedCall();
 
-    B58:
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+    B22:
+        if (w8 != 0) goto B24;
         UnresolvedCall();
-        goto B25;
 
-    B60:
-
-    B61:
-        if (x0 == 0) goto B77;
-        _ = MasterBillingShopTabParentsModel.Name;
-        if (x0 == 0) goto B79;
-        _ = MasterBillingShopTabParentsModel.Seq;
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
-        // cmp x27, #1
-        CallConstructor<CrystalShop.CrystalShopContent.TabCellData>(/* … */);
-        if (x0 == 0) goto B78;
-        UnresolvedCall();
-        goto B27;
+        goto B4;
 
-    B65:
+    B26:
+        UnresolvedCall();
+        goto B5;
+
+    B27:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B66:
+    B28:
+        return Result();
+
+    B29:
+        UnresolvedCall();
+        goto B32;
+
+    B30:
+        UnresolvedCall();
+        goto B32;
+
+    B31:
+        UnresolvedCall();
+
+    B32:
+
+    B33:
+        UnresolvedCall();
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+
+    B44:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B47;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B28;
+        UnresolvedCall();
+
+    B47:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private List<CrystalShopContent.TabCellData> CreateTabCellDataList()
+    {
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B124;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B124:
+        CrystalShop.CrystalShopContent.GetFilteredChildTabs(/* … */);
+        CrystalShop.CrystalShopContent.GetValidParentIds(/* … */);
+        CrystalShop.CrystalShopContent.GetFilteredParentTabs(/* … */);
+        CrystalShop.CrystalShopContent.CreateTabCellDataFromParents(/* … */);
         if (w8 == 0) goto B69;
-        if (x20 != 0) goto B73;
-        goto B70;
+        if (x20 == 0) goto B70;
+
+    B126:
+        if (x19 == 0) goto B76;
+
+    B127:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort(/* … */);
+        return Result();
 
     B69:
         UnresolvedCall();
-        if (x20 != 0) goto B73;
+        if (x20 != 0) goto B126;
 
     B70:
-        if (w9 != 0) goto B72;
+        if (w9 != 0) goto B128;
         UnresolvedCall();
 
-    B72:
+    B128:
         UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        CallConstructor<System.Comparison<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-
-    B73:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        return Result();
-
-    B74:
-        UnresolvedCall();
-        goto B81;
-
-    B75:
-        UnresolvedCall();
-        goto B81;
+        if (x19 != 0) goto B127;
 
     B76:
-        UnresolvedCall();
-
-    B77:
-        UnresolvedCall();
-        goto B81;
-
-    B78:
-        UnresolvedCall();
-        goto B81;
-
-    B79:
-        UnresolvedCall();
-        goto B81;
-
-    B80:
-        UnresolvedCall();
-
-    B81:
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-        goto B104;
-
-    B104:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B107;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B66;
-        UnresolvedCall();
-
-    B107:
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -636,6 +505,428 @@ class CrystalShopContent
         UnresolvedCall();
     }
 
+    private List<MasterBillingShopTabChildrenModel> GetFilteredChildTabs()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B27;
+        MasterDataManager.GetBillingShopTabChildren(/* … */);
+        if (x0 == 0) goto B22;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B22;
+        // cmp w8, #8
+        if (x20 == 0) goto B18;
+        if (ArmCondition.EQ) goto B10;
+        goto B15;
+
+    B9:
+        // cmp x24, x8
+        if (ArmCondition.GE) goto B22;
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<MasterBillingShopTabChildrenModel>(/* … */);
+        if (x22 == 0) goto B27;
+        MasterBillingShopTabChildrenModel.IsPublished(/* … */);
+        if (w0 == 0) goto B9;
+        // cmp w8, #3
+        if (ArmCondition.LO) goto B9;
+        UnresolvedCall();
+        goto B9;
+
+    B14:
+        // cmp x24, x8
+        if (ArmCondition.GE) goto B22;
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<MasterBillingShopTabChildrenModel>(/* … */);
+        if (x22 == 0) goto B27;
+        MasterBillingShopTabChildrenModel.IsPublished(/* … */);
+        if (w0 == 0) goto B14;
+        UnresolvedCall();
+        goto B14;
+
+    B18:
+        if (ArmCondition.EQ) goto B24;
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<MasterBillingShopTabChildrenModel>(/* … */);
+        if (x22 == 0) goto B27;
+        MasterBillingShopTabChildrenModel.IsPublished(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B27;
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B19;
+
+    B22:
+        return Result();
+
+    B23:
+        // cmp x24, x8
+        if (ArmCondition.GE) goto B22;
+
+    B24:
+        UnresolvedCall();
+        CallConstructor<MasterBillingShopTabChildrenModel>(/* … */);
+        if (x22 == 0) goto B27;
+        MasterBillingShopTabChildrenModel.IsPublished(/* … */);
+        if (w0 == 0) goto B23;
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B23;
+
+    B27:
+        UnresolvedCall();
+    }
+
+    private List<MasterBillingShopTabParentsModel> GetFilteredParentTabs(HashSet<int> validParentIds)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B35;
+        MasterDataManager.GetBillingShopTabParents(/* … */);
+        if (x0 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B24;
+        if (x19 == 0) goto B17;
+        if (x20 == 0) goto B25;
+        goto B9;
+
+    B8:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B24;
+
+    B9:
+        if (x22 == 0) goto B35;
+        if (x23 == 0) goto B15;
+        if (w8 == 0) goto B14;
+        TimeUtility.IsPassedCurrentTime(/* … */);
+        if (w0 == 0) goto B8;
+        goto B15;
+
+    B14:
+        UnresolvedCall();
+        TimeUtility.IsPassedCurrentTime(/* … */);
+        if (w0 == 0) goto B8;
+
+    B15:
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+        UnresolvedCall();
+        CallConstructor<MasterBillingShopTabParentsModel>(/* … */);
+        UnresolvedCall();
+        goto B8;
+
+    B17:
+
+    B18:
+        if (x8 == 0) goto B35;
+        if (x19 == 0) goto B35;
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        TimeUtility.IsPassedCurrentTime(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B35;
+        // cmp w22, w8
+        if (ArmCondition.LT) goto B18;
+
+    B24:
+        return Result();
+
+    B25:
+        goto B28;
+
+    B26:
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if (w0 != 0) goto B36;
+
+    B27:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B24;
+
+    B28:
+        if (x22 == 0) goto B35;
+        if (x23 == 0) goto B26;
+        if (w8 == 0) goto B33;
+        TimeUtility.IsPassedCurrentTime(/* … */);
+        if (w0 != 0) goto B26;
+        goto B27;
+
+    B33:
+        UnresolvedCall();
+        TimeUtility.IsPassedCurrentTime(/* … */);
+        if (w0 != 0) goto B26;
+        goto B27;
+
+    B35:
+        UnresolvedCall();
+
+    B36:
+        UnresolvedCall();
+        CallConstructor<MasterBillingShopTabParentsModel>(/* … */);
+        UnresolvedCall();
+    }
+
+    private List<CrystalShopContent.TabCellData> GetSubTabDataForParent(MasterBillingShopTabParentsModel parentTab, List<MasterBillingShopTabChildrenModel> childTabs)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B23;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        if (x20 == 0) goto B18;
+
+    B5:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B19;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+
+    B9:
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 == 0) goto B30;
+        _ = MasterBillingShopTabChildrenModel.BillingShopTabParentId;
+        _ = MasterBillingShopTabParentsModel.Id;
+        // cmp w22, w0
+        if (ArmCondition.NE) goto B5;
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        if (x0 == 0) goto B21;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        _ = MasterBillingShopTabChildrenModel.Name;
+        _ = MasterBillingShopTabChildrenModel.Seq;
+        UnresolvedCall();
+        CallConstructor<CrystalShop.CrystalShopContent.TabCellData>(/* … */);
+        if (x19 == 0) goto B22;
+        UnresolvedCall();
+        goto B5;
+
+    B18:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if (w0 != 0) goto B24;
+
+    B19:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B20:
+        return Result();
+
+    B21:
+        UnresolvedCall();
+        goto B32;
+
+    B22:
+        UnresolvedCall();
+        goto B32;
+
+    B23:
+        UnresolvedCall();
+
+    B24:
+        if ((w9 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+        goto B27;
+
+    B26:
+
+    B27:
+        if ((w9 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 != 0) goto B31;
+
+    B30:
+        UnresolvedCall();
+        goto B32;
+
+    B31:
+        _ = MasterBillingShopTabChildrenModel.BillingShopTabParentId;
+        UnresolvedCall();
+
+    B32:
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+
+    B47:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B50;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B20;
+        UnresolvedCall();
+
+    B50:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private HashSet<int> GetValidParentIds(List<MasterBillingShopTabChildrenModel> childTabs)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B16;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        if (x19 == 0) goto B13;
+
+    B5:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+
+    B9:
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B23;
+        _ = MasterBillingShopTabChildrenModel.BillingShopTabParentId;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B5;
+
+    B13:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if (w0 != 0) goto B17;
+
+    B14:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B15:
+        return Result();
+
+    B16:
+        UnresolvedCall();
+
+    B17:
+        if ((w9 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+        goto B20;
+
+    B19:
+
+    B20:
+        if ((w9 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 != 0) goto B24;
+
+    B23:
+        UnresolvedCall();
+        goto B25;
+
+    B24:
+        _ = MasterBillingShopTabChildrenModel.BillingShopTabParentId;
+        UnresolvedCall();
+
+    B25:
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+        goto B33;
+
+    B33:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B36;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B15;
+        UnresolvedCall();
+
+    B36:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     private void HideNetworkIndicatorScreen()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -750,14 +1041,24 @@ class CrystalShopContent
 
     private void InitializeReadHistory()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
         if (x0 == 0) goto B5;
         CrystalShop.ValueShopView.CreateData(/* … */);
         if (x0 == 0) goto B5;
         CrystalShop.LiveMissionPathView.CreateData(/* … */);
         if (x0 == 0) goto B5;
         CrystalShop.MysekaiMissionPassView.CreateData(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B5;
+        // cmp w8, #8
+        if (ArmCondition.EQ) goto B15;
         if (x0 == 0) goto B5;
         CrystalShop.ArchivePremiumPassClothShopView.CreateData(/* … */);
+
+    B15:
         if (x0 == 0) goto B5;
         CrystalShop.MysekaiFixtureShopView.CreateData(/* … */);
         CrystalShop.CrystalShopContent.CheckReadHistory(/* … */);
@@ -1151,6 +1452,12 @@ class CrystalShopContent
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    private bool IsCostumeTab(BillingShopItemType itemType)
+    {
+        // cmp w8, #3
+        return Result();
     }
 
     private bool IsProductUpdate(DateTime cacheTime)

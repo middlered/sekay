@@ -46,18 +46,18 @@ class SoloScoreDetailState
 
     protected override UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 1708 bytes, 122 blocks, 50 conditional branches.
+        // Async MoveNext: 1816 bytes, 125 blocks, 52 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
+        // Async call: Sekai.AutoLiveUtility.IsRunningConsecutiveAutoLive x1
+        // Async call: Sekai.AutoLiveUtility.IsWaitingAutoLive x1
         // Async call: Sekai.Result.ScreenLayerFreeLiveResult.UpdateProgressButtonText x1
-        // Async call: Sekai.Result.State.SoloResultBaseState.get_IsDisplayableInfo x1
-        // Async call: Sekai.Result.State.SoloScoreDetailState.<>n__0 x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveMusicAchievementButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveOverlayButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveProgressButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.SetActiveScreenShotButton x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowNewMusicAchievementsDialog x1
         // Async call: Sekai.ScreenLayerLiveResultBase.ShowUnlockChallengeLiveDialog x1
-        // Generated implementations: 2, 1720 bytes total.
+        // Generated implementations: 2, 1828 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

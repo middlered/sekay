@@ -27,8 +27,18 @@ class ScreenLayerCollectionGachaResaleShopTopView
         UIPartsSortOrder.Setup(/* … */);
         ScreenLayerCollectionGachaResaleShopTopModel.GetSortFilterSettingData(/* … */);
         if (x0 == 0) goto B25;
-        _ = CollectionGachaResaleShopSortFilterConfig.IsFiltered;
+        if (x8 == 0) goto B25;
+        if (w8 == 0) goto B32;
+        if (x24 != 0) goto B35;
+        goto B25;
+
+    B32:
+        if (x8 == 0) goto B25;
+        if (x8 == 0) goto B25;
+        // cmp w8, #0
         if (x24 == 0) goto B25;
+
+    B35:
         UIPartsFilterButton.Setup(/* … */);
         if (x0 == 0) goto B25;
         UnresolvedCall();

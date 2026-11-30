@@ -2097,8 +2097,7 @@ class ScreenLayerLiveCostumeSelect
         if (x0 == 0) goto B19;
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B19;
-        ScreenLayerInsertNoti.ExecuteFriendRequestNoritce(/* … */);
-        ScreenLayerInsertNoti.ExecuteArchivedMissionNotice(/* … */);
+        ScreenLayerInsertNoti.Execute(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         CP.SystemUtility.DelayCall(/* … */);

@@ -979,9 +979,7 @@ class PlayerFixtureTimelineView
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-
-    B3:
-        return;
+        goto B3;
 
     B4:
         UnresolvedCall();
@@ -1004,11 +1002,29 @@ class PlayerFixtureTimelineView
     B6:
         if (x0 == 0) goto B44;
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
-        if (x0 == 0) goto B44;
-        // cmp w10, w9
-        if (ArmCondition.LO) goto B46;
-        // cmp x8, x1
-        if (ArmCondition.NE) goto B46;
+        if (x0 == 0) goto B49;
+        // cmp w11, w10
+        if (ArmCondition.HS) goto B52;
+
+    B49:
+        if (w8 == 0) goto B53;
+
+    B50:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+        goto B54;
+
+    B52:
+        // cmp x9, x8
+        if (w8 != 0) goto B50;
+
+    B53:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B54:
+        if (x20 == 0) goto B44;
         UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
         if (w8 == 0) goto B13;
         if (x21 != 0) goto B17;
@@ -1042,15 +1058,11 @@ class PlayerFixtureTimelineView
     B21:
         if (x20 == 0) goto B44;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (w8 == 0) goto B25;
-        if (x21 != 0) goto B29;
-        goto B26;
-
-    B25:
+        if (w8 != 0) goto B23;
         UnresolvedCall();
-        if (x21 != 0) goto B29;
 
-    B26:
+    B23:
+        if (x21 != 0) goto B29;
         if (w9 != 0) goto B28;
         UnresolvedCall();
 
@@ -1064,21 +1076,22 @@ class PlayerFixtureTimelineView
         if (x8 == 0) goto B35;
         if (x20 == 0) goto B42;
         // cmp w10, w9
-        if (ArmCondition.LO) goto B45;
+        if (ArmCondition.LO) goto B60;
         // cmp x8, x1
-        if (ArmCondition.NE) goto B45;
-        if (w8 != 0) goto B37;
-        goto B36;
-
-    B35:
-        if (w8 != 0) goto B37;
+        if (ArmCondition.NE) goto B60;
+        if (w8 != 0) goto B58;
 
     B36:
         UnresolvedCall();
 
-    B37:
+    B58:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B3;
+        if ((w0 & (1UL << 0)) == 0) goto B38;
+
+    B3:
+        return;
+
+    B38:
         _ = UnityEngine.Component.gameObject;
         if (w21 != 0) goto B44;
         Mysekai.Timeline.LoopFlagClip.IsLoopStarted(/* … */);
@@ -1087,20 +1100,22 @@ class PlayerFixtureTimelineView
         Mysekai.Timeline.LoopFlagClip.SkipLoop(/* … */);
         return;
 
+    B35:
+        if (w8 != 0) goto B58;
+        goto B36;
+
     B41:
         Mysekai.Timeline.LoopFlagClip.SetSkipLoopFlag(/* … */);
         return;
 
     B42:
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B58;
         goto B36;
 
     B44:
         UnresolvedCall();
 
-    B45:
-
-    B46:
+    B60:
         UnresolvedCall();
     }
 
@@ -1511,7 +1526,15 @@ class PlayerFixtureTimelineView
     public bool IsLoopStarted()
     {
         // Generated implementations: 2, 356 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B38;
+        if (w8 == 0) goto B39;
+
+    B36:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B2;
+        goto B29;
+
+    B38:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1522,21 +1545,49 @@ class PlayerFixtureTimelineView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        if (w8 != 0) goto B36;
+
+    B39:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B29;
 
     B2:
         if (x0 == 0) goto B33;
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
-        if (x0 == 0) goto B33;
-        // cmp w10, w9
-        if (ArmCondition.LO) goto B30;
-        // cmp x8, x1
-        if (ArmCondition.NE) goto B30;
-        UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
+        if (x0 == 0) goto B41;
+        // cmp w11, w10
+        if (ArmCondition.HS) goto B44;
 
-    B8:
-        if (x21 != 0) goto B12;
+    B41:
+        if (w8 == 0) goto B45;
+
+    B42:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B29;
+        goto B46;
+
+    B44:
+        // cmp x9, x8
+        if (w8 != 0) goto B42;
+
+    B45:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B29;
+
+    B46:
+        if (x20 == 0) goto B33;
+        UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
+        if (w8 == 0) goto B20;
+        if (x21 != 0) goto B50;
+        goto B9;
+
+    B20:
+        UnresolvedCall();
+        if (x21 != 0) goto B50;
+
+    B9:
         if (w9 != 0) goto B11;
         UnresolvedCall();
 
@@ -1545,32 +1596,28 @@ class PlayerFixtureTimelineView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B50:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B15;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B16;
 
-    B14:
-        goto B29;
+    B29:
+        return Result();
 
     B15:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B29;
 
     B16:
         if (x20 == 0) goto B33;
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
-        if (w8 == 0) goto B20;
-        if (x21 != 0) goto B24;
-        goto B21;
-
-    B20:
+        if (w8 != 0) goto B18;
         UnresolvedCall();
-        if (x21 != 0) goto B24;
 
-    B21:
+    B18:
+        if (x21 != 0) goto B24;
         if (w9 != 0) goto B23;
         UnresolvedCall();
 
@@ -1589,12 +1636,7 @@ class PlayerFixtureTimelineView
         // cmp x8, x1
         if (ArmCondition.NE) goto B31;
         Mysekai.Timeline.LoopFlagClip.IsLoopStarted(/* … */);
-
-    B29:
         return Result();
-
-    B30:
-        UnresolvedCall();
 
     B31:
         UnresolvedCall();

@@ -5,10 +5,10 @@ class GuideNote
 {
     public GuideNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, LiveBundleBuildData bundleBuildData, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         CallConstructor<Live.NoteBase>(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
@@ -43,14 +43,11 @@ class GuideNote
     B4:
         CallIndirect(x9);
         // cmp w0, #5
-        if (ArmCondition.NE) goto B6;
+        if (ArmCondition.NE) goto B54;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
 
-    B6:
-        System.Single.Equals(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
-
-    B8:
+    B54:
+        Live.NoteBase.CalcProgress(/* … */);
         if (x0 == 0) goto B53;
 
     B10:

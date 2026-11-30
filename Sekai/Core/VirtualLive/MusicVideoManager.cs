@@ -1644,6 +1644,7 @@ class MusicVideoManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B109;
@@ -1799,12 +1800,34 @@ class MusicVideoManager
         if (x0 == 0) goto B109;
         CallIndirect(x9);
         if (x0 == 0) goto B109;
-        if (x9 == 0) goto B68;
+        if (x9 == 0) goto B123;
 
     B66:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B70;
+        if (ArmCondition.EQ) goto B125;
         if (ArmCondition.NE) goto B66;
+
+    B123:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (x20 != 0) goto B126;
+        goto B109;
+
+    B125:
+        CallIndirect(x8);
+        if (x20 == 0) goto B109;
+
+    B126:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        if (x0 == 0) goto B109;
+        CallIndirect(x9);
+        if (x0 == 0) goto B109;
+        if (x9 == 0) goto B68;
+
+    B130:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B70;
+        if (ArmCondition.NE) goto B130;
 
     B68:
         UnresolvedCall();

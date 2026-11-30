@@ -92,55 +92,38 @@ class UIPartsMysekaiConvertItem
     B2:
         if (x20 == 0) goto B24;
         // cmp x8, x9
-        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.EQ) goto B28;
         // cmp x8, x9
-        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.EQ) goto B29;
         // cmp x8, x9
         if (ArmCondition.NE) goto B24;
         if (x0 == 0) goto B26;
         goto B15;
 
-    B8:
-        if (x0 == 0) goto B26;
-        // cmp w8, #2
-        if (ArmCondition.LT) goto B16;
+    B28:
+        _ = Mysekai.MysekaiConvertItemModelBase.HasMultipleObtainResources;
+        if (w0 == 0) goto B30;
         if (x21 == 0) goto B26;
         UIPartsItemThumbnail.Setup(/* … */);
         goto B24;
 
-    B12:
-        // cmp w8, #1
-        if (ArmCondition.HI) goto B20;
+    B29:
+        _ = Mysekai.MysekaiConvertBlueprintItemModel.IsRandomBox;
+        if (w0 == 0) goto B30;
         if (x21 == 0) goto B26;
 
     B15:
         UIPartsItemThumbnail.Setup(/* … */);
         goto B24;
 
-    B16:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 != 0) goto B23;
-        goto B26;
-
-    B20:
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+    B30:
+        _ = Mysekai.MysekaiConvertItemModelBase.SingleObtainResource;
         if (x21 == 0) goto B26;
-
-    B23:
         UIPartsItemThumbnail.Setup(/* … */);
 
     B24:
         if (x0 == 0) goto B26;
-        UIPartsThumbnail.Show(/* … */);
-        return;
+        TailCall(Sekai.UIPartsThumbnail.Show);
 
     B26:
         UnresolvedCall();

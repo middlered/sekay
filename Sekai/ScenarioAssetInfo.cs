@@ -153,7 +153,7 @@ class ScenarioAssetInfo
         if (x26 == 0) goto B39;
         // cmp w8, #1
         if (ArmCondition.LT) goto B38;
-        goto B8;
+        goto B40;
 
     B6:
         UnresolvedCall();
@@ -162,9 +162,9 @@ class ScenarioAssetInfo
         // cmp x28, x8
         if (ArmCondition.GE) goto B38;
 
-    B8:
+    B40:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScenarioAssetInfo.<>c__DisplayClass28_0>(/* … */);
         if (x22 == 0) goto B39;
         // cmp w24, #1
         // cmp w8, #1

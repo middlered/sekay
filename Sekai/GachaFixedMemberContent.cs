@@ -10,15 +10,14 @@ class GachaFixedMemberContent
 
     protected override UniTask CaseColorfulSelectListGacha()
     {
-        // Async MoveNext: 1692 bytes, 96 blocks, 34 conditional branches.
+        // Async MoveNext: 2060 bytes, 103 blocks, 37 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Async call: Sekai.GachaMemberContent.Create x3
         // Async call: Sekai.GachaMemberContent.CreateWordCell x3
         // Async call: Sekai.GachaUtility.GetFixedRarityRate x1
         // Async call: Sekai.GachaUtility.TryGetRarityRateOf x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x5
-        // Generated implementations: 2, 1704 bytes total.
+        // Generated implementations: 2, 2072 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -32,13 +31,12 @@ class GachaFixedMemberContent
 
     protected override UniTask CaseNormalGacha()
     {
-        // Async MoveNext: 1460 bytes, 85 blocks, 33 conditional branches.
+        // Async MoveNext: 1700 bytes, 89 blocks, 35 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Async call: Sekai.GachaMemberContent.Create x2
         // Async call: Sekai.GachaMemberContent.CreateWordCell x1
         // Async call: Sekai.GachaUtility.GetFixedRarityRate x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x4
-        // Generated implementations: 2, 1472 bytes total.
+        // Generated implementations: 2, 1712 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -52,13 +50,12 @@ class GachaFixedMemberContent
 
     protected override UniTask CaseSelectListGacha()
     {
-        // Async MoveNext: 1484 bytes, 85 blocks, 33 conditional branches.
+        // Async MoveNext: 1732 bytes, 89 blocks, 35 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Async call: Sekai.GachaMemberContent.Create x2
         // Async call: Sekai.GachaMemberContent.CreateWordCell x2
         // Async call: Sekai.GachaUtility.GetFixedRarityRate x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x4
-        // Generated implementations: 2, 1496 bytes total.
+        // Generated implementations: 2, 1744 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -257,7 +257,7 @@ class MotionStreamingMusicItemProp
 
     public UniTask<Tween> PlaySpawnTweenAsync()
     {
-        // Async MoveNext: 1652 bytes, 81 blocks, 28 conditional branches.
+        // Async MoveNext: 1780 bytes, 96 blocks, 38 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: DG.Tweening.DOTween.Sequence x1
         // Async call: DG.Tweening.DOVirtual.Float x2
@@ -266,10 +266,11 @@ class MotionStreamingMusicItemProp
         // Async call: DG.Tweening.TweenSettingsExtensions.Append x2
         // Async call: Sekai.Streaming.MotionStreamingMusicItemProp.ApplyMaterialProperty x1
         // Async call: Sekai.Streaming.MotionStreamingMusicItemProp.ResetTween x1
-        // Async call: Sekai.Streaming.MotionStreamingMusicItemProp.SetVisible x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 2108 bytes total.
+        // Async call: UnityEngine.Component.get_gameObject x2
+        // Async call: UnityEngine.GameObject.SetActive x2
+        // Generated implementations: 5, 2228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -359,24 +360,24 @@ class MotionStreamingMusicItemProp
         if (x20 == 0) goto B50;
         if (x8 == 0) goto B50;
         if (x21 == 0) goto B49;
-        if (x22 == 0) goto B11;
+        if (x22 == 0) goto B56;
         if (x8 == 0) goto B50;
         if (x23 == 0) goto B49;
-        if (x25 == 0) goto B50;
-        _ = Streaming.PoseData.BoneCount;
-        _ = Streaming.PoseData.BoneCount;
-        // cmp w24, w0
-        // cmp w9, w8
+        if (x8 == 0) goto B50;
+        if (x9 == 0) goto B50;
+        if (x10 == 0) goto B50;
+        // cmp w9, w10
+        // cmp w8, w9
         // cmp w28, #1
         if (ArmCondition.LT) goto B48;
         // fcmp s8, s0
         // fcmp s8, #0.0
         goto B35;
 
-    B11:
-        if (x22 == 0) goto B50;
-        _ = Streaming.PoseData.BoneCount;
-        // cmp w8, w0
+    B56:
+        if (x8 == 0) goto B50;
+        if (x9 == 0) goto B50;
+        // cmp w8, w9
         // cmp w26, #1
         if (ArmCondition.LT) goto B48;
         goto B16;
@@ -635,7 +636,7 @@ class MotionStreamingMusicItemProp
         // cmp x25, x8
         if (ArmCondition.GE) goto B54;
         UnresolvedCall();
-        CallConstructor<Streaming.MotionStreamingMusicItemProp.<>c__DisplayClass32_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B64;
         // cmp x25, x9
         if (ArmCondition.HS) goto B66;
@@ -659,7 +660,7 @@ class MotionStreamingMusicItemProp
 
     B53:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B70;
+        if (ArmCondition.GE) goto B72;
 
     B54:
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
@@ -688,9 +689,9 @@ class MotionStreamingMusicItemProp
         UnresolvedCall();
         UnresolvedCall();
 
-    B70:
+    B72:
         UnresolvedCall();
-        CallConstructor<Streaming.MotionStreamingMusicItemProp.<>c__DisplayClass32_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 != 0) goto B65;
 
     B64:

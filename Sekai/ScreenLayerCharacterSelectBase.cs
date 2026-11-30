@@ -369,63 +369,39 @@ class ScreenLayerCharacterSelectBase
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B32;
         if (x0 == 0) goto B30;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         if (x21 == 0) goto B30;
         CallIndirect(x9);
-        goto B29;
+        goto B38;
 
-    B6:
+    B32:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        CallConstructor<UI.UIPartsLeftTabListUnitLogoCell.LogoViewData>(/* … */);
+        CallConstructor<ScreenLayerCharacterSelectBase.TabCellData>(/* … */);
         if (x22 == 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        CallConstructor<UI.UIPartsLeftTabListUnitLogoCell.LogoViewData>(/* … */);
+        CallConstructor<ScreenLayerCharacterSelectBase.TabCellData>(/* … */);
         if (x22 == 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        CallConstructor<UI.UIPartsLeftTabListUnitLogoCell.LogoViewData>(/* … */);
+        CallConstructor<ScreenLayerCharacterSelectBase.TabCellData>(/* … */);
         if (x22 == 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        CallConstructor<UI.UIPartsLeftTabListUnitLogoCell.LogoViewData>(/* … */);
+        CallConstructor<ScreenLayerCharacterSelectBase.TabCellData>(/* … */);
         if (x22 == 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        CallConstructor<UI.UIPartsLeftTabListUnitLogoCell.LogoViewData>(/* … */);
+        CallConstructor<ScreenLayerCharacterSelectBase.TabCellData>(/* … */);
         if (x22 == 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B23;
-        UnresolvedCall();
-
-    B23:
-        CallConstructor<UI.UIPartsLeftTabListUnitLogoCell.LogoViewData>(/* … */);
+        CallConstructor<ScreenLayerCharacterSelectBase.TabCellData>(/* … */);
         if (x22 == 0) goto B30;
         UnresolvedCall();
         if (x0 == 0) goto B30;
@@ -440,7 +416,7 @@ class ScreenLayerCharacterSelectBase
         if (x20 == 0) goto B30;
         UnresolvedCall();
 
-    B29:
+    B38:
         CallIndirect(x9);
         return;
 

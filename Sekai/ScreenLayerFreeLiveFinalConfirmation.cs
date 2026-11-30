@@ -833,8 +833,8 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private void OnFinishLiveAPI(LiveSettingData.LiveModeType liveMode, APICore<UserLiveRequest, UserLive> apiCore)
     {
-        // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 40 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B95;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -857,21 +857,28 @@ class ScreenLayerFreeLiveFinalConfirmation
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B95:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B77;
+        CallConstructor<ScreenLayerFreeLiveFinalConfirmation.<>c__DisplayClass81_0>(/* … */);
+        if (x26 == 0) goto B77;
         UnresolvedCall();
         if (x21 == 0) goto B77;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B80;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B77;
+        if (x8 == 0) goto B77;
+        if (x22 == 0) goto B77;
+        UserDataManager.UpdateUserEventBreakTime(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B77;
         if (x8 == 0) goto B77;
         if (x8 == 0) goto B77;
         _ = TutorialManager.IsTutorial;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w24 == 0) goto B89;
+        if (w24 == 0) goto B106;
         if (x8 == 0) goto B77;
         System.Enum.ToString(/* … */);
         if (x0 == 0) goto B77;
@@ -933,7 +940,22 @@ class ScreenLayerFreeLiveFinalConfirmation
         if (x0 == 0) goto B77;
         TailCall(Sekai.ScreenManager.ChangeUIScreen);
 
-    B89:
+    B26:
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        LiveUtility.IsNotPublishMusicError(/* … */);
+        UnresolvedCall();
+        if (w22 == 0) goto B74;
+        CallConstructor<System.Action>(/* … */);
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        TailCall(Sekai.LiveUtility.OpenNotPublishMusicErrorDialog);
+
+    B106:
         if (x8 == 0) goto B77;
         System.Enum.ToString(/* … */);
         if (x0 == 0) goto B77;
@@ -1030,21 +1052,6 @@ class ScreenLayerFreeLiveFinalConfirmation
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         return;
-
-    B26:
-        if (w8 != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        LiveUtility.IsNotPublishMusicError(/* … */);
-        UnresolvedCall();
-        if (w22 == 0) goto B74;
-        CallConstructor<System.Action>(/* … */);
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        TailCall(Sekai.LiveUtility.OpenNotPublishMusicErrorDialog);
 
     B74:
         CallConstructor<System.Action>(/* … */);
@@ -1904,8 +1911,8 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private void TransitionLive(LiveSettingData.LiveModeType liveMode)
     {
-        // Generated implementations: 2, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 92 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1918,9 +1925,9 @@ class ScreenLayerFreeLiveFinalConfirmation
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerFreeLiveFinalConfirmation.<>c__DisplayClass80_0>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
         if (x8 == 0) goto B18;
@@ -1968,15 +1975,16 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private void TransitionLiveLoading()
     {
-        // Async MoveNext: 1352 bytes, 79 blocks, 31 conditional branches.
+        // Async MoveNext: 1216 bytes, 77 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
+        // Async call: Sekai.ScreenLayerFreeLiveCellPhone.PlayTransitionEffect x1
         // Async call: Sekai.ScreenManager.AddScreen x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x4
         // Async call: System.Action..ctor x1
-        // Generated implementations: 2, 1364 bytes total.
+        // Generated implementations: 2, 1228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

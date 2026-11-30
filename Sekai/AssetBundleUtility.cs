@@ -474,7 +474,7 @@ class AssetBundleUtility
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_o* resourceName, bool disposeAssetBundle, const MethodInfo_1C323DC* method) // Native signature
+    Il2CppObject* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_o* resourceName, bool disposeAssetBundle, const MethodInfo_1C457DC* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -500,7 +500,7 @@ class AssetBundleUtility
         UnresolvedCall();
     }
 
-    System_Object_array* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_array* resourceNames, const MethodInfo_1C32260* method) // Native signature
+    System_Object_array* Sekai_AssetBundleUtility__LoadAsset_object_ (System_String_o* bundleName, System_String_array* resourceNames, const MethodInfo_1C45660* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();

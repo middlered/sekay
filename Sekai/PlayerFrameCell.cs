@@ -193,16 +193,20 @@ class PlayerFrameCell
 
     B2:
         if (x21 == 0) goto B10;
-        _ = PlayerFrameModel.ExistPlayerFrame;
-        if ((w0 & (1UL << 0)) == 0) goto B10;
-        PlayerFrameModel.GetAssetBundleName(/* … */);
-        if (x8 == 0) goto B23;
-        System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B26;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B45;
-        AssetManager.Dispose(/* … */);
-        goto B24;
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B57;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B60;
+
+    B57:
+        if (x8 == 0) goto B61;
+
+    B58:
+        System.Int32.ToString(/* … */);
+        goto B62;
 
     B10:
         if (x0 == 0) goto B45;
@@ -217,6 +221,22 @@ class PlayerFrameCell
         UnityEngine.UI.Image.set_sprite(/* … */);
         if (x0 == 0) goto B45;
         TailCall(UnityEngine.UI.Image.set_sprite);
+
+    B60:
+        if (x8 != 0) goto B58;
+
+    B61:
+
+    B62:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B23;
+        System.String.op_Inequality(/* … */);
+        if (w0 == 0) goto B26;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B45;
+        AssetManager.Dispose(/* … */);
+        goto B24;
 
     B23:
 
@@ -269,7 +289,8 @@ class PlayerFrameCell
         CallIndirect(x9);
         if (x0 == 0) goto B45;
         CallIndirect(x9);
-        TailCall(Sekai.PlayerFrameCell.AdjustFramePartsXPositionIfNeeded);
+        PlayerFrameCell.AdjustFramePartsXPositionIfNeeded(/* … */);
+        return;
 
     B45:
         UnresolvedCall();

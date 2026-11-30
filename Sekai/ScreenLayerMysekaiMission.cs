@@ -106,11 +106,11 @@ class ScreenLayerMysekaiMission
 
     private UniTask ContinueNextMission(CancellationToken ct)
     {
-        // Async MoveNext: 1072 bytes, 70 blocks, 30 conditional branches.
+        // Async MoveNext: 1064 bytes, 70 blocks, 30 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiMissionUtility.ShowMissionStart x1
         // Async call: Sekai.ScreenLayerMysekaiMission.CheckAndShowRuleSlide x1
         // Async call: Sekai.ScreenLayerMysekaiMission.UpdateCurrentPageStatus x1
-        // Generated implementations: 2, 1084 bytes total.
+        // Generated implementations: 2, 1076 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1135,7 +1135,7 @@ class ScreenLayerMysekaiMission
 
     private UniTask ShowRewards(UserMysekaiNormalMissionRewardResponse response, MysekaiMissionService service, Action<bool> onFinished, CancellationToken ct)
     {
-        // Async MoveNext: 5060 bytes, 373 blocks, 131 conditional branches.
+        // Async MoveNext: 5056 bytes, 373 blocks, 131 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -1167,7 +1167,7 @@ class ScreenLayerMysekaiMission
         // Async call: System.String.Concat x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 6, 5260 bytes total.
+        // Generated implementations: 6, 5256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1185,12 +1185,11 @@ class ScreenLayerMysekaiMission
 
     private UniTask StartNextMission(CancellationToken ct)
     {
-        // Async MoveNext: 1660 bytes, 111 blocks, 49 conditional branches.
+        // Async MoveNext: 1776 bytes, 113 blocks, 50 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiMissionUtility.ShowMissionStart x1
         // Async call: Sekai.ScreenLayerMysekaiMission.CheckAndShowRuleSlide x1
-        // Async call: Sekai.ScreenLayerMysekaiMission.TurnPage x1
         // Async call: Sekai.ScreenLayerMysekaiMission.UpdateCurrentPageStatus x1
-        // Generated implementations: 2, 1672 bytes total.
+        // Generated implementations: 2, 1788 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1205,16 +1204,16 @@ class ScreenLayerMysekaiMission
 
     private UniTask TurnPage(CancellationToken ct)
     {
-        // Async MoveNext: 2952 bytes, 199 blocks, 73 conditional branches.
+        // Async MoveNext: 2968 bytes, 202 blocks, 76 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: DG.Tweening.ShortcutExtensions.DOScale x2
         // Async call: DG.Tweening.ShortcutExtensions46.DOAnchorPosX x2
         // Async call: DG.Tweening.TweenSettingsExtensions.SetEase<object> x2
         // Async call: Sekai.Mysekai.MysekaiMissionPage.SetX x1
         // Async call: Sekai.Mysekai.MysekaiMissionUtility.GetCurrentMissionSheetId x1
+        // Async call: Sekai.Mysekai.MysekaiMissionView.CreateMissionList x1
         // Async call: Sekai.Mysekai.MysekaiMissionView.Initialize x1
-        // Async call: Sekai.ScreenLayerMysekaiMission.GetNextPageIndex x2
-        // Async call: Sekai.ScreenLayerMysekaiMission.RefreshScreenView x1
+        // Async call: Sekai.Mysekai.MysekaiMissionView.Refresh x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
@@ -1226,7 +1225,7 @@ class ScreenLayerMysekaiMission
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Transform.set_localScale x2
-        // Generated implementations: 2, 2964 bytes total.
+        // Generated implementations: 2, 2980 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

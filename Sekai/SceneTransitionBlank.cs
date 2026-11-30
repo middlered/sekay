@@ -189,7 +189,7 @@ class SceneTransitionBlank
 
     private IEnumerator ToOutGame()
     {
-        // Generated implementations: 6, 380 bytes total.
+        // Generated implementations: 6, 444 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

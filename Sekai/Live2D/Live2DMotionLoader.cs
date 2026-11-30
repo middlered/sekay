@@ -5,7 +5,8 @@ class Live2DMotionLoader
 {
     public Live2DMotionLoader(string keyCode)
     {
-        TailCall(Sekai.Live2D.Live2DLoaderBase..ctor);
+        CallConstructor<System.Object>(/* … */);
+        TailCall(Unresolved);
     }
 
     public void Destroy()
@@ -306,19 +307,15 @@ class Live2DMotionLoader
     public IEnumerator LoadAssetBundleSimpleAsync(string assetBundleName)
     {
         // Generated implementations: 6, 656 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<Live2D.Live2DMotionLoader.<LoadAssetBundleSimpleAsync>d__18>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public void LoadResource(string resourcePath)
@@ -405,19 +402,15 @@ class Live2DMotionLoader
     public IEnumerator LoadResourceAsync(string resourcePath)
     {
         // Generated implementations: 6, 728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<Live2D.Live2DMotionLoader.<LoadResourceAsync>d__14>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public Live2DBuildMotion[] get_Arms()

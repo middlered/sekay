@@ -20,13 +20,13 @@ class ScreenLayerCollectionGachaResaleShopTopPresenter
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B4:
+    B8:
         _ = ScreenManager.Instance;
         UnresolvedCall();
-        CallConstructor<ScreenLayerCollectionGachaResale.BootArgs>(/* … */);
+        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         _ = ScreenManager.Instance;
@@ -90,14 +90,14 @@ class ScreenLayerCollectionGachaResaleShopTopPresenter
         TimeUtility.IsWithinCurrentTime(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
 
-    B5:
-        _ = CollectionGachaResaleShopTopListCell.ViewData.Id;
+    B18:
+        if (x8 == 0) goto B17;
         TailCall(Sekai.ScreenLayerCollectionGachaResaleShopTopPresenter.MoveResaleGachaShop);
 
     B6:
         UnresolvedCall();
         TimeUtility.IsWithinCurrentTime(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
 
     B7:
         if (w8 != 0) goto B9;
@@ -220,17 +220,17 @@ class ScreenLayerCollectionGachaResaleShopTopPresenter
 
     B26:
         UnresolvedCall();
-        goto B28;
+        goto B30;
 
     B27:
 
-    B28:
+    B30:
         CallIndirect(x8);
         UnresolvedCall();
         CollectionGachaResaleShopTopListCell.UpdateView(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        TailCall(Sekai.CollectionGachaResaleShopTopListCell.RemoveAllAndAddListener);
+        TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
     B29:
         UnresolvedCall();
@@ -247,8 +247,18 @@ class ScreenLayerCollectionGachaResaleShopTopPresenter
         if (x0 == 0) goto B10;
         ScreenLayerCollectionGachaResaleShopTopModel.GetSortFilterSettingData(/* … */);
         if (x0 == 0) goto B10;
-        _ = CollectionGachaResaleShopSortFilterConfig.IsFiltered;
+        if (x8 == 0) goto B10;
+        if (w8 == 0) goto B18;
+        if (x0 != 0) goto B21;
+        goto B10;
+
+    B18:
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B10;
+        // cmp w8, #0
         if (x0 == 0) goto B10;
+
+    B21:
         ScreenLayerCollectionGachaResaleShopTopModel.GetSortOrderBy(/* … */);
         if (x21 == 0) goto B10;
         if (x0 == 0) goto B10;
@@ -281,8 +291,18 @@ class ScreenLayerCollectionGachaResaleShopTopPresenter
         if (x0 == 0) goto B15;
         ScreenLayerCollectionGachaResaleShopTopModel.GetSortFilterSettingData(/* … */);
         if (x0 == 0) goto B15;
-        _ = CollectionGachaResaleShopSortFilterConfig.IsFiltered;
+        if (x8 == 0) goto B15;
+        if (w8 == 0) goto B22;
+        if (x0 != 0) goto B25;
+        goto B15;
+
+    B22:
+        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B15;
+        // cmp w8, #0
         if (x0 == 0) goto B15;
+
+    B25:
         ScreenLayerCollectionGachaResaleShopTopModel.GetSortOrderBy(/* … */);
         if (x22 == 0) goto B15;
         if (x0 == 0) goto B15;
@@ -311,7 +331,7 @@ class ScreenLayerCollectionGachaResaleShopTopPresenter
 
     public void Setup(ScreenLayerCollectionGachaResaleShopTopView view)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -322,7 +342,7 @@ class ScreenLayerCollectionGachaResaleShopTopPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<ScreenLayerCollectionGachaResaleShopTopModel>(/* … */);

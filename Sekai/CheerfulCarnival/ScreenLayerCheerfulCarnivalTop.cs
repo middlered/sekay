@@ -134,9 +134,23 @@ class ScreenLayerCheerfulCarnivalTop
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        EventUtility.GetMasterEventInSession(/* … */);
+        // Async MoveNext: 1172 bytes, 67 blocks, 27 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
+        // Async call: Sekai.EventUtility.GetMasterEventInSession x1
+        // Async call: Sekai.ScreenLayer.ScreenBootDone x1
+        // Async call: Sekai.Service.EventBreakTimeDataService..ctor x1
+        // Async call: Sekai.Service.EventBreakTimeDataService.LoadEventBreakTimeData x1
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Generated implementations: 2, 1184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
-        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+
+    B3:
+        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return;
     }
 
     protected override void OnExitScene()

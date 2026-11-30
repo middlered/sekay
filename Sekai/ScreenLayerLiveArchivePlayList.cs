@@ -173,7 +173,7 @@ class ScreenLayerLiveArchivePlayList
         // Async call: System.Double.ToString x1
         // Async call: System.Math.Round x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 11, 6816 bytes total.
+        // Generated implementations: 11, 6812 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

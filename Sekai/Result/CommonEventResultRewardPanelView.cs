@@ -8,9 +8,10 @@ class CommonEventResultRewardPanelView
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    public void Setup(int getPoint, int totalPoint, int getBadge, int totalBadge, MasterEvent masterEvent)
+    public void Setup(int getPoint, int totalPoint, int getBadge, int totalBadge, bool isInBreakTime, MasterEvent masterEvent)
     {
-        TailCall(Sekai.Result.EventResultRewardPanelViewBase.SetupInternal);
+        Result.EventResultRewardPanelViewBase.SetupInternal(/* … */);
+        return;
     }
 
 }

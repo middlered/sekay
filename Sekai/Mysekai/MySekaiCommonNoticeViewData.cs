@@ -8,6 +8,11 @@ class MySekaiCommonNoticeViewData
         TailCall(System.Object..ctor);
     }
 
+    public string get_AtlasName()
+    {
+        return Result();
+    }
+
     public string get_ImageAssetBundleName()
     {
         return Result();
@@ -41,6 +46,11 @@ class MySekaiCommonNoticeViewData
     public ColorEntry get_TextColor()
     {
         return Result();
+    }
+
+    public void set_AtlasName(string value)
+    {
+        TailCall(Unresolved);
     }
 
     public void set_ImageAssetBundleName(string value)

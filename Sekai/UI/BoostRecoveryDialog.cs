@@ -457,6 +457,7 @@ class BoostRecoveryDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B37;
@@ -488,18 +489,22 @@ class BoostRecoveryDialog
     B16:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B19:
+    B39:
         System.Math.Min(/* … */);
+        EventBreakTimeUtility.IsSetEventBreakTimeMaster(/* … */);
+        if (w0 == 0) goto B50;
+        EventBreakTimeUtility.IsEventBreakPointOverMaxValueWithTimeDecrease(/* … */);
+        if (w0 == 0) goto B50;
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
     B21:
         _ = ScreenManager.Instance;
         UnresolvedCall();
-        goto B33;
+        goto B47;
 
     B22:
         if (x0 == 0) goto B37;
@@ -514,11 +519,44 @@ class BoostRecoveryDialog
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
         if (x21 == 0) goto B37;
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B30:
+    B42:
         System.Math.Min(/* … */);
+        EventBreakTimeUtility.IsSetEventBreakTimeMaster(/* … */);
+        if (w0 == 0) goto B53;
+        EventBreakTimeUtility.IsEventBreakPointOverMaxValueWithTimeDecrease(/* … */);
+        if (w0 == 0) goto B53;
+        if (w8 != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+
+    B47:
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B37;
+        ScreenManager.Show2ButtonDialog<object>(/* … */);
+        if (x0 == 0) goto B37;
+        TailCall(Sekai.UI.BreakRecommendedLiveBoostRecoverConfirmDialog.Initialize);
+
+    B36:
+        return;
+
+    B50:
+        if (w8 != 0) goto B52;
+        UnresolvedCall();
+
+    B52:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        goto B33;
+
+    B53:
         if (w8 != 0) goto B32;
         UnresolvedCall();
 
@@ -534,9 +572,6 @@ class BoostRecoveryDialog
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B37;
         TailCall(Sekai.LiveBoostRecoverConfirmDialog.Initialize);
-
-    B36:
-        return;
 
     B37:
         UnresolvedCall();

@@ -213,7 +213,7 @@ class PlayerAvatarUseTimelineFixtureState
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x2
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.get_UserId x2
         // Async call: Sekai.Mysekai.PlayerAvatarUseTimelineFixtureState.get_IsMine x1
-        // Async call: Sekai.Mysekai.PlayerAvatarUseTimelineFixtureState.<>c__DisplayClass51_0..ctor x1
+        // Async call: Sekai.Mysekai.PlayerAvatarUseTimelineFixtureState.<>c__DisplayClass53_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Concat x1
         // Async call: System.String.op_Equality x1
@@ -493,19 +493,32 @@ class PlayerAvatarUseTimelineFixtureState
 
     private void PlayFixtureTimelineFinally()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B50:
         Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
         Mysekai.PlayerAvatarUseTimelineFixtureState.DisposeSound(/* … */);
-        if (w8 != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
         UnresolvedCall();
 
-    B4:
-        if (x21 == 0) goto B45;
+    B52:
+        if (x8 == 0) goto B56;
+        if (w8 != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        AssetBundleUtility.UnloadAssetBundle(/* … */);
+        UnresolvedCall();
+
+    B56:
+        if (w8 != 0) goto B57;
+        UnresolvedCall();
+
+    B57:
+        if (x20 == 0) goto B45;
         if (x8 == 0) goto B45;
         Mysekai.PlayerAvatarView.PlayAnimation(/* … */);
         if (x0 == 0) goto B45;
@@ -940,22 +953,23 @@ class PlayerAvatarUseTimelineFixtureState
 
     private UniTask SetupPlayFixtureTimelineAsync(string timelineAssetBundleName, string timelineFileName, CancellationToken ct)
     {
-        // Async MoveNext: 1464 bytes, 81 blocks, 26 conditional branches.
+        // Async MoveNext: 1860 bytes, 99 blocks, 31 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate x1
-        // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAssetAsync<object> x1
+        // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsync x1
         // Async call: Sekai.Mysekai.FixtureController.get_ViewObject x1
         // Async call: Sekai.Mysekai.PlayerAvatarUseTimelineFixtureState.LoadSound x1
+        // Async call: Sekai.Mysekai.PlayerAvatarUseTimelineFixtureState.UnloadExistingAssetBundle x2
         // Async call: Sekai.Mysekai.Timeline.PlayerFixtureTimelineView.BindFixture x1
         // Async call: Sekai.Mysekai.Timeline.PlayerFixtureTimelineView.BindPlayer x1
         // Async call: Sekai.Mysekai.Timeline.PlayerFixtureTimelineView.CollectSeBundle x1
         // Async call: Sekai.Mysekai.Timeline.PlayerFixtureTimelineView.Setup x1
-        // Async call: System.Exception..ctor x1
-        // Async call: System.String.Concat x1
+        // Async call: System.Exception..ctor x2
+        // Async call: System.String.Concat x2
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: UnityEngine.GameObject.TryGetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1476 bytes total.
+        // Generated implementations: 2, 1872 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1055,6 +1069,24 @@ class PlayerAvatarUseTimelineFixtureState
         return Result();
     }
 
+    private void UnloadExistingAssetBundle()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B6;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        AssetBundleUtility.UnloadAssetBundle(/* … */);
+        TailCall(Unresolved);
+
+    B6:
+        return;
+    }
+
     public override void UpdateState()
     {
         return;
@@ -1113,7 +1145,7 @@ class PlayerAvatarUseTimelineFixtureState
         // Async MoveNext: 1440 bytes, 87 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.get_Position x1
-        // Async call: Sekai.Mysekai.PlayerAvatarUseTimelineFixtureState.<>c__DisplayClass55_0..ctor x1
+        // Async call: Sekai.Mysekai.PlayerAvatarUseTimelineFixtureState.<>c__DisplayClass57_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Transform.get_position x1

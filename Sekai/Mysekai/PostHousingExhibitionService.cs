@@ -89,9 +89,9 @@ class PostHousingExhibitionService
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: Sekai.Api.PostUserMysekaiHousingExhibitionEntryForRandomVisitApi..ctor x1
-        // Async call: Sekai.Mysekai.PostHousingExhibitionService.<>c__DisplayClass0_0..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 1680 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

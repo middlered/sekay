@@ -15,11 +15,8 @@ class MysekaiConvertFixtureSlotCellGaugeView
         UnresolvedCall();
         if (x20 == 0) goto B6;
         Mysekai.MysekaiConvertFixtureSlotView.DisposeImage(/* … */);
-        if (x20 == 0) goto B6;
         if (x0 == 0) goto B6;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B6;
-        UIPartsThumbnail.Unload(/* … */);
+        Mysekai.UIPartsMysekaiConvertItem.Dispose(/* … */);
         if (x0 == 0) goto B6;
         Mysekai.UIWaveGaugeAnimation.Dispose(/* … */);
         Extensions.TransformExtensions.DestroyAllChildren(/* … */);
@@ -41,12 +38,14 @@ class MysekaiConvertFixtureSlotCellGaugeView
 
     public UniTask PlayConvertStartAsync(MysekaiConvertFurnitureSlotModel slotModel)
     {
-        // Async MoveNext: 2252 bytes, 158 blocks, 57 conditional branches.
+        // Async MoveNext: 2288 bytes, 159 blocks, 58 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
-        // Async call: Sekai.Mysekai.MysekaiConvertFixtureSlotView.Setup x1
+        // Async call: Sekai.Mysekai.MysekaiConvertFixtureSlotView.SetupImage x1
+        // Async call: Sekai.Mysekai.MysekaiConvertFixtureSlotView.SetupSlotNumber x1
         // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotModel.SetupSlotState x2
+        // Async call: Sekai.Mysekai.UIPartsMysekaiConvertItem.Setup x1
         // Async call: Sekai.Mysekai.UIWaveGaugeAnimation.FadeInAsync x1
         // Async call: Sekai.Mysekai.UIWaveGaugeAnimation.Hide x1
         // Async call: Sekai.Mysekai.UIWaveGaugeAnimation.SetProgress x1
@@ -59,7 +58,7 @@ class MysekaiConvertFixtureSlotCellGaugeView
         // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x6
-        // Generated implementations: 2, 2264 bytes total.
+        // Generated implementations: 2, 2300 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -206,20 +205,23 @@ class MysekaiConvertFixtureSlotCellGaugeView
     public void Setup(MysekaiConvertFurnitureSlotModel slotModel, Action onSelected)
     {
         if (x1 == 0) goto B9;
+        if (x23 == 0) goto B9;
+        Mysekai.MysekaiConvertFixtureSlotView.SetupImage(/* … */);
+        Mysekai.MysekaiConvertFixtureSlotView.SetupSlotNumber(/* … */);
         if (x0 == 0) goto B9;
-        Mysekai.MysekaiConvertFixtureSlotView.Setup(/* … */);
+        Mysekai.UIPartsMysekaiConvertItem.Setup(/* … */);
         // cmp w8, #3
-        if (ArmCondition.HI) goto B8;
+        if (ArmCondition.HI) goto B14;
         TailJumpIndirect(x10);
         Mysekai.MysekaiConvertFixtureSlotCellGaugeView.SetupInLocked(/* … */);
-        goto B8;
+        goto B14;
         Mysekai.MysekaiConvertFixtureSlotCellGaugeView.SetupInReady(/* … */);
-        goto B8;
+        goto B14;
         Mysekai.MysekaiConvertFixtureSlotCellGaugeView.SetupInProcessing(/* … */);
-        goto B8;
+        goto B14;
         Mysekai.MysekaiConvertFixtureSlotCellGaugeView.SetupInComplete(/* … */);
 
-    B8:
+    B14:
         TailCall(Unresolved);
 
     B9:

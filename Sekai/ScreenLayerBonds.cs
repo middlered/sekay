@@ -11,34 +11,36 @@ class ScreenLayerBonds
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B12;
 
-    B2:
+    B10:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B3;
+        goto B8;
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+
+    B12:
+        UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
 
     B3:
         ScreenManager.GetBootData<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B9:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerBonds.<SetupLive2DAsync>d__25>(/* … */);
+        if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         return;
-
-    B6:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B7:
-        UnresolvedCall();
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B3;
 
     B8:
         UnresolvedCall();
@@ -429,14 +431,18 @@ class ScreenLayerBonds
     private IEnumerator SetupLive2DAsync(int mainId, int partnerId)
     {
         // Generated implementations: 8, 1400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerBonds.<SetupLive2DAsync>d__25>(/* … */);
+        if (x22 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
 }

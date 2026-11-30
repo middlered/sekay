@@ -815,6 +815,7 @@ class TileDataDictionary
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (w8 != 0) goto B4;
@@ -853,11 +854,6 @@ class TileDataDictionary
     B18:
         goto B22;
 
-    B19:
-        // cmp w28, w8
-        if (ArmCondition.HS) goto B50;
-        Mysekai.TileData.Clear(/* … */);
-
     B21:
 
     B22:
@@ -872,7 +868,7 @@ class TileDataDictionary
         if (w8 == 0) goto B30;
 
     B27:
-        if (x8 != 0) goto B31;
+        if (x8 != 0) goto B52;
         goto B49;
 
     B29:
@@ -883,35 +879,47 @@ class TileDataDictionary
         UnresolvedCall();
         if (x8 == 0) goto B49;
 
-    B31:
-        // cmp w28, w9
+    B52:
+        // cmp w20, w9
         if (ArmCondition.HS) goto B50;
         if (w8 == 0) goto B21;
-        if (x20 == 0) goto B49;
-        if (w8 != 0) goto B36;
+        if (x26 == 0) goto B49;
+        if (w8 != 0) goto B54;
         UnresolvedCall();
 
-    B36:
-        // cmp w28, w8
+    B54:
+        // cmp w20, w8
         if (ArmCondition.HS) goto B50;
         _ = Mysekai.TileData.IsExists;
         if (w0 == 0) goto B21;
-        if (x20 == 0) goto B49;
-        if (w8 != 0) goto B41;
+        if (x26 == 0) goto B49;
+        if (w8 != 0) goto B56;
         UnresolvedCall();
 
-    B41:
-        // cmp w28, w8
+    B56:
+        // cmp w20, w8
         if (ArmCondition.HS) goto B50;
         _ = Mysekai.TileData.UId;
-        if (x0 == 0) goto B49;
-        if (x8 == 0) goto B49;
-        // cmp w8, w9
-        if (ArmCondition.NE) goto B21;
-        if (x20 == 0) goto B49;
-        if (w8 != 0) goto B19;
+        if (w8 == 0) goto B60;
+        Mysekai.MysekaiUniqueID.op_Equality(/* … */);
+        if (w0 == 0) goto B21;
+        goto B61;
+
+    B60:
         UnresolvedCall();
-        goto B19;
+        Mysekai.MysekaiUniqueID.op_Equality(/* … */);
+        if (w0 == 0) goto B21;
+
+    B61:
+        if (x26 == 0) goto B49;
+        if (w8 != 0) goto B63;
+        UnresolvedCall();
+
+    B63:
+        // cmp w20, w8
+        if (ArmCondition.HS) goto B50;
+        Mysekai.TileData.Clear(/* … */);
+        goto B21;
 
     B48:
         return;

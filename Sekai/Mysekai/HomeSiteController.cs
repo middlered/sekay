@@ -203,12 +203,14 @@ class HomeSiteController
 
     public UniTask ExecuteNPCRandomFixtureAction()
     {
-        // Async MoveNext: 1344 bytes, 82 blocks, 36 conditional branches.
+        // Async MoveNext: 1140 bytes, 74 blocks, 31 conditional branches.
+        // Async call: Sekai.Mysekai.HomeSiteController.CalculateTargetActionCount x1
         // Async call: Sekai.Mysekai.HomeSiteController.CanExecuteNPCRandomFixtureAction x1
-        // Async call: Sekai.Mysekai.HomeSiteController.ExecuteFixtureActionsForCharacters x2
+        // Async call: Sekai.Mysekai.HomeSiteController.ExecuteFixtureActionsWithRetry x1
         // Async call: Sekai.Mysekai.HomeSiteController.GetVisibleHomeSiteCharacterIds x1
         // Async call: Sekai.Mysekai.HomeSiteController.ShuffleCharacterIds x1
-        // Generated implementations: 2, 1356 bytes total.
+        // Async call: Sekai.Mysekai.HomeSiteController.WaitForNPCInitialization x1
+        // Generated implementations: 2, 1152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -307,17 +309,19 @@ class HomeSiteController
 
     public UniTask Initialize(MysekaiSiteType mysekaiSiteType)
     {
-        // Async MoveNext: 1656 bytes, 92 blocks, 36 conditional branches.
+        // Async MoveNext: 1424 bytes, 88 blocks, 34 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
         // Async call: Sekai.Mysekai.FootSEController..ctor x1
+        // Async call: Sekai.Mysekai.HomeSiteController.ExecuteNPCRandomFixtureAction x1
+        // Async call: Sekai.Mysekai.HomeSiteController.SetupField x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel..ctor x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.Initialize x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.UpdateWalkableGridPositionList x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetGridDataAll x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 1668 bytes total.
+        // Generated implementations: 2, 1436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -336,13 +340,14 @@ class HomeSiteController
 
     public UniTask OnEnterSite()
     {
-        // Async MoveNext: 2128 bytes, 129 blocks, 50 conditional branches.
+        // Async MoveNext: 2024 bytes, 127 blocks, 49 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x1
         // Async call: Sekai.Mysekai.GameStateManager.ChangeState x1
         // Async call: Sekai.Mysekai.HomeSiteController.RegisterEvent x1
+        // Async call: Sekai.Mysekai.HomeSiteController.SetupBGM x1
         // Async call: Sekai.Mysekai.HomeSiteController.SetupFixtureCollisionEvent x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x1
         // Async call: Sekai.Mysekai.MysekaiMultiplayPlayerController.ShowOtherPlayers x1
@@ -351,7 +356,7 @@ class HomeSiteController
         // Async call: Sekai.Mysekai.ShowTweetsEvent..ctor x1
         // Async call: Sekai.Mysekai.Site.SiteManager.HideOtherSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 2140 bytes total.
+        // Generated implementations: 2, 2036 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1731,7 +1736,7 @@ class HomeSiteController
     private bool TryExecuteFixtureActionForCharacter(NPCAvatarPresenter character, HashSet<int> excludedCharacterIds)
     {
         // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1752,9 +1757,9 @@ class HomeSiteController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B78:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.HomeSiteController.<>c__DisplayClass39_0>(/* … */);
         if (x21 == 0) goto B64;
         UnresolvedCall();
         if (x0 == 0) goto B64;

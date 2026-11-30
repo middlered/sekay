@@ -21,13 +21,12 @@ class MultiLiveResultMemberScoreDetailPlayerCell
 
     private void FriendButtonProcessAsync(long targetUserId)
     {
-        // Async MoveNext: 1088 bytes, 70 blocks, 30 conditional branches.
-        // Async call: Sekai.FriendButtonForEachStatus.Refresh x1
-        // Async call: Sekai.FriendButtonForEachStatus.set_Enable x1
+        // Async MoveNext: 1036 bytes, 65 blocks, 26 conditional branches.
         // Async call: Sekai.FriendUtility.ExecuteForApprovalStatus x1
         // Async call: Sekai.FriendUtility.GetApprovalStatusTypeOf x2
+        // Async call: Sekai.MultiLiveResultMemberScoreDetailPlayerCell.UpdateFriendButtonStatus x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Generated implementations: 2, 1100 bytes total.
+        // Generated implementations: 2, 1048 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -102,8 +101,8 @@ class MultiLiveResultMemberScoreDetailPlayerCell
 
     public void Setup(MultiLiveResultMemberScoreDetailPlayerCell.ViewData data, bool disconnected, Action<long> onPushedOpenProfileButton)
     {
-        // Generated implementations: 4, 912 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 744 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B216;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -111,9 +110,9 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B216:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MultiLiveResultMemberScoreDetailPlayerCell.<>c__DisplayClass28_0>(/* … */);
         if (x20 == 0) goto B80;
         UnresolvedCall();
         UnresolvedCall();

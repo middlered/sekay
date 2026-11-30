@@ -164,13 +164,12 @@ class RankLiveFrontView
         UnresolvedCall();
         CallConstructor<CP.Tween.Callback>(/* … */);
         CP.DelayCall.Reserve(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B8:
+    B11:
         Live.RankLive.RankLiveFrontView.UpdateDiffScoreColor(/* … */);
-        if (x0 == 0) goto B6;
-        _ = Live.MusicInfoView.AnimationDurationSec;
+        if (x8 == 0) goto B6;
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         TailCall(DG.Tweening.DOVirtual.DelayedCall);

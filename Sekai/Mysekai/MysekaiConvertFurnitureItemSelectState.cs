@@ -12,9 +12,8 @@ class MysekaiConvertFurnitureItemSelectState
 
     public void Dispose()
     {
-        if (x20 == 0) goto B3;
-        UnresolvedCall();
-        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        Mysekai.MysekaiConvertFurnitureItemSelectView.Dispose(/* … */);
         TailCall(Unresolved);
 
     B3:
@@ -32,18 +31,19 @@ class MysekaiConvertFurnitureItemSelectState
 
     public void OnEnter()
     {
-        TailCall(Sekai.Mysekai.MysekaiConvertFurnitureItemSelectState.SetupItemSelectView);
+        if (x0 == 0) goto B4;
+        Mysekai.MysekaiConvertFurnitureItemSelectView.Refresh(/* … */);
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.Mysekai.MysekaiConvertFurnitureItemSelectView.Show);
+
+    B4:
+        UnresolvedCall();
     }
 
     public void OnExit()
     {
-        if (x19 == 0) goto B5;
         if (x0 == 0) goto B5;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B5;
-        UnityEngine.CanvasGroup.set_interactable(/* … */);
-        if (x0 == 0) goto B5;
-        TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
+        TailCall(Sekai.Mysekai.MysekaiConvertFurnitureItemSelectView.Hide);
 
     B5:
         UnresolvedCall();
@@ -74,13 +74,8 @@ class MysekaiConvertFurnitureItemSelectState
     {
         if (x0 == 0) goto B6;
         Mysekai.MysekaiConvertFurnitureItemSelectView.Refresh(/* … */);
-        if (x19 == 0) goto B6;
         if (x0 == 0) goto B6;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B6;
-        UnityEngine.CanvasGroup.set_interactable(/* … */);
-        if (x0 == 0) goto B6;
-        TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
+        TailCall(Sekai.Mysekai.MysekaiConvertFurnitureItemSelectView.Show);
 
     B6:
         UnresolvedCall();

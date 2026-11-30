@@ -27,9 +27,24 @@ class FixtureManager
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B13;
+        _ = Mysekai.FixtureController.UId;
+        if (w8 == 0) goto B23;
+        Mysekai.MysekaiUniqueID.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+
+    B12:
+        return;
+
+    B23:
+        UnresolvedCall();
+        Mysekai.MysekaiUniqueID.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B12;
+
+    B14:
         _ = Mysekai.FixtureController.UId;
         if (x0 == 0) goto B13;
         if (x21 == 0) goto B13;
@@ -41,8 +56,6 @@ class FixtureManager
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         _ = Mysekai.FixtureController.UId;
         Mysekai.FixtureManager.RemoveCachedFixture(/* … */);
-
-    B12:
         return;
 
     B13:
@@ -261,6 +274,83 @@ class FixtureManager
     B6:
         UnresolvedCall();
         TailCall(Sekai.Mysekai.FixtureFactory.CreateBlockFixtureViewManager);
+    }
+
+    public MysekaiUniqueID CreateUniqueId()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiUniqueID>(/* … */);
+        if (x20 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B18;
+        if (ArmCondition.NE) goto B3;
+        if (x8 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+
+    B9:
+        if (w8 == 0) goto B21;
+
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B11:
+        UnresolvedCall();
+
+    B12:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        CP.LogUtility.LogError(/* … */);
+        if (w8 == 0) goto B23;
+        if (w8 == 0) goto B24;
+
+    B16:
+        if (w8 == 0) goto B25;
+
+    B17:
+
+    B18:
+        return Result();
+
+    B19:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B20:
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+
+    B21:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        goto B12;
+
+    B23:
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
+
+    B24:
+        UnresolvedCall();
+        if (w8 != 0) goto B17;
+
+    B25:
+        UnresolvedCall();
+        goto B17;
+
+    B26:
+        UnresolvedCall();
     }
 
     public void DisposeAll()
@@ -1554,9 +1644,22 @@ class FixtureManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x19 == 0) goto B16;
+        _ = Mysekai.FixtureController.UId;
+        if (w8 == 0) goto B27;
+        Mysekai.MysekaiUniqueID.op_Inequality(/* … */);
+        if (w0 != 0) goto B17;
+        goto B11;
+
+    B27:
+        UnresolvedCall();
+        Mysekai.MysekaiUniqueID.op_Inequality(/* … */);
+        if (w0 == 0) goto B11;
+
+    B17:
         _ = Mysekai.FixtureController.UId;
         if (x0 == 0) goto B16;
         if (x21 == 0) goto B16;
@@ -1732,7 +1835,7 @@ class FixtureManager
 
     public void UpdateCutsceneAreaWithinGridAll(MysekaiSiteType siteType)
     {
-        // Generated implementations: 2, 448 bytes total.
+        // Generated implementations: 2, 456 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
@@ -1856,7 +1959,7 @@ class FixtureManager
 
     public void UpdateMotionAreaOverlapState(MysekaiSiteType siteType)
     {
-        // Generated implementations: 2, 448 bytes total.
+        // Generated implementations: 2, 456 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();

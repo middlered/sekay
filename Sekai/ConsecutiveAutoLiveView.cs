@@ -5,12 +5,12 @@ class ConsecutiveAutoLiveView
 {
     public ConsecutiveAutoLiveView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<LiveOutUIController>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
@@ -69,7 +69,7 @@ class ConsecutiveAutoLiveView
 
     public void Setup(Action onClickButton, Action onClickDialogResume, Action onClickDialogCancel, Camera baseCamera)
     {
-        // Generated implementations: 3, 640 bytes total.
+        // Generated implementations: 3, 764 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -291,7 +291,7 @@ class RankLivePointResult
 
     public UniTask StartAnimation(UserRankMatchPutResponseJson resultTierJson, UserRankMatchPutResponseJson bonusPointResultTierJson, RankLiveBonusPointResultJson bonusPointJson, CancellationToken token)
     {
-        // Async MoveNext: 7812 bytes, 526 blocks, 200 conditional branches.
+        // Async MoveNext: 7836 bytes, 526 blocks, 200 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x4
@@ -323,7 +323,7 @@ class RankLivePointResult
         // Async call: System.String.Format x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 3, 7924 bytes total.
+        // Generated implementations: 3, 7948 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -62,13 +62,8 @@ class MasterCardEpisodeModel
 
     public CardEpisodePartType get_CardEpisodePartType()
     {
-        if (x19 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-
-    B3:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        return Result();
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.MasterCardEpisode.get_CardEpisodePartType);
 
     B4:
         UnresolvedCall();

@@ -538,13 +538,13 @@ class ScreenLayerMasterLessonMaterialExchange
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B18:
+    B24:
         CP.LogUtility.LogError(/* … */);
         UnresolvedCall();
-        CallConstructor<ScreenLayerMasterLessonMaterialExchange.BootData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         return Result();
 
     B19:
@@ -978,8 +978,8 @@ class ScreenLayerMasterLessonMaterialExchange
 
     private void OnDecideExchangeCost(MasterMaterialExchange exchange, MasterMaterialExchangeCost cost, Vector2 scrollPosition)
     {
-        // Generated implementations: 2, 120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -988,9 +988,9 @@ class ScreenLayerMasterLessonMaterialExchange
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMasterLessonMaterialExchange.<>c__DisplayClass23_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
@@ -1281,8 +1281,8 @@ class ScreenLayerMasterLessonMaterialExchange
 
     private void ShowMultipleExchangeDialog(ExchangeShopCell.ViewData cellViewData, Action<int> onClickCancel)
     {
-        // Generated implementations: 2, 224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 220 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1291,9 +1291,9 @@ class ScreenLayerMasterLessonMaterialExchange
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMasterLessonMaterialExchange.<>c__DisplayClass19_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();

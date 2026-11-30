@@ -8,6 +8,46 @@ class ScreenLayerMysekaiHarvest
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
+    private void CheckAndNotifyMaxBreakPoint()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = Mysekai.HarvestUserDataManager.Instance;
+        if (x0 == 0) goto B16;
+        if (w8 != 0) goto B15;
+        _ = Mysekai.HarvestUserDataManager.Instance;
+        if (x0 == 0) goto B16;
+        if (w8 == 0) goto B8;
+        if (w8 != 0) goto B15;
+        goto B9;
+
+    B8:
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+
+    B9:
+        EventBreakTimeUtility.IsEventBreakPointOverMaxValueWithTimeDecrease(/* … */);
+        if (w0 == 0) goto B15;
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        UnityEngine.Object.FindObjectOfType<object>(/* … */);
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B15;
+        if (x19 == 0) goto B16;
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiNotice.NoticeEventBreakTimeMaxPoint);
+
+    B15:
+        return;
+
+    B16:
+        UnresolvedCall();
+    }
+
     public UniTask ClickHarvestButton(ToolDataModel selectToolData, MysekaiSiteHarvestFixtureType fixtureType, StaminaData staminaData, HarvestToolState harvestToolState = (HarvestToolState)3)
     {
         // Async MoveNext: 1140 bytes, 72 blocks, 32 conditional branches.
@@ -247,6 +287,7 @@ class ScreenLayerMysekaiHarvest
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        Mysekai.ScreenLayerMysekaiHarvest.CheckAndNotifyMaxBreakPoint(/* … */);
         if (x0 == 0) goto B9;
         Mysekai.SelectedToolView.Setup(/* … */);
         if (x0 == 0) goto B9;

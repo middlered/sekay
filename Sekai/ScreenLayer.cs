@@ -51,7 +51,16 @@ class ScreenLayer
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         if (x0 == 0) goto B10;
         CallIndirect(x9);
-        ScreenAlphaInOut.set_IncludeChild(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        if (w20 == 0) goto B17;
+        if (x0 == 0) goto B10;
+        UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+
+    B17:
         CallIndirect(x9);
         return Result();
 

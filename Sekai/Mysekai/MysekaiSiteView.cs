@@ -21,12 +21,12 @@ class MysekaiSiteView
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         if (x19 == 0) goto B8;
-        UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiUniqueID>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        Mysekai.FixtureManager.CreateUniqueId(/* … */);
         Mysekai.FixtureController.Setup(/* … */);
         if (x0 == 0) goto B9;
         _ = UnityEngine.GameObject.transform;
@@ -50,7 +50,7 @@ class MysekaiSiteView
 
     public UniTask<FixtureController> AddFixture(int fixtureId, int colorId, GridPosition axis, Direction dir, MysekaiLayoutType layoutType)
     {
-        // Async MoveNext: 800 bytes, 32 blocks, 10 conditional branches.
+        // Async MoveNext: 792 bytes, 31 blocks, 10 conditional branches.
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.AddFixture x1
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -73,9 +73,10 @@ class MysekaiSiteView
 
     public UniTask<FixtureController> CreateCanvasFixture(int fixtureId, int colorId, string assetBundleName, int cardId, bool isTraining, MysekaiLayoutType layoutType, CancellationToken token)
     {
-        // Async MoveNext: 788 bytes, 27 blocks, 8 conditional branches.
+        // Async MoveNext: 792 bytes, 30 blocks, 9 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.Mysekai.FixtureManager.CreateUniqueId x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateCanvasFixture x1
-        // Async call: Sekai.Mysekai.MysekaiUniqueID..ctor x1
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -129,9 +130,10 @@ class MysekaiSiteView
 
     public UniTask<FixtureController> CreateCustomizedBondsHonorFixture(int customFixtureId, int resourceId, int level, int wordID, HonorViewType honorViewType, int fixtureID, MysekaiLayoutType layoutType, CancellationToken token)
     {
-        // Async MoveNext: 784 bytes, 27 blocks, 8 conditional branches.
+        // Async MoveNext: 780 bytes, 30 blocks, 9 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.Mysekai.FixtureManager.CreateUniqueId x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateCustomizedBondsHonorFixture x1
-        // Async call: Sekai.Mysekai.MysekaiUniqueID..ctor x1
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -213,9 +215,10 @@ class MysekaiSiteView
 
     public UniTask<FixtureController> CreateCustomizedFixture(int fixtureId, int resourceId, int customFixtureId, MysekaiLayoutType layoutType, int attachFixtureAngle = 0, CancellationToken token)
     {
-        // Async MoveNext: 764 bytes, 27 blocks, 8 conditional branches.
+        // Async MoveNext: 796 bytes, 29 blocks, 9 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.Mysekai.FixtureManager.CreateUniqueId x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateCustomizedFixture x1
-        // Async call: Sekai.Mysekai.MysekaiUniqueID..ctor x1
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -237,9 +240,10 @@ class MysekaiSiteView
 
     public UniTask<FixtureController> CreateCustomizedHonorFixture(int customFixtureId, int resourceId, int honorLevel, int missionProgress, int fixtureID, MysekaiLayoutType layoutType, CancellationToken token)
     {
-        // Async MoveNext: 780 bytes, 27 blocks, 8 conditional branches.
+        // Async MoveNext: 776 bytes, 30 blocks, 9 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.Mysekai.FixtureManager.CreateUniqueId x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateCustomizedHonorFixture x1
-        // Async call: Sekai.Mysekai.MysekaiUniqueID..ctor x1
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -291,8 +295,8 @@ class MysekaiSiteView
 
     public UniTask<FixtureController> CreateCustomizedMusicRecordFixture(int recordId, int fixtureId, int customFixtureId, Nullable<int> musicAssetVariantId, MysekaiLayoutType layoutType, CancellationToken token)
     {
-        // Async MoveNext: 1360 bytes, 73 blocks, 20 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
+        // Async MoveNext: 1356 bytes, 76 blocks, 21 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Sekai.MasterDataManager.GetMasterMusicAll x1
         // Async call: Sekai.MasterDataManager.GetMasterMusicAssetVariant x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiMusicRecord x1
@@ -303,9 +307,9 @@ class MysekaiSiteView
         // Async call: Sekai.Mysekai.FixtureController.SetParent x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateCustomRecordJacketFixtureAsync x1
         // Async call: Sekai.Mysekai.FixtureManager.AddFixture x1
-        // Async call: Sekai.Mysekai.MysekaiUniqueID..ctor x1
+        // Async call: Sekai.Mysekai.FixtureManager.CreateUniqueId x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 2, 1452 bytes total.
+        // Generated implementations: 2, 1448 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -327,9 +331,10 @@ class MysekaiSiteView
 
     public UniTask<FixtureController> CreateCustomizedPhotoFixture(int fixtureID, int customFixtureId, string texturePath, int photoSeq, int photoFilmId, MysekaiLayoutType layoutType, CancellationToken token)
     {
-        // Async MoveNext: 780 bytes, 27 blocks, 8 conditional branches.
+        // Async MoveNext: 780 bytes, 30 blocks, 9 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.Mysekai.FixtureManager.CreateUniqueId x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateCustomizedPhotoFixture x1
-        // Async call: Sekai.Mysekai.MysekaiUniqueID..ctor x1
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -409,9 +414,10 @@ class MysekaiSiteView
 
     public UniTask<FixtureController> CreateFixture(int fixtureId, int colorId, MysekaiLayoutType layoutType, CancellationToken ct)
     {
-        // Async MoveNext: 780 bytes, 26 blocks, 8 conditional branches.
+        // Async MoveNext: 772 bytes, 29 blocks, 9 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.Mysekai.FixtureManager.CreateUniqueId x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateFixture x1
-        // Async call: Sekai.Mysekai.MysekaiUniqueID..ctor x1
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -461,18 +467,15 @@ class MysekaiSiteView
     public IEnumerable<FixtureController> GetFixturesWithoutByType(MysekaiFixtureHandleType type)
     {
         // Generated implementations: 9, 1352 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiSiteView.<GetFixturesWithoutByType>d__54>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
+        _ = System.Environment.CurrentManagedThreadId;
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public Wall GetWall(MysekaiLayoutType layoutType)
@@ -1008,20 +1011,12 @@ class MysekaiSiteView
 
     public void SetupRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B8:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.RoomController>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B4;
         TailCall(Unresolved);
@@ -1128,17 +1123,18 @@ class MysekaiSiteView
 
     public UniTask<FixtureController> UpdateFixture(FixtureController current, int fixtureId, int colorId, MysekaiLayoutType layoutType, CancellationToken ct, bool putEffect = true)
     {
-        // Async MoveNext: 1008 bytes, 47 blocks, 14 conditional branches.
+        // Async MoveNext: 1004 bytes, 47 blocks, 14 conditional branches.
         // Async call: Sekai.Mysekai.FixtureController.AddObjectCollisionTarget x1
         // Async call: Sekai.Mysekai.FixtureController.GetGridPosition x1
+        // Async call: Sekai.Mysekai.FixtureController.PlayScaleAnimation x1
         // Async call: Sekai.Mysekai.FixtureController.SetVisible x1
+        // Async call: Sekai.Mysekai.FixtureController.ShowPutEffect x1
         // Async call: Sekai.Mysekai.FixtureController.get_FixtureDirection x1
         // Async call: Sekai.Mysekai.FixtureController.get_UId x1
         // Async call: Sekai.Mysekai.FixtureFactory.CreateFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.AddFixture x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.RemoveFixture x1
-        // Async call: Sekai.Mysekai.MysekaiSiteView.ShowPutEffect x1
-        // Generated implementations: 2, 1100 bytes total.
+        // Generated implementations: 2, 1096 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -59,14 +59,15 @@ class HarvestSiteResourceManager
 
     public UniTask Preload(CancellationToken ct)
     {
-        // Async MoveNext: 1584 bytes, 95 blocks, 39 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async MoveNext: 1624 bytes, 109 blocks, 45 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
+        // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x2
+        // Async call: Sekai.Mysekai.HarvestSiteResource..ctor x2
+        // Async call: Sekai.Mysekai.HarvestSiteResource.Load x2
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add x1
-        // Async call: System.Object..ctor x1
-        // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 1596 bytes total.
+        // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
+        // Generated implementations: 2, 1636 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -81,11 +82,12 @@ class HarvestSiteResourceManager
 
     public UniTask TryLoad(int siteId, CancellationToken ct)
     {
-        // Async MoveNext: 1324 bytes, 72 blocks, 32 conditional branches.
+        // Async MoveNext: 1144 bytes, 69 blocks, 30 conditional branches.
+        // Async call: Sekai.Mysekai.HarvestSiteResource..ctor x1
+        // Async call: Sekai.Mysekai.HarvestSiteResource.Load x1
+        // Async call: Sekai.Mysekai.HarvestSiteResourceManager.IsLoad x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 2, 1336 bytes total.
+        // Generated implementations: 2, 1156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

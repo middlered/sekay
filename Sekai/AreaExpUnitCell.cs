@@ -10,31 +10,26 @@ class AreaExpUnitCell
 
     private IEnumerator AbsoluteExpCore(Action onFinished)
     {
-        // Generated implementations: 8, 2068 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 2064 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<AreaExpUnitCell.<AbsoluteExpCore>d__21>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public void AbsorbExp(Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<AreaExpUnitCell.<AbsoluteExpCore>d__21>(/* … */);
-        if (x22 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x19 == 0) goto B5;
@@ -47,18 +42,14 @@ class AreaExpUnitCell
     private IEnumerator AnimateGauge()
     {
         // Generated implementations: 6, 648 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<AreaExpUnitCell.<AnimateGauge>d__23>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     private void ClearElements()
@@ -153,15 +144,15 @@ class AreaExpUnitCell
     public void Close(Action onFinished)
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<AreaExpUnitCell.<>c__DisplayClass24_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
@@ -181,13 +172,12 @@ class AreaExpUnitCell
         return;
 
     B3:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         UnresolvedCall();
-        CallConstructor<AreaExpUnitCell.<AnimateGauge>d__23>(/* … */);
-        if (x21 == 0) goto B7;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -198,13 +188,12 @@ class AreaExpUnitCell
 
     public void Play(Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<AreaExpUnitCell.<PlayCore>d__19>(/* … */);
-        if (x22 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x19 == 0) goto B5;
@@ -217,19 +206,15 @@ class AreaExpUnitCell
     private IEnumerator PlayCore(Action onFinished)
     {
         // Generated implementations: 7, 1228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<AreaExpUnitCell.<PlayCore>d__19>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public void Setup(AreaExpUnitCell.ViewData viewData)
@@ -289,13 +274,13 @@ class AreaExpUnitCell
         if (ArmCondition.NE) goto B25;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B33;
-        goto B27;
+        goto B34;
 
     B25:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B33;
 
-    B27:
+    B34:
         AreaExpUnitExpElement.Setup(/* … */);
         if (x0 == 0) goto B33;
         UnresolvedCall();

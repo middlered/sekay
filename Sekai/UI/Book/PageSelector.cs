@@ -10,7 +10,7 @@ class PageSelector
 
     private void Start()
     {
-        // Generated implementations: 1, 192 bytes total.
+        // Generated implementations: 1, 184 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

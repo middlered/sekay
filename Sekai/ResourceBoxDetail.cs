@@ -17,19 +17,23 @@ class ResourceBoxDetail
 
     B2:
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         MasterDataManager.GetMasterCostume3D(/* … */);
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B15;
         CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B9;
-        _ = MasterGameCharacter.Figure;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
 
-    B8:
+    B14:
+        CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+
+    B15:
         return;
 
     B9:

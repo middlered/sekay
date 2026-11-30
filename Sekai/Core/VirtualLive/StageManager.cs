@@ -1034,7 +1034,9 @@ class StageManager
     private void SetupMCStage(LivePerformanceManager livePerformanceManager, int musicId, StageObject stageObject)
     {
         // Generated implementations: 9, 284 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B293;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1076,21 +1078,18 @@ class StageManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B257;
+    B293:
+        if (x20 == 0) goto B257;
         Core.VirtualLive.LivePerformanceManager.GetLiveData(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B257;
-        if (w9 == 0) goto B6;
-        goto B8;
-
-    B6:
+        if (w9 != 0) goto B296;
         if (x0 == 0) goto B258;
         Core.VirtualLive.LivePerformanceData.GetPerformanceArray(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B258;
 
-    B8:
+    B296:
         goto B10;
 
     B9:
@@ -1098,17 +1097,17 @@ class StageManager
 
     B10:
         if (x8 == 0) goto B258;
-        // cmp w26, w9
+        // cmp w19, w9
         if (ArmCondition.GE) goto B23;
         if (x23 == 0) goto B258;
         System.String.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
         System.String.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B298;
         UnresolvedCall();
 
-    B17:
+    B298:
         AssetBundleUtility.LoadAsset<object>(/* … */);
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
@@ -1174,11 +1173,11 @@ class StageManager
 
     B44:
         UnresolvedCall();
-        goto B46;
+        goto B302;
 
     B45:
 
-    B46:
+    B302:
         CallIndirect(x8);
         if (x0 == 0) goto B258;
         CallIndirect(x9);
@@ -1202,7 +1201,7 @@ class StageManager
         UnresolvedCall();
 
     B55:
-        if (x23 != 0) goto B59;
+        if (x23 != 0) goto B303;
         if (w9 != 0) goto B58;
         UnresolvedCall();
 
@@ -1211,7 +1210,7 @@ class StageManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B59:
+    B303:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B258;
@@ -1224,11 +1223,11 @@ class StageManager
 
     B64:
         UnresolvedCall();
-        goto B66;
+        goto B305;
 
     B65:
 
-    B66:
+    B305:
         CallIndirect(x8);
         if (x0 == 0) goto B258;
         CallIndirect(x9);
@@ -1252,7 +1251,7 @@ class StageManager
         UnresolvedCall();
 
     B75:
-        if (x23 != 0) goto B79;
+        if (x23 != 0) goto B306;
         if (w9 != 0) goto B78;
         UnresolvedCall();
 
@@ -1261,7 +1260,7 @@ class StageManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B79:
+    B306:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B258;
@@ -1274,11 +1273,11 @@ class StageManager
 
     B84:
         UnresolvedCall();
-        goto B86;
+        goto B308;
 
     B85:
 
-    B86:
+    B308:
         CallIndirect(x8);
         if (x0 == 0) goto B258;
         CallIndirect(x9);
@@ -1302,7 +1301,7 @@ class StageManager
         UnresolvedCall();
 
     B95:
-        if (x23 != 0) goto B99;
+        if (x23 != 0) goto B309;
         if (w9 != 0) goto B98;
         UnresolvedCall();
 
@@ -1311,7 +1310,7 @@ class StageManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B99:
+    B309:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B258;
@@ -1324,11 +1323,11 @@ class StageManager
 
     B104:
         UnresolvedCall();
-        goto B106;
+        goto B311;
 
     B105:
 
-    B106:
+    B311:
         CallIndirect(x8);
         if (x0 == 0) goto B258;
         CallIndirect(x9);
@@ -1337,7 +1336,7 @@ class StageManager
         UnresolvedCall();
 
     B109:
-        if (x23 != 0) goto B113;
+        if (x23 != 0) goto B312;
         if (w9 != 0) goto B112;
         UnresolvedCall();
 
@@ -1346,7 +1345,7 @@ class StageManager
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B113:
+    B312:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B258;
@@ -1401,24 +1400,24 @@ class StageManager
         if (x0 == 0) goto B258;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B135:
+    B314:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B255;
         if ((w9 & (1UL << 0)) != 0) goto B139;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B140;
-        goto B141;
+        goto B315;
 
     B139:
-        if ((w9 & (1UL << 0)) != 0) goto B141;
+        if ((w9 & (1UL << 0)) != 0) goto B315;
 
     B140:
         UnresolvedCall();
 
-    B141:
+    B315:
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B261;
+        if (x20 == 0) goto B261;
         _ = UnityEngine.Playables.PlayableDirector.playableAsset;
         if (x0 == 0) goto B259;
         // cmp w11, w10
@@ -1448,8 +1447,8 @@ class StageManager
         UnresolvedCall();
         goto B264;
 
-    B154:
-        if (x21 == 0) goto B153;
+    B318:
+        if (x23 == 0) goto B153;
 
     B155:
         if (x9 == 0) goto B159;
@@ -1467,8 +1466,8 @@ class StageManager
 
     B161:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B222;
-        if (x21 == 0) goto B236;
+        if ((w0 & (1UL << 0)) == 0) goto B372;
+        if (x23 == 0) goto B237;
         if (x9 == 0) goto B167;
 
     B165:
@@ -1484,9 +1483,224 @@ class StageManager
 
     B169:
         CallIndirect(x8);
-        if (x0 == 0) goto B237;
-        UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B238;
+        UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
+        if (x0 == 0) goto B239;
+        if (x9 == 0) goto B325;
+
+    B323:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B326;
+        if (ArmCondition.NE) goto B323;
+
+    B325:
+        UnresolvedCall();
+        goto B327;
+
+    B326:
+
+    B327:
+        CallIndirect(x8);
+
+    B328:
+
+    B329:
+        if (x23 == 0) goto B360;
+        if (x9 == 0) goto B334;
+
+    B332:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B335;
+        if (ArmCondition.NE) goto B332;
+
+    B334:
+        UnresolvedCall();
+        goto B336;
+
+    B335:
+
+    B336:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B348;
+        if (x23 == 0) goto B361;
+        if (x9 == 0) goto B342;
+
+    B340:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B343;
+        if (ArmCondition.NE) goto B340;
+
+    B342:
+        UnresolvedCall();
+        goto B344;
+
+    B343:
+
+    B344:
+        CallIndirect(x8);
+        if (x22 == 0) goto B328;
+        if (x23 == 0) goto B362;
+        _ = UnityEngine.Timeline.TimelineClip.end;
+        _ = UnityEngine.Timeline.TimelineClip.end;
+        // fcmp d8, d0
+        if (ArmCondition.LE) goto B329;
+        goto B328;
+
+    B348:
+        if (x23 == 0) goto B356;
+
+    B349:
+        if (x9 == 0) goto B353;
+
+    B351:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B354;
+        if (ArmCondition.NE) goto B351;
+
+    B353:
+        UnresolvedCall();
+        goto B355;
+
+    B354:
+
+    B355:
+        CallIndirect(x8);
+
+    B356:
+        if (x0 != 0) goto B431;
+        // cmp w19, #0x17
+        if (ArmCondition.EQ) goto B318;
+        if (w19 == 0) goto B318;
+        goto B373;
+
+    B360:
+        UnresolvedCall();
+        goto B264;
+
+    B361:
+        UnresolvedCall();
+        goto B264;
+
+    B362:
+        UnresolvedCall();
+        goto B264;
+        goto B369;
+        goto B369;
+        goto B369;
+        goto B369;
+        goto B369;
+        goto B369;
+
+    B369:
+        // cmp w23, #1
+        if (ArmCondition.NE) goto B241;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x23 != 0) goto B349;
+        goto B356;
+
+    B372:
+
+    B373:
+        if (x23 == 0) goto B381;
+
+    B374:
+        if (x9 == 0) goto B378;
+
+    B376:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B379;
+        if (ArmCondition.NE) goto B376;
+
+    B378:
+        UnresolvedCall();
+        goto B380;
+
+    B379:
+
+    B380:
+        CallIndirect(x8);
+
+    B381:
+        if (x0 != 0) goto B461;
+        // cmp w19, #0x1c
+        if (ArmCondition.EQ) goto B384;
+        if (w19 != 0) goto B255;
+
+    B384:
+        if (x22 == 0) goto B386;
+        UnityEngine.Playables.PlayableDirector.RebuildGraph(/* … */);
+        _ = UnityEngine.Timeline.TimelineClip.end;
+        UnityEngine.Playables.PlayableDirector.set_time(/* … */);
+        UnityEngine.Playables.PlayableDirector.Evaluate(/* … */);
+
+    B386:
+        UnityEngine.Timeline.TimelineAsset.GetOutputTracks(/* … */);
+        if (x0 == 0) goto B263;
+        if (x9 == 0) goto B391;
+
+    B389:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B392;
+        if (ArmCondition.NE) goto B389;
+
+    B391:
+        UnresolvedCall();
+        goto B393;
+
+    B392:
+
+    B393:
+        CallIndirect(x8);
+        if (x0 != 0) goto B396;
+
+    B394:
+        UnresolvedCall();
+        goto B264;
+
+    B395:
+        if (x20 == 0) goto B394;
+
+    B396:
+        if (x9 == 0) goto B400;
+
+    B398:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B401;
+        if (ArmCondition.NE) goto B398;
+
+    B400:
+        UnresolvedCall();
+        goto B402;
+
+    B401:
+
+    B402:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B222;
+        if (x20 == 0) goto B236;
+        if (x9 == 0) goto B408;
+
+    B406:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B409;
+        if (ArmCondition.NE) goto B406;
+
+    B408:
+        UnresolvedCall();
+        goto B410;
+
+    B409:
+
+    B410:
+        CallIndirect(x8);
+        if (x0 == 0) goto B395;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B395;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B395;
+        UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
+        if (x0 == 0) goto B433;
         if (x9 == 0) goto B175;
 
     B173:
@@ -1550,7 +1764,7 @@ class StageManager
     B198:
         if (x21 == 0) goto B206;
 
-    B199:
+    B413:
         if (x9 == 0) goto B203;
 
     B201:
@@ -1568,11 +1782,26 @@ class StageManager
         CallIndirect(x8);
 
     B206:
-        if (x0 != 0) goto B239;
-        // cmp w23, #0x17
-        if (ArmCondition.EQ) goto B154;
-        if (w23 == 0) goto B154;
-        goto B223;
+        if (x0 != 0) goto B432;
+        // cmp w19, #0x23
+        if (ArmCondition.EQ) goto B416;
+        if (w19 != 0) goto B234;
+
+    B416:
+        if (x20 == 0) goto B395;
+        if (x8 == 0) goto B395;
+        // cmp w12, w11
+        if (ArmCondition.LO) goto B395;
+        // cmp x10, x9
+        if (ArmCondition.NE) goto B395;
+        if (x8 == 0) goto B438;
+        if (x8 == 0) goto B436;
+        if (x9 == 0) goto B437;
+        if (x9 == 0) goto B435;
+        if (x0 == 0) goto B434;
+        // cmp w8, #0
+        Core.VirtualLive.FarAvatarGroup.SetPenlightVisible(/* … */);
+        goto B395;
 
     B210:
         UnresolvedCall();
@@ -1585,27 +1814,27 @@ class StageManager
     B212:
         UnresolvedCall();
         goto B264;
-        goto B219;
-        goto B219;
-        goto B219;
-        goto B219;
-        goto B219;
-        goto B219;
+        goto B426;
+        goto B426;
+        goto B426;
+        goto B426;
+        goto B426;
+        goto B426;
 
-    B219:
-        // cmp w21, #1
-        if (ArmCondition.NE) goto B241;
+    B426:
+        // cmp w23, #1
+        if (ArmCondition.NE) goto B440;
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 != 0) goto B199;
+        if (x21 != 0) goto B413;
         goto B206;
 
     B222:
 
-    B223:
-        if (x21 == 0) goto B231;
+    B234:
+        if (x20 == 0) goto B231;
 
-    B224:
+    B427:
         if (x9 == 0) goto B228;
 
     B226:
@@ -1623,18 +1852,11 @@ class StageManager
         CallIndirect(x8);
 
     B231:
-        if (x0 != 0) goto B263;
-        // cmp w23, #0x1c
-        if (ArmCondition.EQ) goto B234;
-        if (w23 != 0) goto B255;
-
-    B234:
-        if (x20 == 0) goto B135;
-        UnityEngine.Playables.PlayableDirector.RebuildGraph(/* … */);
-        _ = UnityEngine.Timeline.TimelineClip.end;
-        UnityEngine.Playables.PlayableDirector.set_time(/* … */);
-        UnityEngine.Playables.PlayableDirector.Evaluate(/* … */);
-        goto B135;
+        if (x0 != 0) goto B462;
+        // cmp w19, #0x15
+        if (ArmCondition.EQ) goto B314;
+        if (w19 == 0) goto B314;
+        goto B255;
 
     B236:
         UnresolvedCall();
@@ -1652,9 +1874,56 @@ class StageManager
         UnresolvedCall();
         goto B264;
 
+    B431:
+        UnresolvedCall();
+        goto B264;
+
+    B432:
+        UnresolvedCall();
+        goto B264;
+
+    B433:
+        UnresolvedCall();
+        goto B264;
+
+    B434:
+        UnresolvedCall();
+        goto B264;
+
+    B435:
+        UnresolvedCall();
+        goto B264;
+
+    B436:
+        UnresolvedCall();
+        goto B264;
+
+    B437:
+        UnresolvedCall();
+        goto B264;
+
+    B438:
+        UnresolvedCall();
+        goto B264;
+
+    B440:
+        UnresolvedCall();
+        goto B459;
+
     B241:
         UnresolvedCall();
-        goto B252;
+        goto B454;
+        goto B458;
+        goto B458;
+        goto B458;
+        goto B458;
+        goto B458;
+        goto B458;
+        goto B458;
+        goto B458;
+        goto B458;
+        goto B458;
+        goto B458;
         goto B251;
         goto B251;
         goto B251;
@@ -1662,24 +1931,37 @@ class StageManager
         goto B251;
         goto B251;
         goto B251;
+        goto B458;
+        goto B458;
         goto B251;
         goto B251;
 
     B251:
 
-    B252:
-        // cmp w21, #1
-        if (ArmCondition.NE) goto B266;
+    B454:
+        // cmp w23, #1
+        if (ArmCondition.NE) goto B466;
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 != 0) goto B224;
+        if (x23 != 0) goto B374;
+        goto B381;
+        goto B458;
+
+    B458:
+
+    B459:
+        // cmp w23, #1
+        if (ArmCondition.NE) goto B464;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 != 0) goto B427;
         goto B231;
 
     B255:
 
     B256:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B265;
+        if (x19 != 0) goto B463;
 
     B257:
         return;
@@ -1703,59 +1985,77 @@ class StageManager
         UnresolvedCall();
         goto B264;
 
+    B461:
+        UnresolvedCall();
+        goto B264;
+
+    B462:
+        UnresolvedCall();
+        goto B264;
+
     B263:
         UnresolvedCall();
 
     B264:
 
-    B265:
-        UnresolvedCall();
+    B463:
         UnresolvedCall();
 
-    B266:
+    B464:
         UnresolvedCall();
-        goto B287;
-        goto B286;
-        goto B286;
-        goto B275;
-        goto B286;
-        goto B286;
-        goto B286;
-        goto B286;
-        goto B286;
+        goto B473;
+        UnresolvedCall();
 
-    B275:
-        goto B287;
-        goto B286;
+    B466:
+        UnresolvedCall();
+        goto B473;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
+        goto B472;
         goto B282;
+        goto B472;
         goto B282;
-        goto B286;
-        goto B286;
+
+    B472:
+
+    B473:
+        // cmp w23, #1
+        if (ArmCondition.NE) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B256;
+
+    B5:
+        goto B476;
+
+    B476:
+        UnresolvedCall();
+        goto B290;
         goto B282;
 
     B282:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B285;
+        if (ArmCondition.NE) goto B478;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x21 == 0) goto B132;
         UnresolvedCall();
 
-    B285:
-        UnresolvedCall();
-        goto B290;
-
-    B286:
-
-    B287:
-        // cmp w21, #1
-        if (ArmCondition.NE) goto B289;
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B256;
-
-    B289:
+    B478:
         UnresolvedCall();
 
     B290:

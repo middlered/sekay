@@ -15,68 +15,31 @@ class LiveMissionCell
         System.Int32.ToString(/* … */);
         if (x23 == 0) goto B41;
         CallIndirect(x9);
-        if (x23 == 0) goto B41;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
         if (x0 == 0) goto B41;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        // cmp w0, #0
-        // ccmp x8, #0, #4, ne
-        if (ArmCondition.EQ) goto B13;
-        if (x26 == 0) goto B41;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
+        _ = LiveMissionViewDataMap.NormalViewData;
+        if (x0 == 0) goto B48;
         if (x0 == 0) goto B41;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        _ = LiveMissionViewDataMap.NormalViewData;
         if (x23 == 0) goto B41;
-        // cmp w0, #0
         LiveMissionCellComponent.Setup(/* … */);
 
-    B13:
-        if (x23 == 0) goto B41;
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
+    B48:
         if (x0 == 0) goto B41;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B25;
-        if (x8 == 0) goto B25;
-        if (x26 == 0) goto B41;
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
+        _ = LiveMissionViewDataMap.PremiumViewData;
+        if (x0 == 0) goto B25;
         if (x0 == 0) goto B41;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        _ = LiveMissionViewDataMap.PremiumViewData;
         if (x23 == 0) goto B41;
-        // cmp w0, #0
         LiveMissionCellComponent.Setup(/* … */);
 
     B25:
         if (w19 == 0) goto B38;
-        if (x22 == 0) goto B41;
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
         if (x0 == 0) goto B41;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B38;
-        if (x8 == 0) goto B38;
-        if (x25 == 0) goto B41;
-        if ((w8 & (1UL << 0)) != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
+        _ = LiveMissionViewDataMap.MysekaiViewData;
+        if (x0 == 0) goto B38;
         if (x0 == 0) goto B41;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        _ = LiveMissionViewDataMap.MysekaiViewData;
         if (x22 == 0) goto B41;
-        // cmp w0, #0
         LiveMissionCellComponent.Setup(/* … */);
 
     B38:

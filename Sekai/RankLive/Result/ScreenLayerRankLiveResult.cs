@@ -319,8 +319,9 @@ class ScreenLayerRankLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 4220 bytes, 271 blocks, 104 conditional branches.
+        // Async MoveNext: 4260 bytes, 274 blocks, 105 conditional branches.
         // Async call: CP.LogUtility.LogException x1
+        // Async call: Sekai.EventBreakTimeController.Initialize x1
         // Async call: Sekai.RankLive.Realtime.LiveRankMatchController.DestroySelf x1
         // Async call: Sekai.RankLive.Realtime.LiveRankMatchController.get_Exist x1
         // Async call: Sekai.RankLive.Realtime.LiveRankMatchController.get_Instance x1
@@ -347,7 +348,7 @@ class ScreenLayerRankLiveResult
         // Async call: UnityEngine.Events.UnityEvent.AddListener x2
         // Async call: UnityEngine.Events.UnityEventBase.RemoveAllListeners x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 4, 4664 bytes total.
+        // Generated implementations: 4, 4704 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1079,9 +1080,9 @@ class ScreenLayerRankLiveResult
         CallConstructor<Result.ExpReward.Data>(/* … */);
         if (x0 == 0) goto B64;
         Result.ExpReward.SetData(/* … */);
-        if (x0 == 0) goto B63;
+        if (x0 == 0) goto B66;
         MasterEvent.IsPlayableEvent(/* … */);
-        if (w0 == 0) goto B63;
+        if (w0 == 0) goto B66;
         if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
 
@@ -1092,23 +1093,34 @@ class ScreenLayerRankLiveResult
         if (w0 == 0) goto B60;
 
     B58:
-        if (x10 != 0) goto B61;
+        if (x10 != 0) goto B65;
         goto B64;
 
     B60:
         if (x10 == 0) goto B64;
 
-    B61:
+    B65:
         UnresolvedCall();
         CallConstructor<Result.EventResult.Data>(/* … */);
         if (x0 == 0) goto B64;
         Result.EventResult.SetData(/* … */);
 
-    B63:
+    B66:
         RankLive.Result.ScreenLayerRankLiveResult.SetupResultCharacter3D(/* … */);
+        if (x0 == 0) goto B64;
+        EventBreakTimeController.HideGauge(/* … */);
         return;
 
     B64:
+        UnresolvedCall();
+    }
+
+    public void SetupEventBreakTimeGauge()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.EventBreakTimeController.Initialize);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -1290,6 +1302,26 @@ class ScreenLayerRankLiveResult
         Multiplay.MultiLiveUtility.ShowStampScreen(/* … */);
         UnresolvedCall();
         TailCall(Sekai.RankLive.Result.ScreenLayerRankLiveResult.UpdateStampPosition);
+    }
+
+    public void ShowDialogIfEventBreakPointMaxed()
+    {
+        if (x8 == 0) goto B2;
+        TailCall(Sekai.ScreenLayerLiveResultBase.ShowDialogIfEventBreakPointMaxed);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void ShowEventBreakTimeGauge()
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        // cmp w8, #0
+        TailCall(Sekai.EventBreakTimeController.ShowGaugeWithRefresh);
+
+    B3:
+        UnresolvedCall();
     }
 
     private UniTask StartPreProcess(CancellationToken ctx)
