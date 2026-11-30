@@ -83,7 +83,7 @@ jobs:
         if: needs.plan.outputs.reuse != 'true'
         with:
           repository: middlered/ipatool
-          ref: a2158771ee0c678e71c551f12f617804a58816a1
+          ref: c958401ae51ccb0d1976da03b9a5d42427cda3cf
           path: ipatool-src
           persist-credentials: false
       - uses: actions/setup-go@v6

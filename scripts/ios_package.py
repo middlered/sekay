@@ -46,19 +46,18 @@ def restore_session(directory):
 
 
 def download_ipa(encrypted, password, environment):
-    # CalledProcessError would include the keyring passphrase from the command line.
     status = subprocess.run(
         [
             "ipatool",
             "--non-interactive",
-            "--keychain-passphrase",
-            password,
+            "--keychain-passphrase-stdin",
             "download",
             "--app-id",
             "1489932710",
             "--output",
             str(encrypted),
         ],
+        input=password.encode("utf-8"),
         env=environment,
         check=False,
     ).returncode
