@@ -1,0 +1,103 @@
+// Sekai.JudgmentView
+namespace Sekai;
+
+class JudgmentView
+{
+    public JudgmentView()
+    {
+        TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    public void Excute(ValueTuple<NoteResult, NoteResultDescription> judgeInfo)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B12;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
+        if (w0 == 0) goto B11;
+        if (x0 == 0) goto B12;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x21 == 0) goto B12;
+        UnityEngine.SpriteRenderer.set_sprite(/* … */);
+        if (x0 == 0) goto B12;
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (x19 == 0) goto B12;
+        UnityEngine.Transform.set_localScale(/* … */);
+
+    B11:
+        return;
+
+    B12:
+        UnresolvedCall();
+    }
+
+    private void Start()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        return;
+
+    B10:
+        UnresolvedCall();
+    }
+
+    private void Update()
+    {
+        // fcmp s0, s1
+        if (ArmCondition.LE) goto B6;
+        if (x0 == 0) goto B11;
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (x19 == 0) goto B11;
+        TailCall(UnityEngine.Transform.set_localScale);
+
+    B6:
+        // fcmp s0, s8
+        // fcmp s0, #0.0
+        if (x0 == 0) goto B11;
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (x20 == 0) goto B11;
+        UnityEngine.Transform.set_localScale(/* … */);
+        _ = UnityEngine.Time.deltaTime;
+        return;
+
+    B11:
+        UnresolvedCall();
+    }
+
+}

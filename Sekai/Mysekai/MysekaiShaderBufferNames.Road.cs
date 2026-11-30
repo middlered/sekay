@@ -1,0 +1,23 @@
+// Sekai.Mysekai.MysekaiShaderBufferNames.Road
+namespace Sekai.Mysekai;
+
+class MysekaiShaderBufferNames.Road
+{
+    static Road()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        UnityEngine.Shader.PropertyToID(/* … */);
+        return Result();
+    }
+
+}

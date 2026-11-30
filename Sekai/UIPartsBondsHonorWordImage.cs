@@ -1,0 +1,219 @@
+// Sekai.UIPartsBondsHonorWordImage
+namespace Sekai;
+
+class UIPartsBondsHonorWordImage
+{
+    public UIPartsBondsHonorWordImage()
+    {
+        TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    public void ChangeRarity(int rarity)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+
+    B2:
+        if (x8 != 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x8 == 0) goto B8;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+
+    B8:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    public void KillIfLoading()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B5;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B6;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+
+    B5:
+        TailCall(Unresolved);
+
+    B6:
+        UnresolvedCall();
+    }
+
+    private IEnumerator LoadAsync()
+    {
+        // Generated implementations: 7, 860 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void Release()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+
+    B2:
+        if (x8 != 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x8 == 0) goto B8;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+
+    B8:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w8 == 0) goto B10;
+        TailCall(UnityEngine.Object.Destroy);
+
+    B10:
+        UnresolvedCall();
+        TailCall(UnityEngine.Object.Destroy);
+
+    B11:
+        UnresolvedCall();
+    }
+
+    public void SetScale(UIPartsHonorImage.Size sizeType)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        HonorUtility.GetScaleFactorValue(/* … */);
+        if (x20 == 0) goto B8;
+        TailCall(UnityEngine.Transform.set_localScale);
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public void SetSlot(HonorSlot slotType)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        HonorUtility.GetSlotSize(/* … */);
+        if (x21 != 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        HonorUtility.GetSlotSize(/* … */);
+        if (x21 == 0) goto B8;
+
+    B6:
+        UnityEngine.RectTransform.set_sizeDelta(/* … */);
+        HonorUtility.GetFrameSpriteName(/* … */);
+        if (x20 == 0) goto B8;
+        TailCall(Sekai.AtlasImage.set_SpriteName);
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public void Setup(MasterBondsHonorWord bondsHonorWord, HonorSlot honorSlot, int rarity)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B12;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UIPartsBondsHonorWordImage.SetSlot(/* … */);
+        UIPartsBondsHonorWordImage.SetScale(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x8 == 0) goto B8;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+
+    B8:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    public HonorUtility.HonorGroupData get_GroupData()
+    {
+        return Result();
+    }
+
+    private void set_GroupData(HonorUtility.HonorGroupData value)
+    {
+        TailCall(Unresolved);
+    }
+
+}

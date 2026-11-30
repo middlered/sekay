@@ -1,0 +1,103 @@
+// Sekai.Mysekai.HUD.WallGridModel
+namespace Sekai.Mysekai.HUD;
+
+class WallGridModel
+{
+    public WallGridModel(GridBound bound)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x8 == 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B9;
+
+    B5:
+        // cmp x27, x9
+        if (ArmCondition.GE) goto B10;
+        UnresolvedCall();
+        CallConstructor<Mysekai.HUD.Grid2DModel>(/* … */);
+        if (x28 == 0) goto B9;
+        // cmp x27, x8
+        if (ArmCondition.HS) goto B11;
+        UnresolvedCall();
+        if (x8 != 0) goto B5;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        return Result();
+
+    B11:
+        UnresolvedCall();
+    }
+
+    public Grid2DModel GetModel(GridType type)
+    {
+        // cmp w8, #3
+        if (ArmCondition.HI) goto B16;
+        TailJumpIndirect(x10);
+        if (x8 == 0) goto B14;
+        if (w9 == 0) goto B15;
+        return Result();
+        if (x8 == 0) goto B14;
+        // cmp w9, #2
+        if (ArmCondition.LS) goto B15;
+        return Result();
+        if (x8 == 0) goto B14;
+        // tst w9, #0xfffffffe
+        if (ArmCondition.EQ) goto B15;
+        return Result();
+        if (x8 == 0) goto B14;
+        // tst w9, #0xfffffffc
+        if (ArmCondition.EQ) goto B15;
+        return Result();
+
+    B14:
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public void ResetFill()
+    {
+        if (x19 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B6;
+
+    B3:
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        Mysekai.HUD.Grid2DFillDataTable.ResetFill(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B3;
+
+    B6:
+        return;
+
+    B7:
+        UnresolvedCall();
+    }
+
+}

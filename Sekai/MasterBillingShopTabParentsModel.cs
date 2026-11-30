@@ -1,0 +1,43 @@
+// Sekai.MasterBillingShopTabParentsModel
+namespace Sekai;
+
+class MasterBillingShopTabParentsModel
+{
+    public MasterBillingShopTabParentsModel(MasterBillingShopTabParents master)
+    {
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B2;
+        TailCall(Unresolved);
+
+    B2:
+        return Result();
+    }
+
+    public int get_Id()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public string get_Name()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public int get_Seq()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
+    }
+
+}

@@ -1,0 +1,507 @@
+// Sekai.APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
+namespace Sekai;
+
+class APICore<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>
+{
+    public APICore(string api, APICoreParam.Method method, A request)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CallConstructor<APICoreParam>(/* … */);
+        // cmp w8, #0
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<CP.UnityWebRequestClient>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B4;
+        return Result();
+
+    B4:
+        UnresolvedCall();
+    }
+
+    protected void CallBackReponse(ClientErrorResponse errorResponse)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w22, #0x10
+        if (ArmCondition.NE) goto B4;
+        UnresolvedCall();
+        CallConstructor<APIResult>(/* … */);
+        UnresolvedCall();
+        goto B5;
+
+    B4:
+        UnresolvedCall();
+        CallConstructor<APIResult>(/* … */);
+        UnresolvedCall();
+
+    B5:
+        UnresolvedCall();
+        if (x8 == 0) goto B8;
+        UnresolvedCall();
+        if (x8 == 0) goto B9;
+        TailJumpIndirect(x3);
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
+    protected void Completed()
+    {
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B3;
+        UnresolvedCall();
+        if (x8 == 0) goto B4;
+        TailJumpIndirect(x3);
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+    }
+
+    public T ConvertResponse<T>(UnityWebRequestClient httpClient, bool isUnarchiveFlg = true)
+    {
+        if (x8 != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        _ = UnityEngine.Time.realtimeSinceStartup;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        System.Type.GetTypeFromHandle(/* … */);
+        System.Type.GetTypeFromHandle(/* … */);
+        System.Type.op_Equality(/* … */);
+        if (w0 != 0) goto B13;
+        if (x25 == 0) goto B21;
+        _ = CP.UnityWebRequestClient.ResponseBytes;
+        if (x0 == 0) goto B13;
+        if (x8 == 0) goto B13;
+        if (w24 == 0) goto B15;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B21;
+        CP.FastAESCrypt.DecryptBytes(/* … */);
+        CP.BinarySerializer.Deserialize<__Il2CppFullySharedGenericType>(/* … */);
+        goto B18;
+
+    B13:
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B20;
+        TailCall(Unresolved);
+
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        _ = UnityEngine.Time.realtimeSinceStartup;
+        UnresolvedCall();
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B20;
+        return Result();
+
+    B20:
+        UnresolvedCall();
+
+    B21:
+        UnresolvedCall();
+    }
+
+    private string GetUserExecuteLocationHeaderParam()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B14;
+        // cmp w8, #8
+        if (ArmCondition.NE) goto B7;
+
+    B6:
+        System.Enum.ToString(/* … */);
+        return Result();
+
+    B7:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B14;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B13;
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.HI) goto B13;
+        goto B6;
+
+    B13:
+        return Result();
+
+    B14:
+        UnresolvedCall();
+    }
+
+    public void OverwriteResponse(string url, B response, APIState resultState, HttpResult.Status httpState)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #0
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<APIResult>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<CP.UnityWebRequestClient>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B7;
+        CP.UnityWebRequestClient.Get(/* … */);
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        CP.HttpResult.SetStatus(/* … */);
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B8;
+        return;
+
+    B7:
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+    }
+
+    protected void PrepareReponse()
+    {
+        UnresolvedCall();
+        if (x8 == 0) goto B3;
+        UnresolvedCall();
+        if (x8 == 0) goto B4;
+        TailJumpIndirect(x3);
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+    }
+
+    public void ResetStatus()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(CP.UnityWebRequestClient.Reset);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public IEnumerator SendRequest(MonoBehaviour parentObj, bool isUnarchive)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public IEnumerator SendStubRequest(MonoBehaviour parentObj)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void SetCertificateHandler(CertificateHandler certificateHandler)
+    {
+        UnresolvedCall();
+        UnresolvedCall();
+        TailCall(Unresolved);
+    }
+
+    public void add_OnAPICallBackReponse(APICore<A, B>.OnAPIEventHandler value)
+    {
+        UnresolvedCall();
+        goto B3;
+
+    B1:
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x0, x22
+        if (ArmCondition.EQ) goto B8;
+
+    B3:
+        System.Delegate.Combine(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x23 == 0) goto B1;
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+        UnresolvedCall();
+
+    B8:
+        return;
+    }
+
+    public void add_OnAPICompleted(APICore<A, B>.OnAPIEventHandler value)
+    {
+        UnresolvedCall();
+        goto B3;
+
+    B1:
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x0, x22
+        if (ArmCondition.EQ) goto B8;
+
+    B3:
+        System.Delegate.Combine(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x23 == 0) goto B1;
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+        UnresolvedCall();
+
+    B8:
+        return;
+    }
+
+    public void add_OnAPIPreProcess(APICore<A, B>.OnAPIEventHandler value)
+    {
+        UnresolvedCall();
+        goto B3;
+
+    B1:
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x0, x22
+        if (ArmCondition.EQ) goto B8;
+
+    B3:
+        System.Delegate.Combine(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x23 == 0) goto B1;
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+        UnresolvedCall();
+
+    B8:
+        return;
+    }
+
+    public void add_OnAPIPrepareReponse(APICore<A, B>.OnAPIEventHandler value)
+    {
+        UnresolvedCall();
+        goto B3;
+
+    B1:
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x0, x22
+        if (ArmCondition.EQ) goto B8;
+
+    B3:
+        System.Delegate.Combine(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x23 == 0) goto B1;
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+        UnresolvedCall();
+
+    B8:
+        return;
+    }
+
+    public UnityWebRequestClient get_HttpInfo()
+    {
+        return Result();
+    }
+
+    public A get_Request()
+    {
+        UnresolvedCall();
+        TailCall(Unresolved);
+    }
+
+    public B get_Response()
+    {
+        UnresolvedCall();
+        TailCall(Unresolved);
+    }
+
+    public void remove_OnAPICallBackReponse(APICore<A, B>.OnAPIEventHandler value)
+    {
+        UnresolvedCall();
+        goto B3;
+
+    B1:
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x0, x22
+        if (ArmCondition.EQ) goto B8;
+
+    B3:
+        System.Delegate.Remove(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x23 == 0) goto B1;
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+        UnresolvedCall();
+
+    B8:
+        return;
+    }
+
+    public void remove_OnAPICompleted(APICore<A, B>.OnAPIEventHandler value)
+    {
+        UnresolvedCall();
+        goto B3;
+
+    B1:
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x0, x22
+        if (ArmCondition.EQ) goto B8;
+
+    B3:
+        System.Delegate.Remove(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x23 == 0) goto B1;
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+        UnresolvedCall();
+
+    B8:
+        return;
+    }
+
+    public void remove_OnAPIPreProcess(APICore<A, B>.OnAPIEventHandler value)
+    {
+        UnresolvedCall();
+        goto B3;
+
+    B1:
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x0, x22
+        if (ArmCondition.EQ) goto B8;
+
+    B3:
+        System.Delegate.Remove(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x23 == 0) goto B1;
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+        UnresolvedCall();
+
+    B8:
+        return;
+    }
+
+    public void remove_OnAPIPrepareReponse(APICore<A, B>.OnAPIEventHandler value)
+    {
+        UnresolvedCall();
+        goto B3;
+
+    B1:
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp x0, x22
+        if (ArmCondition.EQ) goto B8;
+
+    B3:
+        System.Delegate.Remove(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x23 == 0) goto B1;
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+        UnresolvedCall();
+
+    B8:
+        return;
+    }
+
+}

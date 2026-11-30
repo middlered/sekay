@@ -1,0 +1,109 @@
+// Sekai.Service.MysekaiBirthdayPartyGatherService
+namespace Sekai.Service;
+
+class MysekaiBirthdayPartyGatherService
+{
+    public MysekaiBirthdayPartyGatherService()
+    {
+        TailCall(System.Object..ctor);
+    }
+
+    private UniTask<UserBirthdayPartyGatherResponse> ExecuteAPI(UserBirthdayPartyGatherRequest request, CancellationToken ct)
+    {
+        // Async MoveNext: 1488 bytes, 76 blocks, 29 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
+        // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.APIExecutor.get_Instance x1
+        // Async call: Sekai.Api.PutUserMysekaiBirthdayPartyGatherApi..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Generated implementations: 3, 1600 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask<UserBirthdayPartyGatherResponse> ExecuteGather(MasterBirthdayParty[] birthdayParties, IReadOnlyList<MysekaiDropItemModel> gatherItems, CancellationToken ct)
+    {
+        // Async MoveNext: 2492 bytes, 99 blocks, 36 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: Sekai.ApiData.UserBirthdayPartyGatherRequest..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x6
+        // Async call: System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType> x1
+        // Async call: System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
+        // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
+        // Async call: System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
+        // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x2
+        // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
+        // Async call: System.Object..ctor x1
+        // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
+        // Generated implementations: 12, 4388 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private void OnFinishAPI(APICore<UserBirthdayPartyGatherRequest, UserBirthdayPartyGatherResponse> apiCore)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B10;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B10;
+        // cmp w8, #0x12
+        if (ArmCondition.NE) goto B9;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B10;
+        if (x21 == 0) goto B10;
+        UserDataManager.UpdateAll(/* … */);
+        return;
+
+    B9:
+        return;
+
+    B10:
+        UnresolvedCall();
+    }
+
+}

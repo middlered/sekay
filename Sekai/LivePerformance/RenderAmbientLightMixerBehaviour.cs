@@ -1,0 +1,109 @@
+// Sekai.LivePerformance.RenderAmbientLightMixerBehaviour
+namespace Sekai.LivePerformance;
+
+class RenderAmbientLightMixerBehaviour
+{
+    public RenderAmbientLightMixerBehaviour()
+    {
+        TailCall(UnityEngine.Playables.PlayableBehaviour..ctor);
+    }
+
+    public override void ProcessFrame(Playable playable, FrameData info, object playerData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x22 == 0) goto B5;
+        // cmp w11, w10
+        if (ArmCondition.HS) goto B8;
+
+    B5:
+        if (w8 == 0) goto B9;
+
+    B6:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+        goto B29;
+
+    B8:
+        // cmp x9, x8
+        if (w8 != 0) goto B6;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B29;
+
+    B10:
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.Playables.PlayableDirector.time;
+        if (x8 == 0) goto B30;
+        goto B14;
+
+    B13:
+        if (x8 == 0) goto B30;
+
+    B14:
+        // cmp w23, w9
+        if (ArmCondition.GE) goto B27;
+        if (x28 == 0) goto B30;
+        if (x8 == 0) goto B18;
+        // cmp w12, w11
+        if (ArmCondition.HS) goto B25;
+
+    B18:
+        if (w8 != 0) goto B20;
+
+    B19:
+        UnresolvedCall();
+
+    B20:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if (x24 == 0) goto B30;
+        UnityEngine.Playables.PlayableExtensions.GetInputWeight<__Il2CppFullySharedGenericStructType>(/* … */);
+        // fcmp s1, #0.0
+        if (ArmCondition.HI) goto B13;
+        if (x24 == 0) goto B30;
+        goto B13;
+
+    B25:
+        // cmp x10, x9
+        if (w8 != 0) goto B20;
+        goto B19;
+
+    B27:
+        if (x22 == 0) goto B30;
+
+    B29:
+        return;
+
+    B30:
+        UnresolvedCall();
+    }
+
+    public TimelineClip[] get_Clips()
+    {
+        return Result();
+    }
+
+    public PlayableDirector get_Director()
+    {
+        return Result();
+    }
+
+    public void set_Clips(TimelineClip[] value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_Director(PlayableDirector value)
+    {
+        TailCall(Unresolved);
+    }
+
+}

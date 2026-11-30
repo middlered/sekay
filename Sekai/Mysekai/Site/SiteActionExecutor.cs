@@ -1,0 +1,284 @@
+// Sekai.Mysekai.Site.SiteActionExecutor
+namespace Sekai.Mysekai.Site;
+
+class SiteActionExecutor
+{
+    public static UniTask FadeInMyRoomAsync(CancellationToken token, float fadeTime = 0.75)
+    {
+        // Async MoveNext: 1256 bytes, 68 blocks, 29 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.ScreenManager.FadeIn x1
+        // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: System.Action..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 4, 1288 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static UniTask FadeOutMyRoomAsync(CancellationToken token, float fadeTime = 0.25)
+    {
+        // Async MoveNext: 1272 bytes, 68 blocks, 29 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.ScreenManager.FadeOut x1
+        // Async call: Sekai.ScreenManager.get_Instance x1
+        // Async call: System.Action..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 4, 1304 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static bool IsNeedSiteExpansionAction(MysekaiSiteCategory siteCategory)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B44;
+        MasterDataManager.GetMasterMysekaiSites(/* … */);
+        if (x0 == 0) goto B44;
+        if (x9 == 0) goto B8;
+
+    B6:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.NE) goto B6;
+
+    B8:
+        UnresolvedCall();
+        goto B10;
+
+    B9:
+
+    B10:
+        CallIndirect(x8);
+        if (x0 == 0) goto B41;
+        goto B13;
+
+    B12:
+        if (x19 == 0) goto B41;
+
+    B13:
+        if (x9 == 0) goto B17;
+
+    B15:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.NE) goto B15;
+
+    B17:
+        UnresolvedCall();
+        goto B19;
+
+    B18:
+
+    B19:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B31;
+        if (x20 == 0) goto B42;
+        if (x9 == 0) goto B25;
+
+    B23:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.NE) goto B23;
+
+    B25:
+        UnresolvedCall();
+        goto B27;
+
+    B26:
+
+    B27:
+        CallIndirect(x8);
+        if (x0 == 0) goto B12;
+        Mysekai.Site.SiteActionExecutor.IsNeedSiteExpansionAction(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if (x21 != 0) goto B32;
+        goto B39;
+
+    B31:
+        if (x21 == 0) goto B39;
+
+    B32:
+        if (x9 == 0) goto B36;
+
+    B34:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.NE) goto B34;
+
+    B36:
+        UnresolvedCall();
+        goto B38;
+
+    B37:
+
+    B38:
+        CallIndirect(x8);
+
+    B39:
+        if (x20 != 0) goto B45;
+        return Result();
+
+    B41:
+        UnresolvedCall();
+        goto B43;
+
+    B42:
+        UnresolvedCall();
+
+    B43:
+
+    B44:
+        UnresolvedCall();
+
+    B45:
+        UnresolvedCall();
+        goto B49;
+        goto B49;
+        goto B49;
+        goto B49;
+
+    B49:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B53;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 != 0) goto B32;
+        goto B39;
+
+    B53:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public static bool IsNeedSiteExpansionAction(int siteId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
+        if (w0 == 0) goto B9;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B10;
+        Mysekai.MysekaiTopicsManager.HasTopic(/* … */);
+        if (w0 == 0) goto B9;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        Mysekai.MysekaiUtility.GetMysekaiRank(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B10;
+        Mysekai.MysekaiTopicsManager.GetUnlockMasterMysekaiSiteLevel(/* … */);
+        // cmp x0, #0
+
+    B9:
+        return Result();
+
+    B10:
+        UnresolvedCall();
+    }
+
+    public static UniTask<bool> PlaySiteExpansionCutSceneIfNeeded(int siteId)
+    {
+        // Async MoveNext: 3052 bytes, 179 blocks, 75 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.Mysekai.MysekaiRankUtility.OpenCurrentMysekaiSiteLevelReleaseDialogAsync x1
+        // Async call: Sekai.Mysekai.MysekaiTopicsManager.GetUnlockMasterMysekaiSiteLevel x1
+        // Async call: Sekai.Mysekai.MysekaiUtility.GetMysekaiRank x1
+        // Async call: Sekai.Mysekai.MysekaiUtility.PlayUnlockSiteLevelCutScene x1
+        // Async call: Sekai.Mysekai.Site.SiteActionExecutor.IsNeedSiteExpansionAction x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Threading.CancellationTokenSource..ctor x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x2
+        // Generated implementations: 3, 3276 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static UniTask RankUpMyRoomAction(int siteId, int level, CancellationToken token)
+    {
+        // Async MoveNext: 2816 bytes, 167 blocks, 74 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.Mysekai.GameStateManager.ChangeState x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
+        // Async call: Sekai.Mysekai.SiteLayoutLoader.ReloadPlayerLayoutDataAsync x1
+        // Async call: UnityEngine.Object.op_Equality x2
+        // Generated implementations: 2, 2828 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private static UniTask UpdateRoomView(MyRoomSiteController siteController, int level)
+    {
+        // Async MoveNext: 1312 bytes, 92 blocks, 37 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.Mysekai.FieldCamera.UpdatePosition x1
+        // Async call: Sekai.Mysekai.MyRoomSiteController.UpdateRoomView x1
+        // Async call: UnityEngine.Component.get_transform x2
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Async call: UnityEngine.Transform.LookAt x1
+        // Async call: UnityEngine.Transform.get_position x1
+        // Generated implementations: 2, 1324 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+}

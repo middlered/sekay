@@ -1,0 +1,309 @@
+// Sekai.Result.RankLiveScoreResult
+namespace Sekai.Result;
+
+class RankLiveScoreResult
+{
+    public RankLiveScoreResult()
+    {
+        TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    public UniTask PlayCountUp(CancellationToken token)
+    {
+        // Async MoveNext: 1288 bytes, 55 blocks, 19 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Sekai.RankLive.Result.RankLiveScoreResultSoundController.PlayResultCountUpLoopSe x1
+        // Async call: Sekai.RankLive.Result.RankLiveScoreResultSoundController.PlayResultCountUpStopSe x1
+        // Generated implementations: 2, 1300 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask PlayCountUpPlayerScore(CancellationToken token)
+    {
+        // Async MoveNext: 676 bytes, 29 blocks, 10 conditional branches.
+        // Async call: DG.Tweening.DOVirtual.Float x1
+        // Async call: DG.Tweening.TweenCallback<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: Sekai.TweenAwaiter.GetAwaiter x1
+        // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
+        // Generated implementations: 3, 792 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask PlayCountUpRivalScore(CancellationToken token)
+    {
+        // Async MoveNext: 676 bytes, 29 blocks, 10 conditional branches.
+        // Async call: DG.Tweening.DOVirtual.Float x1
+        // Async call: DG.Tweening.TweenCallback<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: Sekai.TweenAwaiter.GetAwaiter x1
+        // Async call: Sekai.TweenAwaiterExtention.ToAwaiter x1
+        // Generated implementations: 3, 792 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask PlayEndAnimation()
+    {
+        // Async MoveNext: 1168 bytes, 73 blocks, 33 conditional branches.
+        // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
+        // Async call: Sekai.UI.UITextureLoader.Unload x1
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 1180 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask PlayStartAnimation(CancellationToken token)
+    {
+        // Async MoveNext: 1044 bytes, 61 blocks, 28 conditional branches.
+        // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 1056 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask PlayUpAnimation(CancellationToken token)
+    {
+        // Async MoveNext: 1016 bytes, 60 blocks, 27 conditional branches.
+        // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
+        // Generated implementations: 2, 1028 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void SetData(RankLiveScoreResult.Data data)
+    {
+        UnresolvedCall();
+        if (x0 == 0) goto B3;
+        FillNumber.SetNumber(/* … */);
+        if (x0 == 0) goto B3;
+        FillNumber.SetNumber(/* … */);
+        Result.RankLiveScoreResult.SetupMusicInfo(/* … */);
+        TailCall(Sekai.Result.RankLiveScoreResult.SetupWinLoseText);
+
+    B3:
+        UnresolvedCall();
+    }
+
+    private void SetupMusicInfo()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B19;
+        if (x0 == 0) goto B19;
+        UIPartsMusicDifficulty.Setup(/* … */);
+        if (w8 == 0) goto B14;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B15;
+
+    B6:
+        if (x8 == 0) goto B19;
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        MusicUtility.GetJacketResourceInfo(/* … */);
+        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B17;
+
+    B11:
+        if (w8 == 0) goto B18;
+
+    B12:
+        if (x19 == 0) goto B19;
+
+    B13:
+        TailCall(Sekai.UI.UITextureLoader.Load);
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B6;
+
+    B15:
+        return;
+
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+
+    B18:
+        UnresolvedCall();
+        if (x19 != 0) goto B13;
+
+    B19:
+        UnresolvedCall();
+    }
+
+    private void SetupWinLoseText(RankLiveScoreResult.Data data)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B29;
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B12;
+        if (w8 != 0) goto B17;
+        if (x0 == 0) goto B29;
+        AtlasImage.set_SpriteName(/* … */);
+        if (x0 == 0) goto B29;
+        goto B14;
+
+    B9:
+        if (x0 == 0) goto B29;
+        AtlasImage.set_SpriteName(/* … */);
+        if (x0 == 0) goto B29;
+        goto B14;
+
+    B12:
+        if (x0 == 0) goto B29;
+        AtlasImage.set_SpriteName(/* … */);
+        if (x0 == 0) goto B29;
+
+    B14:
+        AtlasImage.set_SpriteName(/* … */);
+        if (x0 == 0) goto B29;
+        CallIndirect(x9);
+        if (x0 == 0) goto B29;
+        TailJumpIndirect(x2);
+
+    B17:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+
+    B19:
+        if (w8 == 0) goto B27;
+
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+
+    B21:
+        UnresolvedCall();
+
+    B22:
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        CP.LogUtility.LogError(/* … */);
+        return;
+
+    B25:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B26:
+        UnresolvedCall();
+        if (w8 != 0) goto B20;
+
+    B27:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        goto B22;
+
+    B29:
+        UnresolvedCall();
+    }
+
+    private void Unload()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if (w8 == 0) goto B6;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B7;
+
+    B3:
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.UI.UITextureLoader.Unload);
+
+    B5:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B3;
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
+    }
+
+}

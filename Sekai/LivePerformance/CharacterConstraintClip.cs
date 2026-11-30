@@ -1,0 +1,99 @@
+// Sekai.LivePerformance.CharacterConstraintClip
+namespace Sekai.LivePerformance;
+
+class CharacterConstraintClip
+{
+    public CharacterConstraintClip()
+    {
+        TailCall(UnityEngine.Playables.PlayableAsset..ctor);
+    }
+
+    public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(UnityEngine.Playables.Playable.Create);
+    }
+
+    public Transform GetConstraintTargetTransformFromExposedReference()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnityEngine.Playables.PlayableGraph.IsValid(/* … */);
+        if (w0 == 0) goto B4;
+        UnityEngine.Playables.PlayableGraph.GetResolver(/* … */);
+        TailCall(UnityEngine.ExposedReference<object>.Resolve);
+
+    B4:
+        return Result();
+    }
+
+    private void OnValidate()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnityEngine.Playables.PlayableGraph.IsValid(/* … */);
+        if (w0 != 0) goto B8;
+        if (w8 == 0) goto B9;
+
+    B6:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B7:
+        return;
+
+    B8:
+        UnityEngine.Playables.PlayableGraph.GetResolver(/* … */);
+        UnityEngine.ExposedReference<object>.Resolve(/* … */);
+        if (w8 != 0) goto B6;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+
+    B10:
+        if (x20 == 0) goto B12;
+        _ = UnityEngine.Object.name;
+        TailCall(Unresolved);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    public void SetConstraintTargetTransform(Transform constraintTargetTransform)
+    {
+        TailCall(Unresolved);
+    }
+
+    public Transform get_ConstraintTargetTransform()
+    {
+        return Result();
+    }
+
+    public string get_ConstraintTargetTransformName()
+    {
+        return Result();
+    }
+
+    public ClipCaps get_clipCaps()
+    {
+        return Result();
+    }
+
+}

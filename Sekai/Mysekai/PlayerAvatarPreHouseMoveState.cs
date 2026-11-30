@@ -1,0 +1,38 @@
+// Sekai.Mysekai.PlayerAvatarPreHouseMoveState
+namespace Sekai.Mysekai;
+
+class PlayerAvatarPreHouseMoveState
+{
+    public PlayerAvatarPreHouseMoveState(PlayerAvatarPresenter presenter, PlayerStateActionData data)
+    {
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public override void Initialize()
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Mysekai.PlayerAvatarView.SetVisible);
+
+    B3:
+        UnresolvedCall();
+    }
+
+    public override void UpdateState()
+    {
+        return;
+    }
+
+    public override PlayerActionState get_CurrentActionState()
+    {
+        return Result();
+    }
+
+}

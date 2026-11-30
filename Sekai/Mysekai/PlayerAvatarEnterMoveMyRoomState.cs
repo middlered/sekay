@@ -1,0 +1,104 @@
+// Sekai.Mysekai.PlayerAvatarEnterMoveMyRoomState
+namespace Sekai.Mysekai;
+
+class PlayerAvatarEnterMoveMyRoomState
+{
+    public PlayerAvatarEnterMoveMyRoomState(PlayerAvatarPresenter presenter, PlayerStateActionData data)
+    {
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    private UniTask EnableAvatar()
+    {
+        // Async MoveNext: 1488 bytes, 105 blocks, 42 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Sekai.Mysekai.GameStateManager.get_CurrentType x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.SetVisible x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Generated implementations: 2, 1500 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private string GetAnimationName()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        return Result();
+    }
+
+    public override void Initialize()
+    {
+        if (x0 == 0) goto B9;
+        Mysekai.PlayerStateActionData.SetInterceptFlag(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        if (x22 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public override void UpdateState()
+    {
+        // fcmp s8, s0
+        if (ArmCondition.PL) goto B2;
+        _ = UnityEngine.Time.deltaTime;
+
+    B2:
+        // fcmp s8, s0
+        if (ArmCondition.MI) goto B5;
+        if (x0 == 0) goto B6;
+        Mysekai.PlayerStateActionData.SetInterceptFlag(/* … */);
+
+    B5:
+        return;
+
+    B6:
+        UnresolvedCall();
+    }
+
+    public override PlayerActionState get_CurrentActionState()
+    {
+        return Result();
+    }
+
+}

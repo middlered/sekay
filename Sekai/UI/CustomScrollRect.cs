@@ -1,0 +1,370 @@
+// Sekai.UI.CustomScrollRect
+namespace Sekai.UI;
+
+class CustomScrollRect
+{
+    public CustomScrollRect()
+    {
+        TailCall(UnityEngine.UI.ScrollRect..ctor);
+    }
+
+    private bool CheckScrollableNeed(bool isVertical)
+    {
+        if (w1 == 0) goto B4;
+        if (x0 == 0) goto B7;
+        _ = UnityEngine.RectTransform.rect;
+        if (x0 == 0) goto B7;
+        _ = UnityEngine.RectTransform.rect;
+        // fcmp s8, s3
+        return Result();
+
+    B4:
+        if (x0 == 0) goto B7;
+        _ = UnityEngine.RectTransform.rect;
+        if (x0 == 0) goto B7;
+        _ = UnityEngine.RectTransform.rect;
+        // fcmp s8, s2
+        return Result();
+
+    B7:
+        UnresolvedCall();
+    }
+
+    public CustomScrollRect.ReachedEdgeData GetReachedEdge()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnityEngine.RectTransformUtility.CalculateRelativeRectTransformBounds(/* … */);
+        if (x0 == 0) goto B12;
+        _ = UnityEngine.RectTransform.rect;
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (w8 == 0) goto B8;
+        if (x20 == 0) goto B12;
+        // fcmp s1, s0
+        // fcmp s9, s0
+        goto B11;
+
+    B8:
+        if (w8 == 0) goto B11;
+        if (x20 == 0) goto B12;
+        // fcmp s8, s0
+        // fcmp s0, s1
+
+    B11:
+        return Result();
+
+    B12:
+        UnresolvedCall();
+    }
+
+    public override void LayoutComplete()
+    {
+        UnityEngine.UI.ScrollRect.LayoutComplete(/* … */);
+        TailCall(Sekai.UI.CustomScrollRect.SetMask);
+    }
+
+    public override void OnBeginDrag(PointerEventData eventData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w8 == 0) goto B4;
+        UI.CustomScrollRect.UpdateScrollableByAuto(/* … */);
+
+    B4:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        InputManager.EnableControledTouchCount(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if (w8 == 0) goto B10;
+
+    B7:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        InputManager.RegisterTouchControl(/* … */);
+        UnityEngine.UI.ScrollRect.OnBeginDrag(/* … */);
+        if (x8 == 0) goto B10;
+        TailJumpIndirect(x2);
+
+    B10:
+        return;
+
+    B11:
+        UnresolvedCall();
+    }
+
+    public override void OnDrag(PointerEventData eventData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B8;
+        InputManager.EnableTouchControl(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if (w8 == 0) goto B7;
+
+    B5:
+        UnityEngine.UI.ScrollRect.OnDrag(/* … */);
+        if (x8 == 0) goto B7;
+        TailJumpIndirect(x2);
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public override void OnEndDrag(PointerEventData eventData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        InputManager.EnableTouchControl(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        if (w8 == 0) goto B8;
+
+    B5:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        InputManager.ReleaseTouchControl(/* … */);
+        UnityEngine.UI.ScrollRect.OnEndDrag(/* … */);
+        if (x8 == 0) goto B8;
+        TailJumpIndirect(x2);
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
+    protected override void SetContentAnchoredPosition(Vector2 position)
+    {
+        UnityEngine.UI.ScrollRect.SetContentAnchoredPosition(/* … */);
+        TailCall(Sekai.UI.CustomScrollRect.SetMask);
+    }
+
+    public override void SetLayoutHorizontal()
+    {
+        UnityEngine.UI.ScrollRect.SetLayoutHorizontal(/* … */);
+        TailCall(Sekai.UI.CustomScrollRect.SetMask);
+    }
+
+    public override void SetLayoutVertical()
+    {
+        UnityEngine.UI.ScrollRect.SetLayoutVertical(/* … */);
+        TailCall(Sekai.UI.CustomScrollRect.SetMask);
+    }
+
+    private void SetMask()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B14;
+        UI.ScrollMask.SetMaskEnabled(/* … */);
+        if (w9 == 0) goto B10;
+        // cmp w8, #0
+        UI.CustomScrollRect.CheckScrollableNeed(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B12;
+
+    B9:
+        TailCall(Sekai.UI.CustomScrollRect.SetMaskByScroll);
+
+    B10:
+        if (w8 == 0) goto B9;
+        // cmp w8, #0
+        UI.CustomScrollRect.CheckScrollableNeed(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+
+    B12:
+        if (x0 == 0) goto B14;
+        UI.ScrollMask.ResetMaskPadding(/* … */);
+        TailCall(Sekai.UI.CustomScrollRect.SetMaskByScroll);
+
+    B14:
+        UnresolvedCall();
+    }
+
+    private void SetMaskByScroll()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UI.CustomScrollRect.CheckScrollableNeed(/* … */);
+        if (w0 == 0) goto B27;
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        goto B27;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B27;
+
+    B7:
+        UnresolvedCall();
+        if (x0 == 0) goto B28;
+        UnityEngine.RectTransform.GetWorldCorners(/* … */);
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        _ = ScreenManager.Instance;
+        if (x20 == 0) goto B28;
+        if (w8 == 0) goto B29;
+        if (x0 == 0) goto B28;
+        ScreenManager.WorldToScreenPoint(/* … */);
+        _ = ScreenManager.Instance;
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B29;
+        if (x0 == 0) goto B28;
+        ScreenManager.WorldToScreenPoint(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B28;
+        UnityEngine.RectTransform.GetWorldCorners(/* … */);
+        _ = ScreenManager.Instance;
+        if (x20 == 0) goto B28;
+        if (w8 == 0) goto B29;
+        if (x0 == 0) goto B28;
+        ScreenManager.WorldToScreenPoint(/* … */);
+        _ = ScreenManager.Instance;
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B29;
+        if (x0 == 0) goto B28;
+        ScreenManager.WorldToScreenPoint(/* … */);
+        if (w8 == 0) goto B24;
+        if (x0 == 0) goto B28;
+        TailCall(Sekai.UI.ScrollMask.SetMaskVertical);
+
+    B24:
+        if (w8 == 0) goto B27;
+        if (x0 == 0) goto B28;
+        TailCall(Sekai.UI.ScrollMask.SetMaskHorizontal);
+
+    B27:
+        return;
+
+    B28:
+        UnresolvedCall();
+
+    B29:
+        UnresolvedCall();
+    }
+
+    private void UpdateScrollableByAuto()
+    {
+        if (w8 == 0) goto B4;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.RectTransform.rect;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.RectTransform.rect;
+        // fcmp s8, s3
+
+    B4:
+        if (w8 == 0) goto B8;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.RectTransform.rect;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.RectTransform.rect;
+        // fcmp s8, s2
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public bool get_HasMask()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(UnityEngine.Object.op_Inequality);
+    }
+
+    public Vector2 get_MaskSoftness()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.UI.ScrollMask.get_MaskSoftness);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public bool get_Scrollable()
+    {
+        TailCall(Sekai.UI.CustomScrollRect.CheckScrollableNeed);
+    }
+
+    public float get_Velocity()
+    {
+        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B9;
+
+    B2:
+        // fcmp s1, s0
+        if (ArmCondition.LE) goto B4;
+        goto B7;
+
+    B4:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B9:
+        UnresolvedCall();
+        goto B2;
+    }
+
+}

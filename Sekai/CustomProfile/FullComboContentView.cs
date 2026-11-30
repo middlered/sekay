@@ -1,0 +1,345 @@
+// Sekai.CustomProfile.FullComboContentView
+namespace Sekai.CustomProfile;
+
+class FullComboContentView
+{
+    public FullComboContentView()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        TailCall(Sekai.CustomProfile.ProfileContentViewBase..ctor);
+    }
+
+    private bool IsMusicFullCombo(UserMusicResult result, MusicDifficulty difficulty)
+    {
+        if (x1 == 0) goto B6;
+        _ = UserMusicResult.MusicDifficulty;
+        // cmp w0, w20
+        if (ArmCondition.NE) goto B4;
+        if (w8 == 0) goto B5;
+        return Result();
+
+    B4:
+        return Result();
+
+    B5:
+        // cmp w8, #0
+        return Result();
+
+    B6:
+        UnresolvedCall();
+    }
+
+    public override void Release()
+    {
+        return;
+    }
+
+    public override void Setup(GetAnotherProfileResponse source)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B76;
+        if (x22 == 0) goto B13;
+        if (w8 == 0) goto B7;
+        if (x23 != 0) goto B11;
+        goto B8;
+
+    B7:
+        UnresolvedCall();
+        if (x23 != 0) goto B11;
+
+    B8:
+        if (w9 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B11:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B13;
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B14;
+
+    B13:
+
+    B14:
+        if (x21 == 0) goto B76;
+        CallIndirect(x9);
+        if (x22 == 0) goto B25;
+        if (w8 == 0) goto B19;
+        if (x23 != 0) goto B23;
+        goto B20;
+
+    B19:
+        UnresolvedCall();
+        if (x23 != 0) goto B23;
+
+    B20:
+        if (w9 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B23:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B25;
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B26;
+
+    B25:
+
+    B26:
+        if (x21 == 0) goto B76;
+        CallIndirect(x9);
+        if (x22 == 0) goto B37;
+        if (w8 == 0) goto B31;
+        if (x23 != 0) goto B35;
+        goto B32;
+
+    B31:
+        UnresolvedCall();
+        if (x23 != 0) goto B35;
+
+    B32:
+        if (w9 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B35:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B37;
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B38;
+
+    B37:
+
+    B38:
+        if (x21 == 0) goto B76;
+        CallIndirect(x9);
+        if (x22 == 0) goto B49;
+        if (w8 == 0) goto B43;
+        if (x23 != 0) goto B47;
+        goto B44;
+
+    B43:
+        UnresolvedCall();
+        if (x23 != 0) goto B47;
+
+    B44:
+        if (w9 != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B47:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B49;
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B50;
+
+    B49:
+
+    B50:
+        if (x21 == 0) goto B76;
+        CallIndirect(x9);
+        if (x22 == 0) goto B61;
+        if (w8 == 0) goto B55;
+        if (x23 != 0) goto B59;
+        goto B56;
+
+    B55:
+        UnresolvedCall();
+        if (x23 != 0) goto B59;
+
+    B56:
+        if (w9 != 0) goto B58;
+        UnresolvedCall();
+
+    B58:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B59:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B61;
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B62;
+
+    B61:
+
+    B62:
+        if (x21 == 0) goto B76;
+        CallIndirect(x9);
+        if (x20 == 0) goto B73;
+        if (w8 == 0) goto B67;
+        if (x22 != 0) goto B71;
+        goto B68;
+
+    B67:
+        UnresolvedCall();
+        if (x22 != 0) goto B71;
+
+    B68:
+        if (w9 != 0) goto B70;
+        UnresolvedCall();
+
+    B70:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B71:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B73;
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B74;
+
+    B73:
+
+    B74:
+        if (x21 == 0) goto B76;
+        CallIndirect(x9);
+        return;
+
+    B76:
+        UnresolvedCall();
+    }
+
+    public override void Setup(GetUserProfileResponse source)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B31;
+        UnresolvedCall();
+        if (x21 == 0) goto B31;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        CustomProfile.CustomProfileUtility.ExcludeLimitedTimeMusic(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x21 == 0) goto B8;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B9;
+
+    B8:
+
+    B9:
+        if (x22 == 0) goto B31;
+        CallIndirect(x9);
+        if (x21 == 0) goto B12;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B13;
+
+    B12:
+
+    B13:
+        if (x22 == 0) goto B31;
+        CallIndirect(x9);
+        if (x21 == 0) goto B16;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B17;
+
+    B16:
+
+    B17:
+        if (x22 == 0) goto B31;
+        CallIndirect(x9);
+        if (x21 == 0) goto B20;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B21;
+
+    B20:
+
+    B21:
+        if (x22 == 0) goto B31;
+        CallIndirect(x9);
+        if (x21 == 0) goto B24;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B25;
+
+    B24:
+
+    B25:
+        if (x22 == 0) goto B31;
+        CallIndirect(x9);
+        if (x21 == 0) goto B28;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
+        System.Int32.ToString(/* … */);
+        if (x0 != 0) goto B29;
+
+    B28:
+
+    B29:
+        if (x22 == 0) goto B31;
+        CallIndirect(x9);
+        return;
+
+    B31:
+        UnresolvedCall();
+    }
+
+    // Generated implementations without a unique parent method: 12.
+}

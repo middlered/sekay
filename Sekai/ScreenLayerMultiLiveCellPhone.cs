@@ -1,0 +1,601 @@
+// Sekai.ScreenLayerMultiLiveCellPhone
+namespace Sekai;
+
+class ScreenLayerMultiLiveCellPhone
+{
+    public ScreenLayerMultiLiveCellPhone()
+    {
+        TailCall(Sekai.ScreenLayerLiveCellPhoneBase..ctor);
+    }
+
+    private void AllContentDeactivate()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B40;
+        UnityEngine.Transform.GetEnumerator(/* … */);
+
+    B4:
+        if (x19 == 0) goto B35;
+        if (x9 == 0) goto B9;
+
+    B7:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.NE) goto B7;
+
+    B9:
+        UnresolvedCall();
+        goto B11;
+
+    B10:
+
+    B11:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B24;
+        if (x19 == 0) goto B36;
+        if (x9 == 0) goto B17;
+
+    B15:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.NE) goto B15;
+
+    B17:
+        UnresolvedCall();
+        goto B19;
+
+    B18:
+
+    B19:
+        CallIndirect(x8);
+        if (x0 == 0) goto B38;
+        // cmp w10, w9
+        if (ArmCondition.LO) goto B34;
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B37;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B4;
+
+    B24:
+        UnresolvedCall();
+        if (x0 == 0) goto B32;
+
+    B25:
+        if (x9 == 0) goto B29;
+
+    B27:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B30;
+        if (ArmCondition.NE) goto B27;
+
+    B29:
+        UnresolvedCall();
+        goto B31;
+
+    B30:
+
+    B31:
+        CallIndirect(x8);
+
+    B32:
+        if (x19 != 0) goto B41;
+        return;
+
+    B34:
+        UnresolvedCall();
+        goto B39;
+
+    B35:
+        UnresolvedCall();
+        goto B39;
+
+    B36:
+        UnresolvedCall();
+        goto B39;
+
+    B37:
+        UnresolvedCall();
+        goto B39;
+
+    B38:
+        UnresolvedCall();
+
+    B39:
+
+    B40:
+        UnresolvedCall();
+
+    B41:
+        UnresolvedCall();
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+
+    B47:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B51;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 != 0) goto B25;
+        goto B32;
+
+    B51:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public void DecideMusicShuffle(int musicId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B5;
+        MasterDataManager.GetMasterMusicAll(/* … */);
+        UnresolvedCall();
+        CallConstructor<MasterMusicAllModel>(/* … */);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.JacketContent.DecideMultiLiveMusicShuffle);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    public void InitializeJacketLiveType(LiveType liveType)
+    {
+        if (x8 == 0) goto B2;
+        return;
+
+    B2:
+        UnresolvedCall();
+    }
+
+    protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
+    {
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+    }
+
+    protected override void OnExitScene()
+    {
+        return;
+    }
+
+    protected override void OnExitStart()
+    {
+        return;
+    }
+
+    protected override void OnExited()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.SoloLiveTransitionEffectContent.Dispose);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    protected override void OnFinishStartAnimation()
+    {
+        return;
+    }
+
+    protected override void OnInitComponent()
+    {
+        return;
+    }
+
+    protected override void OnScreenStart()
+    {
+        return;
+    }
+
+    public override void OnWillExit()
+    {
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+    }
+
+    public UniTask PlayTransitionEffect(CancellationToken ct)
+    {
+        // Async MoveNext: 1140 bytes, 72 blocks, 31 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.SoloLiveTransitionEffectContent.PlayStartEffect x1
+        // Async call: Sekai.SoundManager.PlaySEOneShot x1
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 1152 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void SelectDifficulty(MusicDifficulty difficulty)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.DifficultySelectContent.SelectDifficulty);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void SetAllowedDifficulties(MusicDifficulty[] allowedDifficulties)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void SetMusicData(ScreenLayerMultiLiveCellPhone.MusicSelectData musicSelectData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B14;
+        if (x0 == 0) goto B14;
+        JacketContent.SetMusicData(/* … */);
+        if (x8 == 0) goto B14;
+        if (x0 == 0) goto B14;
+        MusicInfoContent.SetMusicData(/* … */);
+        if (x0 == 0) goto B14;
+        _ = MasterMusicAllModel.Id;
+        if (x21 == 0) goto B14;
+        DifficultySelectContent.Setup(/* … */);
+        ScreenLayerMultiLiveCellPhone.MusicSelectData.EnabledChangeVocal(/* … */);
+        UnresolvedCall();
+        CallConstructor<CommonButtonContent.EnableButtonInfo>(/* … */);
+        if (x0 == 0) goto B14;
+        CommonButtonContent.Setup(/* … */);
+        if (x8 == 0) goto B14;
+        if (x0 == 0) goto B14;
+        MultiMusicSelectButtonContent.SetMusicData(/* … */);
+        if (x8 == 0) goto B14;
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.MultiFinalConfirmButtonContent.SetMusicData);
+
+    B14:
+        UnresolvedCall();
+    }
+
+    public void SetupEmpty(MusicDifficulty difficulty)
+    {
+        if (x0 == 0) goto B7;
+        JacketContent.SetupEmpty(/* … */);
+        if (x0 == 0) goto B7;
+        MusicInfoContent.SetupEmpty(/* … */);
+        if (x0 == 0) goto B7;
+        DifficultySelectContent.SetupEmpty(/* … */);
+        if (x0 == 0) goto B7;
+        CommonButtonContent.SetupEmpty(/* … */);
+        if (x0 == 0) goto B7;
+        MultiMusicSelectButtonContent.ChangeEnableDecideButton(/* … */);
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.MultiFinalConfirmButtonContent.ChangeEnableDecideButton);
+
+    B7:
+        UnresolvedCall();
+    }
+
+    public void SetupFinalConfirm(int musicId, int vocalId, MusicDifficulty difficulty)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        ScreenLayerMultiLiveCellPhone.AllContentDeactivate(/* … */);
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B23;
+        UnityEngine.Transform.SetAsLastSibling(/* … */);
+        if (x0 == 0) goto B23;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B23;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B23;
+        UIPartsGroupMusicDifficultyClearStatus.Show(/* … */);
+        if (x0 == 0) goto B23;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B23;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B23;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B23;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B23;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B23;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B23;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B23;
+        UnityEngine.GameObject.SetActive(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B23;
+        MasterDataManager.GetMasterMusicAll(/* … */);
+        UnresolvedCall();
+        CallConstructor<MasterMusicAllModel>(/* … */);
+        if (x0 == 0) goto B23;
+        UIPartsGroupMusicDifficultyClearStatus.Setup(/* … */);
+        if (x0 == 0) goto B23;
+        DifficultySelectContent.Setup(/* … */);
+        if (x0 == 0) goto B23;
+        MultiFinalConfirmButtonContent.Setup(/* … */);
+        if (x0 == 0) goto B23;
+        JacketContent.MoveToJacketPosition(/* … */);
+        if (x0 == 0) goto B23;
+        MusicInfoContent.Setup(/* … */);
+        if (x23 == 0) goto B23;
+        _ = MasterMusicAllModel.ExistsMultipleMusicVocals;
+        UnresolvedCall();
+        CallConstructor<CommonButtonContent.EnableButtonInfo>(/* … */);
+        if (x0 == 0) goto B23;
+        CommonButtonContent.Setup(/* … */);
+        TailJumpIndirect(x3);
+
+    B23:
+        UnresolvedCall();
+    }
+
+    public void SetupLoadingContent(List<PlayerInfo> partyInfo)
+    {
+        ScreenLayerMultiLiveCellPhone.AllContentDeactivate(/* … */);
+        if (x0 == 0) goto B4;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B4;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B4;
+        MultiLoadingContent.Setup(/* … */);
+        TailJumpIndirect(x3);
+
+    B4:
+        UnresolvedCall();
+    }
+
+    public void SetupMusicSelect(ScreenLayerMultiLiveCellPhone.MusicSelectData musicSelectData, LiveType liveType)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B24;
+        UnityEngine.Transform.SetAsLastSibling(/* … */);
+        ScreenLayerMultiLiveCellPhone.AllContentDeactivate(/* … */);
+        if (x0 == 0) goto B24;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B24;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B24;
+        UIPartsGroupMusicDifficultyClearStatus.Hide(/* … */);
+        if (x0 == 0) goto B24;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B24;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B24;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B24;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B24;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B24;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x20 == 0) goto B24;
+        if (x1 == 0) goto B21;
+        if (x0 == 0) goto B24;
+        JacketContent.SetupMusicSelect(/* … */);
+        if (x8 == 0) goto B24;
+        if (x0 == 0) goto B24;
+        MusicInfoContent.Setup(/* … */);
+        if (x8 == 0) goto B24;
+        if (x0 == 0) goto B24;
+        MultiMusicSelectButtonContent.Setup(/* … */);
+        ScreenLayerMultiLiveCellPhone.MusicSelectData.EnabledChangeVocal(/* … */);
+        UnresolvedCall();
+        CallConstructor<CommonButtonContent.EnableButtonInfo>(/* … */);
+        if (x0 != 0) goto B23;
+        goto B24;
+
+    B21:
+        ScreenLayerMultiLiveCellPhone.SetupEmpty(/* … */);
+        if (x0 == 0) goto B24;
+        MultiMusicSelectButtonContent.Setup(/* … */);
+        UnresolvedCall();
+        CallConstructor<CommonButtonContent.EnableButtonInfo>(/* … */);
+        if (x0 == 0) goto B24;
+
+    B23:
+        CommonButtonContent.Setup(/* … */);
+        TailJumpIndirect(x3);
+
+    B24:
+        UnresolvedCall();
+    }
+
+    public void SetupMusicShuffle()
+    {
+        ScreenLayerMultiLiveCellPhone.AllContentDeactivate(/* … */);
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B7;
+        UnityEngine.Transform.SetAsLastSibling(/* … */);
+        if (x0 == 0) goto B7;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B7;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B7;
+        UIPartsGroupMusicDifficultyClearStatus.Hide(/* … */);
+        if (x0 == 0) goto B7;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B7;
+        JacketContent.SetupMultiLiveMusicShuffle(/* … */);
+        TailJumpIndirect(x3);
+
+    B7:
+        UnresolvedCall();
+    }
+
+    public void SetupTransitionEffect()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.SoloLiveTransitionEffectContent.Setup);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void SwitchFinalConfirmButtonState(MultiFinalConfirmButtonContent.ButtonState state, MusicDifficulty difficulty)
+    {
+        if (x0 == 0) goto B8;
+        MultiFinalConfirmButtonContent.SwitchButtonState(/* … */);
+        // cmp w21, #1
+        if (ArmCondition.EQ) goto B5;
+        if (w21 != 0) goto B7;
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.DifficultySelectContent.SelectDifficulty);
+
+    B5:
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.DifficultySelectContent.ConfirmDifficulty);
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public void UpdateFinalConfirmButtonContent(int musicId, MusicDifficulty difficulty)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B5;
+        MasterDataManager.GetMasterMusicAll(/* … */);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.MultiFinalConfirmButtonContent.SetMusicData);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    public void UpdateJacket(int musicId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B5;
+        MasterDataManager.GetMasterMusicAll(/* … */);
+        UnresolvedCall();
+        CallConstructor<MasterMusicAllModel>(/* … */);
+        if (x19 == 0) goto B5;
+        TailCall(Sekai.JacketContent.SetMusicData);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    public void UpdateLoadingProgress(int index, float progress)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.MultiLoadingContent.UpdateProgress);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void UpdateMusicData(MasterMusicAll musicAll, int vocalId)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.MusicInfoContent.SetMusicData);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void set_OnClickCancel(Action value)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Unresolved);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void set_OnClickChangeVocal(Action value)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Unresolved);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void set_OnClickDecide(Action value)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Unresolved);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void set_OnClickDifficulty(Action<MusicDifficulty> value)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Unresolved);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void set_OnClickRandom(Action value)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Unresolved);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void set_OnClickReady(Action value)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Unresolved);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void set_OnClickSetting(Action value)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Unresolved);
+
+    B2:
+        UnresolvedCall();
+    }
+
+}

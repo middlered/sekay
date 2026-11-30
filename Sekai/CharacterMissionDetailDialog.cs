@@ -1,0 +1,338 @@
+// Sekai.CharacterMissionDetailDialog
+namespace Sekai;
+
+class CharacterMissionDetailDialog
+{
+    public CharacterMissionDetailDialog()
+    {
+        TailCall(Sekai.DialogBase..ctor);
+    }
+
+    protected override void OnClickOK()
+    {
+        if (x8 == 0) goto B2;
+        CallIndirect(x9);
+
+    B2:
+        TailJumpIndirect(x2);
+    }
+
+    public void SetTransition()
+    {
+        // Generated implementations: 8, 1944 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if (x8 == 0) goto B44;
+        if (x8 == 0) goto B44;
+        CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+        // cmp w8, #0x16
+        if (ArmCondition.HI) goto B43;
+        TailJumpIndirect(x10);
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        WordingManager.Get(/* … */);
+        if (x20 == 0) goto B44;
+        CallIndirect(x9);
+        if (w8 == 0) goto B33;
+        if (x21 != 0) goto B42;
+        goto B34;
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        WordingManager.Get(/* … */);
+        if (x21 == 0) goto B44;
+        CallIndirect(x9);
+        UnresolvedCall();
+        goto B41;
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        WordingManager.Get(/* … */);
+        if (x21 == 0) goto B44;
+        CallIndirect(x9);
+        UnresolvedCall();
+        goto B41;
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        WordingManager.Get(/* … */);
+        if (x21 == 0) goto B44;
+        CallIndirect(x9);
+        UnresolvedCall();
+        goto B41;
+        FacilityUtility.CheckReleased(/* … */);
+        if (w0 == 0) goto B43;
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        WordingManager.Get(/* … */);
+        if (x21 == 0) goto B44;
+        CallIndirect(x9);
+        UnresolvedCall();
+        goto B41;
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        WordingManager.Get(/* … */);
+        if (x21 == 0) goto B44;
+        CallIndirect(x9);
+        UnresolvedCall();
+        goto B41;
+
+    B33:
+        UnresolvedCall();
+        if (x21 != 0) goto B42;
+
+    B34:
+        if (w9 != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        goto B42;
+        if (w8 != 0) goto B39;
+        UnresolvedCall();
+
+    B39:
+        WordingManager.Get(/* … */);
+        if (x21 == 0) goto B44;
+        CallIndirect(x9);
+        UnresolvedCall();
+
+    B41:
+        CallConstructor<System.Action>(/* … */);
+
+    B42:
+        UnresolvedCall();
+
+    B43:
+        return;
+
+    B44:
+        UnresolvedCall();
+    }
+
+    private void SetTransitionType(MenuScreenType type)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B4;
+        CallIndirect(x9);
+
+    B4:
+        // cmp w19, #0xd2
+        if (ArmCondition.EQ) goto B6;
+        // cmp w19, #2
+        if (ArmCondition.NE) goto B10;
+
+    B6:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B14;
+        ScreenManager.ChangeUIScreen(/* … */);
+        return;
+
+    B10:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B14;
+        ScreenManager.PushUIScreen(/* … */);
+        return;
+
+    B14:
+        UnresolvedCall();
+    }
+
+    private void SetTransitionTypeAreaShop(MenuScreenType type, int areaId, int shopId, object commonValue)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B4;
+        CallIndirect(x9);
+
+    B4:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B10;
+        ScreenManager.ChangeUIScreen(/* … */);
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B10;
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        if (x0 == 0) goto B10;
+        ScreenLayerHome.ChangeAreaAndFocusShop(/* … */);
+        return;
+
+    B10:
+        UnresolvedCall();
+    }
+
+    public void Setup(CharacterArchiveAchieveCell.ViewData viewData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<CharacterMissionCell.ViewData>(/* … */);
+        if (x20 == 0) goto B8;
+        _ = CharacterArchive.CharacterArchiveAchieveCell.ViewData.CurrentCharacterMissionType;
+        if (x21 == 0) goto B8;
+        _ = CharacterArchive.CharacterArchiveAchieveCell.ViewData.CurrentMasterCharacterMission;
+        UnresolvedCall();
+        _ = CharacterArchive.CharacterArchiveAchieveCell.ViewData.CurrentUserCharacterMission;
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        _ = CharacterArchive.CharacterArchiveAchieveCell.ViewData.NextMissionSeq;
+        goto B7;
+
+    B6:
+
+    B7:
+        _ = CharacterArchive.CharacterArchiveAchieveCell.ViewData.CurrentMasterCharacterMission;
+        CharacterArchiveMissionUtility.GetNearestParameterGroupIfExMission(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp w8, #1
+        TailCall(Sekai.CharacterMissionDetailDialog.Setup);
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public void Setup(CharacterMissionCell.ViewData viewData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if (x20 == 0) goto B29;
+        if (x8 == 0) goto B5;
+
+    B5:
+        if (x9 == 0) goto B29;
+        // cmp w8, w2
+        // cmp w8, #0
+        if (x8 == 0) goto B29;
+        if (x0 == 0) goto B29;
+        CallIndirect(x9);
+        System.Int32.ToString(/* … */);
+        System.Int32.ToString(/* … */);
+        System.String.Concat(/* … */);
+        if (x23 == 0) goto B29;
+        CallIndirect(x9);
+        if (w8 == 0) goto B12;
+        PaletteUtility.GetColor(/* … */);
+        if (x22 == 0) goto B29;
+        goto B14;
+
+    B12:
+        // cmp w22, w9
+        // ccmp w8, #0, #4, eq
+        PaletteUtility.GetColor(/* … */);
+        if (x0 == 0) goto B29;
+
+    B14:
+        CallIndirect(x9);
+        CharacterArchiveMissionUtility.ReplaceMissionSentence(/* … */);
+        if (x22 == 0) goto B29;
+        CallIndirect(x9);
+        if (x8 == 0) goto B29;
+        CP.GameObjectUtility.Instantiate<object>(/* … */);
+        if (x0 == 0) goto B29;
+        CharacterRank.Mission.MissionRewardHeaderCell.Setup(/* … */);
+        CharacterMissionDetailDialog.SetTransition(/* … */);
+        if (x8 == 0) goto B21;
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B29;
+        goto B28;
+
+    B21:
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Transform.localPosition;
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B29;
+        UnityEngine.Transform.set_localPosition(/* … */);
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B29;
+
+    B28:
+        UnityEngine.GameObject.SetActive(/* … */);
+        return;
+
+    B29:
+        UnresolvedCall();
+    }
+
+    public Action<MenuScreenType> get_OnPreTransitionMethod()
+    {
+        return Result();
+    }
+
+    public CharacterMissionCell.ViewData get_viewData()
+    {
+        return Result();
+    }
+
+    public void set_OnPreTransitionMethod(Action<MenuScreenType> value)
+    {
+        TailCall(Unresolved);
+    }
+
+    private void set_viewData(CharacterMissionCell.ViewData value)
+    {
+        TailCall(Unresolved);
+    }
+
+}

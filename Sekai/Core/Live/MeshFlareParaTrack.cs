@@ -1,0 +1,194 @@
+// Sekai.Core.Live.MeshFlareParaTrack
+namespace Sekai.Core.Live;
+
+class MeshFlareParaTrack
+{
+    public MeshFlareParaTrack()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        TailCall(UnityEngine.Timeline.TrackAsset..ctor);
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        TailCall(UnityEngine.Timeline.TrackAsset..ctor);
+    }
+
+    public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
+        if (x20 == 0) goto B15;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x20 == 0) goto B15;
+        UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
+        if (x0 == 0) goto B8;
+        // cmp w11, w10
+        if (ArmCondition.HS) goto B13;
+
+    B8:
+        if (x21 == 0) goto B14;
+
+    B9:
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        Core.Live.MeshFlareParaTrack.SetParamTypeForClip(/* … */);
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
+        if (x0 == 0) goto B15;
+        Core.Live.MeshFlareParaMixerBehaviour.Setup(/* … */);
+        UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
+        return Result();
+
+    B13:
+        // cmp x9, x8
+        if (x21 != 0) goto B9;
+
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.ArgumentNullException>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+    }
+
+    protected override void OnBeforeTrackSerialize()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnityEngine.Timeline.TrackAsset.OnBeforeTrackSerialize(/* … */);
+        if (w8 == 0) goto B4;
+        Timeline.Common.TrackAssetExtensions.FindIndex(/* … */);
+        UnityEngine.Object.set_name(/* … */);
+
+    B4:
+        return;
+    }
+
+    protected override void OnCreateClip(TimelineClip clip)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B6;
+        System.Enum.ToString(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B6;
+        // cmp w12, w11
+        if (ArmCondition.LO) goto B6;
+        // cmp x10, x9
+        if (ArmCondition.EQ) goto B7;
+
+    B6:
+        return;
+
+    B7:
+        return;
+    }
+
+    private void OnValidate()
+    {
+        TailCall(Sekai.Core.Live.MeshFlareParaTrack.SetParamTypeForClip);
+    }
+
+    private void SetParamTypeForClip()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B14;
+        goto B7;
+
+    B5:
+
+    B6:
+        // cmp x24, x9
+        if (ArmCondition.GE) goto B14;
+
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B9:
+        if (x23 == 0) goto B5;
+        System.Enum.ToString(/* … */);
+        UnresolvedCall();
+        if (x9 == 0) goto B6;
+        // cmp w13, w12
+        if (ArmCondition.LO) goto B6;
+        // cmp x11, x10
+        if (ArmCondition.NE) goto B6;
+        goto B6;
+
+    B14:
+        return;
+
+    B15:
+        UnresolvedCall();
+    }
+
+    private void SetParamTypeForClip(TimelineClip clip)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B6;
+        System.Enum.ToString(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B6;
+        // cmp w12, w11
+        if (ArmCondition.LO) goto B6;
+        // cmp x10, x9
+        if (ArmCondition.EQ) goto B7;
+
+    B6:
+        return;
+
+    B7:
+        return;
+    }
+
+    public MeshFlareParaOrder get_MeshFlareParaTrackOrder()
+    {
+        return Result();
+    }
+
+}

@@ -1,0 +1,164 @@
+// Sekai.RankLive.UIPartsRankLiveTierIcon
+namespace Sekai.RankLive;
+
+class UIPartsRankLiveTierIcon
+{
+    public UIPartsRankLiveTierIcon()
+    {
+        TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    public void KillIfLoading()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B5;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B6;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+
+    B5:
+        TailCall(Unresolved);
+
+    B6:
+        UnresolvedCall();
+    }
+
+    private IEnumerator LoadAsync(MasterRankMatchTier master)
+    {
+        // Generated implementations: 8, 1612 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void Refresh(MasterRankMatchTier tierMaster, MasterRankMatchSeason seasonMaster)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B14;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        if (x8 == 0) goto B9;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B16;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+
+    B9:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B15;
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
+        goto B30;
+
+    B15:
+        UnresolvedCall();
+        goto B30;
+
+    B16:
+        UnresolvedCall();
+        goto B30;
+        goto B24;
+        goto B24;
+        goto B24;
+        goto B24;
+        goto B24;
+        goto B24;
+        goto B24;
+
+    B24:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B31;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B29;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        TailCall(CP.LogUtility.LogException);
+
+    B29:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B30:
+        UnresolvedCall();
+
+    B31:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public void Release()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+
+    B2:
+        if (x8 != 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x8 == 0) goto B8;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+
+    B8:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (w8 == 0) goto B10;
+        TailCall(UnityEngine.Object.Destroy);
+
+    B10:
+        UnresolvedCall();
+        TailCall(UnityEngine.Object.Destroy);
+
+    B11:
+        UnresolvedCall();
+    }
+
+}

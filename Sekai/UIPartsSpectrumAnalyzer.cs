@@ -1,0 +1,307 @@
+// Sekai.UIPartsSpectrumAnalyzer
+namespace Sekai;
+
+class UIPartsSpectrumAnalyzer
+{
+    public UIPartsSpectrumAnalyzer()
+    {
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    private void Awake()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B4;
+        TailCall(Sekai.UIPartsSpectrumAnalyzer.SetupSpectrumView);
+
+    B4:
+        return;
+    }
+
+    public void Hide()
+    {
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    private void OnDisable()
+    {
+        TailCall(Sekai.UIPartsSpectrumAnalyzer.SetupSpectrumView);
+    }
+
+    private void Pause()
+    {
+        TailCall(Sekai.UIPartsSpectrumAnalyzer.SetupSpectrumView);
+    }
+
+    private void Reset()
+    {
+        TailCall(Sekai.UIPartsSpectrumAnalyzer.SetupSpectrumView);
+    }
+
+    private void SetupSpectrumView(Vector3 scale)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B20;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B4:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B17;
+        if (x0 == 0) goto B18;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B16;
+        UnityEngine.Transform.set_localScale(/* … */);
+        goto B4;
+
+    B14:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B15:
+        return;
+
+    B16:
+        UnresolvedCall();
+        goto B19;
+
+    B17:
+        UnresolvedCall();
+        goto B19;
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+
+    B20:
+        UnresolvedCall();
+        goto B26;
+        goto B26;
+        goto B26;
+        goto B26;
+        goto B26;
+        goto B26;
+
+    B26:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B29;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B15;
+        UnresolvedCall();
+
+    B29:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public void Show()
+    {
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    private void Update()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B63;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B38;
+        _ = SoundManager.IsPausedBGM;
+        if (w0 == 0) goto B6;
+        goto B27;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B38;
+        _ = SoundManager.IsPlayingBGM;
+        if ((w0 & (1UL << 0)) == 0) goto B26;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B40;
+        BGMPlayer.GetSpectrumLevels(/* … */);
+        if (x0 == 0) goto B28;
+        goto B13;
+
+    B12:
+        if (x0 == 0) goto B28;
+
+    B13:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B63;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B30;
+        if (x22 == 0) goto B32;
+        // cmp w8, w9
+        if (ArmCondition.HS) goto B31;
+        if (x0 == 0) goto B33;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B29;
+        // fcmp s8, #0.0
+        if (ArmCondition.NE) goto B23;
+        if (x22 == 0) goto B35;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B34;
+        UnityEngine.Transform.set_localScale(/* … */);
+        goto B12;
+
+    B23:
+        UnresolvedCall();
+        // fcmp s0, s10
+        if (x22 == 0) goto B37;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B36;
+        UnityEngine.Transform.set_localScale(/* … */);
+        goto B12;
+
+    B26:
+
+    B27:
+        TailCall(Sekai.UIPartsSpectrumAnalyzer.SetupSpectrumView);
+
+    B28:
+        UnresolvedCall();
+        goto B65;
+
+    B29:
+        UnresolvedCall();
+        goto B65;
+
+    B30:
+        UnresolvedCall();
+        goto B65;
+
+    B31:
+        UnresolvedCall();
+        goto B65;
+
+    B32:
+        UnresolvedCall();
+        goto B65;
+
+    B33:
+        UnresolvedCall();
+        goto B65;
+
+    B34:
+        UnresolvedCall();
+        goto B65;
+
+    B35:
+        UnresolvedCall();
+        goto B65;
+
+    B36:
+        UnresolvedCall();
+        goto B65;
+
+    B37:
+        UnresolvedCall();
+        goto B65;
+
+    B38:
+        UnresolvedCall();
+
+    B39:
+        UnresolvedCall();
+        goto B65;
+
+    B40:
+        UnresolvedCall();
+        goto B65;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+        goto B58;
+
+    B58:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B66;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B64;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B62;
+        UnresolvedCall();
+
+    B62:
+        CP.LogUtility.LogException(/* … */);
+        UnityEngine.Behaviour.set_enabled(/* … */);
+
+    B63:
+        return;
+
+    B64:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B65:
+        UnresolvedCall();
+
+    B66:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+}

@@ -1,0 +1,112 @@
+// Sekai.Core.Live.MusicItemUvScrollMixerBehaviour
+namespace Sekai.Core.Live;
+
+class MusicItemUvScrollMixerBehaviour
+{
+    public MusicItemUvScrollMixerBehaviour()
+    {
+        TailCall(UnityEngine.Playables.PlayableBehaviour..ctor);
+    }
+
+    public void Initialize(MusicItemModel musicItemModel, TimelineClip[] clips)
+    {
+        // Generated implementations: 1, 28 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if (x20 == 0) goto B10;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x21 != 0) goto B9;
+        if (w9 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B9:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.OfType<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        TailCall(Unresolved);
+
+    B10:
+        return;
+    }
+
+    public override void ProcessFrame(Playable playable, FrameData info, object playerData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnityEngine.Playables.PlayableBehaviour.ProcessFrame(/* … */);
+        if (w8 == 0) goto B5;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B20;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B20;
+
+    B6:
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B20;
+        Timeline.Common.PlayableUtil.GetCurrentClipIndex(/* … */);
+        if ((w0 & (1UL << 31)) != 0) goto B13;
+        if (x8 == 0) goto B21;
+        // cmp w0, w9
+        if (ArmCondition.HS) goto B22;
+        if (x10 == 0) goto B21;
+        if (x19 == 0) goto B21;
+        goto B19;
+
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        if (x19 == 0) goto B21;
+
+    B19:
+        Core.MusicItemModel.SetUVScaleAndOffset(/* … */);
+
+    B20:
+        return;
+
+    B21:
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+    }
+
+    private void SetUVScaleAndOffset(MusicItemUvScrollClip clip)
+    {
+        if (x1 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Core.MusicItemModel.SetUVScaleAndOffset);
+
+    B3:
+        UnresolvedCall();
+    }
+
+}

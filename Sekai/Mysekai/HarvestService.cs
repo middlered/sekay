@@ -1,0 +1,181 @@
+// Sekai.Mysekai.HarvestService
+namespace Sekai.Mysekai;
+
+class HarvestService
+{
+    public HarvestService()
+    {
+        TailCall(Sekai.Service.ServiceBase..ctor);
+    }
+
+    public UniTask Execute(PostUserMysekaiHarvestApi postUserMysekaiHarvestApi, CancellationToken cancellationToken, Action onSuccess)
+    {
+        // Async MoveNext: 1296 bytes, 70 blocks, 29 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
+        // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.APIExecutor.get_Instance x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask Execute(PostUserMysekaiTutorialHarvestApi postUserMysekaiHarvestApi, CancellationToken cancellationToken, Action onSuccess)
+    {
+        // Async MoveNext: 1296 bytes, 70 blocks, 29 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
+        // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.APIExecutor.get_Instance x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private void OnFinishPostMysekaiHarvestAPI(APICore<UserMysekaiHarvestRequest, UserMysekaiHarvestHarvestResponse> apiCore)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B11;
+        // cmp w8, #0x12
+        if (ArmCondition.NE) goto B10;
+        if (x8 == 0) goto B11;
+        CallIndirect(x9);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B11;
+        Mysekai.HarvestService.UpdateHarvestUser(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B11;
+        TailCall(Sekai.Mysekai.HarvestService.UpdateHarvestObject);
+
+    B10:
+        return;
+
+    B11:
+        UnresolvedCall();
+    }
+
+    private void OnFinishPostMysekaiHarvestAPI(APICore<UserMysekaiHarvestRequest, UserMysekaiTutorialHarvestResponse> apiCore)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B12;
+        // cmp w8, #0x12
+        if (ArmCondition.NE) goto B11;
+        if (x8 == 0) goto B12;
+        CallIndirect(x9);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B12;
+        Mysekai.HarvestService.UpdateHarvestUser(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B12;
+        if (x20 == 0) goto B12;
+        TailCall(Sekai.Mysekai.MysekaiTutorialStaminaLimited.Update);
+
+    B11:
+        return;
+
+    B12:
+        UnresolvedCall();
+    }
+
+    private void UpdateHarvestObject(int siteId, MysekaiSiteHarvestFixtureTarget fixtureTarget)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B5;
+        UnresolvedCall();
+        CallConstructor<Mysekai.UpdateHarvestObjectEventData>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    private void UpdateHarvestUser(SuiteUser updatedResources, List<UserResource> playerRankRewards)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        UserDataManager.UpdateAll(/* … */);
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if (x20 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        Mysekai.MysekaiPlayerRankUpData.UpdateData(/* … */);
+
+    B7:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        UnresolvedCall();
+        CallConstructor<Mysekai.UpdateHarvestUserEventData>(/* … */);
+        if (x19 == 0) goto B9;
+        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public HarvestService.ExecuteStatus get_CurrentStatus()
+    {
+        return Result();
+    }
+
+    private void set_CurrentStatus(HarvestService.ExecuteStatus value)
+    {
+        return;
+    }
+
+    // Generated implementations without a unique parent method: 6.
+}

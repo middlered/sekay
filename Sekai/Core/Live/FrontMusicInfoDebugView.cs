@@ -1,0 +1,565 @@
+// Sekai.Core.Live.FrontMusicInfoDebugView
+namespace Sekai.Core.Live;
+
+class FrontMusicInfoDebugView
+{
+    static FrontMusicInfoDebugView()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        return Result();
+    }
+
+    public FrontMusicInfoDebugView()
+    {
+        TailCall(Sekai.Core.Live.LiveViewBase..ctor);
+    }
+
+    public override void OnUpdate(float time)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        Core.Live.LiveViewBase.OnUpdate(/* … */);
+        Core.Live.FrontMusicInfoDebugView.OnUpdateMusicInfo(/* … */);
+        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B6;
+
+    B4:
+        TailCall(Sekai.Core.Live.FrontMusicInfoDebugView.OnUpdateModelInfo);
+
+    B5:
+        UnresolvedCall();
+        if (w8 != 0) goto B4;
+
+    B6:
+        return;
+    }
+
+    private void OnUpdateModelInfo()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (x22 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (w8 == 0) goto B11;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B12;
+
+    B9:
+        if (x0 == 0) goto B18;
+        TailCall(CP.StatsParameter.SetValue);
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B9;
+
+    B12:
+        if (x8 == 0) goto B18;
+        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B18;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B18;
+        _ = UnityEngine.GameObject.activeSelf;
+        if (x0 == 0) goto B18;
+        // cmp w8, #0
+        TailCall(CP.StatsParameter.SetValue);
+
+    B18:
+        UnresolvedCall();
+    }
+
+    private void OnUpdateMusicInfo(float time)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B16;
+        CP.StatsParameter.SetValue(/* … */);
+        if (w8 == 0) goto B7;
+        if (w8 == 0) goto B8;
+
+    B5:
+        if (x0 != 0) goto B9;
+        goto B16;
+
+    B7:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
+
+    B8:
+        UnresolvedCall();
+        if (x0 == 0) goto B16;
+
+    B9:
+        // fcmp s0, s1
+        CP.StatsParameter.SetValue(/* … */);
+        if (w8 == 0) goto B12;
+        if (w8 != 0) goto B13;
+
+    B11:
+        return;
+
+    B12:
+        UnresolvedCall();
+        if (w8 == 0) goto B11;
+
+    B13:
+        if (x8 == 0) goto B11;
+        CallIndirect(x9);
+        if (x19 == 0) goto B16;
+        CP.StatsParameter.SetValue(/* … */);
+        return;
+
+    B16:
+        UnresolvedCall();
+    }
+
+    public void SetBarCountAction(Func<float> showBarCount)
+    {
+        TailCall(Unresolved);
+    }
+
+    public override void Setup(BaseLiveController baseController)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Core.Live.LiveViewBase.Setup(/* … */);
+        Core.Live.FrontMusicInfoDebugView.SetupMusicInfo(/* … */);
+        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B10;
+
+    B4:
+        if (x0 == 0) goto B31;
+        CP.StatsParameter.set_IsActive(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if (w8 == 0) goto B13;
+
+    B7:
+        if (x8 != 0) goto B14;
+        goto B15;
+
+    B9:
+        UnresolvedCall();
+        if (w8 != 0) goto B4;
+
+    B10:
+        if (x0 == 0) goto B31;
+        CP.StatsParameter.set_IsActive(/* … */);
+        goto B17;
+
+    B12:
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B13:
+        UnresolvedCall();
+        if (x8 == 0) goto B15;
+
+    B14:
+        if (x8 != 0) goto B17;
+
+    B15:
+        if (x0 == 0) goto B31;
+        CP.StatsParameter.SetValue(/* … */);
+
+    B17:
+        if (w8 == 0) goto B23;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B24;
+
+    B19:
+        if (x0 == 0) goto B31;
+        _ = UnityEngine.Component.gameObject;
+        if (w8 == 0) goto B25;
+        if (w8 != 0) goto B26;
+        goto B28;
+
+    B23:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B19;
+
+    B24:
+        return;
+
+    B25:
+        UnresolvedCall();
+        if (w8 == 0) goto B28;
+
+    B26:
+        if (x19 == 0) goto B28;
+        // cmp w11, w10
+        if (ArmCondition.HS) goto B30;
+
+    B28:
+        if (x20 == 0) goto B31;
+
+    B29:
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B30:
+        // cmp x9, x8
+        if (x20 != 0) goto B29;
+
+    B31:
+        UnresolvedCall();
+    }
+
+    private void SetupModelInfo()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        if (x8 != 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x8 == 0) goto B8;
+
+    B6:
+        if (x8 == 0) goto B8;
+        return;
+
+    B8:
+        if (x0 == 0) goto B10;
+        TailCall(CP.StatsParameter.SetValue);
+
+    B10:
+        UnresolvedCall();
+    }
+
+    private void SetupMusicInfo(BaseLiveController baseController)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B20;
+        if (x0 == 0) goto B20;
+        TailCall(CP.StatsParameter.SetValue);
+
+    B8:
+        if (x8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+
+    B10:
+        if (w8 == 0) goto B18;
+
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        TailCall(CP.LogUtility.LogError);
+
+    B16:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B18:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        goto B13;
+
+    B20:
+        UnresolvedCall();
+    }
+
+    private void Update()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if (w8 == 0) goto B9;
+
+    B2:
+        if (w8 == 0) goto B10;
+
+    B3:
+        if (w8 == 0) goto B11;
+
+    B4:
+        if (w8 == 0) goto B12;
+
+    B5:
+        if (w8 == 0) goto B13;
+
+    B6:
+        if (x21 != 0) goto B14;
+        goto B34;
+
+    B8:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B9:
+        UnresolvedCall();
+        if (w8 != 0) goto B3;
+
+    B10:
+        UnresolvedCall();
+        if (w8 != 0) goto B4;
+
+    B11:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
+
+    B12:
+        UnresolvedCall();
+        if (w8 != 0) goto B6;
+
+    B13:
+        UnresolvedCall();
+        if (x21 == 0) goto B34;
+
+    B14:
+        // cmp w23, #0
+        // ccmp w8, #0, #4, ne
+        CP.StatsParameter.set_IsActive(/* … */);
+        if (w8 == 0) goto B20;
+        if (w8 == 0) goto B21;
+
+    B16:
+        if (w8 == 0) goto B22;
+
+    B17:
+        if (w8 == 0) goto B23;
+
+    B18:
+        if (x21 != 0) goto B24;
+        goto B34;
+
+    B20:
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
+
+    B21:
+        UnresolvedCall();
+        if (w8 != 0) goto B17;
+
+    B22:
+        UnresolvedCall();
+        if (w8 != 0) goto B18;
+
+    B23:
+        UnresolvedCall();
+        if (x21 == 0) goto B34;
+
+    B24:
+        // cmp w23, #0
+        // ccmp w8, #0, #4, ne
+        CP.StatsParameter.set_IsActive(/* … */);
+        if (w8 == 0) goto B30;
+        if (w8 == 0) goto B31;
+
+    B26:
+        if (w8 == 0) goto B32;
+
+    B27:
+        if (w8 == 0) goto B33;
+
+    B28:
+        if (x20 == 0) goto B34;
+
+    B29:
+        // cmp w21, #0
+        // ccmp w8, #0, #4, ne
+        TailCall(CP.StatsParameter.set_IsActive);
+
+    B30:
+        UnresolvedCall();
+        if (w8 != 0) goto B26;
+
+    B31:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B32:
+        UnresolvedCall();
+        if (w8 != 0) goto B28;
+
+    B33:
+        UnresolvedCall();
+        if (x20 != 0) goto B29;
+
+    B34:
+        UnresolvedCall();
+    }
+
+    public static bool get_Enable()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static bool get_EnableMusicFrame()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static bool get_EnableMusicId()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static bool get_EnableMusicTime()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static void set_Enable(bool value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    public static void set_EnableMusicFrame(bool value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    public static void set_EnableMusicId(bool value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    public static void set_EnableMusicTime(bool value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+}

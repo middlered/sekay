@@ -1,0 +1,73 @@
+// Sekai.Core.Live.CharacterReflectionOffMixerBehaviour
+namespace Sekai.Core.Live;
+
+class CharacterReflectionOffMixerBehaviour
+{
+    public CharacterReflectionOffMixerBehaviour()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(Sekai.Core.Live.CharacterMixerBehaviour<__Il2CppFullySharedGenericType>..ctor);
+    }
+
+    public override void DisableProcess()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Core.CharacterModel.SetReflectionOff);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public override void EnableProcess()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Core.CharacterModel.SetReflectionOff);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void Initialize(CharacterTrackAsset<TClip>.State state, CharacterModel characterModel)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
+        System.Delegate.Combine(/* … */);
+        if (x0 == 0) goto B6;
+        // cmp x9, x1
+        if (ArmCondition.NE) goto B10;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B7;
+        goto B10;
+
+    B6:
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
+        System.Delegate.Combine(/* … */);
+        if (x0 == 0) goto B11;
+        // cmp x9, x1
+        if (ArmCondition.NE) goto B10;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B12;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+
+    B12:
+        TailCall(Unresolved);
+    }
+
+}

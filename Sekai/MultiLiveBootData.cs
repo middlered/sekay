@@ -1,0 +1,97 @@
+// Sekai.MultiLiveBootData
+namespace Sekai;
+
+class MultiLiveBootData
+{
+    public MultiLiveBootData(MultiLivePartyInfo partyInfo, int musicId, string difficulty, int vocalId, int deckId, MultiLiveFormationData[] formationDataArray, LiveType liveType, bool isOriginalMember = false, string randomSeed, bool isTournamentScoreCalculate = false, bool isHiddenPlayerInfo = false)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        CallConstructor<LiveBootDataBase>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w27 == 0) goto B4;
+        CallConstructor<LiveModelData>(/* … */);
+        goto B5;
+
+    B4:
+        CallConstructor<LiveModelData>(/* … */);
+
+    B5:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        MasterDataManager.GetMasterMusicAll(/* … */);
+        System.Enum.ToString(/* … */);
+        UnresolvedCall();
+        CallConstructor<MultiLiveScoreData>(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B9;
+        if (x21 == 0) goto B9;
+        UnresolvedCall();
+        CallConstructor<LiveEventData>(/* … */);
+        UnresolvedCall();
+        return Result();
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public bool get_IsHiddenPlayerInfo()
+    {
+        return Result();
+    }
+
+    public bool get_IsTournamentScoreCalculate()
+    {
+        return Result();
+    }
+
+    public MultiLiveFormationData[] get_MultiLiveFormationDataArray()
+    {
+        return Result();
+    }
+
+    public MultiLivePartyInfo get_MultiLivePartyInfo()
+    {
+        return Result();
+    }
+
+    public MultiLiveScoreData get_MultiLiveScoreData()
+    {
+        return Result();
+    }
+
+    public void set_IsHiddenPlayerInfo(bool value)
+    {
+        return;
+    }
+
+    public void set_IsTournamentScoreCalculate(bool value)
+    {
+        return;
+    }
+
+    public void set_MultiLiveFormationDataArray(MultiLiveFormationData[] value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_MultiLivePartyInfo(MultiLivePartyInfo value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_MultiLiveScoreData(MultiLiveScoreData value)
+    {
+        TailCall(Unresolved);
+    }
+
+}

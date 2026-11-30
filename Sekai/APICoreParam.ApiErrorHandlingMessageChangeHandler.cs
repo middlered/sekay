@@ -1,0 +1,72 @@
+// Sekai.APICoreParam.ApiErrorHandlingMessageChangeHandler
+namespace Sekai;
+
+class APICoreParam.ApiErrorHandlingMessageChangeHandler
+{
+    public ApiErrorHandlingMessageChangeHandler(object object, IntPtr method)
+    {
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B3;
+        // cmp w22, #2
+        if (ArmCondition.NE) goto B9;
+        goto B10;
+
+    B3:
+        // cmp w22, #1
+        if (ArmCondition.NE) goto B8;
+        if (w8 == 0) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w21 == 0) goto B12;
+        if (w0 == 0) goto B14;
+        goto B10;
+
+    B8:
+        if (x21 == 0) goto B16;
+
+    B9:
+
+    B10:
+        return Result();
+
+    B11:
+        goto B10;
+
+    B12:
+        if (w0 == 0) goto B15;
+        goto B10;
+
+    B14:
+        goto B10;
+
+    B15:
+        goto B10;
+
+    B16:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public virtual IAsyncResult BeginInvoke(UnityWebRequestClient httpInfo, ClientErrorInfomation clientErrorInfo, AsyncCallback callback, object object)
+    {
+        UnresolvedCall();
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public virtual APIErrorHandleActionAssign EndInvoke(IAsyncResult result)
+    {
+        TailCall(Unresolved);
+    }
+
+    public virtual APIErrorHandleActionAssign Invoke(UnityWebRequestClient httpInfo, ClientErrorInfomation clientErrorInfo)
+    {
+        TailJumpIndirect(x4);
+    }
+
+}

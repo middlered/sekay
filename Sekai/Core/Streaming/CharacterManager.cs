@@ -1,0 +1,1993 @@
+// Sekai.Core.Streaming.CharacterManager
+namespace Sekai.Core.Streaming;
+
+class CharacterManager
+{
+    static CharacterManager()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        return Result();
+    }
+
+    public CharacterManager()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    public void BindTimeline(StreamingLivePerformanceController livePerformanceController)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x21 == 0) goto B31;
+        // cmp w8, #1
+        if (x19 == 0) goto B21;
+        if (ArmCondition.LT) goto B28;
+        goto B7;
+
+    B6:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B28;
+
+    B7:
+        if (x24 == 0) goto B31;
+        if (w8 == 0) goto B11;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        goto B12;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B12:
+        if (x0 == 0) goto B31;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B31;
+        _ = UnityEngine.Object.name;
+        Core.Streaming.StreamingLivePerformanceController.BindMotionTimeline(/* … */);
+        if (x8 == 0) goto B31;
+        if (x24 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B6;
+
+    B18:
+        if (x20 == 0) goto B31;
+        _ = UnityEngine.Object.name;
+        Core.Streaming.StreamingLivePerformanceController.BindTimeline(/* … */);
+        // cmp w25, w8
+        if (ArmCondition.LT) goto B18;
+        goto B6;
+
+    B21:
+        if (ArmCondition.LT) goto B28;
+
+    B23:
+        if (x24 == 0) goto B31;
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B29;
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B23;
+
+    B28:
+        return;
+
+    B29:
+        if (x0 == 0) goto B31;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 != 0) goto B32;
+
+    B31:
+        UnresolvedCall();
+
+    B32:
+        _ = UnityEngine.Object.name;
+        UnresolvedCall();
+    }
+
+    public static CharacterManager Create(Transform parent)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        System.Type.GetTypeFromHandle(/* … */);
+        if (x20 == 0) goto B12;
+        if (x0 == 0) goto B7;
+        UnresolvedCall();
+        if (x0 == 0) goto B14;
+
+    B7:
+        if (w8 == 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<UnityEngine.GameObject>(/* … */);
+        if (x21 == 0) goto B12;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x20 == 0) goto B12;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B12;
+        UnityEngine.Transform.SetParent(/* … */);
+        return Result();
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private IEnumerator CreateReservedCharacter(List<CharacterManager.ReservedCharacterData> reservedCharacterList, float preloadReserveFirstCharacterDelay, float preloadReserveCharacterInterval)
+    {
+        // Generated implementations: 7, 1900 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private IEnumerator DelayedUnloadUnusedAssets(float delaySeconds)
+    {
+        // Generated implementations: 6, 316 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        return Result();
+    }
+
+    private void DestroyCharacter(int characterIndex)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B71;
+        // cmp w9, w20
+        if (ArmCondition.LE) goto B70;
+        // cmp w9, w20
+        if (ArmCondition.LS) goto B72;
+        if (x28 == 0) goto B71;
+        if (w8 == 0) goto B11;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B12;
+
+    B8:
+        if (w8 == 0) goto B36;
+
+    B9:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B37;
+        goto B42;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B8;
+
+    B12:
+        if (x21 == 0) goto B71;
+        if (x0 == 0) goto B71;
+        Core.VirtualLive.LockOnModule.TryClearTarget(/* … */);
+        if (x8 == 0) goto B27;
+        if (x0 == 0) goto B71;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B71;
+        UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B20;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B21;
+        goto B27;
+
+    B20:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B27;
+
+    B21:
+        if (x22 == 0) goto B71;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        System.Delegate.Remove(/* … */);
+        if (x0 == 0) goto B25;
+        UnresolvedCall();
+        if (x0 != 0) goto B26;
+        UnresolvedCall();
+
+    B25:
+
+    B26:
+        UnresolvedCall();
+
+    B27:
+        _ = UnityEngine.Component.gameObject;
+        if (w8 == 0) goto B31;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B32;
+
+    B29:
+        if (x0 != 0) goto B35;
+        goto B71;
+
+    B31:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B29;
+
+    B32:
+        if (w8 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+        UnityEngine.Object.Destroy(/* … */);
+        if (x0 == 0) goto B71;
+
+    B35:
+        Core.CharacterModel.UnloadAssetBundles(/* … */);
+        if (w8 != 0) goto B9;
+
+    B36:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B42;
+
+    B37:
+        if (x21 == 0) goto B71;
+        if (x0 == 0) goto B71;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B42;
+        if (x0 == 0) goto B71;
+        UnresolvedCall();
+
+    B42:
+        if (x22 == 0) goto B53;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B53;
+        goto B47;
+
+    B45:
+        UnityEngine.Object.Destroy(/* … */);
+
+    B46:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B53;
+
+    B47:
+        if (w8 == 0) goto B50;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B46;
+        goto B51;
+
+    B50:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B46;
+
+    B51:
+        if (w8 != 0) goto B45;
+        UnresolvedCall();
+        goto B45;
+
+    B53:
+        if (x8 == 0) goto B71;
+        // cmp w9, w20
+        if (ArmCondition.LS) goto B72;
+        if (x20 == 0) goto B71;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = Core.Streaming.CharacterManager.IsEmptySpawnCharacter;
+        if (w0 == 0) goto B70;
+        if (x20 == 0) goto B71;
+        goto B60;
+
+    B59:
+        Live.ModelUtility.UnloadMusicItemModel(/* … */);
+        if (x20 == 0) goto B71;
+
+    B60:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B63;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (w8 != 0) goto B59;
+        UnresolvedCall();
+        goto B59;
+
+    B63:
+        UnresolvedCall();
+        if (w0 == 0) goto B66;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B67;
+        System.Array.Clear(/* … */);
+        goto B67;
+
+    B66:
+
+    B67:
+        if ((w8 & (1UL << 0)) != 0) goto B69;
+        UnresolvedCall();
+
+    B69:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+
+    B70:
+        return;
+
+    B71:
+        UnresolvedCall();
+
+    B72:
+        UnresolvedCall();
+    }
+
+    private void DestroyCharacterOnComplete(int characterIndex, bool isCompleteCharacter, bool isCompleteMusicItemProp)
+    {
+        if (w2 == 0) goto B3;
+        if (w3 == 0) goto B3;
+        TailCall(Sekai.Core.Streaming.CharacterManager.DestroyCharacter);
+
+    B3:
+        return;
+    }
+
+    public MotionStreamingCharacterBase GetCharacter(int characterIndex)
+    {
+        if (x8 == 0) goto B6;
+        if ((w1 & (1UL << 31)) != 0) goto B5;
+        // cmp w9, w1
+        if (ArmCondition.LE) goto B5;
+        if (x8 == 0) goto B7;
+
+    B5:
+        return Result();
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+    }
+
+    public int GetCharacterId(int characterIndex, int costumeIndex)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w20 & (1UL << 31)) != 0) goto B13;
+        if (x8 == 0) goto B14;
+        if ((w19 & (1UL << 31)) != 0) goto B12;
+        // cmp w9, w20
+        if (ArmCondition.LE) goto B12;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B14;
+        // cmp w8, w19
+        if (ArmCondition.LE) goto B13;
+        if (x0 == 0) goto B14;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B14;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B14;
+
+    B12:
+        return Result();
+
+    B13:
+        return Result();
+
+    B14:
+        UnresolvedCall();
+    }
+
+    public int[] GetCharacterIds()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B18;
+        UnresolvedCall();
+        if (x0 == 0) goto B18;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B17;
+
+    B6:
+        if (x8 == 0) goto B18;
+        // cmp w22, w9
+        if (ArmCondition.HS) goto B19;
+        if (x8 == 0) goto B18;
+        if (w8 == 0) goto B12;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+
+    B11:
+        goto B15;
+
+    B12:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B11;
+
+    B13:
+        if (x21 == 0) goto B18;
+
+    B15:
+        // cmp w22, w9
+        if (ArmCondition.HS) goto B19;
+        // cmp w22, w9
+        if (ArmCondition.LT) goto B6;
+
+    B17:
+        return Result();
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+    }
+
+    private CharacterManager.SpawnCharacterData GetReservedCharacter(CharacterManager.ReservedCharacterData reservedCharacterData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B24;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Keys;
+        if (x0 == 0) goto B24;
+        System.Collections.Generic.Dictionary.KeyCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        if (x20 == 0) goto B19;
+
+    B6:
+        System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B20;
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B11;
+        goto B12;
+
+    B10:
+        if ((w9 & (1UL << 0)) != 0) goto B12;
+
+    B11:
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 == 0) goto B33;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B6;
+        if (x0 == 0) goto B23;
+        Streaming.StreamingLiveData.CharacterCostumeData.IsEqualsCostume(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if (x0 == 0) goto B27;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B28;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
+        goto B21;
+
+    B19:
+        System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if (w0 != 0) goto B25;
+
+    B20:
+
+    B21:
+        System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B22:
+        return Result();
+
+    B23:
+        UnresolvedCall();
+        goto B35;
+
+    B24:
+        UnresolvedCall();
+
+    B25:
+        if ((w9 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+        goto B30;
+
+    B27:
+        UnresolvedCall();
+        goto B35;
+
+    B28:
+        UnresolvedCall();
+        goto B35;
+
+    B29:
+
+    B30:
+        if ((w9 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 != 0) goto B34;
+
+    B33:
+        UnresolvedCall();
+        goto B35;
+
+    B34:
+        UnresolvedCall();
+
+    B35:
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+        goto B46;
+
+    B46:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B49;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B22;
+        UnresolvedCall();
+
+    B49:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private CharacterManager.SpawnCharacterData InternalSpawnCharacter(int characterIndex, StreamingLiveData.CharacterCostumeData costumeData)
+    {
+        if (x2 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        // cmp w9, w10
+        if (ArmCondition.HS) goto B6;
+        _ = UnityEngine.Component.transform;
+        if (x22 == 0) goto B5;
+        CallIndirect(x9);
+        TailCall(Sekai.Core.Streaming.CharacterManager.StreamingCharacterSetup);
+
+    B5:
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+    }
+
+    public bool IsSpawnCharacter(int characterIndex)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B9;
+        // cmp w9, w19
+        if (ArmCondition.LE) goto B9;
+        if (ArmCondition.LS) goto B10;
+        if (x8 == 0) goto B11;
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnityEngine.Object.op_Equality(/* … */);
+        return Result();
+
+    B9:
+        return Result();
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+    }
+
+    public bool IsSpawnCharacter(int characterIndex, StreamingLiveData.CharacterCostumeData checkCostumeData)
+    {
+        if (x8 == 0) goto B15;
+        // cmp w9, w1
+        if (ArmCondition.LE) goto B15;
+        // cmp w9, w20
+        if (ArmCondition.LS) goto B16;
+        if (x22 == 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        if (x8 == 0) goto B15;
+
+    B6:
+        // cmp w9, w20
+        if (ArmCondition.LE) goto B15;
+        if (ArmCondition.LS) goto B16;
+        if (x8 == 0) goto B17;
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B15;
+        if (x19 == 0) goto B15;
+        if (x0 == 0) goto B15;
+        TailCall(Sekai.Streaming.StreamingLiveData.CharacterCostumeData.IsEqualsCostume);
+
+    B15:
+        return Result();
+
+    B16:
+        UnresolvedCall();
+
+    B17:
+        UnresolvedCall();
+    }
+
+    public bool IsUnspawningCharacter(int characterIndex)
+    {
+        if (x8 == 0) goto B5;
+        // cmp w9, w1
+        if (ArmCondition.LE) goto B5;
+        if (ArmCondition.LS) goto B6;
+        if (x8 == 0) goto B7;
+        // cmp w8, #0
+        return Result();
+
+    B5:
+        return Result();
+
+    B6:
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+    }
+
+    public void Release()
+    {
+        if (x8 == 0) goto B4;
+
+    B2:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B5;
+        Core.Streaming.CharacterManager.DestroyCharacter(/* … */);
+        if (x8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+
+    B5:
+        return;
+    }
+
+    public void SetReservedCharacter(int[] costumeIndexes, bool isPreload, float preloadReserveFirstCharacterDelay, float preloadReserveCharacterInterval)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B77;
+        System.Array.Copy(/* … */);
+        if (x20 == 0) goto B77;
+        System.Array.Copy(/* … */);
+        if (w21 == 0) goto B48;
+        if (x8 == 0) goto B77;
+        if (x9 == 0) goto B76;
+        if (x10 == 0) goto B76;
+        // cmp x9, #1
+        if (ArmCondition.EQ) goto B76;
+        // cmp x10, #2
+        if (ArmCondition.LO) goto B76;
+        // cmp x9, #2
+        if (ArmCondition.EQ) goto B76;
+        // cmp x10, #3
+        if (ArmCondition.LO) goto B76;
+        // cmp x9, #3
+        if (ArmCondition.EQ) goto B76;
+        // cmp x10, #4
+        if (ArmCondition.LO) goto B76;
+        // cmp x9, #4
+        if (ArmCondition.EQ) goto B76;
+        // cmp x10, #5
+        if (ArmCondition.LO) goto B76;
+        // cmp x9, #5
+        if (ArmCondition.EQ) goto B76;
+        // cmp x10, #6
+        if (ArmCondition.LO) goto B76;
+        // cmp x9, #6
+        if (ArmCondition.EQ) goto B76;
+        // cmp x10, #7
+        if (ArmCondition.LO) goto B76;
+        // cmp x9, #7
+        if (ArmCondition.EQ) goto B76;
+        // cmp x10, #8
+        if (ArmCondition.LO) goto B76;
+        // cmp x9, #8
+        if (ArmCondition.EQ) goto B76;
+        // cmp x10, #9
+        if (ArmCondition.LO) goto B76;
+        // cmp x9, #9
+        if (ArmCondition.EQ) goto B76;
+        // cmp x10, #0xa
+        if (ArmCondition.LO) goto B76;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B36;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B36;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B36;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B36;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B36;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B36;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B36;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B36;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B36;
+        // cmp w8, w9
+        if (ArmCondition.EQ) goto B75;
+
+    B36:
+        if (x1 == 0) goto B62;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B62;
+        if (x0 == 0) goto B77;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B40:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B60;
+        if ((w9 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B45;
+        goto B46;
+
+    B44:
+        if ((w9 & (1UL << 0)) != 0) goto B46;
+
+    B45:
+        UnresolvedCall();
+
+    B46:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B78;
+        AssetManager.DisposeImmediate(/* … */);
+        goto B40;
+
+    B48:
+        Core.Streaming.CharacterManager.UnloadReservedCharacter(/* … */);
+        if (x8 == 0) goto B77;
+        if (x9 == 0) goto B76;
+        // cmp x9, #1
+        if (ArmCondition.EQ) goto B76;
+        // cmp x9, #2
+        if (ArmCondition.EQ) goto B76;
+        // cmp x9, #3
+        if (ArmCondition.EQ) goto B76;
+        // cmp x9, #4
+        if (ArmCondition.EQ) goto B76;
+        // cmp x9, #5
+        if (ArmCondition.EQ) goto B76;
+        // cmp x9, #6
+        if (ArmCondition.EQ) goto B76;
+        // cmp x9, #7
+        if (ArmCondition.EQ) goto B76;
+        // cmp x9, #8
+        if (ArmCondition.EQ) goto B76;
+        // cmp x9, #9
+        if (ArmCondition.EQ) goto B76;
+        goto B75;
+
+    B60:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B61:
+        UnresolvedCall();
+
+    B62:
+        Core.Streaming.CharacterManager.UnloadReservedCharacter(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        goto B64;
+
+    B63:
+        // cmp x23, #0xa
+        if (ArmCondition.EQ) goto B72;
+
+    B64:
+        // cmp x23, x8
+        if (ArmCondition.HS) goto B76;
+        // cmn w24, #1
+        if (ArmCondition.EQ) goto B63;
+        if (x0 == 0) goto B77;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B77;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        Core.Streaming.CharacterManager.IsSpawnCharacter(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B63;
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x25 == 0) goto B77;
+        UnresolvedCall();
+        if (x22 == 0) goto B77;
+        UnresolvedCall();
+        goto B63;
+
+    B72:
+        if ((w8 & (1UL << 0)) != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+        UnresolvedCall();
+
+    B75:
+        return;
+
+    B76:
+        UnresolvedCall();
+
+    B77:
+        UnresolvedCall();
+
+    B78:
+        UnresolvedCall();
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+
+    B82:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B85;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x23 == 0) goto B61;
+        UnresolvedCall();
+
+    B85:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public void Setup(StreamingLiveData data, StreamingLiveController controller, GyroCamera gyroCamera)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if (x22 == 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x23 == 0) goto B12;
+
+    B7:
+        // cmp x24, x8
+        if (ArmCondition.GE) goto B13;
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x22 == 0) goto B10;
+        UnresolvedCall();
+        if (x0 == 0) goto B56;
+
+    B10:
+        // cmp x24, x8
+        if (ArmCondition.HS) goto B55;
+        UnresolvedCall();
+        if (x23 != 0) goto B7;
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B12;
+        goto B16;
+
+    B15:
+        if (x8 == 0) goto B12;
+
+    B16:
+        // cmp w22, w9
+        if (ArmCondition.GE) goto B25;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x24 == 0) goto B12;
+        UnresolvedCall();
+        if (x27 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B15;
+
+    B21:
+        UnresolvedCall();
+        if (x0 == 0) goto B12;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B12;
+        UnresolvedCall();
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B21;
+        goto B15;
+
+    B25:
+        if (x8 == 0) goto B12;
+        if (x10 == 0) goto B55;
+        if (x9 == 0) goto B12;
+        if (x11 == 0) goto B55;
+        // cmp x10, #1
+        if (ArmCondition.EQ) goto B55;
+        // cmp x11, #2
+        if (ArmCondition.LO) goto B55;
+        // cmp x10, #2
+        if (ArmCondition.EQ) goto B55;
+        // cmp x11, #3
+        if (ArmCondition.LO) goto B55;
+        // cmp x10, #3
+        if (ArmCondition.EQ) goto B55;
+        // cmp x11, #4
+        if (ArmCondition.LO) goto B55;
+        // cmp x10, #4
+        if (ArmCondition.EQ) goto B55;
+        // cmp x11, #5
+        if (ArmCondition.LO) goto B55;
+        // cmp x10, #5
+        if (ArmCondition.EQ) goto B55;
+        // cmp x11, #6
+        if (ArmCondition.LO) goto B55;
+        // cmp x10, #6
+        if (ArmCondition.EQ) goto B55;
+        // cmp x11, #7
+        if (ArmCondition.LO) goto B55;
+        // cmp x10, #7
+        if (ArmCondition.EQ) goto B55;
+        // cmp x11, #8
+        if (ArmCondition.LO) goto B55;
+        // cmp x10, #8
+        if (ArmCondition.EQ) goto B55;
+        // cmp x11, #9
+        if (ArmCondition.LO) goto B55;
+        // cmp x10, #9
+        if (ArmCondition.EQ) goto B55;
+        // cmp x11, #0xa
+        if (ArmCondition.LO) goto B55;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<Core.Streaming.CharacterLoaderSekai>(/* … */);
+        if (x20 == 0) goto B12;
+        if (x21 == 0) goto B50;
+        UnresolvedCall();
+        if (x0 == 0) goto B56;
+
+    B50:
+        if (w8 == 0) goto B55;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<Core.Streaming.CharacterLoaderCollaboE>(/* … */);
+        if (x21 == 0) goto B53;
+        UnresolvedCall();
+        if (x0 == 0) goto B56;
+
+    B53:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B55;
+        UnresolvedCall();
+        UnresolvedCall();
+        return;
+
+    B55:
+        UnresolvedCall();
+
+    B56:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public bool SpawnCharacter(int characterIndex, int costumeIndex, bool useFx)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B21;
+        // cmp w8, w21
+        if (ArmCondition.LE) goto B20;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B20;
+        if (x0 == 0) goto B33;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B33;
+        // cmp w8, w22
+        if (ArmCondition.LE) goto B20;
+        if (x0 == 0) goto B33;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B33;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        Core.Streaming.CharacterManager.IsSpawnCharacter(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B20;
+        Core.Streaming.CharacterManager.IsSpawnCharacter(/* … */);
+        if (w0 == 0) goto B14;
+        Core.Streaming.CharacterManager.IsUnspawningCharacter(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B14;
+        Core.Streaming.CharacterManager.UnspawnCharacter(/* … */);
+
+    B14:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x22 == 0) goto B33;
+        UnresolvedCall();
+        Core.Streaming.CharacterManager.GetReservedCharacter(/* … */);
+        if (x0 != 0) goto B17;
+        Core.Streaming.CharacterManager.InternalSpawnCharacter(/* … */);
+        if (x0 == 0) goto B33;
+
+    B17:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B22;
+
+    B20:
+
+    B21:
+        return Result();
+
+    B22:
+        if (x25 == 0) goto B33;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w20 == 0) goto B30;
+        if (x24 == 0) goto B33;
+        Streaming.MotionStreamingCharacterBase.PlaySpawnTweenAsync(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B30;
+        if (x23 == 0) goto B33;
+        Streaming.MotionStreamingMusicItemProp.PlaySpawnTweenAsync(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget<__Il2CppFullySharedGenericType>(/* … */);
+
+    B30:
+        if (x8 == 0) goto B33;
+        UnresolvedCall();
+        if (x0 == 0) goto B33;
+        Core.VirtualLive.LockOnModule.CheckAndSwapTargetIfSameCharacter(/* … */);
+        goto B21;
+
+    B33:
+        UnresolvedCall();
+    }
+
+    private CharacterManager.SpawnCharacterData StreamingCharacterSetup(int characterIndex, StreamingLiveData.CharacterCostumeData costumeData, CharacterModel characterModel)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B43;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B43;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x26 == 0) goto B43;
+        if (x21 == 0) goto B43;
+        CallIndirect(x9);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B43;
+        UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B11;
+        goto B19;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B19;
+
+    B11:
+        if (x0 == 0) goto B19;
+        _ = Core.VirtualLive.GyroCamera.ZoomRate;
+        if (x24 == 0) goto B43;
+        Core.VirtualLive.LockOnHitCollision.OnUpdateZoom(/* … */);
+        if (x25 == 0) goto B43;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        System.Delegate.Combine(/* … */);
+        if (x0 == 0) goto B17;
+        UnresolvedCall();
+        if (x0 != 0) goto B18;
+        UnresolvedCall();
+
+    B17:
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B43;
+        Core.CharacterModel.SetupFormation(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B43;
+        UnityEngine.GameObject.SetActive(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x25 == 0) goto B43;
+        UnityEngine.Object.set_name(/* … */);
+        if (x8 == 0) goto B43;
+        // cmp w9, w10
+        if (ArmCondition.HS) goto B44;
+        _ = UnityEngine.Component.transform;
+        if (x25 == 0) goto B43;
+        CallIndirect(x9);
+        if (x0 == 0) goto B40;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B40;
+        goto B29;
+
+    B28:
+        // cmp w26, w8
+        if (ArmCondition.GE) goto B41;
+
+    B29:
+        if (x23 == 0) goto B43;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B33;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B28;
+        goto B34;
+
+    B33:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B28;
+
+    B34:
+        if (w8 == 0) goto B37;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B28;
+        goto B38;
+
+    B37:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B28;
+
+    B38:
+        if (x25 == 0) goto B43;
+        Core.MusicItemModel.Setup(/* … */);
+        goto B28;
+
+    B40:
+
+    B41:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B43;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+
+    B43:
+        UnresolvedCall();
+
+    B44:
+        UnresolvedCall();
+    }
+
+    public bool TryGetCharacter(int characterIndex, out MotionStreamingCharacterBase character)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B9;
+        if ((w20 & (1UL << 31)) != 0) goto B9;
+        // cmp w9, w20
+        if (ArmCondition.LE) goto B9;
+        if (x8 == 0) goto B10;
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        TailCall(UnityEngine.Object.op_Inequality);
+
+    B9:
+        UnresolvedCall();
+        return Result();
+
+    B10:
+        UnresolvedCall();
+    }
+
+    public void UnloadReservedCharacter()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = Core.Streaming.CharacterManager.IsEmptyReservedCharacter;
+        if ((w0 & (1UL << 0)) != 0) goto B69;
+        if (x0 == 0) goto B75;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        if (x0 == 0) goto B75;
+        System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B6:
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B49;
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B11;
+        goto B12;
+
+    B10:
+        if ((w9 & (1UL << 0)) != 0) goto B12;
+
+    B11:
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x27 == 0) goto B70;
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B25;
+        if (x20 == 0) goto B72;
+        _ = UnityEngine.Component.gameObject;
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B23;
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        UnityEngine.Object.Destroy(/* … */);
+
+    B23:
+        if (x0 == 0) goto B73;
+        Core.CharacterModel.UnloadAssetBundles(/* … */);
+
+    B25:
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B39;
+        if (x20 == 0) goto B71;
+        _ = UnityEngine.Component.gameObject;
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B35;
+        if (w8 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+        UnityEngine.Object.Destroy(/* … */);
+
+    B35:
+        if (x0 == 0) goto B74;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B39;
+        if (x0 == 0) goto B76;
+        UnresolvedCall();
+
+    B39:
+        if (x21 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B6;
+        goto B44;
+
+    B42:
+        UnityEngine.Object.Destroy(/* … */);
+
+    B43:
+        // cmp x27, x8
+        if (ArmCondition.GE) goto B6;
+
+    B44:
+        if (w8 != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B43;
+        if (w8 != 0) goto B42;
+        UnresolvedCall();
+        goto B42;
+
+    B49:
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B50:
+        _ = Core.Streaming.CharacterManager.IsEmptySpawnCharacter;
+        if ((w0 & (1UL << 0)) == 0) goto B67;
+        _ = Core.Streaming.CharacterManager.IsEmptyReservedCharacter;
+        if (w0 == 0) goto B67;
+        if (x20 == 0) goto B75;
+        goto B55;
+
+    B54:
+        Live.ModelUtility.UnloadMusicItemModel(/* … */);
+        if (x20 == 0) goto B75;
+
+    B55:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B58;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (w8 != 0) goto B54;
+        UnresolvedCall();
+        goto B54;
+
+    B58:
+        UnresolvedCall();
+        if (w0 == 0) goto B61;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B62;
+        System.Array.Clear(/* … */);
+        goto B62;
+
+    B61:
+
+    B62:
+        if (w8 != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        if ((w8 & (1UL << 0)) != 0) goto B66;
+        UnresolvedCall();
+
+    B66:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+
+    B67:
+        if (x0 == 0) goto B75;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+
+    B69:
+        return;
+
+    B70:
+        UnresolvedCall();
+        goto B77;
+
+    B71:
+        UnresolvedCall();
+        goto B77;
+
+    B72:
+        UnresolvedCall();
+        goto B77;
+
+    B73:
+        UnresolvedCall();
+        goto B77;
+
+    B74:
+        UnresolvedCall();
+        goto B77;
+
+    B75:
+        UnresolvedCall();
+
+    B76:
+        UnresolvedCall();
+
+    B77:
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+        goto B102;
+
+    B102:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B105;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B50;
+        UnresolvedCall();
+
+    B105:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public bool UnspawnCharacter(int characterIndex, bool useFx)
+    {
+        // Generated implementations: 2, 120 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B37;
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x8 == 0) goto B18;
+        // cmp w9, w22
+        if (ArmCondition.LE) goto B18;
+        if (ArmCondition.LS) goto B38;
+        if (x8 == 0) goto B37;
+        if (w8 == 0) goto B12;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        goto B18;
+
+    B12:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+
+    B13:
+        if (x8 == 0) goto B37;
+        // cmp w9, w10
+        if (ArmCondition.GE) goto B19;
+        // cmp w9, w10
+        if (ArmCondition.HS) goto B38;
+        if (x11 == 0) goto B37;
+        if (w11 == 0) goto B19;
+
+    B18:
+        return Result();
+
+    B19:
+        // cmp w9, w10
+        if (ArmCondition.HS) goto B38;
+        if (x22 == 0) goto B37;
+        if (w21 == 0) goto B27;
+        if (x0 == 0) goto B37;
+        Streaming.MotionStreamingCharacterBase.PlayUnSpawnTween(/* … */);
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B34;
+        return Result();
+
+    B27:
+        if (x0 == 0) goto B37;
+        Streaming.MotionStreamingCharacterBase.ResetTween(/* … */);
+        if (w8 != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B33;
+        if (x0 == 0) goto B37;
+        Streaming.MotionStreamingMusicItemProp.ResetTween(/* … */);
+
+    B33:
+        Core.Streaming.CharacterManager.DestroyCharacter(/* … */);
+        goto B36;
+
+    B34:
+        if (x0 == 0) goto B37;
+        Streaming.MotionStreamingMusicItemProp.PlayUnSpawnTween(/* … */);
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
+
+    B36:
+        return Result();
+
+    B37:
+        UnresolvedCall();
+
+    B38:
+        UnresolvedCall();
+    }
+
+    public void UpdateCharacter(int characterIndex, PoseData poseData, PoseData nextPoseData, float progress)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B73;
+        // cmp w9, w22
+        if (ArmCondition.LE) goto B73;
+        if (ArmCondition.LS) goto B75;
+        if (x25 == 0) goto B74;
+        if (w8 == 0) goto B9;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+        goto B73;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B73;
+
+    B10:
+        if (x21 == 0) goto B74;
+        if (w8 == 0) goto B14;
+        if (x8 != 0) goto B16;
+        goto B74;
+
+    B14:
+        if (x20 == 0) goto B74;
+        // cmp w8, #0
+        if (x8 == 0) goto B74;
+
+    B16:
+        UnresolvedCall();
+        if (x0 == 0) goto B74;
+        Core.VirtualLive.LockOnModule.CheckAndSwapTargetIfSameCharacter(/* … */);
+        if (w8 == 0) goto B23;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B24;
+
+    B19:
+        if (w8 == 0) goto B30;
+
+    B20:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B31;
+
+    B21:
+        if (x23 != 0) goto B37;
+        goto B43;
+
+    B23:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B19;
+
+    B24:
+        if (x23 == 0) goto B74;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B74;
+        _ = UnityEngine.GameObject.activeSelf;
+        if ((w0 & (1UL << 0)) != 0) goto B29;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B74;
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B29:
+        CallIndirect(x9);
+        if (w8 != 0) goto B20;
+
+    B30:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B21;
+
+    B31:
+        if (x23 == 0) goto B74;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B74;
+        _ = UnityEngine.GameObject.activeSelf;
+        if ((w0 & (1UL << 0)) != 0) goto B36;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B74;
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B36:
+        Streaming.MotionStreamingMusicItemProp.SetPose(/* … */);
+        if (x23 == 0) goto B43;
+
+    B37:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B43;
+        goto B40;
+
+    B39:
+        // cmp w26, w8
+        if (ArmCondition.GE) goto B43;
+
+    B40:
+        if (x21 == 0) goto B74;
+        _ = UnityEngine.GameObject.activeSelf;
+        if ((w0 & (1UL << 0)) != 0) goto B39;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B39;
+
+    B43:
+        if (w8 == 0) goto B46;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B47;
+        goto B73;
+
+    B46:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B73;
+
+    B47:
+        if (x21 == 0) goto B74;
+        CallIndirect(x9);
+        if ((w0 & (1UL << 0)) != 0) goto B67;
+        if (x20 == 0) goto B74;
+        if (w8 == 0) goto B67;
+        if (w8 != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B71;
+        if (x0 == 0) goto B74;
+        CallIndirect(x9);
+        if (x0 == 0) goto B71;
+        if (x0 == 0) goto B74;
+        CallIndirect(x9);
+        if (x0 == 0) goto B74;
+        UnresolvedCall();
+        if (x0 == 0) goto B71;
+        if (x0 == 0) goto B74;
+        CallIndirect(x9);
+        if (x0 == 0) goto B71;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B71;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B71;
+        if (x8 == 0) goto B74;
+        if (x0 == 0) goto B74;
+        _ = UnityEngine.Component.gameObject;
+        if (x8 == 0) goto B74;
+        UnresolvedCall();
+        CallConstructor<System.WeakReference<object>>(/* … */);
+        CallIndirect(x9);
+        goto B71;
+
+    B67:
+        CallIndirect(x9);
+        if (w0 == 0) goto B71;
+        if (x20 == 0) goto B74;
+        if (w8 != 0) goto B71;
+        CallIndirect(x9);
+
+    B71:
+        if (x8 == 0) goto B74;
+        CallIndirect(x9);
+        CallIndirect(x9);
+
+    B73:
+        return;
+
+    B74:
+        UnresolvedCall();
+
+    B75:
+        UnresolvedCall();
+    }
+
+    private bool get_IsEmptyReservedCharacter()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B23;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
+        if (w0 == 0) goto B30;
+        if (x0 == 0) goto B23;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B6:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B21;
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B11;
+        goto B12;
+
+    B10:
+        if ((w9 & (1UL << 0)) != 0) goto B12;
+
+    B11:
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B16;
+        goto B17;
+
+    B15:
+        if ((w9 & (1UL << 0)) != 0) goto B17;
+
+    B16:
+        UnresolvedCall();
+
+    B17:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B22;
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B21:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        goto B31;
+
+    B22:
+        UnresolvedCall();
+
+    B23:
+        UnresolvedCall();
+        goto B28;
+        goto B28;
+        goto B28;
+        goto B28;
+        goto B28;
+
+    B28:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B33;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 != 0) goto B32;
+
+    B30:
+
+    B31:
+        return Result();
+
+    B32:
+        UnresolvedCall();
+
+    B33:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private bool get_IsEmptySpawnCharacter()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B11;
+
+    B5:
+        if (x8 == 0) goto B12;
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B10;
+        // cmp w21, w8
+        if (ArmCondition.LT) goto B5;
+
+    B10:
+        return Result();
+
+    B11:
+        return Result();
+
+    B12:
+        UnresolvedCall();
+    }
+
+    public CharacterManager.SpawnCharacterData[] get_SpawnCharacterArray()
+    {
+        return Result();
+    }
+
+}

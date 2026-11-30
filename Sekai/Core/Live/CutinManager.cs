@@ -1,0 +1,380 @@
+// Sekai.Core.Live.CutinManager
+namespace Sekai.Core.Live;
+
+class CutinManager
+{
+    static CutinManager()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        return Result();
+    }
+
+    public CutinManager()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    public void Clear()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B20;
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Clear(/* … */);
+        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        if (w8 != 0) goto B8;
+        if (x0 == 0) goto B20;
+        Core.Live.SoloSkillTextViewGroup.Clear(/* … */);
+
+    B8:
+        if (x20 == 0) goto B20;
+        if (x0 == 0) goto B11;
+        Core.Live.CutinView.CutinEffect.Clear(/* … */);
+
+    B11:
+        if (x0 == 0) goto B13;
+        Core.Live.CutinView.CutinEffect.Clear(/* … */);
+
+    B13:
+        if (x0 == 0) goto B15;
+        Core.Live.CutinView.CutinEffect.Clear(/* … */);
+
+    B15:
+        if (x0 == 0) goto B17;
+        Core.Live.CutinView.CutinEffect.Clear(/* … */);
+
+    B17:
+        if (x1 == 0) goto B19;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+
+    B19:
+        TailCall(Unresolved);
+
+    B20:
+        UnresolvedCall();
+    }
+
+    public void Load()
+    {
+        if (w8 == 0) goto B3;
+        if (x0 == 0) goto B9;
+        Core.Live.CutinView.Load(/* … */);
+
+    B3:
+        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B9;
+        if (w8 == 0) goto B7;
+        return;
+
+    B7:
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.Core.Live.SoloSkillTextViewGroup.Load);
+
+    B9:
+        UnresolvedCall();
+    }
+
+    private IEnumerator ObserveComboCutInCoroutine()
+    {
+        // Generated implementations: 6, 624 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void PlayCombo(LiveScore score)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B33;
+        if (w8 == 0) goto B32;
+        // cmp w9, w8
+        if (ArmCondition.EQ) goto B31;
+        if (x10 == 0) goto B33;
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B31;
+
+    B8:
+        // cmp w11, w8
+        if (ArmCondition.EQ) goto B11;
+        if (ArmCondition.NE) goto B8;
+        goto B31;
+
+    B11:
+        if (x8 == 0) goto B33;
+        if (x9 == 0) goto B14;
+        if (w9 != 0) goto B20;
+
+    B14:
+        if (x9 == 0) goto B16;
+        if (w9 != 0) goto B20;
+
+    B16:
+        if (x9 == 0) goto B18;
+        if (w9 != 0) goto B20;
+
+    B18:
+        if (x8 == 0) goto B26;
+        if (w8 == 0) goto B26;
+
+    B20:
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
+        if (x21 == 0) goto B33;
+        if (x0 == 0) goto B33;
+        CallIndirect(x9);
+        if (w8 == 0) goto B31;
+        if (x0 == 0) goto B33;
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Enqueue(/* … */);
+        if (x8 != 0) goto B31;
+        Core.Live.CutinManager.ObserveComboCutInCoroutine(/* … */);
+        UnresolvedCall();
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+        goto B31;
+
+    B26:
+        System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
+        if (x21 == 0) goto B33;
+        if (x0 == 0) goto B33;
+        CallIndirect(x9);
+        if (w8 == 0) goto B31;
+        if (x0 == 0) goto B33;
+        Core.Live.CutinView.Execute(/* … */);
+
+    B31:
+
+    B32:
+        return;
+
+    B33:
+        UnresolvedCall();
+    }
+
+    public void PlaySkill(SkillData skillData, LiveScore score, bool isEncore = false)
+    {
+        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B8;
+        if (w8 == 0) goto B4;
+        return;
+
+    B4:
+        if (x0 == 0) goto B8;
+        Core.Live.SoloSkillTextViewGroup.Clear(/* … */);
+        if (x21 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        Core.Live.SoloSkillTextViewGroup.Execute(/* … */);
+        return;
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public void Setup(LiveBootDataBase bootData, BaseLiveController baseLiveController)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if (x21 == 0) goto B5;
+        if (x8 == 0) goto B26;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B6;
+
+    B5:
+
+    B6:
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        UnresolvedCall();
+        if (x19 == 0) goto B26;
+        if (x8 == 0) goto B26;
+        if (x21 == 0) goto B26;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B11;
+        goto B12;
+
+    B11:
+
+    B12:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        LiveUtility.GetValidateCutinQueue(/* … */);
+        UnresolvedCall();
+        if (w8 == 0) goto B17;
+        if (x0 == 0) goto B26;
+        UnresolvedCall();
+
+    B17:
+        if (x8 == 0) goto B26;
+        if (w8 != 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B24;
+        if (x8 == 0) goto B26;
+        if (x9 == 0) goto B25;
+        if (x0 == 0) goto B26;
+
+    B23:
+        Core.Live.SoloSkillTextViewGroup.Setup(/* … */);
+
+    B24:
+        return;
+
+    B25:
+        if (x0 != 0) goto B23;
+
+    B26:
+        UnresolvedCall();
+    }
+
+    public void SetupScore(LiveScore score)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (w8 == 0) goto B12;
+        if (w8 == 0) goto B13;
+
+    B6:
+        UnresolvedCall();
+        // fcmp s12, #0.0
+        if (ArmCondition.GE) goto B9;
+        // fcmp d0, d1
+        if (ArmCondition.NE) goto B14;
+        goto B11;
+
+    B9:
+        // fcmp d0, d1
+        if (ArmCondition.NE) goto B15;
+
+    B11:
+        // tst x8, #1
+        goto B16;
+
+    B12:
+        UnresolvedCall();
+        if (w8 != 0) goto B6;
+
+    B13:
+        UnresolvedCall();
+        goto B6;
+
+    B14:
+        goto B16;
+
+    B15:
+
+    B16:
+        // fcmp d0, d1
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x23 == 0) goto B33;
+
+    B18:
+        // cmp x22, x8
+        if (ArmCondition.GE) goto B34;
+        if (w8 == 0) goto B27;
+        if (w8 == 0) goto B28;
+
+    B21:
+        UnresolvedCall();
+        // fcmp s9, #0.0
+        if (ArmCondition.GE) goto B24;
+        // fcmp d0, d10
+        if (ArmCondition.NE) goto B29;
+        goto B26;
+
+    B24:
+        // fcmp d0, d13
+        if (ArmCondition.NE) goto B30;
+
+    B26:
+        // tst x8, #1
+        goto B31;
+
+    B27:
+        UnresolvedCall();
+        if (w8 != 0) goto B21;
+
+    B28:
+        UnresolvedCall();
+        goto B21;
+
+    B29:
+        goto B31;
+
+    B30:
+
+    B31:
+        // cmp x22, x8
+        if (ArmCondition.HS) goto B35;
+        // fcmp d0, d1
+        if (x23 != 0) goto B18;
+
+    B33:
+        UnresolvedCall();
+
+    B34:
+        return;
+
+    B35:
+        UnresolvedCall();
+    }
+
+    public void Unload()
+    {
+        if (x0 == 0) goto B5;
+        Core.Live.SoloSkillTextViewGroup.Dispose(/* … */);
+        if (w8 == 0) goto B4;
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Core.Live.CutinView.Unload);
+
+    B4:
+        return;
+
+    B5:
+        UnresolvedCall();
+    }
+
+}

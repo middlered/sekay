@@ -1,0 +1,173 @@
+// Sekai.Core.VirtualLive.StateExt
+namespace Sekai.Core.VirtualLive;
+
+class StateExt
+{
+    public static int CalculateCurrentStateIndex(IState[] states, long liveElapsedTime, float fadeOffset)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B23;
+        // cmp w20, #1
+        if (ArmCondition.LT) goto B22;
+        goto B7;
+
+    B5:
+        UnresolvedCall();
+
+    B6:
+        CallIndirect(x8);
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B21;
+
+    B7:
+        // cmp w20, #0
+        // fcmp d0, d1
+        if (x21 == 0) goto B23;
+        if (x9 == 0) goto B12;
+
+    B10:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.NE) goto B10;
+
+    B12:
+        UnresolvedCall();
+        CallIndirect(x8);
+        // cmp x0, x22
+        if (ArmCondition.LE) goto B15;
+        goto B22;
+
+    B14:
+        CallIndirect(x8);
+        // cmp x0, x22
+        if (ArmCondition.GT) goto B22;
+
+    B15:
+        if (x9 == 0) goto B5;
+
+    B17:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.NE) goto B17;
+        goto B5;
+
+    B20:
+        goto B6;
+
+    B21:
+
+    B22:
+        return Result();
+
+    B23:
+        UnresolvedCall();
+    }
+
+    public static long CalculateCurrentStateTime(IState[] states, long liveElapsedTime, float fadeOffset)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B21;
+        goto B7;
+
+    B5:
+        UnresolvedCall();
+
+    B6:
+        CallIndirect(x8);
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B21;
+
+    B7:
+        // cmp w22, #0
+        // fcmp d0, d1
+        if (x21 == 0) goto B22;
+        if (x9 == 0) goto B12;
+
+    B10:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.NE) goto B10;
+
+    B12:
+        UnresolvedCall();
+        CallIndirect(x8);
+        // cmp x0, x19
+        if (ArmCondition.LE) goto B15;
+        goto B21;
+
+    B14:
+        CallIndirect(x8);
+        // cmp x0, x19
+        if (ArmCondition.GT) goto B21;
+
+    B15:
+        if (x9 == 0) goto B5;
+
+    B17:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.NE) goto B17;
+        goto B5;
+
+    B20:
+        goto B6;
+
+    B21:
+        return Result();
+
+    B22:
+        UnresolvedCall();
+    }
+
+    public static long CalculateLiveTime(IState[] states, float fadeOffset)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B16;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B14;
+        goto B7;
+
+    B5:
+        UnresolvedCall();
+
+    B6:
+        CallIndirect(x8);
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B15;
+
+    B7:
+        // cmp x22, #0
+        // fcmp d0, d1
+        if (x21 == 0) goto B16;
+        if (x9 == 0) goto B5;
+
+    B10:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B13;
+        if (ArmCondition.NE) goto B10;
+        goto B5;
+
+    B13:
+        goto B6;
+
+    B14:
+
+    B15:
+        return Result();
+
+    B16:
+        UnresolvedCall();
+    }
+
+}

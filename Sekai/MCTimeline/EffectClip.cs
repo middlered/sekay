@@ -1,0 +1,90 @@
+// Sekai.MCTimeline.EffectClip
+namespace Sekai.MCTimeline;
+
+class EffectClip
+{
+    public EffectClip()
+    {
+        TailCall(UnityEngine.Playables.PlayableAsset..ctor);
+    }
+
+    public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
+        UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
+        if (x0 == 0) goto B10;
+        UnresolvedCall();
+        CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
+        if (w0 == 0) goto B7;
+        goto B9;
+
+    B7:
+        if (x0 == 0) goto B10;
+        VirtualLive.VirtualLivePerformerBundleBuildData.GetPosition(/* … */);
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Playables.ScriptPlayable<object>.op_Implicit(/* … */);
+        return Result();
+
+    B10:
+        UnresolvedCall();
+    }
+
+    private Vector3 GetPosition()
+    {
+        CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
+        if (w0 == 0) goto B2;
+        return Result();
+
+    B2:
+        if (x0 == 0) goto B4;
+        VirtualLive.VirtualLivePerformerBundleBuildData.GetPosition(/* … */);
+        return Result();
+
+    B4:
+        UnresolvedCall();
+    }
+
+    public string get_Effect()
+    {
+        return Result();
+    }
+
+    public Vector3 get_Position()
+    {
+        return Result();
+    }
+
+    public string get_TargetPosition()
+    {
+        return Result();
+    }
+
+    public void set_Effect(string value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_Position(Vector3 value)
+    {
+        return;
+    }
+
+    public void set_TargetPosition(string value)
+    {
+        TailCall(Unresolved);
+    }
+
+}

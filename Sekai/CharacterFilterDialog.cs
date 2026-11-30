@@ -1,0 +1,47 @@
+// Sekai.CharacterFilterDialog
+namespace Sekai;
+
+class CharacterFilterDialog
+{
+    public CharacterFilterDialog()
+    {
+        TailCall(Sekai.DialogBase..ctor);
+    }
+
+    public int[] GetCheckedIds()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CharacterFilterContent.GetCheckedIds);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public bool GetOtherChecked()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CharacterFilterContent.GetOtherChecked);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void HideUnit()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CharacterFilterContent.HideUnit);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void Setup(int[] enableCharacterIds, int[] fixedCharacterIds, bool isOtherChecked = true)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.CharacterFilterContent.Setup);
+
+    B2:
+        UnresolvedCall();
+    }
+
+}

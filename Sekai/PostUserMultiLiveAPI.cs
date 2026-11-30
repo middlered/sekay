@@ -1,0 +1,189 @@
+// Sekai.PostUserMultiLiveAPI
+namespace Sekai;
+
+class PostUserMultiLiveAPI
+{
+    public PostUserMultiLiveAPI(MultiLiveBootData bootData, MultiLiveRoomMatchingController matchingController)
+    {
+        // Generated implementations: 1, 112 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<UserMultiLiveRequest>(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B42;
+        if (x8 == 0) goto B42;
+        if (x0 == 0) goto B42;
+        UnresolvedCall();
+        if (x22 == 0) goto B42;
+        if (x8 == 0) goto B42;
+        if (x9 == 0) goto B42;
+        if (x23 == 0) goto B42;
+        if (x9 == 0) goto B42;
+        if (x9 == 0) goto B42;
+        if (x9 == 0) goto B42;
+        if (x8 == 0) goto B42;
+        if (x0 == 0) goto B42;
+        _ = MultiLive.MultiLiveRoomBase.IsPrivateRoom;
+        Extensions.MusicCategoryExtensions.GetCategoryName(/* … */);
+        if (x23 == 0) goto B42;
+        UnresolvedCall();
+        if (x0 == 0) goto B42;
+        _ = MultiLive.MultiLiveRoomBase.IsPrivateRoom;
+        if (w0 == 0) goto B36;
+        UnresolvedCall();
+        CallConstructor<UserPrivateRoomSettings>(/* … */);
+        if (x8 == 0) goto B42;
+        System.Enum.ToString(/* … */);
+        if (x22 == 0) goto B42;
+        UnresolvedCall();
+        if (x0 == 0) goto B42;
+        _ = MultiLive.MultiLiveRoomBase.TotalPowerLowerLimit;
+        if (x0 == 0) goto B42;
+        _ = MultiLive.MultiLiveRoomBase.TotalPowerUpperLimit;
+        if (x0 == 0) goto B42;
+        _ = MultiLive.MultiLiveRoomBase.IsCustomRoom;
+        if (w0 == 0) goto B34;
+        if (x0 == 0) goto B42;
+        MultiLive.MultiLiveRoomBase.GetCustomRoomSettingData(/* … */);
+        if (w8 == 0) goto B29;
+        if (x24 != 0) goto B33;
+        goto B30;
+
+    B29:
+        UnresolvedCall();
+        if (x24 != 0) goto B33;
+
+    B30:
+        if (w9 != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B33:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        System.Enum.ToString(/* … */);
+        UnresolvedCall();
+        System.Enum.ToString(/* … */);
+        UnresolvedCall();
+
+    B34:
+        if (x0 == 0) goto B42;
+        UnresolvedCall();
+
+    B36:
+        ApplicationLocalSettings.LoadFromStorage(/* … */);
+        if (x0 == 0) goto B40;
+        _ = ApplicationLocalSettings.EventBoostConsumeCount;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B42;
+        CP.MathUtility.ClampMax(/* … */);
+        if (x22 == 0) goto B42;
+
+    B40:
+        if (x0 == 0) goto B42;
+        MultiLive.MatchingRoom.GetLiveId(/* … */);
+        UnresolvedCall();
+        return Result();
+
+    B42:
+        UnresolvedCall();
+    }
+
+    public override string Execute(APICore<A, B>.OnAPIEventHandler onCallBackResponse)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B9;
+        System.Delegate.Combine(/* … */);
+        if (x0 == 0) goto B7;
+        UnresolvedCall();
+        if (x0 == 0) goto B6;
+        UnresolvedCall();
+        if (x0 != 0) goto B8;
+
+    B6:
+        UnresolvedCall();
+
+    B7:
+
+    B8:
+        UnresolvedCall();
+
+    B9:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        UnresolvedCall();
+        CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Call(/* … */);
+        return Result();
+
+    B12:
+        UnresolvedCall();
+    }
+
+    private void OnCallBack(APICore<UserMultiLiveRequest, UserMultiLiveResponse> apiCore)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        // cmp w8, #0x12
+        if (ArmCondition.NE) goto B8;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B11;
+        if (x21 == 0) goto B11;
+        UserDataManager.UpdateAll(/* … */);
+
+    B8:
+        if (x8 == 0) goto B10;
+        TailJumpIndirect(x3);
+
+    B10:
+        return;
+
+    B11:
+        UnresolvedCall();
+    }
+
+}

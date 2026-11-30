@@ -1,0 +1,385 @@
+// Sekai.Rendering.Mysekai.MysekaiRenderSettings
+namespace Sekai.Rendering.Mysekai;
+
+class MysekaiRenderSettings
+{
+    static MysekaiRenderSettings()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        return Result();
+    }
+
+    public static FXAAVolume.QualityLevel get_FXAAQualityLevel()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static bool get_IsChangeScreenDPI()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static bool get_IsDisableCastShadow()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static bool get_IsDisableCloudShadow()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static bool get_IsDisableWind()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static bool get_IsFXAAEnable()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static bool get_IsRenderCharacterEyebrow()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static float get_RenderScale()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static float get_ScreenRenderScale()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        if (w8 == 0) goto B12;
+
+    B2:
+        if (w8 == 0) goto B13;
+
+    B3:
+        if (w8 == 0) goto B14;
+
+    B4:
+        if (w8 == 0) goto B15;
+
+    B5:
+        _ = UnityEngine.Screen.dpi;
+        // fcmp s0, #0.0
+        if (ArmCondition.LE) goto B10;
+        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B17;
+
+    B8:
+        if (w8 == 0) goto B18;
+
+    B9:
+        _ = UnityEngine.Screen.dpi;
+
+    B10:
+        // fcmp s0, s8
+        // fcmp s0, #0.0
+        return Result();
+
+    B11:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B12:
+        UnresolvedCall();
+        if (w8 != 0) goto B3;
+
+    B13:
+        UnresolvedCall();
+        if (w8 != 0) goto B4;
+
+    B14:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
+
+    B15:
+        return Result();
+
+    B16:
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B18:
+        UnresolvedCall();
+        goto B9;
+    }
+
+    public static float get_TargetScreenDPI()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static void set_FXAAQualityLevel(FXAAVolume.QualityLevel value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    public static void set_IsChangeScreenDPI(bool value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    public static void set_IsDisableCastShadow(bool value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    public static void set_IsDisableCloudShadow(bool value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    public static void set_IsDisableWind(bool value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    public static void set_IsFXAAEnable(bool value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    public static void set_IsRenderCharacterEyebrow(bool value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    public static void set_RenderScale(float value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+    public static void set_TargetScreenDPI(float value)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        return;
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        return;
+    }
+
+}

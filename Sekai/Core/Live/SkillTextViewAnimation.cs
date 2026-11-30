@@ -1,0 +1,295 @@
+// Sekai.Core.Live.SkillTextViewAnimation
+namespace Sekai.Core.Live;
+
+class SkillTextViewAnimation
+{
+    static SkillTextViewAnimation()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        return Result();
+    }
+
+    public SkillTextViewAnimation()
+    {
+        TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    public void Clear()
+    {
+        Core.Live.SkillTextViewAnimation.Fade(/* … */);
+        if (x0 == 0) goto B16;
+        TMPro.TMP_Text.set_alpha(/* … */);
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B16;
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (x20 == 0) goto B16;
+        UnityEngine.Transform.set_localScale(/* … */);
+        if (x0 == 0) goto B7;
+        Core.Live.SkillTextViewThumbnail.SetActive(/* … */);
+
+    B7:
+        if (x0 == 0) goto B9;
+        Core.Live.SkillTextViewThumbnail.SetActive(/* … */);
+
+    B9:
+        if (x0 == 0) goto B11;
+        Core.Live.SkillTextViewThumbnail.ChangeAllAlpha(/* … */);
+
+    B11:
+        if (x0 == 0) goto B13;
+        Core.Live.SkillTextViewThumbnail.ChangeAllAlpha(/* … */);
+
+    B13:
+        if (x0 == 0) goto B16;
+        UnityEngine.SpriteRenderer.set_color(/* … */);
+        if (x0 == 0) goto B16;
+        TailCall(UnityEngine.SpriteRenderer.set_color);
+
+    B16:
+        UnresolvedCall();
+    }
+
+    private void CreateAnimation()
+    {
+        // Generated implementations: 5, 684 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B24;
+        UnresolvedCall();
+        if (x0 == 0) goto B24;
+        _ = UnityEngine.Transform.localPosition;
+        if (x0 == 0) goto B24;
+        _ = UnityEngine.Transform.localPosition;
+        if (x0 == 0) goto B24;
+        _ = UnityEngine.Transform.localPosition;
+        // cmp w8, #0
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        DG.Tweening.TweenSettingsExtensions.OnPlay<object>(/* … */);
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback<__Il2CppFullySharedGenericType>>(/* … */);
+        DG.Tweening.DOVirtual.Float(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Append(/* … */);
+        DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        if (w9 == 0) goto B15;
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        if (x22 == 0) goto B24;
+        Core.Live.SkillTextViewThumbnail.FadeIn(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        if (x0 == 0) goto B24;
+        Core.Live.SkillTextViewThumbnail.FadeIn(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+
+    B14:
+        goto B16;
+
+    B15:
+        if (w8 == 0) goto B23;
+
+    B16:
+        DG.Tweening.ShortcutExtensions43.DOFade(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback<__Il2CppFullySharedGenericType>>(/* … */);
+        DG.Tweening.DOVirtual.Float(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Append(/* … */);
+        DG.Tweening.ShortcutExtensions.DOLocalMoveX(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        if (w8 == 0) goto B20;
+        if (x0 == 0) goto B24;
+        Core.Live.SkillTextViewThumbnail.FadeOut(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        if (x0 == 0) goto B24;
+        Core.Live.SkillTextViewThumbnail.FadeOut(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        DG.Tweening.ShortcutExtensions43.DOFade(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        DG.Tweening.ShortcutExtensions.DOLocalMoveX(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        DG.Tweening.ShortcutExtensions43.DOFade(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        DG.Tweening.ShortcutExtensions.DOLocalMoveX(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+
+    B20:
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        DG.Tweening.TweenSettingsExtensions.AppendCallback(/* … */);
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        DG.Tweening.ShortcutExtensions.DOLocalMoveX(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        DG.Tweening.TweenSettingsExtensions.AppendInterval(/* … */);
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback<__Il2CppFullySharedGenericType>>(/* … */);
+        DG.Tweening.DOVirtual.Float(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Append(/* … */);
+        DG.Tweening.ShortcutExtensions.DOLocalMove(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        DG.Tweening.ShortcutExtensions43.DOFade(/* … */);
+        DG.Tweening.TweenSettingsExtensions.Join(/* … */);
+        DG.Tweening.TweenExtensions.Pause<object>(/* … */);
+        TailCall(DG.Tweening.TweenSettingsExtensions.SetAutoKill<object>);
+
+    B23:
+        UnresolvedCall();
+        goto B14;
+
+    B24:
+        UnresolvedCall();
+    }
+
+    public void Execute(bool isEncore = false)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (x20 == 0) goto B9;
+        UnityEngine.Transform.set_localScale(/* … */);
+        DG.Tweening.TweenExtensions.Restart(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        if (x19 == 0) goto B9;
+        TailCall(Sekai.SoundManager.PlayIngameSEOneShot);
+
+    B9:
+        UnresolvedCall();
+    }
+
+    private void Fade(SpriteRenderer[] spriteRenderers, float value)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B14;
+        goto B6;
+
+    B5:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B14;
+
+    B6:
+        if (x0 == 0) goto B15;
+        _ = UnityEngine.SpriteRenderer.color;
+        if (w8 == 0) goto B10;
+        // fcmp s0, s1
+        if (ArmCondition.MI) goto B5;
+        goto B11;
+
+    B10:
+        UnresolvedCall();
+        // fcmp s0, s1
+        if (ArmCondition.MI) goto B5;
+
+    B11:
+        // cmp w20, w8
+        if (ArmCondition.HS) goto B16;
+        if (x0 == 0) goto B15;
+        UnityEngine.SpriteRenderer.set_color(/* … */);
+        goto B5;
+
+    B14:
+        return;
+
+    B15:
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+    }
+
+    public void Initialize(bool isReferenceSkill = false)
+    {
+        // Generated implementations: 1, 100 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (x21 == 0) goto B10;
+        UnityEngine.Transform.set_localScale(/* … */);
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        DG.Tweening.DOTween.Sequence(/* … */);
+        UnresolvedCall();
+        Core.Live.SkillTextViewAnimation.CreateAnimation(/* … */);
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B10;
+        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B10;
+        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        TailCall(Unresolved);
+
+    B10:
+        UnresolvedCall();
+    }
+
+}

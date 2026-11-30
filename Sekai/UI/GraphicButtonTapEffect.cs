@@ -1,0 +1,178 @@
+// Sekai.UI.GraphicButtonTapEffect
+namespace Sekai.UI;
+
+class GraphicButtonTapEffect
+{
+    public GraphicButtonTapEffect()
+    {
+        TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    protected virtual void Awake()
+    {
+        if (w8 == 0) goto B3;
+        PaletteUtility.GetColor(/* … */);
+        UI.GraphicButtonTapEffect.SetDefaultColor(/* … */);
+        PaletteUtility.GetColor(/* … */);
+        CallIndirect(x9);
+        if (w8 == 0) goto B3;
+
+    B3:
+        return;
+    }
+
+    private void FadeIn(float duration)
+    {
+        CallIndirect(x9);
+        DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
+        UnresolvedCall();
+        DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
+        TailCall(Unresolved);
+    }
+
+    private void FadeOut(float duration, Action onComplete)
+    {
+        // Generated implementations: 2, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B4;
+        UnresolvedCall();
+        CallIndirect(x9);
+        DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
+        UnresolvedCall();
+        DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
+        UnresolvedCall();
+        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
+        DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
+        TailCall(Unresolved);
+
+    B4:
+        UnresolvedCall();
+    }
+
+    public override void KillFadeTween()
+    {
+        if (x0 == 0) goto B2;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B2:
+        if (x0 == 0) goto B4;
+        TailCall(DG.Tweening.TweenExtensions.Kill);
+
+    B4:
+        return;
+    }
+
+    public override void OnPressed()
+    {
+        CallIndirect(x9);
+        CallIndirect(x9);
+        DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
+        UnresolvedCall();
+        DG.Tweening.ShortcutExtensions46.DOColor(/* … */);
+        TailCall(Unresolved);
+    }
+
+    public override void OnReleased()
+    {
+        CallIndirect(x9);
+        TailCall(Sekai.UI.GraphicButtonTapEffect.FadeOut);
+    }
+
+    public void RefreshColor()
+    {
+        PaletteUtility.GetColor(/* … */);
+        UI.GraphicButtonTapEffect.SetDefaultColor(/* … */);
+        PaletteUtility.GetColor(/* … */);
+        CallIndirect(x9);
+        if (w8 == 0) goto B2;
+
+    B2:
+        return;
+    }
+
+    public override void ResetInteraction()
+    {
+        PaletteUtility.GetColor(/* … */);
+        UI.GraphicButtonTapEffect.SetDefaultColor(/* … */);
+        PaletteUtility.GetColor(/* … */);
+        CallIndirect(x9);
+        if (w8 == 0) goto B2;
+
+    B2:
+        return;
+    }
+
+    public void SetDefaultColor(Color defaultColor)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CallIndirect(x9);
+        if (w8 == 0) goto B4;
+
+    B4:
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B11;
+
+    B6:
+        if (w8 == 0) goto B13;
+
+    B7:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B14;
+
+    B8:
+        if (x0 == 0) goto B15;
+        TailJumpIndirect(x2);
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B6;
+
+    B11:
+        if (x0 == 0) goto B15;
+        CallIndirect(x9);
+        if (w8 != 0) goto B7;
+
+    B13:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B8;
+
+    B14:
+        return;
+
+    B15:
+        UnresolvedCall();
+    }
+
+    public void SetEffectColor(Color effectColor)
+    {
+        CallIndirect(x9);
+        if (w8 == 0) goto B2;
+
+    B2:
+        return;
+    }
+
+    public void SetEffectGraphic(Graphic effectGraphic)
+    {
+        TailCall(Unresolved);
+    }
+
+}

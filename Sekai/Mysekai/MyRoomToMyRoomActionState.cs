@@ -1,0 +1,219 @@
+// Sekai.Mysekai.MyRoomToMyRoomActionState
+namespace Sekai.Mysekai;
+
+class MyRoomToMyRoomActionState
+{
+    public MyRoomToMyRoomActionState()
+    {
+        TailCall(System.Object..ctor);
+    }
+
+    private UniTask AutoMoveEntrance(ChangeSiteEventData eventData, CancellationToken token)
+    {
+        // Async MoveNext: 2904 bytes, 209 blocks, 80 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.Mysekai.FieldCamera.ChangeState x1
+        // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeState x1
+        // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeStateAutoMove x1
+        // Async call: Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag x2
+        // Async call: Sekai.Mysekai.PlayerStateActionData.SetLookAtTarget x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.GetCurrentSite x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
+        // Async call: Sekai.SoundManager.PlaySEOneShot x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Async call: UnityEngine.Component.get_transform x1
+        // Async call: UnityEngine.Quaternion.LookRotation x1
+        // Async call: UnityEngine.Transform.get_forward x1
+        // Async call: UnityEngine.Transform.get_position x1
+        // Async call: UnityEngine.Transform.set_rotation x1
+        // Generated implementations: 3, 2960 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask MoveMyRoom(ChangeSiteEventData eventData, CancellationToken token)
+    {
+        // Async MoveNext: 5628 bytes, 373 blocks, 140 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x3
+        // Async call: Sekai.Mysekai.FieldCamera.ChangeState x2
+        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x2
+        // Async call: Sekai.Mysekai.MysekaiBGMManager.PlayBGMAsync x1
+        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x2
+        // Async call: Sekai.Mysekai.MysekaiTransitioner.SafeFinish x1
+        // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeState x1
+        // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeSubState x2
+        // Async call: Sekai.Mysekai.PlayerAvatarPresenter.Show x1
+        // Async call: Sekai.Mysekai.PlayerAvatarView.ForceSetPosition x1
+        // Async call: Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag x3
+        // Async call: Sekai.Mysekai.Site.SiteManager.ChangeSite x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.SetupRoom x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
+        // Async call: Sekai.Scripts.Mysekai.Site.DoorTransitioner.FadeIn x1
+        // Async call: System.Action..ctor x1
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x4
+        // Async call: System.TimeSpan.FromSeconds x2
+        // Async call: UnityEngine.Component.get_transform x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Async call: UnityEngine.Quaternion.LookRotation x1
+        // Async call: UnityEngine.Transform.get_forward x1
+        // Async call: UnityEngine.Transform.get_position x1
+        // Async call: UnityEngine.Transform.set_rotation x1
+        // Generated implementations: 3, 5644 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask OnMoveActionCore(ChangeSiteEventData eventData, CancellationToken token)
+    {
+        // Async MoveNext: 1180 bytes, 65 blocks, 29 conditional branches.
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
+        // Generated implementations: 2, 1192 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask OnSiteMoveEndAction(ChangeSiteEventData eventData, CancellationToken token)
+    {
+        // Async MoveNext: 1156 bytes, 74 blocks, 32 conditional branches.
+        // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
+        // Generated implementations: 2, 1168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask OnSiteMovePreAction(ChangeSiteEventData eventData, CancellationToken token)
+    {
+        // Async MoveNext: 4232 bytes, 274 blocks, 118 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x2
+        // Async call: Sekai.Mysekai.MyRoomToMyRoomActionState.ShowFadeOutAnimation x1
+        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x2
+        // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
+        // Async call: Sekai.Scripts.Mysekai.Site.DoorTransitionerManager.Init x1
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Generated implementations: 2, 4244 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private void ShowFadeOutAnimation()
+    {
+        // Generated implementations: 1, 92 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (w8 == 0) goto B7;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+
+    B6:
+        return;
+
+    B7:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B8:
+        if (w8 == 0) goto B14;
+        if (w8 == 0) goto B15;
+
+    B10:
+        if (w8 == 0) goto B16;
+        if (x20 == 0) goto B17;
+
+    B12:
+        if (x19 == 0) goto B20;
+
+    B13:
+        TailCall(Sekai.Scripts.Mysekai.Site.DoorTransitioner.FadeOut);
+
+    B14:
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+
+    B15:
+        UnresolvedCall();
+        goto B10;
+
+    B16:
+        UnresolvedCall();
+        if (x20 != 0) goto B12;
+
+    B17:
+        if (w9 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        if (x19 != 0) goto B13;
+
+    B20:
+        UnresolvedCall();
+    }
+
+}

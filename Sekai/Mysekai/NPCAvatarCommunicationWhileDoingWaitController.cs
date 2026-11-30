@@ -1,0 +1,428 @@
+// Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController
+namespace Sekai.Mysekai;
+
+class NPCAvatarCommunicationWhileDoingWaitController
+{
+    private static void ApplyCharacterTalkData(List<NPCAvatarPresenter> npcAvatarPresenters, NPCAvatarAITalkData aiModelAITalkData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B18;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B4:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B17;
+        Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
+        if (w8 == 0) goto B4;
+        if (x8 == 0) goto B17;
+        if (x0 == 0) goto B17;
+        Mysekai.NPCAvatarAIModel.ForceUpdateCommunicationWhileDoingWaitObjective(/* … */);
+        goto B4;
+
+    B15:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B16:
+        return;
+
+    B17:
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        goto B21;
+        goto B21;
+        goto B21;
+
+    B21:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B24;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B16;
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private static void DebugShowPlayerRay(Vector3 rayOriginPos)
+    {
+        return;
+    }
+
+    private static void HideTweet(NPCAvatarModel model)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x19 == 0) goto B6;
+        if (x8 == 0) goto B6;
+        UnresolvedCall();
+        CallConstructor<Mysekai.TweetHUDEvent>(/* … */);
+        if (x20 == 0) goto B6;
+        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+
+    B6:
+        UnresolvedCall();
+    }
+
+    private static bool IsWhileDoingWaitTalkType(List<NPCAvatarPresenter> targetCharacters)
+    {
+        // Generated implementations: 1, 72 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        if (x20 != 0) goto B9;
+        goto B6;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x20 != 0) goto B9;
+
+    B6:
+        if (w9 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B9:
+        TailCall(System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>);
+    }
+
+    private static UniTask RotateCenterAsync(List<NPCAvatarPresenter> arrivedCharacters)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (w8 == 0) goto B21;
+
+    B2:
+        Mysekai.MysekaiTalkUtility.GetCenterPosition(/* … */);
+        if (x19 == 0) goto B22;
+
+    B3:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B4:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B8:
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        Mysekai.MysekaiUtility.GetRotateTime(/* … */);
+        if (x22 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        goto B4;
+
+    B16:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B17:
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        return Result();
+
+    B20:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B21:
+        UnresolvedCall();
+        Mysekai.MysekaiTalkUtility.GetCenterPosition(/* … */);
+        if (x19 != 0) goto B3;
+
+    B22:
+        UnresolvedCall();
+
+    B23:
+        UnresolvedCall();
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+        goto B29;
+
+    B29:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B32;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B17;
+        UnresolvedCall();
+
+    B32:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private static void ShowTweet(NPCAvatarModel model)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        Mysekai.MysekaiTalkUtility.GetCenterPosition(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        if (x0 == 0) goto B20;
+        MasterDataManager.GetMasterMysekaiCharacterTalkPreActionByTalkId(/* … */);
+        if (x0 == 0) goto B19;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B20;
+        MasterDataManager.GetMasterMysekaiCharacterTalkTweet(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        UnresolvedCall();
+        CallConstructor<UnityEngine.GameObject>(/* … */);
+        if (x22 == 0) goto B20;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B20;
+        UnityEngine.Transform.set_position(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x20 == 0) goto B20;
+        _ = UnityEngine.GameObject.transform;
+        if (x8 == 0) goto B20;
+        UnresolvedCall();
+        CallConstructor<Mysekai.TweetHUDEvent>(/* … */);
+        if (x21 == 0) goto B20;
+        Mysekai.EventDispatcher.Publish(/* … */);
+
+    B19:
+        return;
+
+    B20:
+        UnresolvedCall();
+    }
+
+    private static void UpdateCharacterObjective(NPCAvatarAITalkData talkData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B16;
+        if (x0 == 0) goto B16;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B5:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if ((w9 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+        goto B11;
+
+    B9:
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B15;
+        Mysekai.NPCAvatarPresenter.ForceUpdateObjective(/* … */);
+        goto B5;
+
+    B13:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B14:
+        return;
+
+    B15:
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+        goto B18;
+        goto B18;
+
+    B18:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B21;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B14;
+        UnresolvedCall();
+
+    B21:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private static UniTask<bool> WaitAndRotateCharacter(NPCAvatarModel model, CancellationToken cancellationToken)
+    {
+        // Async MoveNext: 2748 bytes, 190 blocks, 70 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
+        // Async call: Sekai.Mysekai.FixtureController.get_ActionPoints x1
+        // Async call: Sekai.Mysekai.FixtureController.get_IsDisposed x2
+        // Async call: Sekai.Mysekai.FixtureController.get_LocatedSiteType x1
+        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SitePosition x1
+        // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.IsWhileDoingWaitTalkType x1
+        // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.RotateCenterAsync x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.UpdateIKState x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_Position x1
+        // Async call: Sekai.Mysekai.NPCAvatarStateMachine.ChangeStatus x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
+        // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
+        // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x2
+        // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
+        // Async call: System.Object..ctor x1
+        // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
+        // Async call: UnityEngine.GameObject.get_transform x1
+        // Async call: UnityEngine.Transform.get_position x1
+        // Generated implementations: 3, 2880 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static UniTask WaitWhileCommunicationAsync(NPCBehaviourReferences references, CancellationToken objectiveCancellationToken)
+    {
+        // Async MoveNext: 4036 bytes, 278 blocks, 107 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
+        // Async call: Sekai.ClientConfig.Mysekai.get_CommunicationWhileDoingWaitTime x1
+        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x2
+        // Async call: Sekai.Mysekai.NPCAvatarAIController.TryCancel x1
+        // Async call: Sekai.Mysekai.NPCAvatarAIModel.ResetAITalkData x1
+        // Async call: Sekai.Mysekai.NPCAvatarAIModel.UpdateObjective x1
+        // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.HideTweet x2
+        // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.ShowTweet x1
+        // Async call: Sekai.Mysekai.NPCAvatarCommunicationWhileDoingWaitController.WaitAndRotateCharacter x1
+        // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
+        // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x1
+        // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
+        // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
+        // Async call: UnityEngine.Time.get_deltaTime x1
+        // Generated implementations: 3, 4096 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+}

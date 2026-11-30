@@ -1,0 +1,267 @@
+// Sekai.Mysekai.PhotoShotCameraState
+namespace Sekai.Mysekai;
+
+class PhotoShotCameraState
+{
+    public PhotoShotCameraState(FieldCamera camera)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CallConstructor<Mysekai.FieldCameraStateBase>(/* … */);
+        if (x20 == 0) goto B5;
+        UnresolvedCall();
+        CallConstructor<Mysekai.FieldCameraModel>(/* … */);
+        if (x20 == 0) goto B5;
+        TailCall(Unresolved);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    private float GetCameraPosY()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        Mysekai.MysekaiUtility.GetPlayerPos(/* … */);
+        return Result();
+    }
+
+    private PlayerAvatarPresenter GetFocusTarget()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
+        if (w0 == 0) goto B5;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B6;
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        // cmp w0, #0
+        return Result();
+
+    B5:
+        return Result();
+
+    B6:
+        UnresolvedCall();
+    }
+
+    public override void OnDrag(Vector2 pos, Vector2 delta)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B16;
+        if (w8 == 0) goto B5;
+        return;
+
+    B5:
+        if (x8 == 0) goto B16;
+        // fcmp s2, s3
+        // fcmp s2, #0.0
+        // fcmp s0, s3
+        // fcmp s0, s1
+        UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
+        if (x0 == 0) goto B16;
+        Mysekai.FieldCamera.UpdateRotation(/* … */);
+        if (x8 == 0) goto B16;
+        if (x0 == 0) goto B16;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B16;
+        _ = UnityEngine.Transform.forward;
+        if (x8 == 0) goto B16;
+        if (x9 == 0) goto B16;
+        _ = UnityEngine.Transform.position;
+        if (x21 == 0) goto B16;
+        _ = UnityEngine.Transform.eulerAngles;
+        Mysekai.FieldCameraStateBase.SetRotate(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B16;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B16;
+        TailCall(Sekai.Mysekai.FixtureManager.HideObstacleListIfNeeded);
+
+    B16:
+        UnresolvedCall();
+    }
+
+    public override void OnDuoDrag(Vector2 pos, Vector2 delta)
+    {
+        return;
+    }
+
+    public void OnEnter()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B39;
+        Mysekai.PhotoShotCameraState.GetFocusTarget(/* … */);
+        if (x0 == 0) goto B39;
+        Mysekai.PlayerAvatarPresenter.SetVisible(/* … */);
+        if (x0 == 0) goto B39;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B39;
+        _ = UnityEngine.Transform.rotation;
+        UnityEngine.Quaternion.Internal_ToEulerRad(/* … */);
+        UnityEngine.Quaternion.Internal_MakePositive(/* … */);
+        if (x21 == 0) goto B39;
+        if (x0 == 0) goto B39;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B39;
+        _ = UnityEngine.Transform.forward;
+        _ = Mysekai.PlayerAvatarPresenter.Position;
+        if (x21 == 0) goto B39;
+        if (x8 == 0) goto B39;
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        if (x21 == 0) goto B39;
+        if (x0 == 0) goto B39;
+        if (x8 == 0) goto B39;
+        if (x9 == 0) goto B39;
+        Mysekai.FieldCamera.UpdateFOV(/* … */);
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        if (x21 == 0) goto B39;
+        Mysekai.FieldCamera.SetNearClipPlane(/* … */);
+        if (x8 == 0) goto B39;
+        _ = Mysekai.PlayerAvatarPresenter.Position;
+        _ = Mysekai.PlayerAvatarPresenter.Position;
+        if (x8 == 0) goto B39;
+        if (x0 == 0) goto B39;
+        if (x9 == 0) goto B39;
+        Mysekai.FieldCamera.GetPosition(/* … */);
+        UnityEngine.AI.NavMesh.Raycast(/* … */);
+        if (w0 == 0) goto B32;
+        _ = UnityEngine.AI.NavMeshHit.position;
+        if (w8 == 0) goto B29;
+        if (w8 == 0) goto B30;
+
+    B27:
+        if (x20 != 0) goto B31;
+        goto B39;
+
+    B29:
+        UnresolvedCall();
+        if (w8 != 0) goto B27;
+
+    B30:
+        UnresolvedCall();
+        if (x20 == 0) goto B39;
+
+    B31:
+
+    B32:
+        if (x0 == 0) goto B39;
+        _ = Mysekai.FieldCamera.PrevState;
+        // cmp w0, #0xf
+        if (x8 == 0) goto B39;
+        if (x9 == 0) goto B39;
+        if (x9 == 0) goto B39;
+        Mysekai.FieldCameraStateBase.DoTweenCameraSetting(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B39;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B39;
+        Mysekai.FixtureManager.HideObstacleListIfNeeded(/* … */);
+        Mysekai.FieldCameraStateBase.ResetHouseDither(/* … */);
+        return;
+
+    B39:
+        UnresolvedCall();
+    }
+
+    public void OnExit()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Mysekai.PhotoShotCameraState.GetFocusTarget(/* … */);
+        if (x0 == 0) goto B4;
+        Mysekai.PlayerAvatarPresenter.SetVisible(/* … */);
+
+    B4:
+        if (x0 == 0) goto B8;
+        Mysekai.FieldCamera.ResetNearClipPlane(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B8;
+        Mysekai.Site.SiteObjectManager.ShowAll(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.Mysekai.FixtureManager.ShowAll);
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public override void OnPinch(float distance)
+    {
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        _ = UnityEngine.Camera.fieldOfView;
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        // fcmp s0, s2
+        // fcmp s0, s1
+        TailCall(UnityEngine.Camera.set_fieldOfView);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    public void OnUpdate()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        Mysekai.MysekaiUtility.GetPlayerPos(/* … */);
+        if (x20 != 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        Mysekai.MysekaiUtility.GetPlayerPos(/* … */);
+        if (x20 == 0) goto B8;
+
+    B6:
+        Mysekai.FieldCamera.UpdatePositionFixedY(/* … */);
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.Mysekai.FieldCamera.UpdateLookAt);
+
+    B8:
+        UnresolvedCall();
+    }
+
+    public override void ResetCameraSetting()
+    {
+        return;
+    }
+
+}

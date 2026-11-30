@@ -1,0 +1,473 @@
+// Sekai.Mysekai.ScreenLayerMysekaiHarvest
+namespace Sekai.Mysekai;
+
+class ScreenLayerMysekaiHarvest
+{
+    public ScreenLayerMysekaiHarvest()
+    {
+        TailCall(Sekai.ScreenLayer..ctor);
+    }
+
+    public UniTask ClickHarvestButton(ToolDataModel selectToolData, MysekaiSiteHarvestFixtureType fixtureType, StaminaData staminaData, HarvestToolState harvestToolState = (HarvestToolState)3)
+    {
+        // Async MoveNext: 1140 bytes, 72 blocks, 32 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Sekai.ClientConfig.Mysekai.get_BoostStaminaAnimationSpeed x1
+        // Async call: Sekai.Mysekai.HarvestUtility.GetHarvestActionTime x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Generated implementations: 2, 1152 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private void Dispose()
+    {
+        if (x0 == 0) goto B3;
+        Mysekai.ToolSelectorViewController.Dispose(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Mysekai.SelectedToolView.Dispose);
+
+    B3:
+        UnresolvedCall();
+    }
+
+    public void EnableMysekaiHarvestButton(bool enable)
+    {
+        if (x0 == 0) goto B5;
+        Mysekai.MysekaiMenuUIContent.SetInteractableMenuButton(/* … */);
+        if (x0 == 0) goto B5;
+        Mysekai.MysekaiMenuUIContent.SetInteractableMissionButton(/* … */);
+        if (x0 == 0) goto B5;
+        Mysekai.MysekaiMenuUIContent.SetInteractableSiteMap(/* … */);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Mysekai.SelectedToolView.SetInteractable);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    private void HideDashButton()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.ActionButton.MysekaiDashActionButton.HideWithAnimation);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void HideHarvestUI()
+    {
+        if (x0 == 0) goto B5;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B5;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B5;
+        Mysekai.SelectedToolView.Hide(/* … */);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Mysekai.HarvestActionButton.SetActive);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Exsits;
+        if (w0 == 0) goto B12;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B13;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B13;
+        if (x9 == 0) goto B9;
+
+    B7:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.NE) goto B7;
+
+    B9:
+        UnresolvedCall();
+        goto B11;
+
+    B10:
+
+    B11:
+        CallIndirect(x8);
+
+    B12:
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+
+    B13:
+        UnresolvedCall();
+    }
+
+    private void OnClickHarvestActionButton()
+    {
+        if (x8 == 0) goto B2;
+        TailJumpIndirect(x2);
+
+    B2:
+        return;
+    }
+
+    private void OnClickHarvestActionCannotButton()
+    {
+        if (x8 == 0) goto B2;
+        TailJumpIndirect(x2);
+
+    B2:
+        return;
+    }
+
+    private void OnDestroy()
+    {
+        if (x0 == 0) goto B3;
+        Mysekai.ToolSelectorViewController.Dispose(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Mysekai.SelectedToolView.Dispose);
+
+    B3:
+        UnresolvedCall();
+    }
+
+    protected override void OnExitScene()
+    {
+        if (x0 == 0) goto B3;
+        Mysekai.ToolSelectorViewController.Dispose(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Mysekai.SelectedToolView.Dispose);
+
+    B3:
+        UnresolvedCall();
+    }
+
+    protected override void OnExitStart()
+    {
+        return;
+    }
+
+    protected override void OnExited()
+    {
+        return;
+    }
+
+    protected override void OnFinishStartAnimation()
+    {
+        return;
+    }
+
+    protected override void OnInitComponent()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        Mysekai.ScreenLayerMysekaiHarvest.Setup(/* … */);
+        if (w8 == 0) goto B7;
+
+    B2:
+        if (w8 != 0) goto B8;
+
+    B3:
+        if (w8 == 0) goto B10;
+
+    B4:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B11;
+        goto B17;
+
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Mysekai.ScreenLayerMysekaiHarvest.Setup(/* … */);
+        if (w8 != 0) goto B2;
+
+    B7:
+        UnresolvedCall();
+        if (w8 == 0) goto B3;
+
+    B8:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B17;
+        Mysekai.MysekaiTutorialManager.TryExecuteProcess(/* … */);
+        if (w8 != 0) goto B4;
+
+    B10:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B17;
+
+    B11:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        System.Delegate.Combine(/* … */);
+        if (x0 == 0) goto B15;
+        // cmp x9, x1
+        if (ArmCondition.NE) goto B14;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B16;
+
+    B14:
+        UnresolvedCall();
+
+    B15:
+
+    B16:
+        TailCall(Unresolved);
+
+    B17:
+        UnresolvedCall();
+    }
+
+    protected override void OnScreenStart()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B9;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        if (x0 == 0) goto B9;
+        Mysekai.SelectedToolView.Setup(/* … */);
+        if (x0 == 0) goto B9;
+        Mysekai.ToolSelectorViewController.SetUp(/* … */);
+        Mysekai.ScreenLayerMysekaiHarvest.HideHarvestUI(/* … */);
+        if (x8 == 0) goto B8;
+        TailJumpIndirect(x2);
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public override void OnWillExit()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if (w8 == 0) goto B8;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B9;
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        System.Delegate.Remove(/* … */);
+        if (x0 == 0) goto B10;
+        // cmp x9, x1
+        if (ArmCondition.NE) goto B6;
+        // cmp x9, x1
+        if (ArmCondition.EQ) goto B11;
+
+    B6:
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B8:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B3;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+
+    B11:
+        UnresolvedCall();
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
+    }
+
+    private void Setup()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiMenuUIContent.ContentData>(/* … */);
+        if (x0 == 0) goto B10;
+        Mysekai.MysekaiMenuUIContent.Setup(/* … */);
+        if (x0 == 0) goto B10;
+        CallIndirect(x9);
+        if (x0 == 0) goto B10;
+        Mysekai.ActionButton.MysekaiDashActionButton.ShowWithAnimation(/* … */);
+        if (w8 == 0) goto B9;
+        TailCall(Sekai.Mysekai.MysekaiUtility.ShowMysekaiMultiplayUI);
+
+    B9:
+        UnresolvedCall();
+        TailCall(Sekai.Mysekai.MysekaiUtility.ShowMysekaiMultiplayUI);
+
+    B10:
+        UnresolvedCall();
+    }
+
+    private void SetupCommonUIContent()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiMenuUIContent.ContentData>(/* … */);
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.Mysekai.MysekaiMenuUIContent.Setup);
+
+    B4:
+        UnresolvedCall();
+    }
+
+    private void ShowDashButton()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.ActionButton.MysekaiDashActionButton.ShowWithAnimation);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public UniTask ShowHarvestUI(ToolDataModel toolDataModel, int targetToolCount, MysekaiSiteHarvestFixtureType materialType, CancellationToken ct)
+    {
+        // Async MoveNext: 1072 bytes, 69 blocks, 30 conditional branches.
+        // Async call: Sekai.Mysekai.HarvestActionButton.SetActive x1
+        // Async call: Sekai.Mysekai.HarvestActionButton.UpdateToolIcon x1
+        // Async call: Sekai.Mysekai.ScreenLayerMysekaiHarvest.UpdateToolView x1
+        // Generated implementations: 2, 1084 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private void UpdateToolView(ToolDataModel toolDataModel, int targetToolCount, MysekaiSiteHarvestFixtureType materialType)
+    {
+        if (x0 == 0) goto B14;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B14;
+        UnityEngine.GameObject.SetActive(/* … */);
+        Mysekai.HarvestUtility.IsToolRequiredForHarvest(/* … */);
+        if (x21 == 0) goto B10;
+        if (w0 == 0) goto B10;
+        // cmp w8, #0
+        if (ArmCondition.LE) goto B10;
+        if (x0 == 0) goto B14;
+        Mysekai.SelectedToolView.UpdateContent(/* … */);
+        if (x0 == 0) goto B14;
+        Mysekai.SelectedToolView.Show(/* … */);
+        // cmp w19, #2
+        if (ArmCondition.GE) goto B12;
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.Mysekai.SelectedToolView.HideArrowImage);
+
+    B10:
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.Mysekai.SelectedToolView.Hide);
+
+    B12:
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.Mysekai.SelectedToolView.ShowArrowImage);
+
+    B14:
+        UnresolvedCall();
+    }
+
+    public HarvestActionButton get_HarvestActionButton()
+    {
+        return Result();
+    }
+
+    public CustomButton get_HarvestActionCannotButton()
+    {
+        return Result();
+    }
+
+    public bool get_IsCoolDown()
+    {
+        return Result();
+    }
+
+    public Action get_OnScreenStartAction()
+    {
+        return Result();
+    }
+
+    public SelectedToolView get_SelectedToolView()
+    {
+        return Result();
+    }
+
+    public UIPartsBalloon get_ToolNotHaveBalloon()
+    {
+        return Result();
+    }
+
+    public ToolSelectorViewController get_ToolSelectorViewController()
+    {
+        return Result();
+    }
+
+    public Action get_onClickHarvestActionButton()
+    {
+        return Result();
+    }
+
+    public Action get_onClickHarvestActionCannotButton()
+    {
+        return Result();
+    }
+
+    public void set_OnScreenStartAction(Action value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_onClickHarvestActionButton(Action value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_onClickHarvestActionCannotButton(Action value)
+    {
+        TailCall(Unresolved);
+    }
+
+}

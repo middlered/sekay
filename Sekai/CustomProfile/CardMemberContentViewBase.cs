@@ -1,0 +1,101 @@
+// Sekai.CustomProfile.CardMemberContentViewBase
+namespace Sekai.CustomProfile;
+
+class CardMemberContentViewBase
+{
+    protected CardMemberContentViewBase()
+    {
+        TailCall(Sekai.CustomProfile.ProfileContentViewBase..ctor);
+    }
+
+    public void Refresh(UserCard userCard, CardMemberType type, bool useAfterSpecialTraining, bool showDetail)
+    {
+        if (x1 == 0) goto B2;
+        TailJumpIndirect(x6);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public override float get_Alpha()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.CanvasGroup.get_alpha);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public int get_CardId()
+    {
+        return Result();
+    }
+
+    public CardMemberType get_CardType()
+    {
+        return Result();
+    }
+
+    public override bool get_Editable()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.CanvasGroup.get_blocksRaycasts);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public bool get_ShowDetail()
+    {
+        return Result();
+    }
+
+    public override ContentType get_Type()
+    {
+        return Result();
+    }
+
+    public bool get_UseAfterSpecialTraining()
+    {
+        return Result();
+    }
+
+    public override void set_Alpha(float value)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.CanvasGroup.set_alpha);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    private void set_CardId(int value)
+    {
+        return;
+    }
+
+    private void set_CardType(CardMemberType value)
+    {
+        return;
+    }
+
+    public override void set_Editable(bool value)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    private void set_ShowDetail(bool value)
+    {
+        return;
+    }
+
+    private void set_UseAfterSpecialTraining(bool value)
+    {
+        return;
+    }
+
+}

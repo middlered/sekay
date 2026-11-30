@@ -1,0 +1,157 @@
+// Sekai.Mysekai.ObjectAttentionHeadUpDisplay
+namespace Sekai.Mysekai;
+
+class ObjectAttentionHeadUpDisplay
+{
+    public ObjectAttentionHeadUpDisplay()
+    {
+        TailCall(Sekai.Mysekai.HeadUpDisplayBase..ctor);
+    }
+
+    private Vector3 GetTargetPosition(Vector3 followTargetPosition)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B10;
+        _ = UnityEngine.Transform.parent;
+        if (x0 == 0) goto B10;
+        UnityEngine.Camera.WorldToScreenPoint(/* … */);
+        if (w8 == 0) goto B7;
+        if (x20 != 0) goto B8;
+        goto B9;
+
+    B7:
+        UnresolvedCall();
+        if (x20 == 0) goto B9;
+
+    B8:
+        // cmp x8, x1
+        if (ArmCondition.NE) goto B11;
+
+    B9:
+        UnityEngine.RectTransformUtility.ScreenPointToLocalPointInRectangle(/* … */);
+        return Result();
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+    }
+
+    public void Refresh()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.GameObject.activeInHierarchy;
+        if (w0 == 0) goto B8;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.Transform.position;
+        TailJumpIndirect(x2);
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public void Setup(MysekaiUniqueID uid, Transform target, Vector3 offset, MysekaiSiteType siteType)
+    {
+        Mysekai.HeadUpDisplayBase.Setup(/* … */);
+        UnresolvedCall();
+        if (x21 == 0) goto B2;
+        _ = UnityEngine.Component.gameObject;
+        UnresolvedCall();
+        TailJumpIndirect(x2);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void SetupView(MysekaiSiteType siteType)
+    {
+        // cmp w8, w1
+        TailJumpIndirect(x2);
+    }
+
+    public override void UpdatePosition(Vector3 followTargetPosition)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B4;
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B5;
+
+    B4:
+        return;
+
+    B5:
+        _ = UnityEngine.Component.transform;
+        Mysekai.ObjectAttentionHeadUpDisplay.GetTargetPosition(/* … */);
+        if (x20 == 0) goto B17;
+        UnityEngine.Transform.set_localPosition(/* … */);
+        _ = UnityEngine.Screen.height;
+        if (x0 == 0) goto B17;
+        UnityEngine.Camera.WorldToScreenPoint(/* … */);
+        // fcmp s1, s2
+        if (ArmCondition.GE) goto B12;
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        if (x19 == 0) goto B17;
+        goto B16;
+
+    B12:
+        // fcmp s1, s3
+        // fcmp s1, #0.0
+        _ = UnityEngine.Component.transform;
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        if (x19 == 0) goto B17;
+
+    B16:
+        TailCall(UnityEngine.Transform.set_localScale);
+
+    B17:
+        UnresolvedCall();
+    }
+
+    private bool get_IsEnableDisplay()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return Result();
+
+    B4:
+        if (x0 == 0) goto B6;
+        TailCall(UnityEngine.GameObject.get_activeInHierarchy);
+
+    B6:
+        UnresolvedCall();
+    }
+
+}

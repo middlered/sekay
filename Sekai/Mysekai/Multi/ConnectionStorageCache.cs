@@ -1,0 +1,120 @@
+// Sekai.Mysekai.Multi.ConnectionStorageCache
+namespace Sekai.Mysekai.Multi;
+
+class ConnectionStorageCache
+{
+    public ConnectionStorageCache()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CallConstructor<System.Object>(/* … */);
+        TailCall(Unresolved);
+    }
+
+    public static void Delete()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TemporaryCacheDataUtility.Delete<__Il2CppFullySharedGenericType>(/* … */);
+        TailCall(Unresolved);
+    }
+
+    public static ConnectionStorageCache LoadFromStorage()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (x0 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+
+    B4:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        TemporaryCacheDataUtility.Load<__Il2CppFullySharedGenericType>(/* … */);
+        if (x19 != 0) goto B10;
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static void SaveToStorage(ConnectionStorageCache data)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TemporaryCacheDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
+        TailCall(Unresolved);
+    }
+
+    public long get_AccessTime()
+    {
+        return Result();
+    }
+
+    public static bool get_Exists()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        TailCall(Sekai.TemporaryCacheDataUtility.Exists<__Il2CppFullySharedGenericType>);
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        TailCall(Sekai.TemporaryCacheDataUtility.Exists<__Il2CppFullySharedGenericType>);
+    }
+
+    public string get_RoomName()
+    {
+        return Result();
+    }
+
+    public void set_AccessTime(long value)
+    {
+        return;
+    }
+
+    public void set_RoomName(string value)
+    {
+        TailCall(Unresolved);
+    }
+
+}

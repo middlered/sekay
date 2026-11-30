@@ -1,0 +1,111 @@
+// Sekai.UI.CardListFilterSortSettingData
+namespace Sekai.UI;
+
+class CardListFilterSortSettingData
+{
+    public CardListFilterSortSettingData()
+    {
+        TailCall(System.Object..ctor);
+    }
+
+    public CardList.FilterAnotherCutIn get_FilterAnotherCutIn()
+    {
+        return Result();
+    }
+
+    public CardList.FilterAttribute get_FilterAttribute()
+    {
+        return Result();
+    }
+
+    public CardList.FilterCostumeType[] get_FilterCostumeTypes()
+    {
+        return Result();
+    }
+
+    public CardList.FilterEpisode get_FilterEpisode()
+    {
+        return Result();
+    }
+
+    public CardList.FilterUnit get_FilterUnit()
+    {
+        return Result();
+    }
+
+    public bool get_IsUseFilterCostume()
+    {
+        return Result();
+    }
+
+    public CardList.SortKey get_SortKey()
+    {
+        return Result();
+    }
+
+    public int[] get_UnCheckedCharacterIds()
+    {
+        return Result();
+    }
+
+    public CardRarityFilterType[] get_UnCheckedFilterRarityTypes()
+    {
+        return Result();
+    }
+
+    public SkillFilterType[] get_UnCheckedFilterSkillTypes()
+    {
+        return Result();
+    }
+
+    public void set_FilterAnotherCutIn(CardList.FilterAnotherCutIn value)
+    {
+        return;
+    }
+
+    public void set_FilterAttribute(CardList.FilterAttribute value)
+    {
+        return;
+    }
+
+    public void set_FilterCostumeTypes(CardList.FilterCostumeType[] value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_FilterEpisode(CardList.FilterEpisode value)
+    {
+        return;
+    }
+
+    public void set_FilterUnit(CardList.FilterUnit value)
+    {
+        return;
+    }
+
+    public void set_IsUseFilterCostume(bool value)
+    {
+        return;
+    }
+
+    public void set_SortKey(CardList.SortKey value)
+    {
+        return;
+    }
+
+    public void set_UnCheckedCharacterIds(int[] value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_UnCheckedFilterRarityTypes(CardRarityFilterType[] value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_UnCheckedFilterSkillTypes(SkillFilterType[] value)
+    {
+        TailCall(Unresolved);
+    }
+
+}

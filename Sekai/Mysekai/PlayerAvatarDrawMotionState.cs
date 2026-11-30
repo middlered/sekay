@@ -1,0 +1,136 @@
+// Sekai.Mysekai.PlayerAvatarDrawMotionState
+namespace Sekai.Mysekai;
+
+class PlayerAvatarDrawMotionState
+{
+    public PlayerAvatarDrawMotionState(PlayerAvatarPresenter presenter, PlayerStateActionData data)
+    {
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public override void Dispose()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        if (x21 != 0) goto B6;
+        goto B10;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x21 == 0) goto B10;
+
+    B6:
+        if (x8 == 0) goto B10;
+        Mysekai.PlayerAvatarView.PlayAnimation(/* … */);
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        TailCall(Sekai.Mysekai.PlayerAvatarView.ClearAvatarItem);
+
+    B10:
+        UnresolvedCall();
+    }
+
+    private string GetAnimationName()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        return Result();
+    }
+
+    public override void Initialize()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+
+    B2:
+        if (x20 != 0) goto B6;
+        goto B26;
+
+    B4:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x20 == 0) goto B26;
+
+    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        Mysekai.PlayerAvatarView.SetVisible(/* … */);
+        if (x8 == 0) goto B26;
+        if (w8 == 0) goto B14;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+        goto B25;
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B25;
+
+    B15:
+        if (x8 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B26;
+        _ = UnityEngine.Transform.position;
+        if (x8 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B26;
+        _ = UnityEngine.Transform.position;
+        UnityEngine.Quaternion.LookRotation(/* … */);
+        if (x8 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B26;
+        UnityEngine.Transform.set_rotation(/* … */);
+
+    B25:
+        return;
+
+    B26:
+        UnresolvedCall();
+    }
+
+    public override void UpdateState()
+    {
+        // fcmp s8, s0
+        if (ArmCondition.PL) goto B2;
+        _ = UnityEngine.Time.deltaTime;
+
+    B2:
+        return;
+    }
+
+    public override PlayerActionState get_CurrentActionState()
+    {
+        return Result();
+    }
+
+}

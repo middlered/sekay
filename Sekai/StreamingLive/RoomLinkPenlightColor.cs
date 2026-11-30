@@ -1,0 +1,161 @@
+// Sekai.StreamingLive.RoomLinkPenlightColor
+namespace Sekai.StreamingLive;
+
+class RoomLinkPenlightColor
+{
+    public RoomLinkPenlightColor(LiveMultiplayControllerBase controller, LiveRoomBase room, LiveGroupBase group)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CallConstructor<SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(Sekai.SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.RegisterReceiver);
+    }
+
+    protected override void OnReceiveFromGroup(string channelName, ref GroupMessagePacketData data)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        CP.Realtime.GroupMessagePacketData.GetObject<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.ValidateBroadcastToRoom(/* … */);
+        if (w0 == 0) goto B5;
+        UnresolvedCall();
+        if (x0 == 0) goto B6;
+        CP.Realtime.Room.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
+
+    B5:
+        return;
+
+    B6:
+        UnresolvedCall();
+    }
+
+    protected override void OnReceiveFromOtherRoom(ref MessagePacketData receiveData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CP.Realtime.MessagePacketData.GetObject<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B4;
+        CallIndirect(x9);
+
+    B4:
+        return;
+    }
+
+    public void Push(string userId, int colorId, int typeId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B9;
+        SuperVirtualLive.LiveRoomBase.IsRoomLinkUser(/* … */);
+        if (x20 == 0) goto B8;
+        if (w0 == 0) goto B8;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        CallConstructor<Multiplay.ActionParam>(/* … */);
+        CallConstructor<SuperVirtualLive.LiveRoomBase.ActionStack>(/* … */);
+        SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.PushStack(/* … */);
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public override void SendToOtherRoom()
+    {
+        // Generated implementations: 1, 8 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B19;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B18;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        if (x21 != 0) goto B10;
+        if (w9 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        CP.ArrayUtility.WeightedPick(/* … */);
+        SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.IsSendable(/* … */);
+        if (w0 == 0) goto B17;
+        if (x0 == 0) goto B19;
+        _ = SuperVirtualLive.LiveGroupBase.IsValidLiveGroup;
+        if (w0 == 0) goto B17;
+        if (x0 == 0) goto B19;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B19;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B19;
+        CP.Realtime.Group.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
+
+    B17:
+        SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.ClearStack(/* … */);
+
+    B18:
+        return;
+
+    B19:
+        UnresolvedCall();
+    }
+
+    public void Setup()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(Sekai.SuperVirtualLive.RoomLinkItemMediator<__Il2CppFullySharedGenericStructType>.RegisterReceiver);
+    }
+
+    public Action<int, int> get_OnRecvOtherRoomPenlightColor()
+    {
+        return Result();
+    }
+
+    public void set_OnRecvOtherRoomPenlightColor(Action<int, int> value)
+    {
+        TailCall(Unresolved);
+    }
+
+}
