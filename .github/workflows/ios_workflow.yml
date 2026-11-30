@@ -204,3 +204,12 @@ jobs:
           (cd initial_analysis && zip -qr ../initial_analysis.zip .)
           (cd il2cpp_analysis && zip -qr ../il2cpp_analysis.zip .)
           gh release upload "v${VERSION}_ios" initial_analysis.zip il2cpp_analysis.zip --clobber --repo "$GITHUB_REPOSITORY"
+
+  publish-diff:
+    needs: [plan, analysis-release]
+    if: ${{ !cancelled() && needs.analysis-release.result == 'success' }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/ios_diff.yml
+    with:
+      version: ${{ needs.plan.outputs.version }}

@@ -1,0 +1,112 @@
+name: iOS Diff
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: iOS release version
+        required: true
+        type: string
+  workflow_call:
+    inputs:
+      version:
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-ios-diff
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ inputs.version }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: diff
+          fetch-depth: 0
+          path: snapshots
+      - name: Check version history
+        id: plan
+        working-directory: snapshots
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$VERSION" =~ ^[0-9]+(\.[0-9]+){1,3}$ ]]
+          if [[ -f "diff_sum/$VERSION.md" ]]; then
+            echo "Report $VERSION already exists." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          mapfile -t history < <(git log --format=%s | sed -n 's/^Export Sekai iOS //p')
+          previous=${history[0]}
+          if [[ "$VERSION" == "$previous" ]]; then
+            previous=${history[1]}
+          else
+            echo "generate=true" >> "$GITHUB_OUTPUT"
+          fi
+          test -n "$previous"
+          echo "previous=$previous" >> "$GITHUB_OUTPUT"
+          echo "report=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.plan.outputs.report == 'true'
+        with:
+          ref: tools
+          path: tools
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        if: steps.plan.outputs.report == 'true'
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-dotnet@v4
+        if: steps.plan.outputs.generate == 'true'
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - uses: actions/cache/restore@v4
+        if: steps.plan.outputs.generate == 'true'
+        with:
+          path: cache/previous.zip
+          key: ios-diff-raw-v1-${{ steps.plan.outputs.previous }}
+      - name: Export snapshot
+        if: steps.plan.outputs.generate == 'true'
+        run: |
+          python -m pip install capstone==5.0.7
+          python tools/scripts/publish_ios.py "$VERSION" --repo snapshots --cache cache
+      - name: Sign snapshot commit
+        if: steps.plan.outputs.generate == 'true'
+        uses: iarekylew00t/verified-bot-commit@3a1e72c2443cce5574f76a9b2bb36e355d667743 # v2.3.7
+        with:
+          workspace: snapshots
+          ref: refs/heads/diff
+          message: Export Sekai iOS ${{ inputs.version }}
+          files: |
+            Sekai/**
+            Assemblies/**
+          allow-empty-commit: true
+      - name: Generate report
+        if: steps.plan.outputs.report == 'true'
+        env:
+          PREVIOUS: ${{ steps.plan.outputs.previous }}
+        run: python tools/scripts/version_report.py "$PREVIOUS" "$VERSION" --repo snapshots
+      - name: Sign report commit
+        if: steps.plan.outputs.report == 'true'
+        uses: iarekylew00t/verified-bot-commit@3a1e72c2443cce5574f76a9b2bb36e355d667743 # v2.3.7
+        with:
+          workspace: snapshots
+          ref: refs/heads/diff
+          message: Publish iOS ${{ inputs.version }} report
+          files: |
+            diff_sum/${{ inputs.version }}.md
+            lastest.md
+      - uses: actions/cache/save@v4
+        if: steps.plan.outputs.generate == 'true'
+        with:
+          path: cache/previous.zip
+          key: ios-diff-raw-v1-${{ inputs.version }}
