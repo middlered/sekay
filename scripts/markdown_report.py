@@ -3,6 +3,7 @@
 from collections import defaultdict
 from difflib import SequenceMatcher
 from html import escape
+import os
 import re
 from urllib.parse import quote
 
@@ -10,9 +11,16 @@ from method_diff import Changes
 from snapshot_reader import Snapshot
 
 
+def source_url(snapshot, path):
+    repository = os.environ.get("GITHUB_REPOSITORY")
+    server = os.environ.get("GITHUB_SERVER_URL", "https://github.com")
+    base = f"{server}/{repository}/blob" if repository else "/.."
+    return f"{base}/{snapshot.revision}/{quote(path, safe='/')}"
+
+
 def method_url(snapshot, path, signature):
     line = snapshot.types[path].methods[signature].line
-    return f"/../{snapshot.revision}/{quote(path, safe='/')}#L{line}"
+    return f"{source_url(snapshot, path)}#L{line}"
 
 
 def highlight(old, new):
@@ -48,9 +56,7 @@ def method_list(title, snapshot, entries):
 def render(old: Snapshot, new: Snapshot, changes: Changes) -> str:
     def type_link(path):
         if path in new.types:
-            return (
-                f"[{new.types[path].name}](/../{new.revision}/{quote(path,safe='/')})"
-            )
+            return f"[{new.types[path].name}]({source_url(new, path)})"
         return f"`{old.types[path].name}`"
 
     added_types = new.types.keys() - old.types.keys()

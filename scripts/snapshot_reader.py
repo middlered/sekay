@@ -70,7 +70,7 @@ def parse_methods(source: str, path: str) -> dict[str, Method]:
 def read_snapshot(repository: Path, version: str) -> Snapshot:
     git = ["git", "-C", str(repository)]
     history = subprocess.check_output(
-        [*git, "log", "main", "--format=%H %s"], text=True
+        [*git, "log", "HEAD", "--format=%H %s"], text=True
     )
     revisions = [
         line.split(" ", 1)[0]
@@ -96,3 +96,4 @@ def read_snapshot(repository: Path, version: str) -> Snapshot:
                 owner.removeprefix("// "), parse_methods(source, path)
             )
     return Snapshot(version, revision, namespaces, types)
+
