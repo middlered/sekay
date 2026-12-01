@@ -18,10 +18,10 @@ class ScenarioCueElementEffect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         return Result();
     }
 

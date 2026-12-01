@@ -16,7 +16,7 @@ class ArchiveFileDownloader
 
     public IEnumerator GetFrames(string fileName)
     {
-        // Generated implementations: 8, 1852 bytes total.
+        // Generated implementations: 8, 1840 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -30,7 +30,7 @@ class ArchiveFileDownloader
 
     public IEnumerator GetHeader()
     {
-        // Generated implementations: 8, 1752 bytes total.
+        // Generated implementations: 8, 1740 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

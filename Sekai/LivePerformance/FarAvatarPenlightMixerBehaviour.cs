@@ -119,8 +119,6 @@ class FarAvatarPenlightMixerBehaviour
         if (ArmCondition.LO) goto B5;
         // cmp x10, x9
         if (ArmCondition.NE) goto B5;
-        // cmp x9, x0
-        if (ArmCondition.EQ) goto B5;
         if (x8 == 0) goto B30;
         if (x8 == 0) goto B30;
         if (w8 != 0) goto B17;

@@ -897,7 +897,7 @@ class ScreenLayerMultiLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2552 bytes, 193 blocks, 62 conditional branches.
+        // Async MoveNext: 2540 bytes, 191 blocks, 61 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.DestroyObject x1
@@ -912,11 +912,11 @@ class ScreenLayerMultiLiveResult
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.SetActive x1
         // Async call: Sekai.MusicUtility.GetUserMusicResult x2
         // Async call: Sekai.Result.ScreenLayerMultiLiveResult.SetupMatchingController x1
-        // Async call: Sekai.Result.ScreenLayerMultiLiveResult.<ShowResultLoadingMessage>d__100..ctor x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x2
         // Async call: Sekai.ScreenLayerLiveResultBase.OnBoot x1
         // Async call: Sekai.ScreenLayerLoading.SetMultiLiveResultText x1
         // Async call: System.Action..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Random..ctor x1
         // Async call: UnityEngine.Events.UnityAction..ctor x1
         // Async call: UnityEngine.Events.UnityEvent.AddListener x1
@@ -924,7 +924,7 @@ class ScreenLayerMultiLiveResult
         // Async call: UnityEngine.MonoBehaviour.StartCoroutine x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 2564 bytes total.
+        // Generated implementations: 2, 2552 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B174;
         UnresolvedCall();
 
@@ -2386,18 +2386,14 @@ class ScreenLayerMultiLiveResult
     private IEnumerator ShowResultLoadingMessage()
     {
         // Generated implementations: 6, 1240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
-        CallConstructor<Result.ScreenLayerMultiLiveResult.<ShowResultLoadingMessage>d__100>(/* … */);
-        if (x20 == 0) goto B9;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B9:
-        UnresolvedCall();
     }
 
     public void StampEnd()

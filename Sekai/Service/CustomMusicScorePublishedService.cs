@@ -11,7 +11,7 @@ class CustomMusicScorePublishedService
 
     public UniTask<UserCustomMusicScorePublishedResponse> ExecuteAsync()
     {
-        // Async MoveNext: 2216 bytes, 108 blocks, 37 conditional branches.
+        // Async MoveNext: 2344 bytes, 116 blocks, 40 conditional branches.
         // Async call: CP.API.APIUtility.SetErrorHandlingMessageChangeHandler x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
@@ -22,6 +22,7 @@ class CustomMusicScorePublishedService
         // Async call: Sekai.APIExecutor.get_Instance x1
         // Async call: Sekai.Api.PostUserCustomMusicScorePublishedApi..ctor x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreBannedException..ctor x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreInvalidJsonSizeException..ctor x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Publish.CustomMusicScoreDerivationWorkNotUpdatedException..ctor x1
         // Async call: Sekai.Service.ServiceBase.Check x1
         // Async call: Sekai.UserInformationModel.get_UserId x1
@@ -30,8 +31,8 @@ class CustomMusicScorePublishedService
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
-        // Async call: System.String.op_Equality x2
-        // Generated implementations: 4, 2352 bytes total.
+        // Async call: System.String.op_Equality x3
+        // Generated implementations: 4, 2480 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -88,10 +89,13 @@ class CustomMusicScorePublishedService
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B7;
         if (x8 == 0) goto B7;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         System.String.op_Equality(/* … */);

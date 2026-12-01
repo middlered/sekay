@@ -222,7 +222,7 @@ class CharacterNode
 
     B2:
         if (x19 == 0) goto B125;
-        if (x19 == 0) goto B125;
+        if (x26 == 0) goto B125;
         // cmp w9, #1
         if (ArmCondition.LT) goto B7;
         // cmp x8, #2
@@ -257,18 +257,18 @@ class CharacterNode
         CallIndirect(x9);
         if (x0 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B132;
+        if (w0 == 0) goto B226;
         CallIndirect(x9);
         if (x0 == 0) goto B125;
         _ = UnityEngine.Component.gameObject;
         if (x19 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B132:
+    B226:
         if (x8 == 0) goto B87;
         goto B171;
 
-    B170:
+    B228:
         CP.LogUtility.LogError(/* … */);
 
     B26:
@@ -286,10 +286,10 @@ class CharacterNode
         UnresolvedCall();
 
     B33:
-        if (w8 != 0) goto B174;
+        if (w8 != 0) goto B230;
         UnresolvedCall();
 
-    B174:
+    B230:
         Live.ModelUtility.CreateCharacterModel(/* … */);
         if (x0 == 0) goto B125;
         _ = UnityEngine.Component.gameObject;
@@ -388,6 +388,10 @@ class CharacterNode
         if (x19 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
+        Core.Setup3DUtility.TimelineTrackNames.GetEyeFlipbookTrackName(/* … */);
+        if (x19 == 0) goto B125;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        CallIndirect(x9);
         Core.Setup3DUtility.TimelineTrackNames.GetDrawCameraSelectTrackName(/* … */);
         if (x19 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
@@ -401,23 +405,22 @@ class CharacterNode
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
         Core.Setup3DUtility.SetupLightUtility.BindCharacterPartsAmbientLight(/* … */);
-        Core.CharacterModel.UpdateMeshView(/* … */);
 
-    B200:
+    B234:
+        Core.CharacterModel.UpdateMeshView(/* … */);
         goto B26;
 
     B201:
         if ((w26 & (1UL << 0)) == 0) goto B75;
         if ((w8 & (1UL << 0)) == 0) goto B75;
-        Core.CharacterModel.UpdateMeshView(/* … */);
-        goto B200;
+        goto B234;
 
     B75:
         System.String.Concat(/* … */);
         if (x8 == 0) goto B83;
-        if ((w8 & (1UL << 0)) == 0) goto B160;
+        if ((w8 & (1UL << 0)) == 0) goto B238;
 
-    B159:
+    B236:
         if (w8 == 0) goto B85;
 
     B78:
@@ -427,15 +430,15 @@ class CharacterNode
         UnresolvedCall();
 
     B80:
-        if (w8 != 0) goto B170;
+        if (w8 != 0) goto B228;
         UnresolvedCall();
-        goto B170;
+        goto B228;
 
     B83:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B159;
+        if ((w8 & (1UL << 0)) != 0) goto B236;
 
-    B160:
+    B238:
         UnresolvedCall();
         if (w8 != 0) goto B78;
 

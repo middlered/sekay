@@ -464,7 +464,7 @@ class ScreenLayerMusicVideoSelect
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -474,13 +474,13 @@ class ScreenLayerMusicVideoSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B6;
-        // cmp w10, w9
-        if (ArmCondition.LO) goto B25;
-        // cmp x8, x1
-        if (ArmCondition.NE) goto B25;
-        if (w8 == 0) goto B21;
+    B31:
+        if (x21 == 0) goto B6;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B6;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B6;
+        if (w8 == 0) goto B34;
 
     B6:
         if (w8 != 0) goto B8;
@@ -528,18 +528,15 @@ class ScreenLayerMusicVideoSelect
         CallIndirect(x9);
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
-    B21:
+    B34:
         UnresolvedCall();
         CallConstructor<ScreenLayer.BootArgBase>(/* … */);
-        if (x21 == 0) goto B24;
+        if (x20 == 0) goto B24;
         UnresolvedCall();
         if (w8 != 0) goto B8;
         goto B7;
 
     B24:
-        UnresolvedCall();
-
-    B25:
         UnresolvedCall();
     }
 

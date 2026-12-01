@@ -15,7 +15,7 @@ class ImageLoaderOnServer
 
     public ImageLoaderOnServer(string assetName, IRegisterHandler register)
     {
-        CallConstructor<ImageCache.BaseImageLoader>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(Unresolved);
     }
@@ -92,32 +92,56 @@ class ImageLoaderOnServer
 
     private IEnumerator DownloadCoroutine(ImageDownloadRequestParameter request)
     {
-        // Generated implementations: 6, 1284 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 1296 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ImageCache.ImageLoaderOnServer.<DownloadCoroutine>d__7>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void DownloadImageAsTexture2D(ImageDownloadRequestParameter request)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B33;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B42;
+        if ((w8 & (1UL << 0)) == 0) goto B43;
 
-    B33:
-        _ = ImageCache.BaseImageLoader.OnMemory;
+    B38:
+        if (w8 == 0) goto B44;
+
+    B39:
+        UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B10;
+
+    B40:
         UnresolvedCall();
-        CallConstructor<ImageCache.ImageDownloadResult>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B16;
+        UnresolvedCall();
+        UnresolvedCall();
         if (x8 == 0) goto B16;
         TailJumpIndirect(x3);
+
+    B42:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B38;
+
+    B43:
+        UnresolvedCall();
+        if (w8 != 0) goto B39;
+
+    B44:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B40;
 
     B10:
         if (w8 != 0) goto B12;
@@ -125,12 +149,13 @@ class ImageLoaderOnServer
 
     B12:
         _ = ScreenManager.Instance;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B14:
+    B45:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ImageCache.ImageLoaderOnServer.<DownloadCoroutine>d__7>(/* … */);
+        if (x22 == 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 == 0) goto B16;
@@ -150,16 +175,27 @@ class ImageLoaderOnServer
 
     B2:
         if (x20 == 0) goto B20;
-        if (x9 == 0) goto B20;
-        // cmp w9, #6
-        if (ArmCondition.HI) goto B39;
-        goto B48;
-
-    B39:
-
-    B48:
+        if (x8 == 0) goto B20;
+        // cmp w8, #0xa
+        if (ArmCondition.HI) goto B59;
+        // tst w8, w9
+        if (ArmCondition.EQ) goto B58;
         UnresolvedCall();
-        CallConstructor<ImageCache.ImageDownloadResult>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B20;
+        goto B60;
+
+    B58:
+        // tst w8, w9
+
+    B59:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B20;
+
+    B60:
+        UnresolvedCall();
+        UnresolvedCall();
         ImageCache.ImageLoaderOnServer.BuildAccessUrl(/* … */);
         System.String.Concat(/* … */);
         if (x8 == 0) goto B21;
@@ -170,25 +206,26 @@ class ImageLoaderOnServer
 
     B14:
         if ((w8 & (1UL << 0)) == 0) goto B18;
-        if (w8 == 0) goto B51;
+        if (w8 == 0) goto B63;
 
-    B49:
+    B61:
         CP.LogUtility.LogError(/* … */);
-        if (x19 != 0) goto B3;
-        goto B20;
+        if (x8 == 0) goto B20;
+
+    B62:
+        TailJumpIndirect(x3);
 
     B18:
         UnresolvedCall();
-        if (w8 != 0) goto B49;
+        if (w8 != 0) goto B61;
 
-    B51:
+    B63:
         UnresolvedCall();
         CP.LogUtility.LogError(/* … */);
-        if (x19 == 0) goto B20;
+        if (x8 != 0) goto B62;
 
-    B3:
-        if (x8 == 0) goto B20;
-        TailJumpIndirect(x3);
+    B20:
+        UnresolvedCall();
 
     B21:
         UnresolvedCall();
@@ -201,9 +238,6 @@ class ImageLoaderOnServer
     B23:
         UnresolvedCall();
         goto B14;
-
-    B20:
-        UnresolvedCall();
     }
 
     private void OnSuccess(ImageDownloadRequestParameter request, UnityWebRequestClient client)
@@ -224,19 +258,21 @@ class ImageLoaderOnServer
     B7:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x21 != 0) goto B18;
+        if (x21 != 0) goto B20;
         goto B13;
 
     B9:
         CallIndirect(x8);
         if (x21 == 0) goto B13;
 
-    B18:
+    B20:
         _ = CP.UnityWebRequestClient.ResponseTexture;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<ImageCache.ImageDownloadResult>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
         if (x8 == 0) goto B13;
         TailJumpIndirect(x3);
 

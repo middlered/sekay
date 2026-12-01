@@ -10,11 +10,11 @@ class ScreenLayerMusicScoreMaker
 
     private UniTask CreateMusicScore(CancellationToken token)
     {
-        // Async MoveNext: 2568 bytes, 183 blocks, 77 conditional branches.
+        // Async MoveNext: 2640 bytes, 192 blocks, 80 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Models.MusicScoreMakerModel.SetFullComboDataHash x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.CreateMusicScore x3
-        // Generated implementations: 2, 2580 bytes total.
+        // Generated implementations: 2, 2652 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -27,7 +27,7 @@ class ScreenLayerMusicScoreMaker
         return Result();
     }
 
-    public void Dispose()
+    private void Dispose()
     {
         if (x0 == 0) goto B4;
         MusicScoreMaker.Ingame.Views.MusicScoreMakerView.Dispose(/* … */);
@@ -110,6 +110,10 @@ class ScreenLayerMusicScoreMaker
     protected override void OnExitScene()
     {
         ScreenLayer.OnExitScene(/* … */);
+        if (x0 == 0) goto B6;
+        MusicScoreMaker.Ingame.Presenters.MusicScoreMakerPresenter.ExecuteAutoSaveMusicScore(/* … */);
+
+    B6:
         if (x0 == 0) goto B4;
         MusicScoreMaker.Ingame.Views.MusicScoreMakerView.Dispose(/* … */);
         if (x0 == 0) goto B3;

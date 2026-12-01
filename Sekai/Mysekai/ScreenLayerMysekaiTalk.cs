@@ -901,7 +901,8 @@ class ScreenLayerMysekaiTalk
 
     public static UniTask PlayAsyncInOutGame(MasterMysekaiCharacterTalk masterMysekaiTalk)
     {
-        // Async MoveNext: 4924 bytes, 318 blocks, 129 conditional branches.
+        // Async MoveNext: 5588 bytes, 354 blocks, 145 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x3
         // Async call: Sekai.Mysekai.MysekaiUtility.GetCharacterUnitIdsFromCharacterGroupId x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.CreateAllCharacter2DModelList x1
@@ -920,11 +921,13 @@ class ScreenLayerMysekaiTalk
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Object..ctor x1
-        // Generated implementations: 5, 5236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture x1
+        // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw x1
+        // Generated implementations: 5, 5900 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

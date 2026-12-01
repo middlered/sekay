@@ -1847,18 +1847,14 @@ class CrystalShopContent
 
     private UniTask OnShopItemBuyCallBack(ShopBaseItemData.Setting data)
     {
-        // Async MoveNext: 7140 bytes, 480 blocks, 182 conditional branches.
+        // Async MoveNext: 7480 bytes, 486 blocks, 185 conditional branches.
         // Async call: CP.LogUtility.LogError x7
         // Async call: CP.LogUtility.LogException x5
         // Async call: CP.LogUtility.WriteLog x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x17
-        // Async call: Sekai.CrystalShop.CrystalShopContent.ExecuteBillingShopItemExchangeAPI x1
-        // Async call: Sekai.CrystalShop.CrystalShopContent.ExecuteCancelBillingAPI x1
-        // Async call: Sekai.CrystalShop.CrystalShopContent.ForceLoad x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.HideNetworkIndicatorScreen x11
         // Async call: Sekai.CrystalShop.CrystalShopContent.IsProductUpdate x1
         // Async call: Sekai.CrystalShop.CrystalShopContent.ShowNetworkIndicatorScreen x1
-        // Async call: Sekai.CrystalShop.CrystalShopContent.<>c__DisplayClass70_0..ctor x1
         // Async call: Sekai.CrystalShop.Data.ShopBaseItemData.Setting.get_IsLiveMissionPass x1
         // Async call: Sekai.CrystalShop.Data.ShopBaseItemData.Setting.ExtensionSetting.UpdateUserColorfulPass x1
         // Async call: Sekai.CrystalShop.Data.ShopBaseItemData.Setting.ExtensionSetting.UpdateUserMysekaiColorfulPass x1
@@ -1876,9 +1872,10 @@ class CrystalShopContent
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.DateTime.op_GreaterThan x1
+        // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x2
         // Async call: System.String.op_Equality x1
-        // Generated implementations: 6, 7772 bytes total.
+        // Generated implementations: 6, 8112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

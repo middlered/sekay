@@ -1,5 +1,5 @@
-// Sekai.MasterEventBreakTimeMysekaiStamina
-namespace Sekai;
+// Sekai.ApiData.MasterEventBreakTimeMysekaiStamina
+namespace Sekai.ApiData;
 
 class MasterEventBreakTimeMysekaiStamina
 {

@@ -1106,12 +1106,11 @@ class FixtureModel
         UnresolvedCall();
     }
 
-    public void UpdateCutsceneAreaOverlap(FixtureController fixtureController, List<FixtureController> otherFixtureList)
+    public void UpdateCutsceneAreaOverlap(FixtureController fixtureController, IReadOnlyList<FixtureController> otherFixtureList)
     {
-        Mysekai.FixtureModel.GetCurrentCutsceneAreaGridList(/* … */);
-        if (x0 == 0) goto B3;
-        Mysekai.GridAreaData.GetOverlapState(/* … */);
-        if (x8 == 0) goto B3;
+        if (x1 == 0) goto B3;
+        Mysekai.FixtureController.IsCutsceneAreaOverlapWith(/* … */);
+        if (x19 == 0) goto B3;
         return;
 
     B3:
@@ -1129,12 +1128,11 @@ class FixtureModel
         UnresolvedCall();
     }
 
-    public void UpdateMotionAreaOverlap(FixtureController fixtureController, List<FixtureController> otherFixtureList)
+    public void UpdateMotionAreaOverlap(FixtureController fixtureController, IReadOnlyList<FixtureController> otherFixtureList)
     {
-        Mysekai.FixtureModel.GetCurrentMotionAreaGridList(/* … */);
-        if (x0 == 0) goto B3;
-        Mysekai.GridAreaData.GetOverlapState(/* … */);
-        if (x8 == 0) goto B3;
+        if (x1 == 0) goto B3;
+        Mysekai.FixtureController.IsMotionAreaOverlapWith(/* … */);
+        if (x19 == 0) goto B3;
         return;
 
     B3:

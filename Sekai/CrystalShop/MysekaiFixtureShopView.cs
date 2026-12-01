@@ -131,17 +131,25 @@ class MysekaiFixtureShopView
 
     public void CreateData(UserShopItemResponse response)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         CrystalShop.MysekaiFixtureShopView.LoadLocalData(/* … */);
         UnresolvedCall();
-        CallConstructor<CrystalShop.Data.ShopBaseItemData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B21:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B15;
         CallIndirect(x9);

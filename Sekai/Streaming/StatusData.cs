@@ -71,7 +71,7 @@ class StatusData
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B41;
+        if (x20 == 0) goto B55;
         if (x22 == 0) goto B29;
         // cmp w1, w8
         if (ArmCondition.GE) goto B6;
@@ -85,26 +85,29 @@ class StatusData
     B7:
         if (x21 == 0) goto B29;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B41;
-        goto B34;
+        if (ArmCondition.LT) goto B55;
+        goto B46;
 
-    B32:
-        Streaming.CharacterStatus.Copy(/* … */);
-        if (x0 == 0) goto B29;
+    B44:
 
     B11:
 
-    B33:
-        // cmp x24, x8
-        if (ArmCondition.GE) goto B41;
+    B45:
+        // cmp x25, x8
+        if (ArmCondition.GE) goto B55;
 
-    B34:
-        // cmp x24, x8
+    B46:
+        // cmp x25, x8
         if (ArmCondition.HS) goto B28;
-        if (x1 == 0) goto B33;
-        if (x0 != 0) goto B32;
-        Streaming.CharacterStatus.Clone(/* … */);
-        if (x0 == 0) goto B39;
+        if (x28 == 0) goto B45;
+        if (x24 != 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B51;
+        UnresolvedCall();
+
+    B51:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x24 == 0) goto B29;
         // cmp w11, w10
         if (ArmCondition.LO) goto B21;
         // cmp x9, x8
@@ -112,20 +115,20 @@ class StatusData
 
     B21:
 
-    B39:
-        // cmp x24, x8
+    B53:
+        // cmp x25, x8
         if (ArmCondition.HS) goto B28;
         UnresolvedCall();
-        if (x23 != 0) goto B11;
+        if (x24 != 0) goto B11;
         goto B29;
 
     B25:
         UnresolvedCall();
-        if (x0 != 0) goto B39;
+        if (x0 != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
 
-    B41:
+    B55:
         return;
 
     B28:
@@ -160,26 +163,29 @@ class StatusData
         if (x21 == 0) goto B31;
         if (x20 == 0) goto B28;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B43;
-        goto B36;
+        if (ArmCondition.LT) goto B57;
+        goto B48;
 
-    B34:
-        Streaming.CharacterStatus.Copy(/* … */);
-        if (x0 == 0) goto B31;
+    B46:
 
     B12:
 
-    B35:
-        // cmp x24, x8
-        if (ArmCondition.GE) goto B43;
+    B47:
+        // cmp x25, x8
+        if (ArmCondition.GE) goto B57;
 
-    B36:
-        // cmp x24, x8
+    B48:
+        // cmp x25, x8
         if (ArmCondition.HS) goto B30;
-        if (x1 == 0) goto B35;
-        if (x0 != 0) goto B34;
-        Streaming.CharacterStatus.Clone(/* … */);
-        if (x0 == 0) goto B41;
+        if (x28 == 0) goto B47;
+        if (x24 != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x24 == 0) goto B31;
         // cmp w11, w10
         if (ArmCondition.LO) goto B22;
         // cmp x9, x8
@@ -187,16 +193,16 @@ class StatusData
 
     B22:
 
-    B41:
-        // cmp x24, x8
+    B55:
+        // cmp x25, x8
         if (ArmCondition.HS) goto B30;
         UnresolvedCall();
-        if (x23 != 0) goto B12;
+        if (x24 != 0) goto B12;
         goto B31;
 
     B26:
         UnresolvedCall();
-        if (x0 != 0) goto B41;
+        if (x0 != 0) goto B55;
         UnresolvedCall();
         UnresolvedCall();
 
@@ -204,7 +210,7 @@ class StatusData
         // cmp w8, #0
         if (ArmCondition.GT) goto B31;
 
-    B43:
+    B57:
         return;
 
     B30:
@@ -287,51 +293,40 @@ class StatusData
     B10:
         if (x0 == 0) goto B30;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 == 0) goto B30;
-        // cmp w25, #1
+        if (x9 == 0) goto B30;
+        // cmp w8, #1
         if (ArmCondition.LT) goto B9;
 
-    B38:
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B31;
-        if (x0 == 0) goto B30;
-        Streaming.CharacterStatus.AddTime(/* … */);
-        // cmp w25, w26
-        if (ArmCondition.NE) goto B38;
+    B57:
+        if (x10 == 0) goto B30;
+        if (ArmCondition.NE) goto B57;
         goto B9;
 
     B18:
         // cmp w23, #1
-        if (ArmCondition.LT) goto B46;
+        if (ArmCondition.LT) goto B64;
         goto B21;
 
     B20:
         // cmp w21, w23
-        if (ArmCondition.EQ) goto B46;
+        if (ArmCondition.EQ) goto B64;
 
     B21:
         if (x0 == 0) goto B30;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x24 == 0) goto B30;
-        // cmp w25, #1
+        if (x9 == 0) goto B30;
+        // cmp w8, #1
         if (ArmCondition.LT) goto B20;
 
-    B43:
-        // cmp w26, w8
-        if (ArmCondition.HS) goto B31;
-        if (x0 == 0) goto B30;
-        Streaming.CharacterStatus.AddTime(/* … */);
-        // cmp w25, w26
-        if (ArmCondition.NE) goto B43;
+    B62:
+        if (x10 == 0) goto B30;
+        if (ArmCondition.NE) goto B62;
         goto B20;
 
-    B46:
+    B64:
         return;
 
     B30:
-        UnresolvedCall();
-
-    B31:
         UnresolvedCall();
     }
 
@@ -441,18 +436,18 @@ class StatusData
         if (x20 == 0) goto B12;
         if (x19 == 0) goto B39;
         // cmp w8, w1
-        if (ArmCondition.NE) goto B14;
-        // cmp w8, #1
-        if (ArmCondition.GE) goto B15;
-        goto B37;
+        if (ArmCondition.EQ) goto B7;
+        goto B14;
 
     B9:
         if (x19 == 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
+
+    B7:
         // cmp w8, #1
         if (ArmCondition.GE) goto B15;
-        goto B37;
+        goto B58;
 
     B12:
         if (x19 == 0) goto B39;
@@ -461,26 +456,30 @@ class StatusData
         UnresolvedCall();
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
         // cmp w8, #1
-        if (ArmCondition.LT) goto B37;
+        if (ArmCondition.LT) goto B58;
 
     B15:
         if (x20 == 0) goto B32;
-        goto B19;
+        goto B47;
 
-    B17:
-        Streaming.CharacterStatus.Copy(/* … */);
+    B45:
 
-    B18:
-        // cmp x23, x8
-        if (ArmCondition.GE) goto B37;
+    B46:
+        // cmp x25, w8, sxtw
+        if (ArmCondition.GE) goto B58;
 
-    B19:
-        if (x1 == 0) goto B18;
-        // cmp x23, x8
+    B47:
+        if (x28 == 0) goto B46;
+        // cmp x25, x9
         if (ArmCondition.HS) goto B38;
-        if (x0 != 0) goto B17;
-        Streaming.CharacterStatus.Clone(/* … */);
-        if (x0 == 0) goto B26;
+        if (x9 != 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
+        UnresolvedCall();
+
+    B52:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x23 == 0) goto B39;
         // cmp w11, w10
         if (ArmCondition.LO) goto B25;
         // cmp x12, x8
@@ -488,39 +487,37 @@ class StatusData
 
     B25:
         // cmp w11, w10
-        if (ArmCondition.HS) goto B30;
+        if (ArmCondition.HS) goto B55;
 
-    B26:
-        // cmp x23, x8
-        if (ArmCondition.LO) goto B31;
-        goto B38;
+    B54:
+        goto B56;
 
     B28:
         UnresolvedCall();
         if (x0 == 0) goto B40;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B26;
+        if (ArmCondition.LO) goto B54;
 
-    B30:
+    B55:
         // cmp x9, x8
-        // cmp x23, x8
-        if (ArmCondition.HS) goto B38;
 
-    B31:
+    B56:
+        // cmp x25, x8
+        if (ArmCondition.HS) goto B38;
         UnresolvedCall();
-        goto B18;
+        goto B46;
 
     B32:
         if (x9 != 0) goto B39;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B37;
+        if (ArmCondition.EQ) goto B58;
 
     B35:
         if (x11 != 0) goto B39;
         // cmp w10, w8
         if (ArmCondition.LT) goto B35;
 
-    B37:
+    B58:
         return;
 
     B38:

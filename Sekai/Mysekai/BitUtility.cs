@@ -8,7 +8,7 @@ class BitUtility
         TailCall(System.Object..ctor);
     }
 
-    bool Sekai_Mysekai_BitUtility__HasAnyFlag___Il2CppFullySharedGenericStructType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o value, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o flag, const MethodInfo_45644CC* method) // Native signature
+    bool Sekai_Mysekai_BitUtility__HasAnyFlag___Il2CppFullySharedGenericStructType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o value, Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o flag, const MethodInfo_4565FA4* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -35,7 +35,7 @@ class BitUtility
         UnresolvedCall();
     }
 
-    bool Sekai_Mysekai_BitUtility__HasAnyFlag___Il2CppFullySharedGenericStructType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o value, const MethodInfo_45643E0* method) // Native signature
+    bool Sekai_Mysekai_BitUtility__HasAnyFlag___Il2CppFullySharedGenericStructType_ (Unity_IL2CPP_Metadata___Il2CppFullySharedGenericStructType_o value, const MethodInfo_4565EB8* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();

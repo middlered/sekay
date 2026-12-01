@@ -417,6 +417,10 @@ class MySekaiTalkEngine
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -424,11 +428,11 @@ class MySekaiTalkEngine
         SoundManager.StopVoiceAll(/* … */);
         if (w8 == 0) goto B6;
         if (x8 != 0) goto B7;
-        goto B15;
+        goto B18;
 
     B6:
         UnresolvedCall();
-        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B18;
 
     B7:
         if (w9 != 0) goto B9;
@@ -437,7 +441,7 @@ class MySekaiTalkEngine
 
     B9:
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) != 0) goto B15;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
@@ -446,6 +450,25 @@ class MySekaiTalkEngine
         System.Threading.CancellationTokenSource.Cancel(/* … */);
         if (x0 == 0) goto B16;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
+
+    B18:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 == 0) goto B21;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B22;
+        goto B15;
+
+    B21:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B15;
+
+    B22:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B16;
+        Mysekai.EventDispatcher.Remove(/* … */);
 
     B15:
         Mysekai.Talk.MySekaiTalkEngine.DisposeScenarioAssetBundle(/* … */);
@@ -1275,7 +1298,7 @@ class MySekaiTalkEngine
     public static void HideFixtureEffect(string effectName, float delay)
     {
         // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1283,9 +1306,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass81_0>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B5;

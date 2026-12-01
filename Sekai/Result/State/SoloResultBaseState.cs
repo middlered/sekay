@@ -183,14 +183,14 @@ class SoloResultBaseState
 
     protected virtual UniTaskVoid OnFinishStartAnimationAsync()
     {
-        // Async MoveNext: 700 bytes, 33 blocks, 9 conditional branches.
+        // Async MoveNext: 708 bytes, 36 blocks, 11 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
+        // Async call: Sekai.AutoLiveUtility.IsRunningConsecutiveAutoLive x1
+        // Async call: Sekai.AutoLiveUtility.IsWaitingAutoLive x1
         // Async call: Sekai.AutoLiveUtility.SetResumeCallback x1
-        // Async call: Sekai.Result.State.SoloResultBaseState.SetupOverlayButton x2
-        // Async call: Sekai.Result.State.SoloResultBaseState.get_IsAutoLive x1
-        // Async call: Sekai.Result.State.SoloResultBaseState.get_IsWaitingAutoLive x1
+        // Async call: Sekai.ScreenLayerLiveResultBase.SetOverlayButtonEvent x2
         // Async call: System.Action..ctor x3
-        // Generated implementations: 2, 712 bytes total.
+        // Generated implementations: 2, 720 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

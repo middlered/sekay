@@ -96,6 +96,25 @@ class TimelineTrackNames
         UnresolvedCall();
     }
 
+    public static string GetCharaterOverrideTrackName(int characterIndex, bool isInsert)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w20 & (1UL << 0)) == 0) goto B4;
+        goto B5;
+
+    B4:
+
+    B5:
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        return Result();
+    }
+
     public static string GetDrawCameraSelectTrackName(int trackCharacterIndex, bool isInsert)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -108,6 +127,25 @@ class TimelineTrackNames
         System.Int32.ToString(/* … */);
         // cmp w19, #0
         System.String.Concat(/* … */);
+        return Result();
+    }
+
+    public static string GetEyeFlipbookTrackName(int characterIndex, bool isInsert)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w20 & (1UL << 0)) == 0) goto B4;
+        goto B5;
+
+    B4:
+
+    B5:
+        UnresolvedCall();
+        System.String.Format(/* … */);
         return Result();
     }
 

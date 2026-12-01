@@ -181,10 +181,8 @@ class GlobalSpotLightMixerBehaviour
         if (ArmCondition.LO) goto B3;
         // cmp x10, x9
         if (ArmCondition.NE) goto B3;
-        // cmp x9, x0
-        if (ArmCondition.EQ) goto B3;
         if (x8 == 0) goto B21;
-        if (x21 == 0) goto B21;
+        if (x20 == 0) goto B21;
         if (x0 == 0) goto B21;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B21;

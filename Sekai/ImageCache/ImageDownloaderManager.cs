@@ -33,10 +33,10 @@ class ImageDownloaderManager
         if (ArmCondition.EQ) goto B6;
         // cmp w8, #1
         if (ArmCondition.NE) goto B7;
-        goto B24;
+        goto B29;
 
     B6:
-        goto B25;
+        goto B28;
 
     B7:
         if (x22 == 0) goto B15;
@@ -46,18 +46,16 @@ class ImageDownloaderManager
     B10:
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B25;
+        if (w0 == 0) goto B28;
+        goto B29;
 
-    B24:
+    B28:
+
+    B29:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        return Result();
-
-    B25:
-        UnresolvedCall();
-        CallConstructor<ImageCache.ImageLoaderOnServer>(/* … */);
         return Result();
 
     B15:

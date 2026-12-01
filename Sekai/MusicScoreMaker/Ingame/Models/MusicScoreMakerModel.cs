@@ -1215,6 +1215,11 @@ class MusicScoreMakerModel
         UnresolvedCall();
     }
 
+    public string GetAutoSavedDataHash()
+    {
+        return Result();
+    }
+
     public string GetFullComboDataHash()
     {
         return Result();
@@ -1284,6 +1289,18 @@ class MusicScoreMakerModel
     public string GetSavedDataHash()
     {
         return Result();
+    }
+
+    public bool HasChangesFromLastAutoSave()
+    {
+        MusicScoreMaker.Ingame.Models.MusicScoreMakerModel.SerializeDataExcludingMetadata(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B2;
+        return Result();
+
+    B2:
+        MusicScoreMaker.Ingame.Models.MusicScoreMakerModel.ComputeHash(/* … */);
+        TailCall(System.String.op_Inequality);
     }
 
     public bool HasUnsavedChanges()
@@ -1772,6 +1789,11 @@ class MusicScoreMakerModel
         UnresolvedCall();
     }
 
+    public void SetAutoSavedDataHash(string hash)
+    {
+        TailCall(Unresolved);
+    }
+
     public void SetFullComboDataHash(string hash, bool enableEditConfirmation)
     {
         UnresolvedCall();
@@ -1833,6 +1855,18 @@ class MusicScoreMakerModel
 
     B3:
         UnresolvedCall();
+    }
+
+    public void UpdateAutoSavedDataHash()
+    {
+        MusicScoreMaker.Ingame.Models.MusicScoreMakerModel.SerializeDataExcludingMetadata(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B2;
+        return;
+
+    B2:
+        MusicScoreMaker.Ingame.Models.MusicScoreMakerModel.ComputeHash(/* … */);
+        TailCall(Unresolved);
     }
 
     public void UpdateComboCountMinimum(int durationSec)

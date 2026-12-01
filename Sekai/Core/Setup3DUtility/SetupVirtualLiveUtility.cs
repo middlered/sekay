@@ -24,6 +24,7 @@ class SetupVirtualLiveUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B122:
         if (x0 == 0) goto B101;
@@ -186,6 +187,12 @@ class SetupVirtualLiveUtility
         if (ArmCondition.EQ) goto B31;
 
     B66:
+        // cmp w9, w11
+        if (ArmCondition.LO) goto B130;
+        // cmp x11, x10
+        if (ArmCondition.EQ) goto B31;
+
+    B130:
         // cmp w9, w11
         if (ArmCondition.LO) goto B32;
         // cmp x8, x10

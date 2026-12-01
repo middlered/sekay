@@ -41,20 +41,20 @@ class MusicScoreMakerPublishExecutor
 
     private UniTask<UserCustomMusicScorePublishedResponse> ExecuteRequestAsync(MusicScorePublishRequestData requestData)
     {
-        // Async MoveNext: 2524 bytes, 162 blocks, 53 conditional branches.
+        // Async MoveNext: 2740 bytes, 178 blocks, 58 conditional branches.
         // Async call: Sekai.ApiData.UserCustomMusicScorePublishRequest..ctor x1
         // Async call: Sekai.MusicScoreMaker.Common.GZipJsonHelper.CompressJsonToString x2
         // Async call: Sekai.MusicScoreMaker.Ingame.Models.NoteAndComboCountInfo.Calculate x1
         // Async call: Sekai.MusicScoreMaker.Ingame.Utilities.DeepCopyHelper.ToJsonString<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.MusicScoreMaker.OutGame.Publish.CustomMusicScoreDerivationWorkNotUpdatedException.GetLocalizedMessage x1
-        // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x2
-        // Async call: Sekai.ScreenManager.get_Instance x2
+        // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x3
+        // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: Sekai.Service.CustomMusicScorePublishedService..ctor x1
         // Async call: Sekai.Service.CustomMusicScorePublishedService.ExecuteAsync x1
-        // Async call: Sekai.WordingManager.Get x1
+        // Async call: Sekai.WordingManager.Get x2
         // Async call: System.Enum.ToString x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 2616 bytes total.
+        // Generated implementations: 2, 2832 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

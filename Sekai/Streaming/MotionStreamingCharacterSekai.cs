@@ -55,23 +55,28 @@ class MotionStreamingCharacterSekai
 
     public MotionStreamingCharacterSekai()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.Streaming.MotionStreamingCharacterBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public override int GetBlendShapeCount()
     {
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.Streaming.BlendShapeController.get_BlendShapeCount);
+        if (x19 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
 
-    B8:
+    B12:
+        if (x8 == 0) goto B14;
+        return Result();
+
+    B14:
         UnresolvedCall();
     }
 
@@ -86,10 +91,23 @@ class MotionStreamingCharacterSekai
 
     public override float GetBlendShapeWeight(int index)
     {
-        if (x0 == 0) goto B11;
-        TailCall(Sekai.Streaming.BlendShapeController.GetBlendShapeWeight);
+        if (x20 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B11:
+    B15:
+        if ((w19 & (1UL << 31)) != 0) goto B19;
+        if (x0 == 0) goto B20;
+        // cmp w8, w19
+        if (ArmCondition.LE) goto B19;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B20;
+
+    B19:
+        return Result();
+
+    B20:
         UnresolvedCall();
     }
 
@@ -119,10 +137,10 @@ class MotionStreamingCharacterSekai
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         Streaming.MotionStreamingCharacterBase.ApplyMaterialProperty(/* … */);
         Streaming.MotionStreamingCharacterBase.ApplyMaterialProperty(/* … */);
         TailCall(Sekai.Streaming.MotionStreamingCharacterBase.ApplyMaterialProperty);
@@ -136,7 +154,17 @@ class MotionStreamingCharacterSekai
 
     private void OnDisable()
     {
-        TailCall(Sekai.Streaming.MotionStreamingCharacterBase.ResetTween);
+        Streaming.MotionStreamingCharacterBase.SetVisible(/* … */);
+        if (x0 == 0) goto B8;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B8:
+        UnresolvedCall();
+        if (x0 == 0) goto B10;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B10:
+        TailCall(Unresolved);
     }
 
     private void OnEnable()
@@ -152,13 +180,26 @@ class MotionStreamingCharacterSekai
     public override void SetBlendShapeWeight(int index, float weight)
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B16;
-        if (x0 == 0) goto B12;
+        if (ArmCondition.NE) goto B21;
+        if (x19 == 0) goto B12;
         TailCall(Sekai.Streaming.BlendShapeController.SetOverrideBlendShapeWeight);
 
-    B16:
+    B21:
+        if (x19 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B24:
+        if ((w1 & (1UL << 31)) != 0) goto B29;
         if (x0 == 0) goto B12;
-        TailCall(Sekai.Streaming.BlendShapeController.SetBlendShapeWeight);
+        // cmp w8, w1
+        if (ArmCondition.LE) goto B29;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B12;
+
+    B29:
+        return;
 
     B12:
         UnresolvedCall();
@@ -174,48 +215,50 @@ class MotionStreamingCharacterSekai
 
     B108:
         if ((w8 & (1UL << 0)) != 0) goto B100;
-        if (x21 == 0) goto B139;
-        if (x9 == 0) goto B139;
-        if (x8 == 0) goto B139;
-        if (x22 == 0) goto B31;
-        if (x8 == 0) goto B139;
-        if (x11 == 0) goto B139;
-        if (x10 == 0) goto B139;
-        // cmp w9, w11
-        // cmp w9, w11
+        if (x21 == 0) goto B165;
+        if (x8 == 0) goto B165;
+        if (x9 == 0) goto B165;
+        if (x22 == 0) goto B153;
+        if (x8 == 0) goto B165;
+        if (x9 == 0) goto B165;
+        if (x23 == 0) goto B165;
+        _ = Streaming.PoseData.BoneCount;
+        _ = Streaming.PoseData.BoneCount;
+        // cmp w26, w0
+        // cmp w9, w8
         // cmp w27, #1
-        if (ArmCondition.LT) goto B126;
+        if (ArmCondition.LT) goto B157;
         // fcmp s8, s0
         // fcmp s8, #0.0
-        if (x11 == 0) goto B49;
+        if (x8 == 0) goto B155;
         goto B15;
 
     B13:
         UnityEngine.Quaternion.Lerp(/* … */);
         UnityEngine.Transform.SetLocalPositionAndRotation(/* … */);
 
-    B115:
-        // cmp x27, x25
-        if (ArmCondition.EQ) goto B126;
+    B150:
+        // cmp x27, x26
+        if (ArmCondition.EQ) goto B157;
 
     B15:
-        if (x8 == 0) goto B139;
-        // cmp x25, x9
+        if (x8 == 0) goto B165;
+        // cmp x26, x9
         if (ArmCondition.HS) goto B106;
-        if ((w23 & (1UL << 31)) != 0) goto B115;
-        if (x8 == 0) goto B139;
+        if ((w23 & (1UL << 31)) != 0) goto B150;
+        if (x8 == 0) goto B165;
         // cmp w23, w9
-        if (ArmCondition.GE) goto B115;
+        if (ArmCondition.GE) goto B150;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B139;
-        if (x26 == 0) goto B139;
+        if (x8 == 0) goto B165;
+        if (x25 == 0) goto B165;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B139;
+        if (x8 == 0) goto B165;
         UnityEngine.Quaternion.Lerp(/* … */);
-        if (x28 == 0) goto B139;
+        if (x28 == 0) goto B165;
         UnityEngine.Transform.set_localRotation(/* … */);
         // cmp w8, w23
-        if (ArmCondition.NE) goto B115;
+        if (ArmCondition.NE) goto B150;
         _ = UnityEngine.Transform.lossyScale;
         // fcmp s0, #0.0
         if (ArmCondition.EQ) goto B117;
@@ -226,12 +269,13 @@ class MotionStreamingCharacterSekai
         UnresolvedCall();
         goto B13;
 
-    B31:
-        if (x8 == 0) goto B139;
-        // cmp w9, w10
+    B153:
+        if (x22 == 0) goto B165;
+        _ = Streaming.PoseData.BoneCount;
+        // cmp w8, w0
         // cmp w26, #1
-        if (ArmCondition.LT) goto B73;
-        if (x10 == 0) goto B133;
+        if (ArmCondition.LT) goto B166;
+        if (x8 == 0) goto B73;
         goto B35;
 
     B33:
@@ -240,19 +284,19 @@ class MotionStreamingCharacterSekai
 
     B121:
         // cmp x26, x22
-        if (ArmCondition.EQ) goto B131;
+        if (ArmCondition.EQ) goto B166;
 
     B35:
-        if (x8 == 0) goto B139;
+        if (x8 == 0) goto B165;
         // cmp x22, x9
         if (ArmCondition.HS) goto B106;
         if ((w23 & (1UL << 31)) != 0) goto B121;
-        if (x8 == 0) goto B139;
+        if (x8 == 0) goto B165;
         // cmp w23, w9
         if (ArmCondition.GE) goto B121;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B139;
-        if (x25 == 0) goto B139;
+        if (x8 == 0) goto B165;
+        if (x25 == 0) goto B165;
         UnityEngine.Transform.set_localRotation(/* … */);
         // cmp w8, w23
         if (ArmCondition.NE) goto B121;
@@ -261,7 +305,7 @@ class MotionStreamingCharacterSekai
         UnresolvedCall();
 
     B124:
-        if (x0 == 0) goto B139;
+        if (x0 == 0) goto B165;
         UnityEngine.Transform.set_position(/* … */);
         _ = UnityEngine.Transform.lossyScale;
         // fcmp s0, #0.0
@@ -269,32 +313,33 @@ class MotionStreamingCharacterSekai
         _ = UnityEngine.Transform.lossyScale;
         goto B33;
 
-    B49:
-        goto B51;
+    B155:
+        if (x9 == 0) goto B165;
+        goto B156;
 
     B50:
-        if (x27 == 0) goto B126;
+        if (x27 == 0) goto B157;
 
-    B51:
-        if (x8 == 0) goto B106;
+    B156:
+        if (x9 == 0) goto B106;
         if ((w10 & (1UL << 31)) != 0) goto B50;
-        if (x11 == 0) goto B139;
+        if (x11 == 0) goto B165;
         // cmp w10, w11
         if (ArmCondition.GE) goto B50;
-        goto B139;
+        goto B165;
 
-    B126:
-        if (x8 == 0) goto B139;
-        if (x9 == 0) goto B139;
-        if (x10 == 0) goto B139;
-        // cmp w9, w10
-        // cmp w8, w9
+    B157:
+        if (x23 == 0) goto B165;
+        _ = Streaming.PoseData.ShapeCount;
+        _ = Streaming.PoseData.ShapeCount;
+        // cmp w21, w0
+        // cmp w9, w8
         // cmp w25, #1
         if (ArmCondition.LT) goto B72;
         // fcmp s8, s0
         // fcmp s8, #0.0
-        if (x20 == 0) goto B140;
-        if (x24 == 0) goto B141;
+        if (x20 == 0) goto B168;
+        if (x24 == 0) goto B170;
         goto B62;
 
     B61:
@@ -302,18 +347,18 @@ class MotionStreamingCharacterSekai
         if (ArmCondition.EQ) goto B72;
 
     B62:
-        if (x8 == 0) goto B139;
+        if (x8 == 0) goto B165;
         // cmp x21, x9
         if (ArmCondition.HS) goto B106;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B139;
+        if (x8 == 0) goto B165;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B139;
+        if (x8 == 0) goto B165;
         CallIndirect(x9);
-        if (x0 == 0) goto B139;
+        if (x0 == 0) goto B165;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B142;
-        if (x0 == 0) goto B139;
+        if (x0 == 0) goto B165;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B142:
@@ -324,12 +369,27 @@ class MotionStreamingCharacterSekai
     B72:
         goto B99;
 
-    B131:
-        if (x8 == 0) goto B139;
-
     B73:
-        if (x9 == 0) goto B139;
-        // cmp w8, w9
+        if (x9 == 0) goto B165;
+        goto B161;
+
+    B134:
+        if (x26 == 0) goto B166;
+
+    B161:
+        if (x9 == 0) goto B106;
+        if ((w10 & (1UL << 31)) != 0) goto B134;
+        if (x11 == 0) goto B165;
+        // cmp w10, w11
+        if (ArmCondition.GE) goto B134;
+
+    B165:
+        UnresolvedCall();
+
+    B166:
+        if (x22 == 0) goto B165;
+        _ = Streaming.PoseData.ShapeCount;
+        // cmp w8, w0
         // cmp w24, #1
         if (ArmCondition.LT) goto B97;
         if (x20 == 0) goto B95;
@@ -340,16 +400,16 @@ class MotionStreamingCharacterSekai
         if (ArmCondition.EQ) goto B97;
 
     B86:
-        if (x8 == 0) goto B139;
+        if (x8 == 0) goto B165;
         // cmp x22, x9
         if (ArmCondition.GE) goto B97;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B139;
+        if (x8 == 0) goto B165;
         CallIndirect(x9);
-        if (x0 == 0) goto B139;
+        if (x0 == 0) goto B165;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (w0 == 0) goto B143;
-        if (x0 == 0) goto B139;
+        if (x0 == 0) goto B165;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B143:
@@ -357,26 +417,10 @@ class MotionStreamingCharacterSekai
         if (ArmCondition.NE) goto B85;
         goto B85;
 
-    B133:
-        goto B135;
-
-    B134:
-        if (x26 == 0) goto B73;
-
-    B135:
-        if (x9 == 0) goto B106;
-        if ((w11 & (1UL << 31)) != 0) goto B134;
-        if (x12 == 0) goto B139;
-        // cmp w11, w12
-        if (ArmCondition.GE) goto B134;
-
-    B139:
-        UnresolvedCall();
-
     B95:
-        if (x8 == 0) goto B139;
+        if (x8 == 0) goto B165;
         // cmp w8, #1
-        if (ArmCondition.GE) goto B139;
+        if (ArmCondition.GE) goto B165;
 
     B97:
         // cmp w9, w8
@@ -388,12 +432,14 @@ class MotionStreamingCharacterSekai
     B100:
         return;
 
-    B140:
-        if (x8 != 0) goto B139;
+    B168:
+        if (x8 == 0) goto B165;
+        if (w8 != 0) goto B165;
         goto B106;
 
-    B141:
-        if (x8 != 0) goto B107;
+    B170:
+        if (x8 == 0) goto B165;
+        if (w8 != 0) goto B107;
 
     B106:
         UnresolvedCall();
@@ -406,7 +452,7 @@ class MotionStreamingCharacterSekai
     public override void Setup(bool combined, int id = 0, UnitType unitType = (UnitType)0, StreamingLiveData.CharacterHairSpringBoneGravityData characterHairSpringBoneGravityData)
     {
         // Generated implementations: 9, 824 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B191;
+        if ((w8 & (1UL << 0)) != 0) goto B248;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -450,7 +496,7 @@ class MotionStreamingCharacterSekai
         UnresolvedCall();
         UnresolvedCall();
 
-    B191:
+    B248:
         Streaming.MotionStreamingCharacterBase.Setup(/* … */);
         if (w9 == 0) goto B195;
         System.Type.GetTypeFromHandle(/* … */);
@@ -458,7 +504,7 @@ class MotionStreamingCharacterSekai
 
     B193:
         System.Enum.GetValues(/* … */);
-        if (x0 != 0) goto B197;
+        if (x0 != 0) goto B249;
         goto B140;
 
     B195:
@@ -471,7 +517,7 @@ class MotionStreamingCharacterSekai
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B140;
 
-    B197:
+    B249:
         System.Array.GetEnumerator(/* … */);
         if (x0 == 0) goto B27;
 
@@ -778,7 +824,7 @@ class MotionStreamingCharacterSekai
         // cmp x21, x8
         if (ArmCondition.GE) goto B132;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.MotionStreamingCharacterSekai.<>c__DisplayClass29_0>(/* … */);
         if (x8 == 0) goto B140;
         // cmp x21, x9
         if (ArmCondition.HS) goto B130;
@@ -804,7 +850,7 @@ class MotionStreamingCharacterSekai
 
     B131:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B243;
+        if (ArmCondition.GE) goto B253;
 
     B132:
         if (x8 == 0) goto B140;
@@ -814,7 +860,7 @@ class MotionStreamingCharacterSekai
 
     B135:
         // cmp x21, x8
-        if (ArmCondition.GE) goto B237;
+        if (ArmCondition.GE) goto B252;
         if (x8 == 0) goto B140;
         // cmp x21, x9
         if (ArmCondition.HS) goto B130;
@@ -826,8 +872,8 @@ class MotionStreamingCharacterSekai
     B140:
         UnresolvedCall();
 
-    B237:
-        if ((w8 & (1UL << 0)) == 0) goto B156;
+    B252:
+        if ((w20 & (1UL << 0)) == 0) goto B156;
         if (x0 == 0) goto B140;
         _ = UnityEngine.SkinnedMeshRenderer.bones;
         if (w8 != 0) goto B145;
@@ -914,9 +960,9 @@ class MotionStreamingCharacterSekai
     B174:
         UnresolvedCall();
 
-    B243:
+    B253:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.MotionStreamingCharacterSekai.<>c__DisplayClass29_0>(/* … */);
         if (x8 == 0) goto B140;
         if (w9 == 0) goto B130;
         if (x19 == 0) goto B140;
@@ -984,14 +1030,15 @@ class MotionStreamingCharacterSekai
     B6:
         if (x0 == 0) goto B11;
         UnityEngine.AnimationCurve.Evaluate(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         if (x0 == 0) goto B11;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         // cmp w0, #1
 
-    B13:
+    B14:
         // fcmp s8, s0
-        Streaming.MotionStreamingCharacterBase.BlendShapeValidation(/* … */);
+        // fcmp s0, s1
+        // cmp w8, w9
         TailJumpIndirect(x3);
 
     B11:

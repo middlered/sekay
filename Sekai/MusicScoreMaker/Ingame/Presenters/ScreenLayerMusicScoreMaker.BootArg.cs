@@ -48,6 +48,11 @@ class ScreenLayerMusicScoreMaker.BootArg
         return Result();
     }
 
+    public string get_LastAutoSavedDataHash()
+    {
+        return Result();
+    }
+
     public string get_LastSavedDataHash()
     {
         return Result();
@@ -116,6 +121,11 @@ class ScreenLayerMusicScoreMaker.BootArg
     public void set_IsReturnFromTestPlay(bool value)
     {
         return;
+    }
+
+    public void set_LastAutoSavedDataHash(string value)
+    {
+        TailCall(Unresolved);
     }
 
     public void set_LastSavedDataHash(string value)

@@ -389,8 +389,8 @@ class MultiRoomMatchingOrganizer
 
     public void StartRandomRoomMatching(Action onJoinComplete, Action onMatchingFailed, MultiRoomMatchingOrganizer.Mode mode = (MultiRoomMatchingOrganizer.Mode)1)
     {
-        // Generated implementations: 1, 624 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 588 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -401,9 +401,9 @@ class MultiRoomMatchingOrganizer
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.MultiRoomMatchingOrganizer.<>c__DisplayClass28_0>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();

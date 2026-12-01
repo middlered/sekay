@@ -70,12 +70,12 @@ class RankLiveScoreResult
 
     public UniTask PlayEndAnimation()
     {
-        // Async MoveNext: 1020 bytes, 62 blocks, 26 conditional branches.
+        // Async MoveNext: 1100 bytes, 69 blocks, 29 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Async call: Sekai.Result.RankLiveScoreResult.Unload x1
-        // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1032 bytes total.
+        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
+        // Async call: Sekai.UI.UITextureLoader.Unload x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 1112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -89,11 +89,10 @@ class RankLiveScoreResult
 
     public UniTask PlayStartAnimation(CancellationToken token)
     {
-        // Async MoveNext: 1000 bytes, 58 blocks, 25 conditional branches.
+        // Async MoveNext: 988 bytes, 57 blocks, 24 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1012 bytes total.
+        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
+        // Generated implementations: 2, 1000 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

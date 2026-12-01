@@ -22,8 +22,8 @@ class MovieManager
         // Async MoveNext: 1072 bytes, 54 blocks, 18 conditional branches.
         // Async call: Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Movie.MovieData..ctor x1
+        // Async call: Sekai.Movie.MovieManager.<>c__DisplayClass28_0..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 3, 1380 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -261,10 +261,10 @@ class MovieManager
         // Async call: Sekai.AssetManager.LoadAssetBundle x1
         // Async call: Sekai.Movie.MovieController..ctor x1
         // Async call: Sekai.Movie.MovieManager.Copy x1
+        // Async call: Sekai.Movie.MovieManager.<>c__DisplayClass26_0..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 2724 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -434,10 +434,10 @@ class MovieManager
         // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
         // Async call: Sekai.Movie.MovieManager.NextPreLoad x1
         // Async call: Sekai.Movie.MovieManager.Stop x1
+        // Async call: Sekai.Movie.MovieManager.<>c__DisplayClass11_0..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 3, 2600 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -467,10 +467,10 @@ class MovieManager
         // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
         // Async call: Sekai.Movie.MovieManager.NextPreLoadFromBuildData x1
         // Async call: Sekai.Movie.MovieManager.Stop x1
+        // Async call: Sekai.Movie.MovieManager.<>c__DisplayClass12_0..ctor x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 3, 2604 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

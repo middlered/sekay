@@ -264,6 +264,63 @@ class CharacterEyeMaterialController
         UnresolvedCall();
     }
 
+    public void ApplyEyeFlipbook(Texture2D eyeFlipbookTex, Vector3 sheetValue, int totalFrames, float fps, float clipLocalTime, float offsetX, float offsetY)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B20;
+        if ((w20 & (1UL << 31)) != 0) goto B6;
+        // cmp w21, #1
+        if (ArmCondition.LT) goto B7;
+        // fcmp s0, s1
+        goto B8;
+
+    B6:
+        return;
+
+    B7:
+
+    B8:
+        Scripts.Live.Character.CharacterEyeMaterialController.GetPropertyBlock(/* … */);
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        if (x21 == 0) goto B20;
+        UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
+        if (w8 == 0) goto B18;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B14;
+
+    B13:
+        _ = UnityEngine.Texture2D.blackTexture;
+
+    B14:
+        UnityEngine.MaterialPropertyBlock.SetTexture(/* … */);
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        UnityEngine.MaterialPropertyBlock.SetVector(/* … */);
+        UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
+        UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
+        UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
+        if (x0 == 0) goto B20;
+        TailCall(UnityEngine.Renderer.SetPropertyBlock);
+
+    B18:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        goto B14;
+
+    B20:
+        UnresolvedCall();
+    }
+
     public void ApplyHighlightEyePreset(IHighlightMaterialPreset preset)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -668,6 +725,35 @@ class CharacterEyeMaterialController
         return;
 
     B18:
+        UnresolvedCall();
+    }
+
+    public void DisableEyeFlipbook()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B10;
+        if ((w20 & (1UL << 31)) != 0) goto B9;
+        Scripts.Live.Character.CharacterEyeMaterialController.GetPropertyBlock(/* … */);
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        if (x21 == 0) goto B10;
+        UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
+        _ = UnityEngine.Texture2D.blackTexture;
+        UnityEngine.MaterialPropertyBlock.SetTexture(/* … */);
+        UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
+        UnityEngine.MaterialPropertyBlock.SetFloat(/* … */);
+        if (x0 == 0) goto B10;
+        TailCall(UnityEngine.Renderer.SetPropertyBlock);
+
+    B9:
+        return;
+
+    B10:
         UnresolvedCall();
     }
 

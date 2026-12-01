@@ -244,7 +244,7 @@ class FixtureController
         Mysekai.FixtureController.IsUsingActionSlot(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
 
-    B12:
+    B59:
         return Result();
 
     B13:
@@ -271,57 +271,14 @@ class FixtureController
         if (x0 == 0) goto B58;
         _ = UnityEngine.GameObject.transform;
         Mysekai.FixtureController.CanMoveToLocator(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B35;
-        if (x8 == 0) goto B58;
-        if (x22 == 0) goto B58;
-        if (x9 == 0) goto B30;
-
-    B28:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B32;
-        if (ArmCondition.NE) goto B28;
-
-    B30:
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B33;
-        goto B58;
-
-    B32:
-        CallIndirect(x8);
-        if (x0 == 0) goto B58;
-
-    B33:
-        if (x0 == 0) goto B58;
-        _ = UnityEngine.GameObject.transform;
+        if ((w0 & (1UL << 0)) != 0) goto B46;
         Mysekai.FixtureController.CanMoveToLocatorByFixture(/* … */);
-        if (w0 == 0) goto B12;
+        Mysekai.FixtureController.CanReachLocatorByNavMeshPath(/* … */);
+        // cmp w23, #0
+        // ccmp w0, #0, #4, ne
+        if (ArmCondition.EQ) goto B59;
 
-    B35:
-        if (x8 == 0) goto B58;
-        if (x22 == 0) goto B58;
-        if (x9 == 0) goto B41;
-
-    B39:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B43;
-        if (ArmCondition.NE) goto B39;
-
-    B41:
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x0 != 0) goto B44;
-        goto B58;
-
-    B43:
-        CallIndirect(x8);
-        if (x0 == 0) goto B58;
-
-    B44:
-        if (x0 == 0) goto B58;
-        _ = UnityEngine.GameObject.transform;
-        Mysekai.FixtureController.CanMoveToLocator(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B57;
+    B46:
         if (x8 == 0) goto B58;
         if (x21 == 0) goto B58;
         if (x9 == 0) goto B52;
@@ -344,238 +301,137 @@ class FixtureController
     B55:
         if (x0 == 0) goto B58;
         _ = UnityEngine.GameObject.transform;
-        Mysekai.FixtureController.CanMoveToLocatorByFixture(/* … */);
-        if (w0 == 0) goto B12;
+        Mysekai.FixtureController.CanMoveToLocator(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B63;
+        return Result();
 
-    B57:
+    B63:
+        Mysekai.FixtureController.CanMoveToLocatorByFixture(/* … */);
+        Mysekai.FixtureController.CanReachLocatorByNavMeshPath(/* … */);
         return Result();
 
     B58:
         UnresolvedCall();
     }
 
-    private bool CanMoveToLocatorByFixture(Transform locator, MysekaiUniqueID fixtureUId, float radius)
+    private bool CanMoveToLocatorByFixture(Transform locator, MysekaiUniqueID fixtureUId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B96;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B96:
         _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B66;
+        if (x0 == 0) goto B56;
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
-        if (x0 == 0) goto B66;
-        if (x9 == 0) goto B88;
+        if (x0 == 0) goto B56;
+        if (x9 == 0) goto B98;
 
     B6:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.EQ) goto B100;
         if (ArmCondition.NE) goto B6;
 
-    B88:
+    B98:
         UnresolvedCall();
-        goto B89;
-
-    B9:
-
-    B89:
         CallIndirect(x9);
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B66;
+        if (x0 != 0) goto B11;
+        goto B56;
+
+    B100:
+        CallIndirect(x9);
+        _ = Mysekai.Site.SiteManager.Instance;
+        if (x0 == 0) goto B56;
+
+    B11:
         Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
-        if (x0 == 0) goto B66;
-        if (x9 == 0) goto B91;
+        if (x0 == 0) goto B56;
+        if (x9 == 0) goto B101;
 
     B14:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B92;
+        if (ArmCondition.EQ) goto B102;
         if (ArmCondition.NE) goto B14;
 
-    B91:
+    B101:
         UnresolvedCall();
         CallIndirect(x9);
-        if (x22 != 0) goto B19;
-        goto B66;
+        if (x20 != 0) goto B19;
+        goto B56;
 
-    B92:
+    B102:
         CallIndirect(x9);
-        if (x22 == 0) goto B66;
+        if (x20 == 0) goto B56;
 
     B19:
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B66;
+        if (x0 == 0) goto B56;
         _ = UnityEngine.Transform.position;
-        if (x23 == 0) goto B66;
+        if (x22 == 0) goto B56;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B66;
+        if (x0 == 0) goto B56;
         _ = UnityEngine.Transform.position;
         Mysekai.ValueObjectConvertExtensions.ToGridPosition(/* … */);
-        if (x21 == 0) goto B66;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B25;
-        UnresolvedCall();
-
-    B25:
-        Mysekai.ValueObjectConvertExtensions.ToGridPosition(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B27;
-        UnresolvedCall();
-
-    B27:
-        Mysekai.ValueObjectConvertExtensions.ToGridPosition(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
-        Mysekai.ValueObjectConvertExtensions.ToGridPosition(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        Mysekai.ValueObjectConvertExtensions.ToGridPosition(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
-        Mysekai.ValueObjectConvertExtensions.ToGridPosition(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B35;
-        UnresolvedCall();
-
-    B35:
-        Mysekai.ValueObjectConvertExtensions.ToGridPosition(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B37;
-        UnresolvedCall();
-
-    B37:
-        Mysekai.ValueObjectConvertExtensions.ToGridPosition(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B39;
-        UnresolvedCall();
-
-    B39:
-        Mysekai.ValueObjectConvertExtensions.ToGridPosition(/* … */);
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B41;
-        UnresolvedCall();
-
-    B41:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-        if (x20 == 0) goto B62;
-
-    B43:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B60;
-        if ((w9 & (1UL << 0)) != 0) goto B93;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B48;
-        goto B49;
-
-    B93:
-        if ((w9 & (1UL << 0)) != 0) goto B49;
-
-    B48:
-        UnresolvedCall();
-
-    B49:
-        UnresolvedCall();
-        UnresolvedCall();
+        if (x21 == 0) goto B56;
         Mysekai.MysekaiSiteModel.GetTileData(/* … */);
-        if (w8 != 0) goto B51;
-        UnresolvedCall();
-
-    B51:
+        if (w8 == 0) goto B107;
         _ = Mysekai.TileData.IsNull;
-        if ((w0 & (1UL << 0)) != 0) goto B60;
-        if (w8 != 0) goto B54;
-        UnresolvedCall();
+        if ((w0 & (1UL << 0)) == 0) goto B108;
+        goto B114;
 
-    B54:
+    B107:
+        UnresolvedCall();
+        _ = Mysekai.TileData.IsNull;
+        if ((w0 & (1UL << 0)) != 0) goto B114;
+
+    B108:
+        if (w8 == 0) goto B111;
         _ = Mysekai.TileData.IsExists;
-        if ((w0 & (1UL << 0)) == 0) goto B43;
-        if (w8 != 0) goto B57;
+        if (w0 != 0) goto B52;
+        goto B116;
+
+    B111:
+        UnresolvedCall();
+        _ = Mysekai.TileData.IsExists;
+        if (w0 == 0) goto B116;
+
+    B52:
+        if (w8 != 0) goto B112;
         UnresolvedCall();
 
-    B57:
+    B112:
         _ = Mysekai.TileData.UId;
-        if (w8 != 0) goto B59;
-        UnresolvedCall();
-
-    B59:
+        if (w9 == 0) goto B115;
         Mysekai.MysekaiUniqueID.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B43;
+        if ((w0 & (1UL << 0)) == 0) goto B116;
 
-    B60:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B65;
-
-    B61:
+    B114:
         return Result();
 
-    B62:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if (w0 != 0) goto B67;
+    B115:
+        UnresolvedCall();
+        Mysekai.MysekaiUniqueID.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B114;
 
-    B64:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B61;
+    B116:
+        return Result();
 
-    B65:
+    B56:
         UnresolvedCall();
+    }
 
-    B66:
-        UnresolvedCall();
+    private bool CanMoveToLocatorWithFallback(Transform locator, float radius, MysekaiUniqueID fixtureUId)
+    {
+        Mysekai.FixtureController.CanMoveToLocator(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B2;
+        return Result();
 
-    B67:
-        if ((w8 & (1UL << 0)) != 0) goto B69;
-        UnresolvedCall();
-
-    B69:
-        if ((w8 & (1UL << 0)) != 0) goto B71;
-        UnresolvedCall();
-
-    B71:
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-        goto B83;
-
-    B83:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B86;
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B64;
-
-    B86:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+    B2:
+        Mysekai.FixtureController.CanMoveToLocatorByFixture(/* … */);
+        Mysekai.FixtureController.CanReachLocatorByNavMeshPath(/* … */);
+        return Result();
     }
 
     public bool CanPlayerTimelineAction()
@@ -613,6 +469,35 @@ class FixtureController
         return Result();
 
     B12:
+        UnresolvedCall();
+    }
+
+    private bool CanReachLocatorByNavMeshPath(Transform locator)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B10;
+        _ = UnityEngine.Transform.position;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnityEngine.AI.NavMesh.SamplePosition(/* … */);
+        if (w0 == 0) goto B9;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        _ = Mysekai.PlayerAvatarPresenter.Position;
+        _ = UnityEngine.AI.NavMeshHit.position;
+        Mysekai.MoveUtility.CanNavmeshMoveTargetPosition(/* … */);
+
+    B9:
+        return Result();
+
+    B10:
         UnresolvedCall();
     }
 
@@ -2038,6 +1923,11 @@ class FixtureController
         UnresolvedCall();
     }
 
+    public bool IsCutsceneAreaOverlapWith(IReadOnlyList<FixtureController> otherFixtureList)
+    {
+        TailCall(Sekai.Mysekai.FixtureAreaOverlapCalculator.IsAreaOverlapping);
+    }
+
     public bool IsInAddUsingGridXZ(Vector2Int targetGrid)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -2103,6 +1993,11 @@ class FixtureController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    public bool IsMotionAreaOverlapWith(IReadOnlyList<FixtureController> otherFixtureList)
+    {
+        TailCall(Sekai.Mysekai.FixtureAreaOverlapCalculator.IsAreaOverlapping);
     }
 
     public bool IsOtherCharacterUsing(List<int> characterIds)
@@ -2887,6 +2782,11 @@ class FixtureController
 
     B9:
         UnresolvedCall();
+    }
+
+    private IReadOnlyList<GridBound> Sekai.Mysekai.IFixtureFootprint.get_AddUsingGridBounds()
+    {
+        return Result();
     }
 
     public void SetActionPointUsingState(int characterId, int index, bool isUsing)
@@ -4545,7 +4445,7 @@ class FixtureController
         UnresolvedCall();
     }
 
-    public void UpdateMotionAreaAndCutsceneArea(List<FixtureController> otherFixtureList)
+    public void UpdateMotionAreaAndCutsceneArea(IReadOnlyList<FixtureController> otherFixtureList)
     {
         if (x0 == 0) goto B3;
         Mysekai.FixtureModel.UpdateMotionAreaOverlap(/* … */);

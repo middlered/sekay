@@ -12,13 +12,13 @@ class PostUserInvitationAPI
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<PostUserInvitationRequest>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x24 == 0) goto B8;
         System.Enum.ToString(/* … */);

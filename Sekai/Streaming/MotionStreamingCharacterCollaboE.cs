@@ -723,7 +723,7 @@ class MotionStreamingCharacterCollaboE
         // cmp x26, x8
         if (ArmCondition.GE) goto B103;
         UnresolvedCall();
-        CallConstructor<Streaming.MotionStreamingCharacterCollaboE.<>c__DisplayClass15_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B111;
         // cmp x26, x9
         if (ArmCondition.HS) goto B168;

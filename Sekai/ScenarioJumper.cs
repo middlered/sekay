@@ -675,7 +675,7 @@ class ScenarioJumper
 
     private void SnippetActionSpecialEffect(ScenarioSnippet snippet, int sequenceId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B125;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -687,14 +687,14 @@ class ScenarioJumper
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B125:
         if (x8 == 0) goto B93;
         if (x21 == 0) goto B93;
         if (x8 == 0) goto B93;
         // cmp w9, w10
         if (ArmCondition.HS) goto B94;
         if (x1 == 0) goto B93;
-        // cmp w8, #0x2b
+        // cmp w8, #0x2c
         if (ArmCondition.HI) goto B34;
         TailJumpIndirect(x10);
         if (x8 == 0) goto B93;
@@ -706,23 +706,6 @@ class ScenarioJumper
         if (x0 == 0) goto B93;
         TailCall(Unresolved);
         if (x8 == 0) goto B93;
-        if (x0 == 0) goto B93;
-        TailCall(Unresolved);
-        if (x8 == 0) goto B93;
-        if (x8 == 0) goto B93;
-
-    B34:
-        return;
-        ScenarioJumper.GetCurrentCharacterLayoutModel(/* … */);
-        if (x0 == 0) goto B34;
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B47;
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B47;
-        System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B91;
-
-    B47:
         if (x0 == 0) goto B93;
         TailCall(Unresolved);
         if (x8 == 0) goto B93;
@@ -752,6 +735,8 @@ class ScenarioJumper
         return;
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
+
+    B34:
         return;
         if (w8 != 0) goto B77;
         UnresolvedCall();
@@ -762,11 +747,33 @@ class ScenarioJumper
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
         return;
+        System.Single.TryParse(/* … */);
+        if (w0 == 0) goto B87;
+        if (x8 == 0) goto B93;
+        if (x8 == 0) goto B93;
+        return;
+        if (x8 == 0) goto B93;
+        if (x8 == 0) goto B93;
+        return;
+        CallConstructor<ScenarioSnippetSpecialEffect.DollyZoomParams>(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+        if (x8 == 0) goto B93;
+        if (x19 == 0) goto B93;
+        // tst w8, #1
+        ScenarioSnippetSpecialEffect.DollyZoomParams.CalcDistortionStrength(/* … */);
+        return;
         // fcmp s0, s1
         if (ArmCondition.LT) goto B34;
         if (x8 == 0) goto B93;
         if (x0 == 0) goto B93;
         TailCall(Unresolved);
+        // fcmp s0, s1
+        if (ArmCondition.LT) goto B34;
+        if (x8 == 0) goto B93;
+        if (x0 == 0) goto B93;
+        TailCall(Unresolved);
+        TailCall(Sekai.ScenarioJumper.AddScenarioEffect);
+        TailCall(Sekai.ScenarioJumper.RemoveScenarioEffect);
         if (x8 == 0) goto B93;
         if (x8 == 0) goto B93;
         return;
@@ -778,24 +785,24 @@ class ScenarioJumper
         if (x20 == 0) goto B93;
         if (x19 == 0) goto B93;
         TailCall(Unresolved);
-        // fcmp s0, s1
-        if (ArmCondition.LT) goto B34;
         if (x8 == 0) goto B93;
         if (x0 == 0) goto B93;
         TailCall(Unresolved);
-        System.Single.TryParse(/* … */);
-        if (w0 == 0) goto B87;
-        if (x8 == 0) goto B93;
-        if (x8 == 0) goto B93;
-        return;
-        if (x8 == 0) goto B93;
-        if (x8 == 0) goto B93;
-        return;
-        TailCall(Sekai.ScenarioJumper.AddScenarioEffect);
-        TailCall(Sekai.ScenarioJumper.RemoveScenarioEffect);
-        if (x8 == 0) goto B93;
+        ScenarioJumper.GetCurrentCharacterLayoutModel(/* … */);
+        if (x0 == 0) goto B34;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B145;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B145;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B91;
+
+    B145:
         if (x0 == 0) goto B93;
         TailCall(Unresolved);
+        if (x8 == 0) goto B93;
+        if (x8 == 0) goto B93;
+        return;
 
     B81:
         if (w8 != 0) goto B83;

@@ -25,7 +25,7 @@ class LimitedTimeMusicService
     public MusicDifficulty GetMusicDifficulty(MusicDifficulty difficulty, IReadOnlyList<int> musicIds)
     {
         // Generated implementations: 4, 228 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -40,9 +40,9 @@ class LimitedTimeMusicService
         UnresolvedCall();
         UnresolvedCall();
 
-    B28:
+    B29:
         UnresolvedCall();
-        CallConstructor<Service.LimitedTimeMusicService.<>c__DisplayClass3_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B27;
         if (w8 == 0) goto B6;
         if (x21 != 0) goto B10;
@@ -211,7 +211,7 @@ class LimitedTimeMusicService
     private IReadOnlyList<MasterLimitedTimeMusic> GetOpenedLimitedTimeMusics(DateTime dateTime)
     {
         // Generated implementations: 1, 128 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -221,9 +221,9 @@ class LimitedTimeMusicService
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<Service.LimitedTimeMusicService.<>c__DisplayClass4_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
 

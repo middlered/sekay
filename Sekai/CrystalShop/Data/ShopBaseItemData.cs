@@ -477,7 +477,7 @@ class ShopBaseItemData
     protected bool ExistFigureSetting(ref ShopBaseItemData.Setting.PackDetailSetting packDetailSetting, ResourceBoxDetail detail)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -485,9 +485,9 @@ class ShopBaseItemData
         UnresolvedCall();
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.ShopBaseItemData.<>c__DisplayClass17_0>(/* … */);
         if (x23 == 0) goto B16;
         UnresolvedCall();
         if (x8 == 0) goto B16;
@@ -638,20 +638,12 @@ class ShopBaseItemData
 
     public virtual ShopBaseItemData.Setting ReReflectDataCreate()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B8:
+    B12:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B10:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting>(/* … */);
         return Result();
     }
 
