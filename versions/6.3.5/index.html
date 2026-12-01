@@ -1,0 +1,1869 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Release changes · Sekai diff</title><link rel="stylesheet" href="../../style.css"><header><a href="index.html">Sekai / Diff explorer</a><span>iOS · 6.3.0 → 6.3.5</span></header><main><nav aria-label="Release navigation"><a href="../6.3.0/index.html">Prev version</a> <a href="../6.4.0/index.html">Next version</a></nav><div class="toolbar"><input type="search" aria-label="Filter by file or method" placeholder="Filter by file or method"></div><details><summary>All changed files (251)</summary><div class="list"><a class="entry" href="files/4a195b7b5a5d4c55.html">Assemblies/Unity.Timeline/Sekai/Core/Live/PostEffectTrackBase%3Cobject%2C%20__Il2CppFullySharedGenericType%2C%20__Il2CppFullySharedGenericStructType%3E.cs</a><a class="entry" href="files/041f862e50e48a86.html">Assemblies/Unity.Timeline/Sekai/Timeline/Common/ControlGroupProcessorImpl.cs</a><a class="entry" href="files/cb3fcc37f20350a0.html">Sekai/ActionSetController.cs</a><a class="entry" href="files/9c7a5007613640b3.html">Sekai/Api/PostDebugUserEventBreakTimeApi.cs</a><a class="entry" href="files/ac4aaf805836992f.html">Sekai/ApiData/DebugUserEventBreakTimeUpdateRequest.cs</a><a class="entry" href="files/fd79e4fb9ad56d6a.html">Sekai/ApprovalPendingFriendListState.cs</a><a class="entry" href="files/d415256425efc760.html">Sekai/AreaController.cs</a><a class="entry" href="files/c0c6600f93a14517.html">Sekai/AreaExpUnitCell.cs</a><a class="entry" href="files/7318b0b66c34c8c0.html">Sekai/AreaExpUnitExpElement.cs</a><a class="entry" href="files/ce30c2e16099257f.html">Sekai/AreaJewelElement.cs</a><a class="entry" href="files/540054d0ec26a007.html">Sekai/AssetBundleLoader.cs</a><a class="entry" href="files/261af04175b35332.html">Sekai/AssetBundleUtility.cs</a><a class="entry" href="files/ee58248a885e707f.html">Sekai/AssetManager.cs</a><a class="entry" href="files/43f7cec7d78f0202.html">Sekai/BinaryTree%3C__Il2CppFullySharedGenericType%3E.cs</a><a class="entry" href="files/dddf3615ee2a3573.html">Sekai/BirthdayPartyPresenter.cs</a><a class="entry" href="files/3e65d8e1da2740ee.html">Sekai/CachedMaserDataAll.cs</a><a class="entry" href="files/40dd4d4ea94f255e.html">Sekai/ChainDialogPlayer.cs</a><a class="entry" href="files/853ac2fe3bb6fb87.html">Sekai/CharacterModelRenderStudio.cs</a><a class="entry" href="files/e404ee4dc4110f43.html">Sekai/CheerfulCarnival/ScreenLayerCheerfulCarnivalLiveResult.cs</a><a class="entry" href="files/a71e74c290354c41.html">Sekai/CheerfulCarnival/ScreenLayerCheerfulCarnivalTop.cs</a><a class="entry" href="files/2a062a4f640d85bc.html">Sekai/CheerfulCarnival/TopController.cs</a><a class="entry" href="files/6a98e3c8e36f35cf.html">Sekai/ConsecutiveAutoLiveView.cs</a><a class="entry" href="files/a39a161148f7e8c4.html">Sekai/Core/Setup3DUtility/SetupLightUtility.cs</a><a class="entry" href="files/7f19f899fe09638d.html">Sekai/Core/Streaming/StreamingLivePerformanceController.cs</a><a class="entry" href="files/d81b66ed12601990.html">Sekai/Core/VirtualLive/FarAvatarGroup.cs</a><a class="entry" href="files/b062d2c6b70db9d7.html">Sekai/Core/VirtualLive/LiveState.cs</a><a class="entry" href="files/814efbfd4cec795a.html">Sekai/Core/VirtualLive/MCState.cs</a><a class="entry" href="files/85693c40dc618e30.html">Sekai/Core/VirtualLive/MCTimelineStateBase.cs</a><a class="entry" href="files/f9eff614a41f8f79.html">Sekai/Core/VirtualLive/MusicVideoManager.cs</a><a class="entry" href="files/548197b8a0e701be.html">Sekai/Core/VirtualLive/StageManager.cs</a><a class="entry" href="files/a4fe05a0ac75f0f5.html">Sekai/Core/VirtualLive/Tutorial/VirtualLiveTutorialView.cs</a><a class="entry" href="files/18bc501495cc205a.html">Sekai/CrystalShop/CrystalShopContent.cs</a><a class="entry" href="files/370ad333ec6ca7f8.html">Sekai/CrystalShop/Data/MysekaiFixtureShopItemData.cs</a><a class="entry" href="files/edf4634a845cbdc2.html">Sekai/EffectPool.cs</a><a class="entry" href="files/c985977eee400b52.html">Sekai/EventBreakInfoDialog.cs</a><a class="entry" href="files/e4ec8fbabcb3a672.html">Sekai/EventBreakTimeController.cs</a><a class="entry" href="files/431ebcc2d731780e.html">Sekai/EventBreakTimeGaugeSetupConfig.cs</a><a class="entry" href="files/4af440a5a50371e1.html">Sekai/EventBreakTimeModel.cs</a><a class="entry" href="files/1d52ac4681a13d24.html">Sekai/EventBreakTimeUtility.EventBreakTimeData.cs</a><a class="entry" href="files/deca170c418924f3.html">Sekai/EventBreakTimeUtility.cs</a><a class="entry" href="files/9361d46a19bc841a.html">Sekai/EventBreakTimeUtilityTest.cs</a><a class="entry" href="files/b3235f0f7889db4f.html">Sekai/EventBreakTimeViewData.cs</a><a class="entry" href="files/117b55aa644a6d07.html">Sekai/EventMissionCell.cs</a><a class="entry" href="files/beaf4cb7a9cd2a87.html">Sekai/EventRanking/Data/EventRankingRewardData.cs</a><a class="entry" href="files/c8a5722e0d07829d.html">Sekai/EventRanking/EventRankingPage.cs</a><a class="entry" href="files/107f98e5bf7fa980.html">Sekai/Extensions/CollectionExtensions.cs</a><a class="entry" href="files/f0c369b0f15c6bdc.html">Sekai/Extensions/GameObjectExtensions.cs</a><a class="entry" href="files/4967f0ef4dd33783.html">Sekai/Extensions/IReadOnlyListExtensions.cs</a><a class="entry" href="files/dea413be0e6c1eb8.html">Sekai/FriendInvitingNoticeState.cs</a><a class="entry" href="files/1522adc5f9d320b9.html">Sekai/FriendListState.cs</a><a class="entry" href="files/1eec954977fdff37.html">Sekai/GachaFixedBonusMemberContent.cs</a><a class="entry" href="files/21d23809a0087dbe.html">Sekai/GachaFixedBonusMemberRecollectionContent.cs</a><a class="entry" href="files/5e049040350cabb9.html">Sekai/GachaFixedMemberContent.cs</a><a class="entry" href="files/f4ebe017c25e591e.html">Sekai/GetSuiteUserEventBreakTimeAPI.cs</a><a class="entry" href="files/fe1fefc9d35f9d96.html">Sekai/GetUserEventRankingAPI.cs</a><a class="entry" href="files/c903ab9a5440b7e3.html">Sekai/GetUserVirtualLiveChannelAPI.cs</a><a class="entry" href="files/01598bfbaafc730c.html">Sekai/HonorMissionCell.cs</a><a class="entry" href="files/3431b5ae482b7f0b.html">Sekai/ImageCache/ImageDownloaderManager.cs</a><a class="entry" href="files/1b6ac97d5cecd817.html">Sekai/ImageCache/ImageLoaderOnServer.cs</a><a class="entry" href="files/583b45058e46ac99.html">Sekai/Live/ConnectionNote.cs</a><a class="entry" href="files/0a5f0d42cacc0b1b.html">Sekai/Live/FlickNote.cs</a><a class="entry" href="files/39b5666dbccd2928.html">Sekai/Live/FrictionFlickNote.cs</a><a class="entry" href="files/686176689f00641d.html">Sekai/Live/FrictionHideLongNote.cs</a><a class="entry" href="files/1df9d871214c6392.html">Sekai/Live/FrictionHideNote.cs</a><a class="entry" href="files/9eac23d9a4714695.html">Sekai/Live/FrictionLongNote.cs</a><a class="entry" href="files/f364ab4127109bdc.html">Sekai/Live/FrictionNote.cs</a><a class="entry" href="files/97be4562de2d8198.html">Sekai/Live/GuideNote.cs</a><a class="entry" href="files/9632db61f095c7cb.html">Sekai/Live/HiddenConnectionNote.cs</a><a class="entry" href="files/1f13cde88f67bf04.html">Sekai/Live/LiveFrontView.cs</a><a class="entry" href="files/0c9bae30d1d080fb.html">Sekai/Live/LiveResultView.cs</a><a class="entry" href="files/39124c16d00bb858.html">Sekai/Live/LongNote.cs</a><a class="entry" href="files/3d4f1fd14901cdca.html">Sekai/Live/MusicInfoView.cs</a><a class="entry" href="files/5ee9b8926e7ee068.html">Sekai/Live/NormalNote.cs</a><a class="entry" href="files/5be0e8a00f208fe1.html">Sekai/Live/RankLive/RankLiveFrontView.cs</a><a class="entry" href="files/08d59bc530760725.html">Sekai/Live2D/Live2DManager.cs</a><a class="entry" href="files/d25565d2a225f63f.html">Sekai/Live2D/Live2DModel.cs</a><a class="entry" href="files/f1b268b3328dbcfb.html">Sekai/Live2D/Live2DModelView%3Cobject%3E.cs</a><a class="entry" href="files/be228a69f94dd6bc.html">Sekai/Live2D/Live2DMotionLoader.cs</a><a class="entry" href="files/afc2fc0f77d979d6.html">Sekai/Live2D/ScenarioModelView.cs</a><a class="entry" href="files/06b763735c42f51e.html">Sekai/LiveMissionCell.cs</a><a class="entry" href="files/c86ad6ed91fbf32e.html">Sekai/LiveMissionCellComponent.cs</a><a class="entry" href="files/5f8e2df95c560bd4.html">Sekai/LiveOutUIController.cs</a><a class="entry" href="files/47377620420c8a13.html">Sekai/LivePerformance/FarAvatarPenlightBehaviour.EventData.cs</a><a class="entry" href="files/b04e78865b7ed9f0.html">Sekai/LivePerformance/FarAvatarPenlightBehaviour.cs</a><a class="entry" href="files/f1c2a6d1befc24d1.html">Sekai/LivePerformance/FarAvatarPenlightClip.cs</a><a class="entry" href="files/22dd0784063056f7.html">Sekai/LivePerformance/FarAvatarPenlightMixerBehaviour.cs</a><a class="entry" href="files/3b03bccae9fb58d5.html">Sekai/LivePerformance/FarAvatarPenlightTrack.cs</a><a class="entry" href="files/5696795da1f66969.html">Sekai/LivePerformance/GlobalSpotLightBehaviour.EventData.cs</a><a class="entry" href="files/8284013b7c560ab3.html">Sekai/LivePerformance/GlobalSpotLightBehaviour.cs</a><a class="entry" href="files/bff1a31130573d36.html">Sekai/LivePerformance/GlobalSpotLightClip.cs</a><a class="entry" href="files/74565271bb4ee294.html">Sekai/LivePerformance/GlobalSpotLightMixerBehaviour.cs</a><a class="entry" href="files/7e2ae7f7d03a473c.html">Sekai/LivePerformance/GlobalSpotLightTrack.cs</a><a class="entry" href="files/8347dafd090428a0.html">Sekai/LruAssetCacheHandle.InternalHandle%3C__Il2CppFullySharedGenericType%3E.cs</a><a class="entry" href="files/1ca3ffe00e923b61.html">Sekai/LruAssetCacheHandle.Result%3C__Il2CppFullySharedGenericType%3E.cs</a><a class="entry" href="files/081d7102b90aa1e8.html">Sekai/MasterCard.cs</a><a class="entry" href="files/cfc987b27b60882c.html">Sekai/MasterCardEpisodeModel.cs</a><a class="entry" href="files/7d7c291aee5e3332.html">Sekai/MasterCostume3DDataModel.cs</a><a class="entry" href="files/2a641549c642c01e.html">Sekai/MasterDataManager.cs</a><a class="entry" href="files/8ce47f2392e4fa03.html">Sekai/MasterEventBreakTime.cs</a><a class="entry" href="files/6cca00eebd8c1e55.html">Sekai/MasterEventBreakTimeLiveBoost.cs</a><a class="entry" href="files/b01c13eaf788cab9.html">Sekai/MasterEventBreakTimeMysekaiStamina.cs</a><a class="entry" href="files/e6f3c13d0db03bdd.html">Sekai/MasterMusicVocalModel.cs</a><a class="entry" href="files/b34a12b31504ff52.html">Sekai/MasterMysekaiFixtureGameCharacterGroupPerformanceBonusModel.cs</a><a class="entry" href="files/d62165e5321d42e1.html">Sekai/ModelRenderStudioBase.cs</a><a class="entry" href="files/8fe562510653277d.html">Sekai/MultiLive/MultiLiveRoomBase.cs</a><a class="entry" href="files/20dae9dbad4da142.html">Sekai/MultiLiveFinalConfirmationPlayerCell.cs</a><a class="entry" href="files/cea0f69cd2e1b6f4.html">Sekai/MultiLiveResultMemberScoreDetailPlayerCell.cs</a><a class="entry" href="files/9086c5c722a803ad.html">Sekai/MultiPlayCommonLiveClearData.cs</a><a class="entry" href="files/4378120c1e8f616f.html">Sekai/MusicMyListContent.cs</a><a class="entry" href="files/0b373d8e7cf749f6.html">Sekai/MusicMyListLayer.cs</a><a class="entry" href="files/33abef30074a4d70.html">Sekai/MusicSelectListView.cs</a><a class="entry" href="files/c173a1b78a7f26f2.html">Sekai/MusicShop/MusicShopSortDropdown.cs</a><a class="entry" href="files/5d4cf19df866fee8.html">Sekai/MusicVideoConfirmContent.cs</a><a class="entry" href="files/86c23a705c9eeb55.html">Sekai/MusicVideoContent.cs</a><a class="entry" href="files/afee3beef6ed19e1.html">Sekai/Mysekai/BitUtility.cs</a><a class="entry" href="files/019d9f9412400bc3.html">Sekai/Mysekai/BreakTimeLocalIncreaseStack.cs</a><a class="entry" href="files/79cb517757a79ec8.html">Sekai/Mysekai/EventBreakTimeNotificationManager.cs</a><a class="entry" href="files/067b2354e60384f3.html">Sekai/Mysekai/FixtureManager.cs</a><a class="entry" href="files/365850adfc12a0c4.html">Sekai/Mysekai/HUD/GridPoleController.cs</a><a class="entry" href="files/49448fd10aa9201b.html">Sekai/Mysekai/HUD/MysekaiGridController.cs</a><a class="entry" href="files/a8e057cf131a6af6.html">Sekai/Mysekai/HUD/MysekaiGridManager.cs</a><a class="entry" href="files/08bd77f38ad31eca.html">Sekai/Mysekai/HarvestCollectItemNoticeViewData.cs</a><a class="entry" href="files/c2473c55d0a8b198.html">Sekai/Mysekai/HarvestPresenter.cs</a><a class="entry" href="files/71d8ce425d0cd634.html">Sekai/Mysekai/HarvestService.cs</a><a class="entry" href="files/5b1eea5f8673470a.html">Sekai/Mysekai/HarvestSiteResourceManager.cs</a><a class="entry" href="files/3c69522d46addf28.html">Sekai/Mysekai/HarvestUserDataManager.cs</a><a class="entry" href="files/9c1544a963055182.html">Sekai/Mysekai/HarvestUtility.cs</a><a class="entry" href="files/fd3d472636e5e667.html">Sekai/Mysekai/HomeSiteController.cs</a><a class="entry" href="files/4ed4142c654b6057.html">Sekai/Mysekai/JoinMysekaiActionState.cs</a><a class="entry" href="files/540c753c057ba84c.html">Sekai/Mysekai/MyRoomToHomeActionState.cs</a><a class="entry" href="files/8f95101c4f0121c5.html">Sekai/Mysekai/MySekaiCommonNoticeCell.cs</a><a class="entry" href="files/1aca9bbba3796f29.html">Sekai/Mysekai/MySekaiCommonNoticeViewData.cs</a><a class="entry" href="files/acdb6cf8e6f8777a.html">Sekai/Mysekai/MysekaiBGMPlayerView.cs</a><a class="entry" href="files/531efe1e4e2044f1.html">Sekai/Mysekai/MysekaiBGMRecordPlayer.cs</a><a class="entry" href="files/cf75fd9cf8567002.html">Sekai/Mysekai/MysekaiConvertFixtureSlotCellGaugeView.cs</a><a class="entry" href="files/16e9db25d9f7a1cf.html">Sekai/Mysekai/MysekaiConvertFixtureSlotView.cs</a><a class="entry" href="files/86f43bf0b9da2c4f.html">Sekai/Mysekai/MysekaiConvertFurnitureItemSelectDetailView.cs</a><a class="entry" href="files/9536dba032320a8f.html">Sekai/Mysekai/MysekaiConvertFurnitureItemSelectState.cs</a><a class="entry" href="files/08c4097d884e1044.html">Sekai/Mysekai/MysekaiConvertFurniturePresenter.cs</a><a class="entry" href="files/84592a1864bde8a4.html">Sekai/Mysekai/MysekaiConvertFurnitureSlotStatusState.cs</a><a class="entry" href="files/37db16a8af279c97.html">Sekai/Mysekai/MysekaiMenuUIContent.cs</a><a class="entry" href="files/b9d8daa992648e6b.html">Sekai/Mysekai/MysekaiMissionView.cs</a><a class="entry" href="files/809e28c70ce91fe6.html">Sekai/Mysekai/MysekaiMusicRecordModel.cs</a><a class="entry" href="files/1cf57ba9696ddd32.html">Sekai/Mysekai/MysekaiRoomKickoutService.cs</a><a class="entry" href="files/2f64c9a0e8e3a2d0.html">Sekai/Mysekai/MysekaiSelectFrameView.cs</a><a class="entry" href="files/40530d0f04d3da53.html">Sekai/Mysekai/MysekaiSiteView.cs</a><a class="entry" href="files/55910581a4d40d34.html">Sekai/Mysekai/MysekaiTutorialProcessor.cs</a><a class="entry" href="files/42c3b56df678ccc1.html">Sekai/Mysekai/MysekaiUniqueID.cs</a><a class="entry" href="files/6e8dde7b5756a4fb.html">Sekai/Mysekai/PlayerAvatarUseTimelineFixtureState.cs</a><a class="entry" href="files/f22361cc90ab8011.html">Sekai/Mysekai/PostHousingExhibitionService.cs</a><a class="entry" href="files/2b2cf726d1c4bccb.html">Sekai/Mysekai/SceneMysekai.cs</a><a class="entry" href="files/5659aca2b8315369.html">Sekai/Mysekai/ScreenLayerMysekaiHarvest.cs</a><a class="entry" href="files/a405605680ef4292.html">Sekai/Mysekai/ScreenLayerMysekaiNotice.cs</a><a class="entry" href="files/0fc1c1f7daa70de4.html">Sekai/Mysekai/ScreenLayerMysekaiPhotoShotPresenter.cs</a><a class="entry" href="files/548f7b3360e33587.html">Sekai/Mysekai/TileDataDictionary.cs</a><a class="entry" href="files/a093f2a62d784d68.html">Sekai/Mysekai/Timeline/LabelBehaviour.cs</a><a class="entry" href="files/25dc03c409bee0d5.html">Sekai/Mysekai/Timeline/NPCFixtureTimelineController.cs</a><a class="entry" href="files/661beb1f8a0080f2.html">Sekai/Mysekai/Timeline/PlayerFixtureTimelineView.cs</a><a class="entry" href="files/9cdee64f518389d7.html">Sekai/Mysekai/UIPartsMysekaiConvertItem.cs</a><a class="entry" href="files/15a0a03f29cc111a.html">Sekai/PaidVirtualLiveUtility.cs</a><a class="entry" href="files/e83a73705910c525.html">Sekai/PatchUserTutorialAPI.cs</a><a class="entry" href="files/f19fbcc4405cbb5c.html">Sekai/PlayerFrameCell.cs</a><a class="entry" href="files/627bcde8ae8a1f1b.html">Sekai/PlayerFrameListCell.cs</a><a class="entry" href="files/29597541031bec67.html">Sekai/RankLive/Result/ScreenLayerRankLiveResult.cs</a><a class="entry" href="files/f1fb267cf19cc341.html">Sekai/ReceiveFriendInviteListState.cs</a><a class="entry" href="files/5cdd10ecd53128e8.html">Sekai/RecollectionGachaWishList.cs</a><a class="entry" href="files/3c99542f3e5cd239.html">Sekai/RecollectionGachaWishListCell.cs</a><a class="entry" href="files/888be5651610459a.html">Sekai/ResourceBoxDetail.cs</a><a class="entry" href="files/9afc9e289d2bc0bb.html">Sekai/ResourcePool%3C__Il2CppFullySharedGenericType%3E.cs</a><a class="entry" href="files/c3536b7b46ead0c5.html">Sekai/Result/CommonEventResultRewardPanelView.cs</a><a class="entry" href="files/bd073fd89625642a.html">Sekai/Result/EventResult.Data.cs</a><a class="entry" href="files/fb638b337e4eb570.html">Sekai/Result/EventResult.cs</a><a class="entry" href="files/16847e66a2b22e7b.html">Sekai/Result/EventResultRewardPanelViewBase.cs</a><a class="entry" href="files/98e87267dfbd4814.html">Sekai/Result/RankLivePointResult.cs</a><a class="entry" href="files/15f4a3edb605197a.html">Sekai/Result/ScreenLayerChallengeLiveResult.cs</a><a class="entry" href="files/aa3b829bbaea1af7.html">Sekai/Result/ScreenLayerFreeLiveResult.cs</a><a class="entry" href="files/6a045e582c475e73.html">Sekai/Result/ScreenLayerMultiLiveResult.cs</a><a class="entry" href="files/408329c024a7b46c.html">Sekai/Result/State/CheerfulEventResultState.cs</a><a class="entry" href="files/cec3c0d999e7769d.html">Sekai/Result/State/MultiEventResultState.cs</a><a class="entry" href="files/b28bd6af8517ec88.html">Sekai/Result/State/RankLiveEventResultState.cs</a><a class="entry" href="files/44ab039219abc128.html">Sekai/Result/State/SoloEventResultState.cs</a><a class="entry" href="files/aa63ccc230589e1e.html">Sekai/Result/State/SoloExpRewardState.cs</a><a class="entry" href="files/de82e27bad9f05f1.html">Sekai/Result/State/SoloItemRewardState.cs</a><a class="entry" href="files/0b3797741beeab40.html">Sekai/Result/State/SoloScoreDetailState.cs</a><a class="entry" href="files/2367bb86a659b79c.html">Sekai/Result/State/SoloScoreSummaryState.cs</a><a class="entry" href="files/9414a0e344396454.html">Sekai/Result/WorldBloomEventResultRewardPanelView.cs</a><a class="entry" href="files/3423a0866456103b.html">Sekai/ScenarioAssetInfo.cs</a><a class="entry" href="files/3b181cb5b467e37f.html">Sekai/ScenarioJumper.cs</a><a class="entry" href="files/9d206e7a654dd7ce.html">Sekai/ScenarioPlayer.cs</a><a class="entry" href="files/1b5125fd720419e6.html">Sekai/SceneTransitionBlank.cs</a><a class="entry" href="files/2b4197d7bf231441.html">Sekai/ScreenLayer.cs</a><a class="entry" href="files/214d23c998e22684.html">Sekai/ScreenLayerBonds.cs</a><a class="entry" href="files/3cd27f4c08696d1c.html">Sekai/ScreenLayerBondsCharacterSelect.cs</a><a class="entry" href="files/9d9636bf1cef8f22.html">Sekai/ScreenLayerCardDetail.cs</a><a class="entry" href="files/1b335e1aeb9d155e.html">Sekai/ScreenLayerCharacterContentsSelect.cs</a><a class="entry" href="files/d2160d6cddb94670.html">Sekai/ScreenLayerCharacterSelectBase.cs</a><a class="entry" href="files/10c94b11645bb742.html">Sekai/ScreenLayerCollectionGachaResale.cs</a><a class="entry" href="files/74d4785abb3ab0f6.html">Sekai/ScreenLayerCollectionGachaResaleShopTop.cs</a><a class="entry" href="files/d823f3bda6f006dd.html">Sekai/ScreenLayerCollectionGachaResaleShopTopModel.cs</a><a class="entry" href="files/9608395397da4f85.html">Sekai/ScreenLayerCollectionGachaResaleShopTopPresenter.cs</a><a class="entry" href="files/750de290c156f335.html">Sekai/ScreenLayerCollectionGachaResaleShopTopView.cs</a><a class="entry" href="files/6f1ba2f5fcb2e396.html">Sekai/ScreenLayerEventExchange.cs</a><a class="entry" href="files/135d831a0583e6a7.html">Sekai/ScreenLayerEventTop.cs</a><a class="entry" href="files/300595d439734fac.html">Sekai/ScreenLayerFreeLiveFinalConfirmation.cs</a><a class="entry" href="files/2777370f29f46059.html">Sekai/ScreenLayerFreeLiveMusicSelect.cs</a><a class="entry" href="files/e95b9ce3ed6b3d52.html">Sekai/ScreenLayerGachaAnimation.cs</a><a class="entry" href="files/c18bb9e70e6e3850.html">Sekai/ScreenLayerGachaItemExchange.cs</a><a class="entry" href="files/b468a9131c095bef.html">Sekai/ScreenLayerGachaResult.cs</a><a class="entry" href="files/fb4dea1af1985872.html">Sekai/ScreenLayerGachaSelect.cs</a><a class="entry" href="files/2127a7465dc76cc7.html">Sekai/ScreenLayerHome.cs</a><a class="entry" href="files/507c57cf8f210dd1.html">Sekai/ScreenLayerHonorSetting.cs</a><a class="entry" href="files/533c6c944d8c5eba.html">Sekai/ScreenLayerInsertNoti.cs</a><a class="entry" href="files/a95540c208dd8645.html">Sekai/ScreenLayerLiveArchivePlayList.cs</a><a class="entry" href="files/a9cf08597056b4ca.html">Sekai/ScreenLayerLiveCostumeSelect.cs</a><a class="entry" href="files/88a7b8cddced322b.html">Sekai/ScreenLayerLiveResultBase.cs</a><a class="entry" href="files/b1dbd5ef4da7a54d.html">Sekai/ScreenLayerMasterLessonMaterialExchange.cs</a><a class="entry" href="files/a57f74ecb9bf15e5.html">Sekai/ScreenLayerMission.cs</a><a class="entry" href="files/a712704b8084fe94.html">Sekai/ScreenLayerMultiLiveMusicShuffle.cs</a><a class="entry" href="files/0641a8b3c8ca0f71.html">Sekai/ScreenLayerMultiRoomSelect.cs</a><a class="entry" href="files/090fd2fa65cab0d9.html">Sekai/ScreenLayerMysekaiHarvestSummary.cs</a><a class="entry" href="files/1d11324489935431.html">Sekai/ScreenLayerMysekaiMission.cs</a><a class="entry" href="files/815436a966388ac2.html">Sekai/ScreenLayerPracticeCardSelect.cs</a><a class="entry" href="files/0477e0b4bee36069.html">Sekai/ScreenLayerPracticeItemSelect.cs</a><a class="entry" href="files/8731d037111b8ec2.html">Sekai/ScreenManager.cs</a><a class="entry" href="files/fd03cfe34ca83cdc.html">Sekai/ScreenMaskInOut.cs</a><a class="entry" href="files/0e1462b31cc82c0c.html">Sekai/Service/EventBreakTimeDataService.cs</a><a class="entry" href="files/01896a3739944725.html">Sekai/StorySelectableBase%3C__Il2CppFullySharedGenericType%3E.cs</a><a class="entry" href="files/59d96727e70991e1.html">Sekai/Streaming/MotionStreamingCharacterSekai.cs</a><a class="entry" href="files/3279f7eb0fddd08a.html">Sekai/Streaming/MotionStreamingMusicItemProp.cs</a><a class="entry" href="files/f37e4fdfca4cd416.html">Sekai/Streaming/StageStatus.cs</a><a class="entry" href="files/5d5df2fed40dbc5e.html">Sekai/Streaming/StatusData.cs</a><a class="entry" href="files/82680fa5d29e3a0c.html">Sekai/Streaming/StreamingData.cs</a><a class="entry" href="files/c84a1edc3b3827fa.html">Sekai/SuiteMaster.cs</a><a class="entry" href="files/0fc058e4ae768ada.html">Sekai/SuperVirtualLive/MultiplayControllerBase.cs</a><a class="entry" href="files/c47fa8e8397054a8.html">Sekai/TalkWindow.cs</a><a class="entry" href="files/9e7b1c48c3c91fd6.html">Sekai/TapEffectView.cs</a><a class="entry" href="files/c0c7a96bb1060000.html">Sekai/ThirdPartyExtentions/DebugOptionBase%3Cobject%3E.cs</a><a class="entry" href="files/667a7dc5374a745f.html">Sekai/UI/Book/PageSelector.cs</a><a class="entry" href="files/cd40f3897cbc0d00.html">Sekai/UI/BoostRecoveryDialog.cs</a><a class="entry" href="files/f8037c51ad6b2019.html">Sekai/UI/BreakRecommendedLiveBoostRecoverConfirmDialog.cs</a><a class="entry" href="files/cca2b1eaa6667de2.html">Sekai/UI/RepeatListVew.cs</a><a class="entry" href="files/8689c1ca8d964575.html">Sekai/UI/UIPartsEventBreakTimeGauge.cs</a><a class="entry" href="files/1096289472514ff2.html">Sekai/UnitIconFancyScroll.cs</a><a class="entry" href="files/8a2b36f178f493db.html">Sekai/UserDataManager.cs</a><a class="entry" href="files/6dea8a78f623f70e.html">Sekai/UserDeckModel.cs</a><a class="entry" href="files/20665781ccacb174.html">Sekai/UserEventBreakTime.cs</a><a class="entry" href="files/b84087dc95d9afef.html">Sekai/UserPresentData.cs</a><a class="entry" href="files/e7ea18639b5b69ea.html">Sekai/UserPresentHistoryData.cs</a><a class="entry" href="files/63547f2fe8707a8e.html">Sekai/UserVirtualLivePamphlet.cs</a><a class="entry" href="files/82ba7be8000e8aa2.html">Sekai/VirtualLivePenlightColorDialCell.cs</a><a class="entry" href="files/bfa4099283517967.html">Sekai/VirtualLivePenlightSelector.cs</a></div></details><article class="report"><h1>Sekai iOS 6.3.0 → 6.3.5</h1>
+<table>
+<thead>
+<tr>
+<th>Scope</th>
+<th style="text-align:right">Added</th>
+<th style="text-align:right">Removed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Namespaces</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>Types</td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>Methods</td>
+<td style="text-align:right">239</td>
+<td style="text-align:right">5</td>
+</tr>
+</tbody>
+</table>
+<h2>Added namespaces</h2>
+<p>None.</p>
+<h2>Removed namespaces</h2>
+<p>None.</p>
+<h2>Added types</h2>
+<ul>
+<li><a href="files/9c7a5007613640b3.html">Sekai.Api.PostDebugUserEventBreakTimeApi</a></li>
+<li><a href="files/ac4aaf805836992f.html">Sekai.ApiData.DebugUserEventBreakTimeUpdateRequest</a></li>
+<li><a href="files/c985977eee400b52.html">Sekai.EventBreakInfoDialog</a></li>
+<li><a href="files/e4ec8fbabcb3a672.html">Sekai.EventBreakTimeController</a></li>
+<li><a href="files/431ebcc2d731780e.html">Sekai.EventBreakTimeGaugeSetupConfig</a></li>
+<li><a href="files/4af440a5a50371e1.html">Sekai.EventBreakTimeModel</a></li>
+<li><a href="files/1d52ac4681a13d24.html">Sekai.EventBreakTimeUtility.EventBreakTimeData</a></li>
+<li><a href="files/deca170c418924f3.html">Sekai.EventBreakTimeUtility</a></li>
+<li><a href="files/9361d46a19bc841a.html">Sekai.EventBreakTimeUtilityTest</a></li>
+<li><a href="files/b3235f0f7889db4f.html">Sekai.EventBreakTimeViewData</a></li>
+<li><a href="files/f4ebe017c25e591e.html">Sekai.GetSuiteUserEventBreakTimeAPI</a></li>
+<li><a href="files/47377620420c8a13.html">Sekai.LivePerformance.FarAvatarPenlightBehaviour.EventData</a></li>
+<li><a href="files/b04e78865b7ed9f0.html">Sekai.LivePerformance.FarAvatarPenlightBehaviour</a></li>
+<li><a href="files/f1c2a6d1befc24d1.html">Sekai.LivePerformance.FarAvatarPenlightClip</a></li>
+<li><a href="files/22dd0784063056f7.html">Sekai.LivePerformance.FarAvatarPenlightMixerBehaviour</a></li>
+<li><a href="files/3b03bccae9fb58d5.html">Sekai.LivePerformance.FarAvatarPenlightTrack</a></li>
+<li><a href="files/5696795da1f66969.html">Sekai.LivePerformance.GlobalSpotLightBehaviour.EventData</a></li>
+<li><a href="files/8284013b7c560ab3.html">Sekai.LivePerformance.GlobalSpotLightBehaviour</a></li>
+<li><a href="files/bff1a31130573d36.html">Sekai.LivePerformance.GlobalSpotLightClip</a></li>
+<li><a href="files/74565271bb4ee294.html">Sekai.LivePerformance.GlobalSpotLightMixerBehaviour</a></li>
+<li><a href="files/7e2ae7f7d03a473c.html">Sekai.LivePerformance.GlobalSpotLightTrack</a></li>
+<li><a href="files/8ce47f2392e4fa03.html">Sekai.MasterEventBreakTime</a></li>
+<li><a href="files/6cca00eebd8c1e55.html">Sekai.MasterEventBreakTimeLiveBoost</a></li>
+<li><a href="files/b01c13eaf788cab9.html">Sekai.MasterEventBreakTimeMysekaiStamina</a></li>
+<li><a href="files/019d9f9412400bc3.html">Sekai.Mysekai.BreakTimeLocalIncreaseStack</a></li>
+<li><a href="files/79cb517757a79ec8.html">Sekai.Mysekai.EventBreakTimeNotificationManager</a></li>
+<li><a href="files/0e1462b31cc82c0c.html">Sekai.Service.EventBreakTimeDataService</a></li>
+<li><a href="files/f8037c51ad6b2019.html">Sekai.UI.BreakRecommendedLiveBoostRecoverConfirmDialog</a></li>
+<li><a href="files/8689c1ca8d964575.html">Sekai.UI.UIPartsEventBreakTimeGauge</a></li>
+<li><a href="files/20665781ccacb174.html">Sekai.UserEventBreakTime</a></li>
+</ul>
+<h2>Removed types</h2>
+<p>None.</p>
+<h2>Method signature changes (8 candidates)</h2>
+<p><a href="files/40dd4d4ea94f255e.html">Sekai.ChainDialogPlayer</a></p>
+<p><a href="files/40dd4d4ea94f255e.html#L98">6.3.0</a> <code>public T ChainSubWindowDialog&lt;T&gt;(string messageBody, Action onClose, bool allowCloseExternal = true, DialogType dialogType = (DialogType)<mark>240</mark>, DisplayLayerType layerType = (DisplayLayerType)4)</code><br>
+<a href="files/40dd4d4ea94f255e.html#R98">6.3.5</a> <code>public T ChainSubWindowDialog&lt;T&gt;(string messageBody, Action onClose, bool allowCloseExternal = true, DialogType dialogType = (DialogType)<mark>242</mark>, DisplayLayerType layerType = (DisplayLayerType)4)</code></p>
+<p><a href="files/71d8ce425d0cd634.html">Sekai.Mysekai.HarvestService</a></p>
+<p><a href="files/71d8ce425d0cd634.html#L141">6.3.0</a> <code>private void UpdateHarvestUser(SuiteUser updatedResources, List&lt;UserResource&gt; playerRankRewards)</code><br>
+<a href="files/71d8ce425d0cd634.html#R194">6.3.5</a> <code>private void UpdateHarvestUser(SuiteUser updatedResources, List&lt;UserResource&gt; playerRankRewards<mark>, Nullable&lt;long&gt; apiStartTimestamp</mark>)</code></p>
+<p><a href="files/55910581a4d40d34.html">Sekai.Mysekai.MysekaiTutorialProcessor</a></p>
+<p><a href="files/55910581a4d40d34.html#L3702">6.3.0</a> <code>private UniTask ShowUITapNavigate(GameObject targetObj, Vector2 positionOffset, CustomButton targetButton, UIPartsTutorialCursor.CursorType cursorType = (UIPartsTutorialCursor.CursorType)2, CancellationToken ct)</code><br>
+<a href="files/55910581a4d40d34.html#R3704">6.3.5</a> <code>private UniTask ShowUITapNavigate(GameObject targetObj, Vector2 positionOffset, CustomButton targetButton, UIPartsTutorialCursor.CursorType cursorType = (UIPartsTutorialCursor.CursorType)2, CancellationToken ct<mark>, Action onFinish</mark>)</code></p>
+<p><a href="files/c3536b7b46ead0c5.html">Sekai.Result.CommonEventResultRewardPanelView</a></p>
+<p><a href="files/c3536b7b46ead0c5.html#L11">6.3.0</a> <code>public void Setup(int getPoint, int totalPoint, int getBadge, int totalBadge, MasterEvent masterEvent)</code><br>
+<a href="files/c3536b7b46ead0c5.html#R11">6.3.5</a> <code>public void Setup(int getPoint, int totalPoint, int getBadge, int totalBadge, <mark>bool isInBreakTime, </mark>MasterEvent masterEvent)</code></p>
+<p><a href="files/bd073fd89625642a.html">Sekai.Result.EventResult.Data</a></p>
+<p><a href="files/bd073fd89625642a.html#L6">6.3.0</a> <code>public Data(MasterEvent master, int eventPointRate, int beforePoint, int afterPoint, int beforeBadge, int afterBadge, Nullable&lt;int&gt; worldBloomChapterNo, UserDeck userDeck)</code><br>
+<a href="files/bd073fd89625642a.html#R6">6.3.5</a> <code>public Data(MasterEvent master, int eventPointRate, int beforePoint, int afterPoint, int beforeBadge, int afterBadge, <mark>bool isInBreakTime, </mark>Nullable&lt;int&gt; worldBloomChapterNo, UserDeck userDeck)</code></p>
+<p><a href="files/16847e66a2b22e7b.html">Sekai.Result.EventResultRewardPanelViewBase</a></p>
+<p><a href="files/16847e66a2b22e7b.html#L249">6.3.0</a> <code>protected void SetupInternal(int getPoint, int totalPoint, int getBadge, int totalBadge, MasterEvent masterEvent, Nullable&lt;int&gt; gameCharacterId)</code><br>
+<a href="files/16847e66a2b22e7b.html#R249">6.3.5</a> <code>protected void SetupInternal(int getPoint, int totalPoint, int getBadge, int totalBadge, <mark>bool isInBreakTime, </mark>MasterEvent masterEvent, Nullable&lt;int&gt; gameCharacterId)</code></p>
+<p><a href="files/9414a0e344396454.html">Sekai.Result.WorldBloomEventResultRewardPanelView</a></p>
+<p><a href="files/9414a0e344396454.html#L48">6.3.0</a> <code>public void Setup(int getPoint, int totalPoint, int getBadge, int totalBadge, MasterEvent masterEvent, MasterWorldBloom masterWorldBloom)</code><br>
+<a href="files/9414a0e344396454.html#R48">6.3.5</a> <code>public void Setup(int getPoint, int totalPoint, int getBadge, int totalBadge, <mark>bool isInBreakTime, </mark>MasterEvent masterEvent, MasterWorldBloom masterWorldBloom)</code></p>
+<p><a href="files/8731d037111b8ec2.html">Sekai.ScreenManager</a></p>
+<p><a href="files/8731d037111b8ec2.html#L6030">6.3.0</a> <code>public T ShowSubWindowDialog&lt;T&gt;(string messageBody, Action onClose, bool allowCloseExternal = true, DialogType dialogType = (DialogType)<mark>240</mark>, DisplayLayerType layerType = (DisplayLayerType)4)</code><br>
+<a href="files/8731d037111b8ec2.html#R6030">6.3.5</a> <code>public T ShowSubWindowDialog&lt;T&gt;(string messageBody, Action onClose, bool allowCloseExternal = true, DialogType dialogType = (DialogType)<mark>242</mark>, DisplayLayerType layerType = (DisplayLayerType)4)</code></p>
+<h2>Added methods</h2>
+<details>
+<summary>Sekai.Api.PostDebugUserEventBreakTimeApi · 3</summary>
+<ul>
+<li><a href="files/9c7a5007613640b3.html#R21"><code>public override string Execute(APICore&lt;A, B&gt;.OnAPIEventHandler onCallBackResponse)</code></a></li>
+<li><a href="files/9c7a5007613640b3.html#R56"><code>private void OnCallBack(APICore&lt;DebugUserEventBreakTimeUpdateRequest, SuiteUser&gt; apiCore)</code></a></li>
+<li><a href="files/9c7a5007613640b3.html#R6"><code>public PostDebugUserEventBreakTimeApi(long userId, DebugUserEventBreakTimeUpdateRequest debugUserEventBreakTimeUpdateRequest)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.ApiData.DebugUserEventBreakTimeUpdateRequest · 1</summary>
+<ul>
+<li><a href="files/ac4aaf805836992f.html#R6"><code>public DebugUserEventBreakTimeUpdateRequest()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult · 3</summary>
+<ul>
+<li><a href="files/e404ee4dc4110f43.html#R881"><code>public void SetupEventBreakTimeGauge()</code></a></li>
+<li><a href="files/e404ee4dc4110f43.html#R1056"><code>public void ShowDialogIfEventBreakPointMaxed()</code></a></li>
+<li><a href="files/e404ee4dc4110f43.html#R1065"><code>public void ShowEventBreakTimeGauge()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Core.VirtualLive.FarAvatarGroup · 2</summary>
+<ul>
+<li><a href="files/d81b66ed12601990.html#R740"><code>public void ResetPenlightVisibleOverride()</code></a></li>
+<li><a href="files/d81b66ed12601990.html#R865"><code>public void SetPenlightVisible(bool visible)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.CrystalShop.CrystalShopContent · 7</summary>
+<ul>
+<li><a href="files/18bc501495cc205a.html#R178"><code>private CrystalShopContent.TabCellData CreateTabCellData(MasterBillingShopTabParentsModel parentTab, List&lt;CrystalShopContent.TabCellData&gt; subTabDataList)</code></a></li>
+<li><a href="files/18bc501495cc205a.html#R209"><code>private List&lt;CrystalShopContent.TabCellData&gt; CreateTabCellDataFromParents(List&lt;MasterBillingShopTabParentsModel&gt; parentTabs, List&lt;MasterBillingShopTabChildrenModel&gt; childTabs)</code></a></li>
+<li><a href="files/18bc501495cc205a.html#R508"><code>private List&lt;MasterBillingShopTabChildrenModel&gt; GetFilteredChildTabs()</code></a></li>
+<li><a href="files/18bc501495cc205a.html#R594"><code>private List&lt;MasterBillingShopTabParentsModel&gt; GetFilteredParentTabs(HashSet&lt;int&gt; validParentIds)</code></a></li>
+<li><a href="files/18bc501495cc205a.html#R694"><code>private List&lt;CrystalShopContent.TabCellData&gt; GetSubTabDataForParent(MasterBillingShopTabParentsModel parentTab, List&lt;MasterBillingShopTabChildrenModel&gt; childTabs)</code></a></li>
+<li><a href="files/18bc501495cc205a.html#R828"><code>private HashSet&lt;int&gt; GetValidParentIds(List&lt;MasterBillingShopTabChildrenModel&gt; childTabs)</code></a></li>
+<li><a href="files/18bc501495cc205a.html#R1457"><code>private bool IsCostumeTab(BillingShopItemType itemType)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.EventBreakInfoDialog · 2</summary>
+<ul>
+<li><a href="files/c985977eee400b52.html#R6"><code>public EventBreakInfoDialog()</code></a></li>
+<li><a href="files/c985977eee400b52.html#R11"><code>public void Setup()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.EventBreakTimeController · 20</summary>
+<ul>
+<li><a href="files/e4ec8fbabcb3a672.html#R11"><code>private bool DetermineInitialVisibility()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R6"><code>public EventBreakTimeController()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R58"><code>private UniTask FetchLatestBreakTimeDataFromServer()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R77"><code>private EventBreakTimeViewData GetLatestViewData()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R92"><code>private void HandleAutoDisplayToggle()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R173"><code>public void HideGauge(bool useAnimation = false)</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R202"><code>public void Initialize(bool useInfoButton = false, bool useAnimation = true, EventBreakTimeDisplayMode displayMode = (EventBreakTimeDisplayMode)0)</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R239"><code>private bool InitializeModel()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R298"><code>private bool IsMysekaiTutorial()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R322"><code>private void SetupDisplaySettings(EventBreakTimeDisplayMode displayMode)</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R327"><code>private void SetupGaugeView(bool useInfoButton, bool useAnimation)</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R375"><code>private bool ShouldShowGauge()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R413"><code>private void ShowGauge(bool useAnimation = true)</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R442"><code>public void ShowGaugeWithRefresh(bool useAnimation, bool useEffect)</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R484"><code>private void ShowNotification()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R527"><code>public void StopUpdate()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R532"><code>private void Update()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R571"><code>private void UpdateBalloonIfNeeded()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R608"><code>private void UpdateBreakTimeData()</code></a></li>
+<li><a href="files/e4ec8fbabcb3a672.html#R657"><code>private void UpdateView()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.EventBreakTimeGaugeSetupConfig · 11</summary>
+<ul>
+<li><a href="files/431ebcc2d731780e.html#R6"><code>public EventBreakTimeGaugeSetupConfig()</code></a></li>
+<li><a href="files/431ebcc2d731780e.html#R11"><code>public Func&lt;EventBreakTimeViewData&gt; get_OnGaugeClickedCallback()</code></a></li>
+<li><a href="files/431ebcc2d731780e.html#R16"><code>public bool get_ShouldShow()</code></a></li>
+<li><a href="files/431ebcc2d731780e.html#R21"><code>public bool get_UseAnimation()</code></a></li>
+<li><a href="files/431ebcc2d731780e.html#R26"><code>public bool get_UseInfoButton()</code></a></li>
+<li><a href="files/431ebcc2d731780e.html#R31"><code>public EventBreakTimeViewData get_ViewData()</code></a></li>
+<li><a href="files/431ebcc2d731780e.html#R36"><code>public void set_OnGaugeClickedCallback(Func&lt;EventBreakTimeViewData&gt; value)</code></a></li>
+<li><a href="files/431ebcc2d731780e.html#R41"><code>public void set_ShouldShow(bool value)</code></a></li>
+<li><a href="files/431ebcc2d731780e.html#R46"><code>public void set_UseAnimation(bool value)</code></a></li>
+<li><a href="files/431ebcc2d731780e.html#R51"><code>public void set_UseInfoButton(bool value)</code></a></li>
+<li><a href="files/431ebcc2d731780e.html#R56"><code>public void set_ViewData(EventBreakTimeViewData value)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.EventBreakTimeModel · 24</summary>
+<ul>
+<li><a href="files/4af440a5a50371e1.html#R11"><code>private float CalculateBreakPointPercentage()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R38"><code>private float CalculateBreakPointRatio()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R64"><code>private int CalculateDecreaseCount()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R103"><code>private int CalculateDisplayCurrentPoint()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R133"><code>private long CalculateRestTimeMillis(long currentTimeMillis)</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R138"><code>private float CalculateTimeUntilFullRecovery()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R199"><code>private float CalculateTimeUntilNextRecovery()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R218"><code>public EventBreakTimeViewData CreateViewData()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R262"><code>public bool DetectPointChange()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R6"><code>public EventBreakTimeModel()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R311"><code>public MasterEventBreakTime GetMasterBreakTime()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R316"><code>public int GetServerCurrentPoint()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R325"><code>private int GetTotalCurrentPoint()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R345"><code>public UserEventBreakTime GetUserBreakTime()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R350"><code>public bool HasReachedGaugeDisplayBorder()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R365"><code>public bool HasReachedNotificationBorder()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R380"><code>public bool Initialize()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R424"><code>public bool IsCurrentlyOverGaugeDisplayBorder()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R429"><code>private bool IsNewerData(UserEventBreakTime newData)</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R497"><code>private bool IsOverMaxValue()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R508"><code>public bool ProcessDecrease()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R520"><code>public void Refresh()</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R551"><code>private void UpdateBreakTimeData(int decreaseCount)</code></a></li>
+<li><a href="files/4af440a5a50371e1.html#R582"><code>public bool UpdateGaugeDisplayBorderState()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.EventBreakTimeUtility.EventBreakTimeData · 5</summary>
+<ul>
+<li><a href="files/1d52ac4681a13d24.html#R6"><code>public EventBreakTimeData()</code></a></li>
+<li><a href="files/1d52ac4681a13d24.html#R11"><code>public MasterEventBreakTime get_MasterBreakTime()</code></a></li>
+<li><a href="files/1d52ac4681a13d24.html#R16"><code>public UserEventBreakTime get_UserBreakTime()</code></a></li>
+<li><a href="files/1d52ac4681a13d24.html#R21"><code>public void set_MasterBreakTime(MasterEventBreakTime value)</code></a></li>
+<li><a href="files/1d52ac4681a13d24.html#R26"><code>public void set_UserBreakTime(UserEventBreakTime value)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.EventBreakTimeUtility · 12</summary>
+<ul>
+<li><a href="files/deca170c418924f3.html#R6"><code>public static float CalcTimeUntilNextDecrease(UserEventBreakTime user, MasterEventBreakTime master, long currentTimeMillis)</code></a></li>
+<li><a href="files/deca170c418924f3.html#R18"><code>public static int CalculateDisplayPointFromValues(UserEventBreakTime userBreakTime, MasterEventBreakTime masterBreakTime, long currentTimeMillis)</code></a></li>
+<li><a href="files/deca170c418924f3.html#R46"><code>public static long CalculateRestTimeMillis(UserEventBreakTime userBreakTime, MasterEventBreakTime masterBreakTime, long currentTimeMillis)</code></a></li>
+<li><a href="files/deca170c418924f3.html#R77"><code>public static int CalculateUpdatedLocalIncrease(int increaseAmount, int currentLocalBreakTimePointIncrease)</code></a></li>
+<li><a href="files/deca170c418924f3.html#R92"><code>public static bool CheckCrossedBorder(int pointBefore, int pointAfter)</code></a></li>
+<li><a href="files/deca170c418924f3.html#R107"><code>public static EventBreakTimeUtility.EventBreakTimeData GetEventBreakTimeData()</code></a></li>
+<li><a href="files/deca170c418924f3.html#R151"><code>public static Nullable&lt;long&gt; GetLatestUpdateTime(UserEventBreakTime userBreakTime)</code></a></li>
+<li><a href="files/deca170c418924f3.html#R204"><code>public static long GetReferenceTimeMillis(UserEventBreakTime userBreakTime, MasterEventBreakTime masterBreakTime, long currentTimeMillis)</code></a></li>
+<li><a href="files/deca170c418924f3.html#R232"><code>public static bool IsBreakTimeOverMaxWithLocal()</code></a></li>
+<li><a href="files/deca170c418924f3.html#R254"><code>public static bool IsEventBreakPointOverMaxValue()</code></a></li>
+<li><a href="files/deca170c418924f3.html#R269"><code>public static bool IsEventBreakPointOverMaxValueWithTimeDecrease()</code></a></li>
+<li><a href="files/deca170c418924f3.html#R315"><code>public static bool IsSetEventBreakTimeMaster()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.EventBreakTimeUtilityTest · 10</summary>
+<ul>
+<li><a href="files/9361d46a19bc841a.html#R11"><code>private float CalculateRatioManual(int currentPoint, int minPoint, int maxPoint)</code></a></li>
+<li><a href="files/9361d46a19bc841a.html#R21"><code>private float CalculateTimeUntilFullRecoveryManual(int currentPoint, int decreasePoint, int decreaseMinutes, long lastDecreaseAt, long playTimeUsedMillis, long currentTimeMillis)</code></a></li>
+<li><a href="files/9361d46a19bc841a.html#R47"><code>private float CalculateTimeUntilNextRecoveryManual(long lastDecreaseAt, long playTimeUsedMillis, long currentTimeMillis, int decreaseMinutes)</code></a></li>
+<li><a href="files/9361d46a19bc841a.html#R6"><code>public EventBreakTimeUtilityTest()</code></a></li>
+<li><a href="files/9361d46a19bc841a.html#R53"><code>private void RunSimulation()</code></a></li>
+<li><a href="files/9361d46a19bc841a.html#R74"><code>private void SimulateScenario1()</code></a></li>
+<li><a href="files/9361d46a19bc841a.html#R100"><code>private void SimulateScenario2()</code></a></li>
+<li><a href="files/9361d46a19bc841a.html#R216"><code>private void SimulateScenario3()</code></a></li>
+<li><a href="files/9361d46a19bc841a.html#R342"><code>private void Start()</code></a></li>
+<li><a href="files/9361d46a19bc841a.html#R351"><code>private void TestWithActualUtility()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.EventBreakTimeViewData · 11</summary>
+<ul>
+<li><a href="files/b3235f0f7889db4f.html#R6"><code>public EventBreakTimeViewData(float breakPointRatio, float breakPointPercentage, float timeUntilFullRecoveryMinutes, int displayCurrentPoint, bool isOverMaxValue)</code></a></li>
+<li><a href="files/b3235f0f7889db4f.html#R12"><code>public float get_BreakPointPercentage()</code></a></li>
+<li><a href="files/b3235f0f7889db4f.html#R17"><code>public float get_BreakPointRatio()</code></a></li>
+<li><a href="files/b3235f0f7889db4f.html#R22"><code>public int get_DisplayCurrentPoint()</code></a></li>
+<li><a href="files/b3235f0f7889db4f.html#R27"><code>public bool get_IsOverMaxValue()</code></a></li>
+<li><a href="files/b3235f0f7889db4f.html#R32"><code>public float get_TimeUntilFullRecoveryMinutes()</code></a></li>
+<li><a href="files/b3235f0f7889db4f.html#R37"><code>public void set_BreakPointPercentage(float value)</code></a></li>
+<li><a href="files/b3235f0f7889db4f.html#R42"><code>public void set_BreakPointRatio(float value)</code></a></li>
+<li><a href="files/b3235f0f7889db4f.html#R47"><code>public void set_DisplayCurrentPoint(int value)</code></a></li>
+<li><a href="files/b3235f0f7889db4f.html#R52"><code>public void set_IsOverMaxValue(bool value)</code></a></li>
+<li><a href="files/b3235f0f7889db4f.html#R57"><code>public void set_TimeUntilFullRecoveryMinutes(float value)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.GetSuiteUserEventBreakTimeAPI · 3</summary>
+<ul>
+<li><a href="files/f4ebe017c25e591e.html#R24"><code>public override string Execute(APICore&lt;A, B&gt;.OnAPIEventHandler onCallBackResponse)</code></a></li>
+<li><a href="files/f4ebe017c25e591e.html#R6"><code>public GetSuiteUserEventBreakTimeAPI()</code></a></li>
+<li><a href="files/f4ebe017c25e591e.html#R71"><code>private void OnCallBack(APICore&lt;EmptyRequest, SuiteUser&gt; apiCore)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.LivePerformance.FarAvatarPenlightBehaviour.EventData · 1</summary>
+<ul>
+<li><a href="files/47377620420c8a13.html#R6"><code>public EventData()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.LivePerformance.FarAvatarPenlightBehaviour · 1</summary>
+<ul>
+<li><a href="files/b04e78865b7ed9f0.html#R6"><code>public FarAvatarPenlightBehaviour()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.LivePerformance.FarAvatarPenlightClip · 5</summary>
+<ul>
+<li><a href="files/f1c2a6d1befc24d1.html#R18"><code>public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)</code></a></li>
+<li><a href="files/f1c2a6d1befc24d1.html#R6"><code>public FarAvatarPenlightClip()</code></a></li>
+<li><a href="files/f1c2a6d1befc24d1.html#R38"><code>public FarAvatarPenlightBehaviour get_Behaviour()</code></a></li>
+<li><a href="files/f1c2a6d1befc24d1.html#R43"><code>public ClipCaps get_clipCaps()</code></a></li>
+<li><a href="files/f1c2a6d1befc24d1.html#R48"><code>private void set_Behaviour(FarAvatarPenlightBehaviour value)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.LivePerformance.FarAvatarPenlightMixerBehaviour · 6</summary>
+<ul>
+<li><a href="files/22dd0784063056f7.html#R6"><code>public FarAvatarPenlightMixerBehaviour()</code></a></li>
+<li><a href="files/22dd0784063056f7.html#R11"><code>private TimelineClip GetClip(double time)</code></a></li>
+<li><a href="files/22dd0784063056f7.html#R80"><code>public void Initialize(List&lt;TimelineClip&gt; clips, FarAvatarPenlightTrack track)</code></a></li>
+<li><a href="files/22dd0784063056f7.html#R86"><code>public override void ProcessFrame(Playable playable, FrameData info, object playerData)</code></a></li>
+<li><a href="files/22dd0784063056f7.html#R165"><code>public List&lt;TimelineClip&gt; get_Clips()</code></a></li>
+<li><a href="files/22dd0784063056f7.html#R170"><code>private void set_Clips(List&lt;TimelineClip&gt; value)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.LivePerformance.FarAvatarPenlightTrack · 4</summary>
+<ul>
+<li><a href="files/3b03bccae9fb58d5.html#R23"><code>public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)</code></a></li>
+<li><a href="files/3b03bccae9fb58d5.html#R6"><code>public FarAvatarPenlightTrack()</code></a></li>
+<li><a href="files/3b03bccae9fb58d5.html#R47"><code>public FarAvatarGroup get_FarAvatarGroup()</code></a></li>
+<li><a href="files/3b03bccae9fb58d5.html#R52"><code>public void set_FarAvatarGroup(FarAvatarGroup value)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.LivePerformance.GlobalSpotLightBehaviour.EventData · 1</summary>
+<ul>
+<li><a href="files/5696795da1f66969.html#R6"><code>public EventData()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.LivePerformance.GlobalSpotLightBehaviour · 1</summary>
+<ul>
+<li><a href="files/8284013b7c560ab3.html#R6"><code>public GlobalSpotLightBehaviour()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.LivePerformance.GlobalSpotLightClip · 5</summary>
+<ul>
+<li><a href="files/bff1a31130573d36.html#R18"><code>public override Playable CreatePlayable(PlayableGraph graph, GameObject owner)</code></a></li>
+<li><a href="files/bff1a31130573d36.html#R6"><code>public GlobalSpotLightClip()</code></a></li>
+<li><a href="files/bff1a31130573d36.html#R38"><code>public GlobalSpotLightBehaviour get_Behaviour()</code></a></li>
+<li><a href="files/bff1a31130573d36.html#R43"><code>public ClipCaps get_clipCaps()</code></a></li>
+<li><a href="files/bff1a31130573d36.html#R48"><code>private void set_Behaviour(GlobalSpotLightBehaviour value)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.LivePerformance.GlobalSpotLightMixerBehaviour · 6</summary>
+<ul>
+<li><a href="files/74565271bb4ee294.html#R11"><code>private TimelineClip GetClip(double time)</code></a></li>
+<li><a href="files/74565271bb4ee294.html#R6"><code>public GlobalSpotLightMixerBehaviour()</code></a></li>
+<li><a href="files/74565271bb4ee294.html#R146"><code>public void Initialize(IEnumerable&lt;TimelineClip&gt; clips, SekaiGlobalSpotLight globalSpotLight)</code></a></li>
+<li><a href="files/74565271bb4ee294.html#R152"><code>public override void ProcessFrame(Playable playable, FrameData info, object playerData)</code></a></li>
+<li><a href="files/74565271bb4ee294.html#R208"><code>public IEnumerable&lt;TimelineClip&gt; get_Clips()</code></a></li>
+<li><a href="files/74565271bb4ee294.html#R213"><code>private void set_Clips(IEnumerable&lt;TimelineClip&gt; value)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.LivePerformance.GlobalSpotLightTrack · 2</summary>
+<ul>
+<li><a href="files/7e2ae7f7d03a473c.html#R23"><code>public override Playable CreateTrackMixer(PlayableGraph graph, GameObject go, int inputCount)</code></a></li>
+<li><a href="files/7e2ae7f7d03a473c.html#R6"><code>public GlobalSpotLightTrack()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.MasterDataManager · 4</summary>
+<ul>
+<li><a href="files/2a641549c642c01e.html#R161"><code>public void DeleteCostumeMastersForMysekai()</code></a></li>
+<li><a href="files/2a641549c642c01e.html#R12964"><code>public MasterEventBreakTime GetMasterEventBreakTime(int id)</code></a></li>
+<li><a href="files/2a641549c642c01e.html#R13057"><code>public List&lt;MasterEventBreakTimeLiveBoost&gt; GetMasterEventBreakTimeLiveBoosts(int eventBreakTimeId)</code></a></li>
+<li><a href="files/2a641549c642c01e.html#R13121"><code>public List&lt;MasterEventBreakTimeMysekaiStamina&gt; GetMasterEventBreakTimeMysekaiStaminas(int eventBreakTimeId)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.MasterEventBreakTime · 1</summary>
+<ul>
+<li><a href="files/8ce47f2392e4fa03.html#R6"><code>public MasterEventBreakTime()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.MasterEventBreakTimeLiveBoost · 1</summary>
+<ul>
+<li><a href="files/6cca00eebd8c1e55.html#R6"><code>public MasterEventBreakTimeLiveBoost()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.MasterEventBreakTimeMysekaiStamina · 3</summary>
+<ul>
+<li><a href="files/b01c13eaf788cab9.html#R6"><code>public MasterEventBreakTimeMysekaiStamina()</code></a></li>
+<li><a href="files/b01c13eaf788cab9.html#R11"><code>private void MessagePack.IMessagePackSerializationCallbackReceiver.OnAfterDeserialize()</code></a></li>
+<li><a href="files/b01c13eaf788cab9.html#R23"><code>private void MessagePack.IMessagePackSerializationCallbackReceiver.OnBeforeSerialize()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.BreakTimeLocalIncreaseStack · 7</summary>
+<ul>
+<li><a href="files/019d9f9412400bc3.html#R6"><code>public BreakTimeLocalIncreaseStack()</code></a></li>
+<li><a href="files/019d9f9412400bc3.html#R11"><code>public int get_BaseServerPoint()</code></a></li>
+<li><a href="files/019d9f9412400bc3.html#R16"><code>public int get_IncreaseAmount()</code></a></li>
+<li><a href="files/019d9f9412400bc3.html#R21"><code>public long get_Timestamp()</code></a></li>
+<li><a href="files/019d9f9412400bc3.html#R26"><code>public void set_BaseServerPoint(int value)</code></a></li>
+<li><a href="files/019d9f9412400bc3.html#R31"><code>public void set_IncreaseAmount(int value)</code></a></li>
+<li><a href="files/019d9f9412400bc3.html#R36"><code>public void set_Timestamp(long value)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.EventBreakTimeNotificationManager · 7</summary>
+<ul>
+<li><a href="files/79cb517757a79ec8.html#R11"><code>public static void Dispose()</code></a></li>
+<li><a href="files/79cb517757a79ec8.html#R6"><code>public EventBreakTimeNotificationManager()</code></a></li>
+<li><a href="files/79cb517757a79ec8.html#R20"><code>public static void Initialize()</code></a></li>
+<li><a href="files/79cb517757a79ec8.html#R35"><code>public void ShowBorderNotification()</code></a></li>
+<li><a href="files/79cb517757a79ec8.html#R82"><code>public void ShowBreakTimeNotification()</code></a></li>
+<li><a href="files/79cb517757a79ec8.html#R113"><code>public void ShowNoPointNotificationIfNeeded()</code></a></li>
+<li><a href="files/79cb517757a79ec8.html#R144"><code>public static EventBreakTimeNotificationManager get_Instance()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.FixtureManager · 1</summary>
+<ul>
+<li><a href="files/067b2354e60384f3.html#R279"><code>public MysekaiUniqueID CreateUniqueId()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.HarvestPresenter · 2</summary>
+<ul>
+<li><a href="files/c2473c55d0a8b198.html#R23"><code>private int CalculateBreakTimePointIncrease(StaminaData staminaCost, MysekaiSiteHarvestFixtureType fixtureType)</code></a></li>
+<li><a href="files/c2473c55d0a8b198.html#R1257"><code>private bool NeedsShowEventBreakTimeNotification(bool wasUnderMaxBeforeHarvest)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.HarvestService · 5</summary>
+<ul>
+<li><a href="files/71d8ce425d0cd634.html#R11"><code>public UniTask Execute(PostUserMysekaiHarvestApi postUserMysekaiHarvestApi, CancellationToken cancellationToken, Action onSuccess, Nullable&lt;long&gt; apiStartTimestamp)</code></a></li>
+<li><a href="files/71d8ce425d0cd634.html#R34"><code>public UniTask Execute(PostUserMysekaiTutorialHarvestApi postUserMysekaiHarvestApi, CancellationToken cancellationToken, Action onSuccess, Nullable&lt;long&gt; apiStartTimestamp)</code></a></li>
+<li><a href="files/71d8ce425d0cd634.html#R57"><code>private void OnFinishPostMysekaiHarvestAPI(APICore&lt;UserMysekaiHarvestRequest, UserMysekaiHarvestHarvestResponse&gt; apiCore, Action onSuccess, Nullable&lt;long&gt; apiStartTimestamp)</code></a></li>
+<li><a href="files/71d8ce425d0cd634.html#R101"><code>private void OnFinishPostMysekaiHarvestAPI(APICore&lt;UserMysekaiHarvestRequest, UserMysekaiTutorialHarvestResponse&gt; apiCore, Action onSuccess, Nullable&lt;long&gt; apiStartTimestamp)</code></a></li>
+<li><a href="files/71d8ce425d0cd634.html#R145"><code>private void UpdateBreakTimeStacksAfterHarvest(int oldCurrentPoint, Nullable&lt;long&gt; apiStartTimestamp)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.HarvestUserDataManager · 14</summary>
+<ul>
+<li><a href="files/3c69522d46addf28.html#R55"><code>public void AddBreakTimeLocalIncreaseStack(int increaseAmount, int baseServerPoint)</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R350"><code>public static HarvestUserDataManager GetIfCreated()</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R359"><code>public static int GetLocalBreakPointSafe()</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R372"><code>public int GetLocalBreakTimePointIncrease()</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R465"><code>public int GetServerBreakTimePoint()</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R670"><code>public int GetUnreflectedBreakTimeIncrease(long serverLastIncreaseAt)</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R1193"><code>public void RemoveReflectedBreakTimeStacks(int currentServerPoint, long apiStartTimestamp)</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R1215"><code>public void ResetHarvestInBreakTimeFlag()</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R1220"><code>public void ResetLocalBreakTimePointIncrease()</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R1263"><code>public void SetHarvestInBreakTime(bool isInBreakTime)</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R1353"><code>public bool WasHarvestInBreakTime()</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R1373"><code>public bool get_HasVisitedHarvestSiteInCurrentSession()</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R1396"><code>public static bool get_IsCreated()</code></a></li>
+<li><a href="files/3c69522d46addf28.html#R1426"><code>public void set_HasVisitedHarvestSiteInCurrentSession(bool value)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.HarvestUtility · 1</summary>
+<ul>
+<li><a href="files/9c1544a963055182.html#R1882"><code>private static void IfNeedShowBreakTimeNotification(bool wasInBreakTime, int eventPoint)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.MySekaiCommonNoticeCell · 1</summary>
+<ul>
+<li><a href="files/8f95101c4f0121c5.html#R16"><code>private void LoadFromAtlas(MySekaiCommonNoticeViewData viewData)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.MySekaiCommonNoticeViewData · 2</summary>
+<ul>
+<li><a href="files/1aca9bbba3796f29.html#R11"><code>public string get_AtlasName()</code></a></li>
+<li><a href="files/1aca9bbba3796f29.html#R51"><code>public void set_AtlasName(string value)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.MysekaiUniqueID · 1</summary>
+<ul>
+<li><a href="files/42c3b56df678ccc1.html#R107"><code>public Guid get_Guid()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.PlayerAvatarUseTimelineFixtureState · 1</summary>
+<ul>
+<li><a href="files/6e8dde7b5756a4fb.html#R1072"><code>private void UnloadExistingAssetBundle()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.ScreenLayerMysekaiHarvest · 1</summary>
+<ul>
+<li><a href="files/5659aca2b8315369.html#R11"><code>private void CheckAndNotifyMaxBreakPoint()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.ScreenLayerMysekaiNotice · 2</summary>
+<ul>
+<li><a href="files/a405605680ef4292.html#R322"><code>public void NoticeEventBreakTimeMaxPoint()</code></a></li>
+<li><a href="files/a405605680ef4292.html#R344"><code>public void NoticeEventBreakTimeReachBorder()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.Timeline.NPCFixtureTimelineController · 1</summary>
+<ul>
+<li><a href="files/25dc03c409bee0d5.html#R2603"><code>private void UnloadExistingAssetBundle()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.RankLive.Result.ScreenLayerRankLiveResult · 3</summary>
+<ul>
+<li><a href="files/29597541031bec67.html#R1118"><code>public void SetupEventBreakTimeGauge()</code></a></li>
+<li><a href="files/29597541031bec67.html#R1307"><code>public void ShowDialogIfEventBreakPointMaxed()</code></a></li>
+<li><a href="files/29597541031bec67.html#R1316"><code>public void ShowEventBreakTimeGauge()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Result.EventResult · 1</summary>
+<ul>
+<li><a href="files/fb638b337e4eb570.html#R328"><code>public bool get_IsMaxPointBeforeLive()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Result.ScreenLayerFreeLiveResult · 3</summary>
+<ul>
+<li><a href="files/aa3b829bbaea1af7.html#R1191"><code>public void SetupEventBreakTimeGauge()</code></a></li>
+<li><a href="files/aa3b829bbaea1af7.html#R1351"><code>public void ShowDialogIfEventBreakPointMaxed()</code></a></li>
+<li><a href="files/aa3b829bbaea1af7.html#R1371"><code>public void ShowEventBreakTimeGauge()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Result.ScreenLayerMultiLiveResult · 3</summary>
+<ul>
+<li><a href="files/6a045e582c475e73.html#R1703"><code>public void SetupEventBreakTimeGauge()</code></a></li>
+<li><a href="files/6a045e582c475e73.html#R1883"><code>public void ShowDialogIfEventBreakPointMaxed()</code></a></li>
+<li><a href="files/6a045e582c475e73.html#R1892"><code>public void ShowEventBreakTimeGauge()</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.ScreenLayerLiveResultBase · 1</summary>
+<ul>
+<li><a href="files/88a7b8cddced322b.html#R1235"><code>public void ShowDialogIfEventBreakPointMaxed(bool isMaxPointBeforeLive)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Service.EventBreakTimeDataService · 3</summary>
+<ul>
+<li><a href="files/0e1462b31cc82c0c.html#R6"><code>public EventBreakTimeDataService()</code></a></li>
+<li><a href="files/0e1462b31cc82c0c.html#R11"><code>public UniTask LoadEventBreakTimeData(CancellationToken ct)</code></a></li>
+<li><a href="files/0e1462b31cc82c0c.html#R35"><code>private void OnFinishedAPI(APICore&lt;EmptyRequest, SuiteUser&gt; apiCore)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.UI.BreakRecommendedLiveBoostRecoverConfirmDialog · 2</summary>
+<ul>
+<li><a href="files/f8037c51ad6b2019.html#R6"><code>public BreakRecommendedLiveBoostRecoverConfirmDialog()</code></a></li>
+<li><a href="files/f8037c51ad6b2019.html#R11"><code>public void Initialize(int recoverValue)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.UI.UIPartsEventBreakTimeGauge · 17</summary>
+<ul>
+<li><a href="files/8689c1ca8d964575.html#R11"><code>private void CacheInitialPosition()</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R47"><code>private void ChangeGaugeColor(bool isInBreak)</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R81"><code>private string FormatPercentageText(double value)</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R98"><code>public void Hide(bool useAnimation = true)</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R115"><code>private void OnClickGauge()</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R126"><code>private void OnClickInfoButton()</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R155"><code>private void OnDisable()</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R172"><code>private void SetActive(bool isActive, bool useAnimation = true)</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R216"><code>private void SetPositionWithAnimation(RectTransform rectTransform, bool isActive)</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R243"><code>private void SetPositionWithoutAnimation(RectTransform rectTransform, bool isActive)</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R253"><code>public void SetupView(EventBreakTimeGaugeSetupConfig config)</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R311"><code>public void Show(bool useAnimation = true)</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R316"><code>public void ShowBlinkEffect()</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R6"><code>public UIPartsEventBreakTimeGauge()</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R331"><code>public void UpdateBalloonMassage(EventBreakTimeViewData viewData)</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R383"><code>private void UpdateBreakRatioText(EventBreakTimeViewData viewData)</code></a></li>
+<li><a href="files/8689c1ca8d964575.html#R423"><code>public void UpdateView(EventBreakTimeViewData viewData)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.UserDataManager · 2</summary>
+<ul>
+<li><a href="files/8a2b36f178f493db.html#R3923"><code>public UserEventBreakTime GetUserEventBreakTime()</code></a></li>
+<li><a href="files/8a2b36f178f493db.html#R10698"><code>public void UpdateUserEventBreakTime(UserEventBreakTime updateData)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.UserEventBreakTime · 3</summary>
+<ul>
+<li><a href="files/20665781ccacb174.html#R11"><code>private void MessagePack.IMessagePackSerializationCallbackReceiver.OnAfterDeserialize()</code></a></li>
+<li><a href="files/20665781ccacb174.html#R64"><code>private void MessagePack.IMessagePackSerializationCallbackReceiver.OnBeforeSerialize()</code></a></li>
+<li><a href="files/20665781ccacb174.html#R6"><code>public UserEventBreakTime()</code></a></li>
+</ul>
+</details>
+<h2>Removed methods</h2>
+<details>
+<summary>Sekai.Mysekai.HarvestService · 4</summary>
+<ul>
+<li><a href="files/71d8ce425d0cd634.html#L11"><code>public UniTask Execute(PostUserMysekaiHarvestApi postUserMysekaiHarvestApi, CancellationToken cancellationToken, Action onSuccess)</code></a></li>
+<li><a href="files/71d8ce425d0cd634.html#L33"><code>public UniTask Execute(PostUserMysekaiTutorialHarvestApi postUserMysekaiHarvestApi, CancellationToken cancellationToken, Action onSuccess)</code></a></li>
+<li><a href="files/71d8ce425d0cd634.html#L55"><code>private void OnFinishPostMysekaiHarvestAPI(APICore&lt;UserMysekaiHarvestRequest, UserMysekaiHarvestHarvestResponse&gt; apiCore)</code></a></li>
+<li><a href="files/71d8ce425d0cd634.html#L89"><code>private void OnFinishPostMysekaiHarvestAPI(APICore&lt;UserMysekaiHarvestRequest, UserMysekaiTutorialHarvestResponse&gt; apiCore)</code></a></li>
+</ul>
+</details>
+<details>
+<summary>Sekai.Mysekai.MysekaiUniqueID · 1</summary>
+<ul>
+<li><a href="files/42c3b56df678ccc1.html#L113"><code>public int get_HashCode()</code></a></li>
+</ul>
+</details>
+<h2>Methods with over 20% body-summary change (208)</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Method</th>
+<th style="text-align:right">Unmatched / total lines</th>
+<th style="text-align:right">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="files/7318b0b66c34c8c0.html">Sekai.AreaExpUnitExpElement</a></td>
+<td><a href="files/7318b0b66c34c8c0.html#R8"><code>public AreaExpUnitExpElement()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/ce30c2e16099257f.html">Sekai.AreaJewelElement</a></td>
+<td><a href="files/ce30c2e16099257f.html#R8"><code>public AreaJewelElement()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/117b55aa644a6d07.html">Sekai.EventMissionCell</a></td>
+<td><a href="files/117b55aa644a6d07.html#R8"><code>public EventMissionCell()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/117b55aa644a6d07.html">Sekai.EventMissionCell</a></td>
+<td><a href="files/117b55aa644a6d07.html#R13"><code>public void SetAllProgress(int currentProgress, int maxProgress)</code></a></td>
+<td style="text-align:right">5/5</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/01598bfbaafc730c.html">Sekai.HonorMissionCell</a></td>
+<td><a href="files/01598bfbaafc730c.html#R8"><code>public HonorMissionCell()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/be228a69f94dd6bc.html">Sekai.Live2D.Live2DMotionLoader</a></td>
+<td><a href="files/be228a69f94dd6bc.html#R8"><code>public Live2DMotionLoader(string keyCode)</code></a></td>
+<td style="text-align:right">3/3</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/20dae9dbad4da142.html">Sekai.MultiLiveFinalConfirmationPlayerCell</a></td>
+<td><a href="files/20dae9dbad4da142.html#R8"><code>public MultiLiveFinalConfirmationPlayerCell()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/86c23a705c9eeb55.html">Sekai.MusicVideoContent</a></td>
+<td><a href="files/86c23a705c9eeb55.html#R8"><code>public MusicVideoContent()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/08bd77f38ad31eca.html">Sekai.Mysekai.HarvestCollectItemNoticeViewData</a></td>
+<td><a href="files/08bd77f38ad31eca.html#R8"><code>public HarvestCollectItemNoticeViewData()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/9536dba032320a8f.html">Sekai.Mysekai.MysekaiConvertFurnitureItemSelectState</a></td>
+<td><a href="files/9536dba032320a8f.html#R34"><code>public void OnEnter()</code></a></td>
+<td style="text-align:right">7/7</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/c3536b7b46ead0c5.html">Sekai.Result.CommonEventResultRewardPanelView</a></td>
+<td><a href="files/c3536b7b46ead0c5.html#R11"><code>public void Setup(int getPoint, int totalPoint, int getBadge, int totalBadge, bool isInBreakTime, MasterEvent masterEvent)</code></a></td>
+<td style="text-align:right">3/3</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/44ab039219abc128.html">Sekai.Result.State.SoloEventResultState</a></td>
+<td><a href="files/44ab039219abc128.html#R8"><code>public SoloEventResultState(ScreenLayerFreeLiveResult result)</code></a></td>
+<td style="text-align:right">3/3</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/44ab039219abc128.html">Sekai.Result.State.SoloEventResultState</a></td>
+<td><a href="files/44ab039219abc128.html#R49"><code>public override void OnExit()</code></a></td>
+<td style="text-align:right">3/3</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/aa63ccc230589e1e.html">Sekai.Result.State.SoloExpRewardState</a></td>
+<td><a href="files/aa63ccc230589e1e.html#R8"><code>public SoloExpRewardState(ScreenLayerFreeLiveResult result)</code></a></td>
+<td style="text-align:right">3/3</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/de82e27bad9f05f1.html">Sekai.Result.State.SoloItemRewardState</a></td>
+<td><a href="files/de82e27bad9f05f1.html#R8"><code>public SoloItemRewardState(ScreenLayerFreeLiveResult result)</code></a></td>
+<td style="text-align:right">3/3</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/3cd27f4c08696d1c.html">Sekai.ScreenLayerBondsCharacterSelect</a></td>
+<td><a href="files/3cd27f4c08696d1c.html#R337"><code>protected override void OnExitStart()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/3cd27f4c08696d1c.html">Sekai.ScreenLayerBondsCharacterSelect</a></td>
+<td><a href="files/3cd27f4c08696d1c.html#R389"><code>protected override void OnScreenStart()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/3cd27f4c08696d1c.html">Sekai.ScreenLayerBondsCharacterSelect</a></td>
+<td><a href="files/3cd27f4c08696d1c.html#R8"><code>public ScreenLayerBondsCharacterSelect()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/9d9636bf1cef8f22.html">Sekai.ScreenLayerCardDetail</a></td>
+<td><a href="files/9d9636bf1cef8f22.html#R8"><code>public ScreenLayerCardDetail()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/0477e0b4bee36069.html">Sekai.ScreenLayerPracticeItemSelect</a></td>
+<td><a href="files/0477e0b4bee36069.html#R195"><code>protected override void OnBoot(ScreenLayer.BootArgBase bootArg)</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/0477e0b4bee36069.html">Sekai.ScreenLayerPracticeItemSelect</a></td>
+<td><a href="files/0477e0b4bee36069.html#R452"><code>protected override void OnExitScene()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/0477e0b4bee36069.html">Sekai.ScreenLayerPracticeItemSelect</a></td>
+<td><a href="files/0477e0b4bee36069.html#R457"><code>protected override void OnExitStart()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/0477e0b4bee36069.html">Sekai.ScreenLayerPracticeItemSelect</a></td>
+<td><a href="files/0477e0b4bee36069.html#R462"><code>protected override void OnExited()</code></a></td>
+<td style="text-align:right">5/5</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/0477e0b4bee36069.html">Sekai.ScreenLayerPracticeItemSelect</a></td>
+<td><a href="files/0477e0b4bee36069.html#R472"><code>protected override void OnFinishStartAnimation()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/0477e0b4bee36069.html">Sekai.ScreenLayerPracticeItemSelect</a></td>
+<td><a href="files/0477e0b4bee36069.html#R482"><code>protected override void OnScreenStart()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/0477e0b4bee36069.html">Sekai.ScreenLayerPracticeItemSelect</a></td>
+<td><a href="files/0477e0b4bee36069.html#R8"><code>public ScreenLayerPracticeItemSelect()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/0477e0b4bee36069.html">Sekai.ScreenLayerPracticeItemSelect</a></td>
+<td><a href="files/0477e0b4bee36069.html#R487"><code>public override void OnWillExit()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/f37e4fdfca4cd416.html">Sekai.Streaming.StageStatus</a></td>
+<td><a href="files/f37e4fdfca4cd416.html#R8"><code>public StageStatus()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/82ba7be8000e8aa2.html">Sekai.VirtualLivePenlightColorDialCell</a></td>
+<td><a href="files/82ba7be8000e8aa2.html#R8"><code>public VirtualLivePenlightColorDialCell()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/bfa4099283517967.html">Sekai.VirtualLivePenlightSelector</a></td>
+<td><a href="files/bfa4099283517967.html#R8"><code>public VirtualLivePenlightSelector()</code></a></td>
+<td style="text-align:right">2/2</td>
+<td style="text-align:right">100.00%</td>
+</tr>
+<tr>
+<td><a href="files/6a045e582c475e73.html">Sekai.Result.ScreenLayerMultiLiveResult</a></td>
+<td><a href="files/6a045e582c475e73.html#R594"><code>protected override void OnBoot(ScreenLayer.BootArgBase bootArg)</code></a></td>
+<td style="text-align:right">357/367</td>
+<td style="text-align:right">97.28%</td>
+</tr>
+<tr>
+<td><a href="files/aa3b829bbaea1af7.html">Sekai.Result.ScreenLayerFreeLiveResult</a></td>
+<td><a href="files/aa3b829bbaea1af7.html#R65"><code>protected override void OnBoot(ScreenLayer.BootArgBase bootArg)</code></a></td>
+<td style="text-align:right">191/201</td>
+<td style="text-align:right">95.02%</td>
+</tr>
+<tr>
+<td><a href="files/18bc501495cc205a.html">Sekai.CrystalShop.CrystalShopContent</a></td>
+<td><a href="files/18bc501495cc205a.html#R340"><code>private List&lt;CrystalShopContent.TabCellData&gt; CreateTabCellDataList()</code></a></td>
+<td style="text-align:right">288/310</td>
+<td style="text-align:right">92.90%</td>
+</tr>
+<tr>
+<td><a href="files/d25565d2a225f63f.html">Sekai.Live2D.Live2DModel</a></td>
+<td><a href="files/d25565d2a225f63f.html#R912"><code>public virtual void SetupAdditionalMotion(Live2DMotionLoader motionLoader)</code></a></td>
+<td style="text-align:right">354/388</td>
+<td style="text-align:right">91.24%</td>
+</tr>
+<tr>
+<td><a href="files/a71e74c290354c41.html">Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalTop</a></td>
+<td><a href="files/a71e74c290354c41.html#R137"><code>protected override void OnBoot(ScreenLayer.BootArgBase bootArg)</code></a></td>
+<td style="text-align:right">17/19</td>
+<td style="text-align:right">89.47%</td>
+</tr>
+<tr>
+<td><a href="files/49448fd10aa9201b.html">Sekai.Mysekai.HUD.MysekaiGridController</a></td>
+<td><a href="files/49448fd10aa9201b.html#R14"><code>public void ChangeLayoutType(MysekaiLayoutType layoutType)</code></a></td>
+<td style="text-align:right">15/17</td>
+<td style="text-align:right">88.24%</td>
+</tr>
+<tr>
+<td><a href="files/49448fd10aa9201b.html">Sekai.Mysekai.HUD.MysekaiGridController</a></td>
+<td><a href="files/49448fd10aa9201b.html#R288"><code>public void SetShow(MysekaiLayoutType layoutType)</code></a></td>
+<td style="text-align:right">15/17</td>
+<td style="text-align:right">88.24%</td>
+</tr>
+<tr>
+<td><a href="files/cfc987b27b60882c.html">Sekai.MasterCardEpisodeModel</a></td>
+<td><a href="files/cfc987b27b60882c.html#R65"><code>public CardEpisodePartType get_CardEpisodePartType()</code></a></td>
+<td style="text-align:right">10/12</td>
+<td style="text-align:right">83.33%</td>
+</tr>
+<tr>
+<td><a href="files/d25565d2a225f63f.html">Sekai.Live2D.Live2DModel</a></td>
+<td><a href="files/d25565d2a225f63f.html#R1259"><code>public virtual void SetupMotion(Live2DModelLoader modelLoader, Live2DMotionLoader motionLoader)</code></a></td>
+<td style="text-align:right">162/204</td>
+<td style="text-align:right">79.41%</td>
+</tr>
+<tr>
+<td><a href="files/06b763735c42f51e.html">Sekai.LiveMissionCell</a></td>
+<td><a href="files/06b763735c42f51e.html#R19"><code>public void Setup(LiveMissionViewDataMap viewDataMap, Action&lt;LiveMissionViewData&gt; OnClickCell, bool hasReleasedMysekaiMission)</code></a></td>
+<td style="text-align:right">83/105</td>
+<td style="text-align:right">79.05%</td>
+</tr>
+<tr>
+<td><a href="files/2777370f29f46059.html">Sekai.ScreenLayerFreeLiveMusicSelect</a></td>
+<td><a href="files/2777370f29f46059.html#R887"><code>private void SwitchViewMode(ScreenLayerFreeLiveMusicSelect.Mode mode, MusicDifficulty musicDifficulty = (MusicDifficulty)5)</code></a></td>
+<td style="text-align:right">52/66</td>
+<td style="text-align:right">78.79%</td>
+</tr>
+<tr>
+<td><a href="files/5d4cf19df866fee8.html">Sekai.MusicVideoConfirmContent</a></td>
+<td><a href="files/5d4cf19df866fee8.html#R318"><code>private void OnChangeVocal()</code></a></td>
+<td style="text-align:right">19/25</td>
+<td style="text-align:right">76.00%</td>
+</tr>
+<tr>
+<td><a href="files/a39a161148f7e8c4.html">Sekai.Core.Setup3DUtility.SetupLightUtility</a></td>
+<td><a href="files/a39a161148f7e8c4.html#R348"><code>public static void SetupAndBindLights(SetupType.Setup3DType setupType, MusicVideoData mvData, RuntimeMusicVideoData runtimeMusicVideoData, Dictionary&lt;string, Object&gt; timelineBindingObj, SetupLightUtility.LightCategory[] lightCategories, Transform root, int characterLength = 0, int maxPointLight = 0, int baseStageId = 1)</code></a></td>
+<td style="text-align:right">446/612</td>
+<td style="text-align:right">72.88%</td>
+</tr>
+<tr>
+<td><a href="files/1b6ac97d5cecd817.html">Sekai.ImageCache.ImageLoaderOnServer</a></td>
+<td><a href="files/1b6ac97d5cecd817.html#R109"><code>public void DownloadImageAsTexture2D(ImageDownloadRequestParameter request)</code></a></td>
+<td style="text-align:right">49/69</td>
+<td style="text-align:right">71.01%</td>
+</tr>
+<tr>
+<td><a href="files/3cd27f4c08696d1c.html">Sekai.ScreenLayerBondsCharacterSelect</a></td>
+<td><a href="files/3cd27f4c08696d1c.html#R394"><code>protected override void OnSelectedTab(UIPartsLeftTabListCellBase.ViewData tab)</code></a></td>
+<td style="text-align:right">29/41</td>
+<td style="text-align:right">70.73%</td>
+</tr>
+<tr>
+<td><a href="files/b062d2c6b70db9d7.html">Sekai.Core.VirtualLive.LiveState</a></td>
+<td><a href="files/b062d2c6b70db9d7.html#R44"><code>private void BindingAction(List&lt;PlayableDirector&gt; playableDirectors)</code></a></td>
+<td style="text-align:right">2741/3881</td>
+<td style="text-align:right">70.63%</td>
+</tr>
+<tr>
+<td><a href="files/090fd2fa65cab0d9.html">Sekai.ScreenLayerMysekaiHarvestSummary</a></td>
+<td><a href="files/090fd2fa65cab0d9.html#R196"><code>private void SetupEventPoint(int point)</code></a></td>
+<td style="text-align:right">27/39</td>
+<td style="text-align:right">69.23%</td>
+</tr>
+<tr>
+<td><a href="files/548197b8a0e701be.html">Sekai.Core.VirtualLive.StageManager</a></td>
+<td><a href="files/548197b8a0e701be.html#R1037"><code>private void SetupMCStage(LivePerformanceManager livePerformanceManager, int musicId, StageObject stageObject)</code></a></td>
+<td style="text-align:right">973/1413</td>
+<td style="text-align:right">68.86%</td>
+</tr>
+<tr>
+<td><a href="files/365850adfc12a0c4.html">Sekai.Mysekai.HUD.GridPoleController</a></td>
+<td><a href="files/365850adfc12a0c4.html#R20"><code>public void Refresh(Grid2DModel model, GridBound fixtureBound, GridBound roomBound)</code></a></td>
+<td style="text-align:right">30/44</td>
+<td style="text-align:right">68.18%</td>
+</tr>
+<tr>
+<td><a href="files/0641a8b3c8ca0f71.html">Sekai.ScreenLayerMultiRoomSelect</a></td>
+<td><a href="files/0641a8b3c8ca0f71.html#R340"><code>protected override void OnExitStart()</code></a></td>
+<td style="text-align:right">39/59</td>
+<td style="text-align:right">66.10%</td>
+</tr>
+<tr>
+<td><a href="files/9608395397da4f85.html">Sekai.ScreenLayerCollectionGachaResaleShopTopPresenter</a></td>
+<td><a href="files/9608395397da4f85.html#R250"><code>private void OnFilterOK(CollectionGachaResaleShopSortFilterConfig newFilter)</code></a></td>
+<td style="text-align:right">30/46</td>
+<td style="text-align:right">65.22%</td>
+</tr>
+<tr>
+<td><a href="files/067b2354e60384f3.html">Sekai.Mysekai.FixtureManager</a></td>
+<td><a href="files/067b2354e60384f3.html#R30"><code>public void AddFixture(FixtureController obj)</code></a></td>
+<td style="text-align:right">33/51</td>
+<td style="text-align:right">64.71%</td>
+</tr>
+<tr>
+<td><a href="files/49448fd10aa9201b.html">Sekai.Mysekai.HUD.MysekaiGridController</a></td>
+<td><a href="files/49448fd10aa9201b.html#R328"><code>private void SetShowLightPole(MysekaiLayoutType layoutType)</code></a></td>
+<td style="text-align:right">22/34</td>
+<td style="text-align:right">64.71%</td>
+</tr>
+<tr>
+<td><a href="files/0a5f0d42cacc0b1b.html">Sekai.Live.FlickNote</a></td>
+<td><a href="files/0a5f0d42cacc0b1b.html#R457"><code>protected override void set_State(NoteState value)</code></a></td>
+<td style="text-align:right">18/28</td>
+<td style="text-align:right">64.29%</td>
+</tr>
+<tr>
+<td><a href="files/39b5666dbccd2928.html">Sekai.Live.FrictionFlickNote</a></td>
+<td><a href="files/39b5666dbccd2928.html#R399"><code>protected override void set_State(NoteState value)</code></a></td>
+<td style="text-align:right">18/28</td>
+<td style="text-align:right">64.29%</td>
+</tr>
+<tr>
+<td><a href="files/f364ab4127109bdc.html">Sekai.Live.FrictionNote</a></td>
+<td><a href="files/f364ab4127109bdc.html#R165"><code>protected override void set_State(NoteState value)</code></a></td>
+<td style="text-align:right">18/28</td>
+<td style="text-align:right">64.29%</td>
+</tr>
+<tr>
+<td><a href="files/0b373d8e7cf749f6.html">Sekai.MusicMyListLayer</a></td>
+<td><a href="files/0b373d8e7cf749f6.html#R338"><code>private void OnCallBackPatchMusicMyList(APICore&lt;EmptyRequest, PatchUserMusicMyListResponse&gt; apiCore)</code></a></td>
+<td style="text-align:right">28/44</td>
+<td style="text-align:right">63.64%</td>
+</tr>
+<tr>
+<td><a href="files/0fc1c1f7daa70de4.html">Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter</a></td>
+<td><a href="files/0fc1c1f7daa70de4.html#R135"><code>private void HideAll()</code></a></td>
+<td style="text-align:right">14/22</td>
+<td style="text-align:right">63.64%</td>
+</tr>
+<tr>
+<td><a href="files/0641a8b3c8ca0f71.html">Sekai.ScreenLayerMultiRoomSelect</a></td>
+<td><a href="files/0641a8b3c8ca0f71.html#R403"><code>protected override void OnJoinRoom()</code></a></td>
+<td style="text-align:right">52/82</td>
+<td style="text-align:right">63.41%</td>
+</tr>
+<tr>
+<td><a href="files/86f43bf0b9da2c4f.html">Sekai.Mysekai.MysekaiConvertFurnitureItemSelectDetailView</a></td>
+<td><a href="files/86f43bf0b9da2c4f.html#R402"><code>private void SetupObtainedResource()</code></a></td>
+<td style="text-align:right">106/168</td>
+<td style="text-align:right">63.10%</td>
+</tr>
+<tr>
+<td><a href="files/3cd27f4c08696d1c.html">Sekai.ScreenLayerBondsCharacterSelect</a></td>
+<td><a href="files/3cd27f4c08696d1c.html#R686"><code>private void UpdateMessageText()</code></a></td>
+<td style="text-align:right">72/118</td>
+<td style="text-align:right">61.02%</td>
+</tr>
+<tr>
+<td><a href="files/97be4562de2d8198.html">Sekai.Live.GuideNote</a></td>
+<td><a href="files/97be4562de2d8198.html#R46"><code>public override void Excute(MusicScoreInfo currentFrameInfo, float offsetTime)</code></a></td>
+<td style="text-align:right">126/208</td>
+<td style="text-align:right">60.58%</td>
+</tr>
+<tr>
+<td><a href="files/2367bb86a659b79c.html">Sekai.Result.State.SoloScoreSummaryState</a></td>
+<td><a href="files/2367bb86a659b79c.html#R8"><code>public SoloScoreSummaryState(ScreenLayerFreeLiveResult result)</code></a></td>
+<td style="text-align:right">3/5</td>
+<td style="text-align:right">60.00%</td>
+</tr>
+<tr>
+<td><a href="files/5d5df2fed40dbc5e.html">Sekai.Streaming.StatusData</a></td>
+<td><a href="files/5d5df2fed40dbc5e.html#R232"><code>public void AddStageStatus(StageStatus src, long timeStamp)</code></a></td>
+<td style="text-align:right">39/65</td>
+<td style="text-align:right">60.00%</td>
+</tr>
+<tr>
+<td><a href="files/661beb1f8a0080f2.html">Sekai.Mysekai.Timeline.PlayerFixtureTimelineView</a></td>
+<td><a href="files/661beb1f8a0080f2.html#R1529"><code>public bool IsLoopStarted()</code></a></td>
+<td style="text-align:right">105/177</td>
+<td style="text-align:right">59.32%</td>
+</tr>
+<tr>
+<td><a href="files/686176689f00641d.html">Sekai.Live.FrictionHideLongNote</a></td>
+<td><a href="files/686176689f00641d.html#R41"><code>public override void Excute(MusicScoreInfo currentFrameInfo, float offsetTime)</code></a></td>
+<td style="text-align:right">152/260</td>
+<td style="text-align:right">58.46%</td>
+</tr>
+<tr>
+<td><a href="files/44ab039219abc128.html">Sekai.Result.State.SoloEventResultState</a></td>
+<td><a href="files/44ab039219abc128.html#R13"><code>public override void OnEnter()</code></a></td>
+<td style="text-align:right">25/43</td>
+<td style="text-align:right">58.14%</td>
+</tr>
+<tr>
+<td><a href="files/16e9db25d9f7a1cf.html">Sekai.Mysekai.MysekaiConvertFixtureSlotView</a></td>
+<td><a href="files/16e9db25d9f7a1cf.html#R71"><code>public void Setup(int slotId, IMysekaiConvertItemModel convertItemModel)</code></a></td>
+<td style="text-align:right">11/19</td>
+<td style="text-align:right">57.89%</td>
+</tr>
+<tr>
+<td><a href="files/9cdee64f518389d7.html">Sekai.Mysekai.UIPartsMysekaiConvertItem</a></td>
+<td><a href="files/9cdee64f518389d7.html#R95"><code>private void SetupThumbnail(IMysekaiConvertItemModel convertItemModel)</code></a></td>
+<td style="text-align:right">49/85</td>
+<td style="text-align:right">57.65%</td>
+</tr>
+<tr>
+<td><a href="files/661beb1f8a0080f2.html">Sekai.Mysekai.Timeline.PlayerFixtureTimelineView</a></td>
+<td><a href="files/661beb1f8a0080f2.html#R982"><code>public void ChangeLoopFlag(bool state)</code></a></td>
+<td style="text-align:right">129/225</td>
+<td style="text-align:right">57.33%</td>
+</tr>
+<tr>
+<td><a href="files/9eac23d9a4714695.html">Sekai.Live.FrictionLongNote</a></td>
+<td><a href="files/9eac23d9a4714695.html#R42"><code>public override void Excute(MusicScoreInfo currentFrameInfo, float offsetTime)</code></a></td>
+<td style="text-align:right">152/268</td>
+<td style="text-align:right">56.72%</td>
+</tr>
+<tr>
+<td><a href="files/090fd2fa65cab0d9.html">Sekai.ScreenLayerMysekaiHarvestSummary</a></td>
+<td><a href="files/090fd2fa65cab0d9.html#R140"><code>private void SetupEventBadge(int eventId, int badge)</code></a></td>
+<td style="text-align:right">39/69</td>
+<td style="text-align:right">56.52%</td>
+</tr>
+<tr>
+<td><a href="files/f19fbcc4405cbb5c.html">Sekai.PlayerFrameCell</a></td>
+<td><a href="files/f19fbcc4405cbb5c.html#R196"><code>public void Setup(PlayerFrameModel model, PlayerFrameModel.PlayerFrameCellType type = (PlayerFrameModel.PlayerFrameCellType)1)</code></a></td>
+<td style="text-align:right">106/188</td>
+<td style="text-align:right">56.38%</td>
+</tr>
+<tr>
+<td><a href="files/39124c16d00bb858.html">Sekai.Live.LongNote</a></td>
+<td><a href="files/39124c16d00bb858.html#R226"><code>public override void Excute(MusicScoreInfo currentFrameInfo, float offsetTime)</code></a></td>
+<td style="text-align:right">140/250</td>
+<td style="text-align:right">56.00%</td>
+</tr>
+<tr>
+<td><a href="files/0b373d8e7cf749f6.html">Sekai.MusicMyListLayer</a></td>
+<td><a href="files/0b373d8e7cf749f6.html#R120"><code>private void InitializeFilterConfig()</code></a></td>
+<td style="text-align:right">58/104</td>
+<td style="text-align:right">55.77%</td>
+</tr>
+<tr>
+<td><a href="files/18bc501495cc205a.html">Sekai.CrystalShop.CrystalShopContent</a></td>
+<td><a href="files/18bc501495cc205a.html#R1044"><code>private void InitializeReadHistory()</code></a></td>
+<td style="text-align:right">20/36</td>
+<td style="text-align:right">55.56%</td>
+</tr>
+<tr>
+<td><a href="files/4378120c1e8f616f.html">Sekai.MusicMyListContent</a></td>
+<td><a href="files/4378120c1e8f616f.html#R128"><code>public void SetSortFilterType(MusicSelectSortFilterData sortFilterData)</code></a></td>
+<td style="text-align:right">10/18</td>
+<td style="text-align:right">55.56%</td>
+</tr>
+<tr>
+<td><a href="files/0b373d8e7cf749f6.html">Sekai.MusicMyListLayer</a></td>
+<td><a href="files/0b373d8e7cf749f6.html#R857"><code>private void SaveSortFilterConfig()</code></a></td>
+<td style="text-align:right">15/27</td>
+<td style="text-align:right">55.56%</td>
+</tr>
+<tr>
+<td><a href="files/067b2354e60384f3.html">Sekai.Mysekai.FixtureManager</a></td>
+<td><a href="files/067b2354e60384f3.html#R1647"><code>public void RemoveFixture(FixtureController obj)</code></a></td>
+<td style="text-align:right">35/63</td>
+<td style="text-align:right">55.56%</td>
+</tr>
+<tr>
+<td><a href="files/214d23c998e22684.html">Sekai.ScreenLayerBonds</a></td>
+<td><a href="files/214d23c998e22684.html#R14"><code>protected override void OnBoot(ScreenLayer.BootArgBase bootArg)</code></a></td>
+<td style="text-align:right">30/54</td>
+<td style="text-align:right">55.56%</td>
+</tr>
+<tr>
+<td><a href="files/16847e66a2b22e7b.html">Sekai.Result.EventResultRewardPanelViewBase</a></td>
+<td><a href="files/16847e66a2b22e7b.html#R249"><code>protected void SetupInternal(int getPoint, int totalPoint, int getBadge, int totalBadge, bool isInBreakTime, MasterEvent masterEvent, Nullable&lt;int&gt; gameCharacterId)</code></a></td>
+<td style="text-align:right">56/102</td>
+<td style="text-align:right">54.90%</td>
+</tr>
+<tr>
+<td><a href="files/b468a9131c095bef.html">Sekai.ScreenLayerGachaResult</a></td>
+<td><a href="files/b468a9131c095bef.html#R1606"><code>private void SetupExchangeHeader(MasterGacha masterGacha, MasterGachaBehavior viewBehavior)</code></a></td>
+<td style="text-align:right">108/198</td>
+<td style="text-align:right">54.55%</td>
+</tr>
+<tr>
+<td><a href="files/6e8dde7b5756a4fb.html">Sekai.Mysekai.PlayerAvatarUseTimelineFixtureState</a></td>
+<td><a href="files/6e8dde7b5756a4fb.html#R496"><code>private void PlayFixtureTimelineFinally()</code></a></td>
+<td style="text-align:right">112/206</td>
+<td style="text-align:right">54.37%</td>
+</tr>
+<tr>
+<td><a href="files/9536dba032320a8f.html">Sekai.Mysekai.MysekaiConvertFurnitureItemSelectState</a></td>
+<td><a href="files/9536dba032320a8f.html#R46"><code>public void OnExit()</code></a></td>
+<td style="text-align:right">7/13</td>
+<td style="text-align:right">53.85%</td>
+</tr>
+<tr>
+<td><a href="files/84592a1864bde8a4.html">Sekai.Mysekai.MysekaiConvertFurnitureSlotStatusState</a></td>
+<td><a href="files/84592a1864bde8a4.html#R146"><code>public void OnExit()</code></a></td>
+<td style="text-align:right">7/13</td>
+<td style="text-align:right">53.85%</td>
+</tr>
+<tr>
+<td><a href="files/583b45058e46ac99.html">Sekai.Live.ConnectionNote</a></td>
+<td><a href="files/583b45058e46ac99.html#R51"><code>public override void Excute(MusicScoreInfo currentFrameInfo, float offsetTime)</code></a></td>
+<td style="text-align:right">72/134</td>
+<td style="text-align:right">53.73%</td>
+</tr>
+<tr>
+<td><a href="files/cb3fcc37f20350a0.html">Sekai.ActionSetController</a></td>
+<td><a href="files/cb3fcc37f20350a0.html#R2182"><code>private void RegisterArraivalEvent(int arrivaiHour, int arrivaiMinute)</code></a></td>
+<td style="text-align:right">30/56</td>
+<td style="text-align:right">53.57%</td>
+</tr>
+<tr>
+<td><a href="files/cb3fcc37f20350a0.html">Sekai.ActionSetController</a></td>
+<td><a href="files/cb3fcc37f20350a0.html#R186"><code>private void ArrivalActionSetPlanTime(int mapClockHour, int mapClockMinute)</code></a></td>
+<td style="text-align:right">29/55</td>
+<td style="text-align:right">52.73%</td>
+</tr>
+<tr>
+<td><a href="files/9c1544a963055182.html">Sekai.Mysekai.HarvestUtility</a></td>
+<td><a href="files/9c1544a963055182.html#R2136"><code>public static void ShowHarvestPointSummary()</code></a></td>
+<td style="text-align:right">90/172</td>
+<td style="text-align:right">52.33%</td>
+</tr>
+<tr>
+<td><a href="files/750de290c156f335.html">Sekai.ScreenLayerCollectionGachaResaleShopTopView</a></td>
+<td><a href="files/750de290c156f335.html#R30"><code>public void Setup(ScreenLayerCollectionGachaResaleShopTopModel model, Action&lt;UIPartsLeftTabListCellBase.ViewData&gt; onSelectTab, Action&lt;ListViewItem, int&gt; onCreateCell, Action&lt;SortOrderBy&gt; onChangeSortOrderBy, Action onClickFilter)</code></a></td>
+<td style="text-align:right">64/124</td>
+<td style="text-align:right">51.61%</td>
+</tr>
+<tr>
+<td><a href="files/0fc1c1f7daa70de4.html">Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter</a></td>
+<td><a href="files/0fc1c1f7daa70de4.html#R82"><code>public void Dispose()</code></a></td>
+<td style="text-align:right">25/49</td>
+<td style="text-align:right">51.02%</td>
+</tr>
+<tr>
+<td><a href="files/0641a8b3c8ca0f71.html">Sekai.ScreenLayerMultiRoomSelect</a></td>
+<td><a href="files/0641a8b3c8ca0f71.html#R214"><code>private void EnterPrivateRoom()</code></a></td>
+<td style="text-align:right">70/138</td>
+<td style="text-align:right">50.72%</td>
+</tr>
+<tr>
+<td><a href="files/4378120c1e8f616f.html">Sekai.MusicMyListContent</a></td>
+<td><a href="files/4378120c1e8f616f.html#R256"><code>protected override void UpdateSelectedDataDisplay(MusicItemData data)</code></a></td>
+<td style="text-align:right">6/12</td>
+<td style="text-align:right">50.00%</td>
+</tr>
+<tr>
+<td><a href="files/49448fd10aa9201b.html">Sekai.Mysekai.HUD.MysekaiGridController</a></td>
+<td><a href="files/49448fd10aa9201b.html#R445"><code>public void UpdateLightPole(LayoutEditEventData data)</code></a></td>
+<td style="text-align:right">12/24</td>
+<td style="text-align:right">50.00%</td>
+</tr>
+<tr>
+<td><a href="files/627bcde8ae8a1f1b.html">Sekai.PlayerFrameListCell</a></td>
+<td><a href="files/627bcde8ae8a1f1b.html#R69"><code>public void Setup(PlayerFrameModel model, PlayerFrameListCell.PlayerFrameListCellType type)</code></a></td>
+<td style="text-align:right">115/235</td>
+<td style="text-align:right">48.94%</td>
+</tr>
+<tr>
+<td><a href="files/2b4197d7bf231441.html">Sekai.ScreenLayer</a></td>
+<td><a href="files/2b4197d7bf231441.html#R54"><code>private IScreenInOutAnim CreateAlphaAnimation(float start, float target, bool includeChild)</code></a></td>
+<td style="text-align:right">15/31</td>
+<td style="text-align:right">48.39%</td>
+</tr>
+<tr>
+<td><a href="files/40530d0f04d3da53.html">Sekai.Mysekai.MysekaiSiteView</a></td>
+<td><a href="files/40530d0f04d3da53.html#R1014"><code>public void SetupRoom()</code></a></td>
+<td style="text-align:right">13/27</td>
+<td style="text-align:right">48.15%</td>
+</tr>
+<tr>
+<td><a href="files/2a641549c642c01e.html">Sekai.MasterDataManager</a></td>
+<td><a href="files/2a641549c642c01e.html#R11611"><code>public MasterCostume3D GetMasterCostume3D(int costume3dId)</code></a></td>
+<td style="text-align:right">45/95</td>
+<td style="text-align:right">47.37%</td>
+</tr>
+<tr>
+<td><a href="files/c84a1edc3b3827fa.html">Sekai.SuiteMaster</a></td>
+<td><a href="files/c84a1edc3b3827fa.html#R103"><code>public void SetMasterDataResponseIfNeeded(SuiteMaster cacheMaster)</code></a></td>
+<td style="text-align:right">2126/4576</td>
+<td style="text-align:right">46.46%</td>
+</tr>
+<tr>
+<td><a href="files/9536dba032320a8f.html">Sekai.Mysekai.MysekaiConvertFurnitureItemSelectState</a></td>
+<td><a href="files/9536dba032320a8f.html#R15"><code>public void Dispose()</code></a></td>
+<td style="text-align:right">5/11</td>
+<td style="text-align:right">45.45%</td>
+</tr>
+<tr>
+<td><a href="files/9d206e7a654dd7ce.html">Sekai.ScenarioPlayer</a></td>
+<td><a href="files/9d206e7a654dd7ce.html#R4860"><code>private void OnFinishLoadBackground(AssetBundleLoader loader, float duration)</code></a></td>
+<td style="text-align:right">166/366</td>
+<td style="text-align:right">45.36%</td>
+</tr>
+<tr>
+<td><a href="files/548f7b3360e33587.html">Sekai.Mysekai.TileDataDictionary</a></td>
+<td><a href="files/548f7b3360e33587.html#R818"><code>public void RemoveTileData(MysekaiUniqueID uniqueID, GridBound bound)</code></a></td>
+<td style="text-align:right">80/178</td>
+<td style="text-align:right">44.94%</td>
+</tr>
+<tr>
+<td><a href="files/1df9d871214c6392.html">Sekai.Live.FrictionHideNote</a></td>
+<td><a href="files/1df9d871214c6392.html#R33"><code>public override void Excute(MusicScoreInfo currentFrameInfo, float offsetTime)</code></a></td>
+<td style="text-align:right">43/97</td>
+<td style="text-align:right">44.33%</td>
+</tr>
+<tr>
+<td><a href="files/f364ab4127109bdc.html">Sekai.Live.FrictionNote</a></td>
+<td><a href="files/f364ab4127109bdc.html#R33"><code>public override void Excute(MusicScoreInfo currentFrameInfo, float offsetTime)</code></a></td>
+<td style="text-align:right">43/97</td>
+<td style="text-align:right">44.33%</td>
+</tr>
+<tr>
+<td><a href="files/d2160d6cddb94670.html">Sekai.ScreenLayerCharacterSelectBase</a></td>
+<td><a href="files/d2160d6cddb94670.html#R372"><code>protected void CreateTab()</code></a></td>
+<td style="text-align:right">60/136</td>
+<td style="text-align:right">44.12%</td>
+</tr>
+<tr>
+<td><a href="files/25dc03c409bee0d5.html">Sekai.Mysekai.Timeline.NPCFixtureTimelineController</a></td>
+<td><a href="files/25dc03c409bee0d5.html#R455"><code>public void Dispose()</code></a></td>
+<td style="text-align:right">44/100</td>
+<td style="text-align:right">44.00%</td>
+</tr>
+<tr>
+<td><a href="files/0b373d8e7cf749f6.html">Sekai.MusicMyListLayer</a></td>
+<td><a href="files/0b373d8e7cf749f6.html#R698"><code>private void OnFilterOK()</code></a></td>
+<td style="text-align:right">36/82</td>
+<td style="text-align:right">43.90%</td>
+</tr>
+<tr>
+<td><a href="files/9608395397da4f85.html">Sekai.ScreenLayerCollectionGachaResaleShopTopPresenter</a></td>
+<td><a href="files/9608395397da4f85.html#R294"><code>private void OnSelectTab(UIPartsLeftTabListCellBase.ViewData viewData)</code></a></td>
+<td style="text-align:right">28/64</td>
+<td style="text-align:right">43.75%</td>
+</tr>
+<tr>
+<td><a href="files/edf4634a845cbdc2.html">Sekai.EffectPool</a></td>
+<td><a href="files/edf4634a845cbdc2.html#R52"><code>public void Setup(GameObject prefab, int poolCount)</code></a></td>
+<td style="text-align:right">43/99</td>
+<td style="text-align:right">43.43%</td>
+</tr>
+<tr>
+<td><a href="files/71d8ce425d0cd634.html">Sekai.Mysekai.HarvestService</a></td>
+<td><a href="files/71d8ce425d0cd634.html#R194"><code>private void UpdateHarvestUser(SuiteUser updatedResources, List&lt;UserResource&gt; playerRankRewards, Nullable&lt;long&gt; apiStartTimestamp)</code></a></td>
+<td style="text-align:right">23/53</td>
+<td style="text-align:right">43.40%</td>
+</tr>
+<tr>
+<td><a href="files/081d7102b90aa1e8.html">Sekai.MasterCard</a></td>
+<td><a href="files/081d7102b90aa1e8.html#R103"><code>private void MessagePack.IMessagePackSerializationCallbackReceiver.OnAfterDeserialize()</code></a></td>
+<td style="text-align:right">168/388</td>
+<td style="text-align:right">43.30%</td>
+</tr>
+<tr>
+<td><a href="files/0a5f0d42cacc0b1b.html">Sekai.Live.FlickNote</a></td>
+<td><a href="files/0a5f0d42cacc0b1b.html#R94"><code>public override void Excute(MusicScoreInfo currentFrameInfo, float offsetTime)</code></a></td>
+<td style="text-align:right">12/28</td>
+<td style="text-align:right">42.86%</td>
+</tr>
+<tr>
+<td><a href="files/85693c40dc618e30.html">Sekai.Core.VirtualLive.MCTimelineStateBase</a></td>
+<td><a href="files/85693c40dc618e30.html#R410"><code>public virtual void Uninit(bool exit = false)</code></a></td>
+<td style="text-align:right">48/116</td>
+<td style="text-align:right">41.38%</td>
+</tr>
+<tr>
+<td><a href="files/16e9db25d9f7a1cf.html">Sekai.Mysekai.MysekaiConvertFixtureSlotView</a></td>
+<td><a href="files/16e9db25d9f7a1cf.html#R82"><code>public void SetupEmpty(int slotId)</code></a></td>
+<td style="text-align:right">7/17</td>
+<td style="text-align:right">41.18%</td>
+</tr>
+<tr>
+<td><a href="files/9536dba032320a8f.html">Sekai.Mysekai.MysekaiConvertFurnitureItemSelectState</a></td>
+<td><a href="files/9536dba032320a8f.html#R78"><code>private void SetupItemSelectView()</code></a></td>
+<td style="text-align:right">7/17</td>
+<td style="text-align:right">41.18%</td>
+</tr>
+<tr>
+<td><a href="files/814efbfd4cec795a.html">Sekai.Core.VirtualLive.MCState</a></td>
+<td><a href="files/814efbfd4cec795a.html#R1524"><code>public void Uninit(bool exit = false)</code></a></td>
+<td style="text-align:right">44/110</td>
+<td style="text-align:right">40.00%</td>
+</tr>
+<tr>
+<td><a href="files/c2473c55d0a8b198.html">Sekai.Mysekai.HarvestPresenter</a></td>
+<td><a href="files/c2473c55d0a8b198.html#R1442"><code>private void OnAnimationEvent(MysekaiEventDataBase mysekaiEventDataBase)</code></a></td>
+<td style="text-align:right">95/239</td>
+<td style="text-align:right">39.75%</td>
+</tr>
+<tr>
+<td><a href="files/4378120c1e8f616f.html">Sekai.MusicMyListContent</a></td>
+<td><a href="files/4378120c1e8f616f.html#R60"><code>protected override void CreateItemDataList(CategoryTabType tabType)</code></a></td>
+<td style="text-align:right">26/66</td>
+<td style="text-align:right">39.39%</td>
+</tr>
+<tr>
+<td><a href="files/39b5666dbccd2928.html">Sekai.Live.FrictionFlickNote</a></td>
+<td><a href="files/39b5666dbccd2928.html#R90"><code>public override void Excute(MusicScoreInfo currentFrameInfo, float offsetTime)</code></a></td>
+<td style="text-align:right">14/36</td>
+<td style="text-align:right">38.89%</td>
+</tr>
+<tr>
+<td><a href="files/16e9db25d9f7a1cf.html">Sekai.Mysekai.MysekaiConvertFixtureSlotView</a></td>
+<td><a href="files/16e9db25d9f7a1cf.html#R15"><code>public void Dispose()</code></a></td>
+<td style="text-align:right">5/13</td>
+<td style="text-align:right">38.46%</td>
+</tr>
+<tr>
+<td><a href="files/84592a1864bde8a4.html">Sekai.Mysekai.MysekaiConvertFurnitureSlotStatusState</a></td>
+<td><a href="files/84592a1864bde8a4.html#R30"><code>public void Dispose()</code></a></td>
+<td style="text-align:right">21/55</td>
+<td style="text-align:right">38.18%</td>
+</tr>
+<tr>
+<td><a href="files/815436a966388ac2.html">Sekai.ScreenLayerPracticeCardSelect</a></td>
+<td><a href="files/815436a966388ac2.html#R931"><code>private void SetTabList()</code></a></td>
+<td style="text-align:right">58/154</td>
+<td style="text-align:right">37.66%</td>
+</tr>
+<tr>
+<td><a href="files/49448fd10aa9201b.html">Sekai.Mysekai.HUD.MysekaiGridController</a></td>
+<td><a href="files/49448fd10aa9201b.html#R76"><code>public void FillHidedFixtureGrid(SiteLayoutEditor siteLayoutEditor, MysekaiLayoutType layoutType)</code></a></td>
+<td style="text-align:right">6/16</td>
+<td style="text-align:right">37.50%</td>
+</tr>
+<tr>
+<td><a href="files/4378120c1e8f616f.html">Sekai.MusicMyListContent</a></td>
+<td><a href="files/4378120c1e8f616f.html#R187"><code>protected override void UpdateHighlightedCellData(CategoryTabType tabType)</code></a></td>
+<td style="text-align:right">61/163</td>
+<td style="text-align:right">37.42%</td>
+</tr>
+<tr>
+<td><a href="files/5b1eea5f8673470a.html">Sekai.Mysekai.HarvestSiteResourceManager</a></td>
+<td><a href="files/5b1eea5f8673470a.html#R62"><code>public UniTask Preload(CancellationToken ct)</code></a></td>
+<td style="text-align:right">13/35</td>
+<td style="text-align:right">37.14%</td>
+</tr>
+<tr>
+<td><a href="files/1b6ac97d5cecd817.html">Sekai.ImageCache.ImageLoaderOnServer</a></td>
+<td><a href="files/1b6ac97d5cecd817.html#R155"><code>private void OnError(ImageDownloadRequestParameter request, UnityWebRequestClient client)</code></a></td>
+<td style="text-align:right">41/111</td>
+<td style="text-align:right">36.94%</td>
+</tr>
+<tr>
+<td><a href="files/e6f3c13d0db03bdd.html">Sekai.MasterMusicVocalModel</a></td>
+<td><a href="files/e6f3c13d0db03bdd.html#R246"><code>private string GetVocalInfoStr()</code></a></td>
+<td style="text-align:right">175/475</td>
+<td style="text-align:right">36.84%</td>
+</tr>
+<tr>
+<td><a href="files/a712704b8084fe94.html">Sekai.ScreenLayerMultiLiveMusicShuffle</a></td>
+<td><a href="files/a712704b8084fe94.html#R1334"><code>private IEnumerator Shuffle()</code></a></td>
+<td style="text-align:right">7/19</td>
+<td style="text-align:right">36.84%</td>
+</tr>
+<tr>
+<td><a href="files/0fc058e4ae768ada.html">Sekai.SuperVirtualLive.MultiplayControllerBase</a></td>
+<td><a href="files/0fc058e4ae768ada.html#R549"><code>protected IEnumerator Rejoin()</code></a></td>
+<td style="text-align:right">7/19</td>
+<td style="text-align:right">36.84%</td>
+</tr>
+<tr>
+<td><a href="files/c47fa8e8397054a8.html">Sekai.TalkWindow</a></td>
+<td><a href="files/c47fa8e8397054a8.html#R787"><code>private IEnumerator ShowWords(bool startFirst = true)</code></a></td>
+<td style="text-align:right">7/19</td>
+<td style="text-align:right">36.84%</td>
+</tr>
+<tr>
+<td><a href="files/37db16a8af279c97.html">Sekai.Mysekai.MysekaiMenuUIContent</a></td>
+<td><a href="files/37db16a8af279c97.html#R883"><code>public void Setup(MysekaiMenuUIContent.ContentData contentData)</code></a></td>
+<td style="text-align:right">65/179</td>
+<td style="text-align:right">36.31%</td>
+</tr>
+<tr>
+<td><a href="files/370ad333ec6ca7f8.html">Sekai.CrystalShop.Data.MysekaiFixtureShopItemData</a></td>
+<td><a href="files/370ad333ec6ca7f8.html#R539"><code>private static List&lt;UserShopItemData&gt; FilterFixtureItems(IEnumerable&lt;UserShopItemData&gt; allItems)</code></a></td>
+<td style="text-align:right">106/298</td>
+<td style="text-align:right">35.57%</td>
+</tr>
+<tr>
+<td><a href="files/d81b66ed12601990.html">Sekai.Core.VirtualLive.FarAvatarGroup</a></td>
+<td><a href="files/d81b66ed12601990.html#R591"><code>public Transform Relayout(Vector3 position, Vector3 centerPosition, int index)</code></a></td>
+<td style="text-align:right">86/244</td>
+<td style="text-align:right">35.25%</td>
+</tr>
+<tr>
+<td><a href="files/9632db61f095c7cb.html">Sekai.Live.HiddenConnectionNote</a></td>
+<td><a href="files/9632db61f095c7cb.html#R47"><code>public override void Excute(MusicScoreInfo currentFrameInfo, float offsetTime)</code></a></td>
+<td style="text-align:right">18/52</td>
+<td style="text-align:right">34.62%</td>
+</tr>
+<tr>
+<td><a href="files/0641a8b3c8ca0f71.html">Sekai.ScreenLayerMultiRoomSelect</a></td>
+<td><a href="files/0641a8b3c8ca0f71.html#R465"><code>protected override void OnMatchingFailed(ErrorReason errorReason)</code></a></td>
+<td style="text-align:right">32/94</td>
+<td style="text-align:right">34.04%</td>
+</tr>
+<tr>
+<td><a href="files/c0c6600f93a14517.html">Sekai.AreaExpUnitCell</a></td>
+<td><a href="files/c0c6600f93a14517.html#R13"><code>private IEnumerator AbsoluteExpCore(Action onFinished)</code></a></td>
+<td style="text-align:right">7/21</td>
+<td style="text-align:right">33.33%</td>
+</tr>
+<tr>
+<td><a href="files/1b6ac97d5cecd817.html">Sekai.ImageCache.ImageLoaderOnServer</a></td>
+<td><a href="files/1b6ac97d5cecd817.html#R18"><code>public ImageLoaderOnServer(string assetName, IRegisterHandler register)</code></a></td>
+<td style="text-align:right">2/6</td>
+<td style="text-align:right">33.33%</td>
+</tr>
+<tr>
+<td><a href="files/3c99542f3e5cd239.html">Sekai.RecollectionGachaWishListCell</a></td>
+<td><a href="files/3c99542f3e5cd239.html#R31"><code>public void SetObtainedLabel(bool active)</code></a></td>
+<td style="text-align:right">3/9</td>
+<td style="text-align:right">33.33%</td>
+</tr>
+<tr>
+<td><a href="files/3c99542f3e5cd239.html">Sekai.RecollectionGachaWishListCell</a></td>
+<td><a href="files/3c99542f3e5cd239.html#R41"><code>public void SetSelectedLabel(bool active)</code></a></td>
+<td style="text-align:right">3/9</td>
+<td style="text-align:right">33.33%</td>
+</tr>
+<tr>
+<td><a href="files/3c99542f3e5cd239.html">Sekai.RecollectionGachaWishListCell</a></td>
+<td><a href="files/3c99542f3e5cd239.html#R51"><code>public void SetSelecting(bool active)</code></a></td>
+<td style="text-align:right">3/9</td>
+<td style="text-align:right">33.33%</td>
+</tr>
+<tr>
+<td><a href="files/3c99542f3e5cd239.html">Sekai.RecollectionGachaWishListCell</a></td>
+<td><a href="files/3c99542f3e5cd239.html#R61"><code>public void SetThumbnailCover(bool active)</code></a></td>
+<td style="text-align:right">3/9</td>
+<td style="text-align:right">33.33%</td>
+</tr>
+<tr>
+<td><a href="files/888be5651610459a.html">Sekai.ResourceBoxDetail</a></td>
+<td><a href="files/888be5651610459a.html#R20"><code>public void CostumeSetup()</code></a></td>
+<td style="text-align:right">15/45</td>
+<td style="text-align:right">33.33%</td>
+</tr>
+<tr>
+<td><a href="files/9d206e7a654dd7ce.html">Sekai.ScenarioPlayer</a></td>
+<td><a href="files/9d206e7a654dd7ce.html#R887"><code>private IEnumerator CharacterMoveToCoroutine(int characterId, ScenarioCharacterLayout.Side targetSide, float offsetX, float duration, Action onFinished)</code></a></td>
+<td style="text-align:right">7/21</td>
+<td style="text-align:right">33.33%</td>
+</tr>
+<tr>
+<td><a href="files/9d206e7a654dd7ce.html">Sekai.ScenarioPlayer</a></td>
+<td><a href="files/9d206e7a654dd7ce.html#R1425"><code>private IEnumerator CreateFirstLayoutCoroutine(Action onFinished)</code></a></td>
+<td style="text-align:right">7/21</td>
+<td style="text-align:right">33.33%</td>
+</tr>
+<tr>
+<td><a href="files/a712704b8084fe94.html">Sekai.ScreenLayerMultiLiveMusicShuffle</a></td>
+<td><a href="files/a712704b8084fe94.html#R1032"><code>private IEnumerator PlayerSelectMusic(string userId, int musicId)</code></a></td>
+<td style="text-align:right">7/21</td>
+<td style="text-align:right">33.33%</td>
+</tr>
+<tr>
+<td><a href="files/117b55aa644a6d07.html">Sekai.EventMissionCell</a></td>
+<td><a href="files/117b55aa644a6d07.html#R36"><code>public void Setup(EventMissionCellViewData viewData)</code></a></td>
+<td style="text-align:right">24/74</td>
+<td style="text-align:right">32.43%</td>
+</tr>
+<tr>
+<td><a href="files/3e65d8e1da2740ee.html">Sekai.CachedMaserDataAll</a></td>
+<td><a href="files/3e65d8e1da2740ee.html#R1346"><code>public void Create(SuiteMaster masterDataAll)</code></a></td>
+<td style="text-align:right">4801/15039</td>
+<td style="text-align:right">31.92%</td>
+</tr>
+<tr>
+<td><a href="files/5b1eea5f8673470a.html">Sekai.Mysekai.HarvestSiteResourceManager</a></td>
+<td><a href="files/5b1eea5f8673470a.html#R85"><code>public UniTask TryLoad(int siteId, CancellationToken ct)</code></a></td>
+<td style="text-align:right">9/29</td>
+<td style="text-align:right">31.03%</td>
+</tr>
+<tr>
+<td><a href="files/cb3fcc37f20350a0.html">Sekai.ActionSetController</a></td>
+<td><a href="files/cb3fcc37f20350a0.html#R856"><code>public IEnumerator LoadActionSetAndCharacters(Action onError, Dictionary&lt;string, CharacterCacheData&gt; characterCacheMap, HashSet&lt;string&gt; destroyMobNames)</code></a></td>
+<td style="text-align:right">7/23</td>
+<td style="text-align:right">30.43%</td>
+</tr>
+<tr>
+<td><a href="files/cb3fcc37f20350a0.html">Sekai.ActionSetController</a></td>
+<td><a href="files/cb3fcc37f20350a0.html#R871"><code>public IEnumerator LoadActionSetAndCharactersAsync(Action onError, Dictionary&lt;string, CharacterCacheData&gt; characterCacheMap, HashSet&lt;string&gt; destroyMobNames)</code></a></td>
+<td style="text-align:right">7/23</td>
+<td style="text-align:right">30.43%</td>
+</tr>
+<tr>
+<td><a href="files/f9eff614a41f8f79.html">Sekai.Core.VirtualLive.MusicVideoManager</a></td>
+<td><a href="files/f9eff614a41f8f79.html#R1647"><code>public void Load()</code></a></td>
+<td style="text-align:right">163/537</td>
+<td style="text-align:right">30.35%</td>
+</tr>
+<tr>
+<td><a href="files/40530d0f04d3da53.html">Sekai.Mysekai.MysekaiSiteView</a></td>
+<td><a href="files/40530d0f04d3da53.html#R470"><code>public IEnumerable&lt;FixtureController&gt; GetFixturesWithoutByType(MysekaiFixtureHandleType type)</code></a></td>
+<td style="text-align:right">6/20</td>
+<td style="text-align:right">30.00%</td>
+</tr>
+<tr>
+<td><a href="files/a57f74ecb9bf15e5.html">Sekai.ScreenLayerMission</a></td>
+<td><a href="files/a57f74ecb9bf15e5.html#R89"><code>private void CheckData()</code></a></td>
+<td style="text-align:right">215/717</td>
+<td style="text-align:right">29.99%</td>
+</tr>
+<tr>
+<td><a href="files/9d206e7a654dd7ce.html">Sekai.ScenarioPlayer</a></td>
+<td><a href="files/9d206e7a654dd7ce.html#R191"><code>private void AppearCharacter(int characterId, ScenarioCharacterLayout.Side appearSide, float offsetX, Action onFinished)</code></a></td>
+<td style="text-align:right">23/77</td>
+<td style="text-align:right">29.87%</td>
+</tr>
+<tr>
+<td><a href="files/39124c16d00bb858.html">Sekai.Live.LongNote</a></td>
+<td><a href="files/39124c16d00bb858.html#R1047"><code>protected override void set_State(NoteState value)</code></a></td>
+<td style="text-align:right">16/54</td>
+<td style="text-align:right">29.63%</td>
+</tr>
+<tr>
+<td><a href="files/49448fd10aa9201b.html">Sekai.Mysekai.HUD.MysekaiGridController</a></td>
+<td><a href="files/49448fd10aa9201b.html#R202"><code>public void SetFocus(SiteLayoutEditor siteLayoutEditor, MysekaiLayoutType layoutType, bool canPlaceFixture)</code></a></td>
+<td style="text-align:right">5/17</td>
+<td style="text-align:right">29.41%</td>
+</tr>
+<tr>
+<td><a href="files/0fc1c1f7daa70de4.html">Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter</a></td>
+<td><a href="files/0fc1c1f7daa70de4.html#R145"><code>public UniTask HidePhotoSaveAnimationAsync(CancellationToken ct)</code></a></td>
+<td style="text-align:right">8/28</td>
+<td style="text-align:right">28.57%</td>
+</tr>
+<tr>
+<td><a href="files/bfa4099283517967.html">Sekai.VirtualLivePenlightSelector</a></td>
+<td><a href="files/bfa4099283517967.html#R1415"><code>public void OpenUnitSelector(bool isClickedUnitButton = false)</code></a></td>
+<td style="text-align:right">94/332</td>
+<td style="text-align:right">28.31%</td>
+</tr>
+<tr>
+<td><a href="files/20dae9dbad4da142.html">Sekai.MultiLiveFinalConfirmationPlayerCell</a></td>
+<td><a href="files/20dae9dbad4da142.html#R189"><code>public override void SetupReady(bool isReady)</code></a></td>
+<td style="text-align:right">6/22</td>
+<td style="text-align:right">27.27%</td>
+</tr>
+<tr>
+<td><a href="files/0fc1c1f7daa70de4.html">Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter</a></td>
+<td><a href="files/0fc1c1f7daa70de4.html#R261"><code>private void OnPhotoShot(Texture2D texture)</code></a></td>
+<td style="text-align:right">3/11</td>
+<td style="text-align:right">27.27%</td>
+</tr>
+<tr>
+<td><a href="files/cd40f3897cbc0d00.html">Sekai.UI.BoostRecoveryDialog</a></td>
+<td><a href="files/cd40f3897cbc0d00.html#R460"><code>private void OnClickOk()</code></a></td>
+<td style="text-align:right">54/200</td>
+<td style="text-align:right">27.00%</td>
+</tr>
+<tr>
+<td><a href="files/20dae9dbad4da142.html">Sekai.MultiLiveFinalConfirmationPlayerCell</a></td>
+<td><a href="files/20dae9dbad4da142.html#R229"><code>public override void ShowReady()</code></a></td>
+<td style="text-align:right">8/30</td>
+<td style="text-align:right">26.67%</td>
+</tr>
+<tr>
+<td><a href="files/fd3d472636e5e667.html">Sekai.Mysekai.HomeSiteController</a></td>
+<td><a href="files/fd3d472636e5e667.html#R206"><code>public UniTask ExecuteNPCRandomFixtureAction()</code></a></td>
+<td style="text-align:right">8/30</td>
+<td style="text-align:right">26.67%</td>
+</tr>
+<tr>
+<td><a href="files/531efe1e4e2044f1.html">Sekai.Mysekai.MysekaiBGMRecordPlayer</a></td>
+<td><a href="files/531efe1e4e2044f1.html#R177"><code>public UniTask SlideInAsync()</code></a></td>
+<td style="text-align:right">8/30</td>
+<td style="text-align:right">26.67%</td>
+</tr>
+<tr>
+<td><a href="files/c0c6600f93a14517.html">Sekai.AreaExpUnitCell</a></td>
+<td><a href="files/c0c6600f93a14517.html#R45"><code>private IEnumerator AnimateGauge()</code></a></td>
+<td style="text-align:right">5/19</td>
+<td style="text-align:right">26.32%</td>
+</tr>
+<tr>
+<td><a href="files/d62165e5321d42e1.html">Sekai.ModelRenderStudioBase</a></td>
+<td><a href="files/d62165e5321d42e1.html#R262"><code>protected virtual IEnumerator UnloadModel()</code></a></td>
+<td style="text-align:right">5/19</td>
+<td style="text-align:right">26.32%</td>
+</tr>
+<tr>
+<td><a href="files/d62165e5321d42e1.html">Sekai.ModelRenderStudioBase</a></td>
+<td><a href="files/d62165e5321d42e1.html#R71"><code>public virtual IEnumerator Destroy()</code></a></td>
+<td style="text-align:right">5/19</td>
+<td style="text-align:right">26.32%</td>
+</tr>
+<tr>
+<td><a href="files/49448fd10aa9201b.html">Sekai.Mysekai.HUD.MysekaiGridController</a></td>
+<td><a href="files/49448fd10aa9201b.html#R275"><code>public void SetHide()</code></a></td>
+<td style="text-align:right">5/19</td>
+<td style="text-align:right">26.32%</td>
+</tr>
+<tr>
+<td><a href="files/42c3b56df678ccc1.html">Sekai.Mysekai.MysekaiUniqueID</a></td>
+<td><a href="files/42c3b56df678ccc1.html#R8"><code>static MysekaiUniqueID()</code></a></td>
+<td style="text-align:right">5/19</td>
+<td style="text-align:right">26.32%</td>
+</tr>
+<tr>
+<td><a href="files/6a045e582c475e73.html">Sekai.Result.ScreenLayerMultiLiveResult</a></td>
+<td><a href="files/6a045e582c475e73.html#R1906"><code>private IEnumerator ShowResultLoadingMessage()</code></a></td>
+<td style="text-align:right">5/19</td>
+<td style="text-align:right">26.32%</td>
+</tr>
+<tr>
+<td><a href="files/9d206e7a654dd7ce.html">Sekai.ScenarioPlayer</a></td>
+<td><a href="files/9d206e7a654dd7ce.html#R870"><code>public void CharacterMoveTo(int characterId, ScenarioCharacterLayout.Side targetSide, float offsetX, float duration, Action onFinished)</code></a></td>
+<td style="text-align:right">5/19</td>
+<td style="text-align:right">26.32%</td>
+</tr>
+<tr>
+<td><a href="files/9d206e7a654dd7ce.html">Sekai.ScenarioPlayer</a></td>
+<td><a href="files/9d206e7a654dd7ce.html#R1408"><code>public void CreateFirstLayout(Action onFinished)</code></a></td>
+<td style="text-align:right">5/19</td>
+<td style="text-align:right">26.32%</td>
+</tr>
+<tr>
+<td><a href="files/214d23c998e22684.html">Sekai.ScreenLayerBonds</a></td>
+<td><a href="files/214d23c998e22684.html#R434"><code>private IEnumerator SetupLive2DAsync(int mainId, int partnerId)</code></a></td>
+<td style="text-align:right">5/19</td>
+<td style="text-align:right">26.32%</td>
+</tr>
+<tr>
+<td><a href="files/4ed4142c654b6057.html">Sekai.Mysekai.JoinMysekaiActionState</a></td>
+<td><a href="files/4ed4142c654b6057.html#R188"><code>public UniTask OnJoinMysekaiActionCore(CancellationToken token)</code></a></td>
+<td style="text-align:right">6/24</td>
+<td style="text-align:right">25.00%</td>
+</tr>
+<tr>
+<td><a href="files/9e7b1c48c3c91fd6.html">Sekai.TapEffectView</a></td>
+<td><a href="files/9e7b1c48c3c91fd6.html#R75"><code>private void Connection()</code></a></td>
+<td style="text-align:right">11/45</td>
+<td style="text-align:right">24.44%</td>
+</tr>
+<tr>
+<td><a href="files/9e7b1c48c3c91fd6.html">Sekai.TapEffectView</a></td>
+<td><a href="files/9e7b1c48c3c91fd6.html#R488"><code>private void Friction()</code></a></td>
+<td style="text-align:right">11/45</td>
+<td style="text-align:right">24.44%</td>
+</tr>
+<tr>
+<td><a href="files/2777370f29f46059.html">Sekai.ScreenLayerFreeLiveMusicSelect</a></td>
+<td><a href="files/2777370f29f46059.html#R795"><code>private void SetupCellPhone()</code></a></td>
+<td style="text-align:right">25/103</td>
+<td style="text-align:right">24.27%</td>
+</tr>
+<tr>
+<td><a href="files/cea0f69cd2e1b6f4.html">Sekai.MultiLiveResultMemberScoreDetailPlayerCell</a></td>
+<td><a href="files/cea0f69cd2e1b6f4.html#R24"><code>private void FriendButtonProcessAsync(long targetUserId)</code></a></td>
+<td style="text-align:right">7/29</td>
+<td style="text-align:right">24.14%</td>
+</tr>
+<tr>
+<td><a href="files/08c4097d884e1044.html">Sekai.Mysekai.MysekaiConvertFurniturePresenter</a></td>
+<td><a href="files/08c4097d884e1044.html#R378"><code>private void OnSelectedSlot(MysekaiConvertFurnitureSlotModel slotModel)</code></a></td>
+<td style="text-align:right">17/71</td>
+<td style="text-align:right">23.94%</td>
+</tr>
+<tr>
+<td><a href="files/c0c6600f93a14517.html">Sekai.AreaExpUnitCell</a></td>
+<td><a href="files/c0c6600f93a14517.html#R209"><code>private IEnumerator PlayCore(Action onFinished)</code></a></td>
+<td style="text-align:right">5/21</td>
+<td style="text-align:right">23.81%</td>
+</tr>
+<tr>
+<td><a href="files/be228a69f94dd6bc.html">Sekai.Live2D.Live2DMotionLoader</a></td>
+<td><a href="files/be228a69f94dd6bc.html#R310"><code>public IEnumerator LoadAssetBundleSimpleAsync(string assetBundleName)</code></a></td>
+<td style="text-align:right">5/21</td>
+<td style="text-align:right">23.81%</td>
+</tr>
+<tr>
+<td><a href="files/be228a69f94dd6bc.html">Sekai.Live2D.Live2DMotionLoader</a></td>
+<td><a href="files/be228a69f94dd6bc.html#R405"><code>public IEnumerator LoadResourceAsync(string resourcePath)</code></a></td>
+<td style="text-align:right">5/21</td>
+<td style="text-align:right">23.81%</td>
+</tr>
+<tr>
+<td><a href="files/a8e057cf131a6af6.html">Sekai.Mysekai.HUD.MysekaiGridManager</a></td>
+<td><a href="files/a8e057cf131a6af6.html#R370"><code>public void OnReceivedLayoutEdit(MysekaiEventDataBase obj)</code></a></td>
+<td style="text-align:right">10/42</td>
+<td style="text-align:right">23.81%</td>
+</tr>
+<tr>
+<td><a href="files/84592a1864bde8a4.html">Sekai.Mysekai.MysekaiConvertFurnitureSlotStatusState</a></td>
+<td><a href="files/84592a1864bde8a4.html#R177"><code>public UniTask PlayConvertStartAsync(int slotId)</code></a></td>
+<td style="text-align:right">5/21</td>
+<td style="text-align:right">23.81%</td>
+</tr>
+<tr>
+<td><a href="files/84592a1864bde8a4.html">Sekai.Mysekai.MysekaiConvertFurnitureSlotStatusState</a></td>
+<td><a href="files/84592a1864bde8a4.html#R193"><code>public UniTask PlayShortenAsync(int slotId, float currentProgress)</code></a></td>
+<td style="text-align:right">5/21</td>
+<td style="text-align:right">23.81%</td>
+</tr>
+<tr>
+<td><a href="files/84592a1864bde8a4.html">Sekai.Mysekai.MysekaiConvertFurnitureSlotStatusState</a></td>
+<td><a href="files/84592a1864bde8a4.html#R209"><code>public UniTask PlaySlotReceiveAsync(int slotId, float fromProgress, float toProgress)</code></a></td>
+<td style="text-align:right">5/21</td>
+<td style="text-align:right">23.81%</td>
+</tr>
+<tr>
+<td><a href="files/2127a7465dc76cc7.html">Sekai.ScreenLayerHome</a></td>
+<td><a href="files/2127a7465dc76cc7.html#R310"><code>private IEnumerator ChangeScreen(MenuScreenType targetScreenType, object commonValue)</code></a></td>
+<td style="text-align:right">5/21</td>
+<td style="text-align:right">23.81%</td>
+</tr>
+<tr>
+<td><a href="files/c47fa8e8397054a8.html">Sekai.TalkWindow</a></td>
+<td><a href="files/c47fa8e8397054a8.html#R438"><code>private void PlayWords(bool startFirst = true)</code></a></td>
+<td style="text-align:right">5/21</td>
+<td style="text-align:right">23.81%</td>
+</tr>
+<tr>
+<td><a href="files/cb3fcc37f20350a0.html">Sekai.ActionSetController</a></td>
+<td><a href="files/cb3fcc37f20350a0.html#R1080"><code>public void PlayPlan(int areaId, int mapStartHour, int mapStartMinute, ActionSetController.ActionSetPlanPlayMode planPlayMode)</code></a></td>
+<td style="text-align:right">452/1914</td>
+<td style="text-align:right">23.62%</td>
+</tr>
+<tr>
+<td><a href="files/531efe1e4e2044f1.html">Sekai.Mysekai.MysekaiBGMRecordPlayer</a></td>
+<td><a href="files/531efe1e4e2044f1.html#R81"><code>public UniTask PlayRecordAsync(CancellationToken token)</code></a></td>
+<td style="text-align:right">8/34</td>
+<td style="text-align:right">23.53%</td>
+</tr>
+<tr>
+<td><a href="files/531efe1e4e2044f1.html">Sekai.Mysekai.MysekaiBGMRecordPlayer</a></td>
+<td><a href="files/531efe1e4e2044f1.html#R198"><code>public UniTask SlideOutAsync(CancellationToken token)</code></a></td>
+<td style="text-align:right">8/34</td>
+<td style="text-align:right">23.53%</td>
+</tr>
+<tr>
+<td><a href="files/531efe1e4e2044f1.html">Sekai.Mysekai.MysekaiBGMRecordPlayer</a></td>
+<td><a href="files/531efe1e4e2044f1.html#R221"><code>public UniTask StopRecordAsync(CancellationToken token)</code></a></td>
+<td style="text-align:right">8/34</td>
+<td style="text-align:right">23.53%</td>
+</tr>
+<tr>
+<td><a href="files/2b2cf726d1c4bccb.html">Sekai.Mysekai.SceneMysekai</a></td>
+<td><a href="files/2b2cf726d1c4bccb.html#R120"><code>private void Dispose()</code></a></td>
+<td style="text-align:right">42/180</td>
+<td style="text-align:right">23.33%</td>
+</tr>
+<tr>
+<td><a href="files/44ab039219abc128.html">Sekai.Result.State.SoloEventResultState</a></td>
+<td><a href="files/44ab039219abc128.html#R54"><code>protected override UniTaskVoid OnFinishStartAnimationAsync()</code></a></td>
+<td style="text-align:right">9/39</td>
+<td style="text-align:right">23.08%</td>
+</tr>
+<tr>
+<td><a href="files/25dc03c409bee0d5.html">Sekai.Mysekai.Timeline.NPCFixtureTimelineController</a></td>
+<td><a href="files/25dc03c409bee0d5.html#R2548"><code>public UniTask SetupWithoutNPCAsync(string timelineAssetBundleName, string timelineFileName, FixtureController fixture, Action onEndCallback, CancellationToken ct)</code></a></td>
+<td style="text-align:right">10/44</td>
+<td style="text-align:right">22.73%</td>
+</tr>
+<tr>
+<td><a href="files/08c4097d884e1044.html">Sekai.Mysekai.MysekaiConvertFurniturePresenter</a></td>
+<td><a href="files/08c4097d884e1044.html#R258"><code>private UniTask ConvertStartProcessAsync(int convertSlotId, IMysekaiConvertItemModel convertItemModel)</code></a></td>
+<td style="text-align:right">7/31</td>
+<td style="text-align:right">22.58%</td>
+</tr>
+<tr>
+<td><a href="files/2f64c9a0e8e3a2d0.html">Sekai.Mysekai.MysekaiSelectFrameView</a></td>
+<td><a href="files/2f64c9a0e8e3a2d0.html#R295"><code>public UniTask SetupAsync(AssetBundleLoader assetBundleLoader, Action&lt;int, string&gt; onSavePhoto)</code></a></td>
+<td style="text-align:right">7/31</td>
+<td style="text-align:right">22.58%</td>
+</tr>
+<tr>
+<td><a href="files/de82e27bad9f05f1.html">Sekai.Result.State.SoloItemRewardState</a></td>
+<td><a href="files/de82e27bad9f05f1.html#R53"><code>protected override UniTaskVoid OnFinishStartAnimationAsync()</code></a></td>
+<td style="text-align:right">7/31</td>
+<td style="text-align:right">22.58%</td>
+</tr>
+<tr>
+<td><a href="files/aa63ccc230589e1e.html">Sekai.Result.State.SoloExpRewardState</a></td>
+<td><a href="files/aa63ccc230589e1e.html#R46"><code>protected override UniTaskVoid OnFinishStartAnimationAsync()</code></a></td>
+<td style="text-align:right">8/36</td>
+<td style="text-align:right">22.22%</td>
+</tr>
+<tr>
+<td><a href="files/2367bb86a659b79c.html">Sekai.Result.State.SoloScoreSummaryState</a></td>
+<td><a href="files/2367bb86a659b79c.html#R60"><code>protected override UniTaskVoid OnFinishStartAnimationAsync()</code></a></td>
+<td style="text-align:right">5/23</td>
+<td style="text-align:right">21.74%</td>
+</tr>
+<tr>
+<td><a href="files/bfa4099283517967.html">Sekai.VirtualLivePenlightSelector</a></td>
+<td><a href="files/bfa4099283517967.html#R1559"><code>protected override void RefreshList()</code></a></td>
+<td style="text-align:right">5/23</td>
+<td style="text-align:right">21.74%</td>
+</tr>
+<tr>
+<td><a href="files/9d206e7a654dd7ce.html">Sekai.ScenarioPlayer</a></td>
+<td><a href="files/9d206e7a654dd7ce.html#R1951"><code>private ScenarioCharacterTransformData GetScenarioCharacterTransformData(ScenarioCharacterLayout.Side side, float offsetX)</code></a></td>
+<td style="text-align:right">13/61</td>
+<td style="text-align:right">21.31%</td>
+</tr>
+<tr>
+<td><a href="files/08c4097d884e1044.html">Sekai.Mysekai.MysekaiConvertFurniturePresenter</a></td>
+<td><a href="files/08c4097d884e1044.html#R590"><code>private UniTask ShortenSlotProcessAsync(MysekaiConvertFurnitureSlotModel slotModel)</code></a></td>
+<td style="text-align:right">7/33</td>
+<td style="text-align:right">21.21%</td>
+</tr>
+<tr>
+<td><a href="files/0fc1c1f7daa70de4.html">Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter</a></td>
+<td><a href="files/0fc1c1f7daa70de4.html#R164"><code>public UniTask InitializeAsync(Action&lt;int&gt; onSelectAvatarMotion, Action onShowSelectPhotoEffectDialog, Action&lt;float&gt; onAdjustDof, Action&lt;int, string&gt; onSavePhoto)</code></a></td>
+<td style="text-align:right">7/33</td>
+<td style="text-align:right">21.21%</td>
+</tr>
+<tr>
+<td><a href="files/dea413be0e6c1eb8.html">Sekai.FriendInvitingNoticeState</a></td>
+<td><a href="files/dea413be0e6c1eb8.html#R292"><code>private void OnRequestApproveOrRejectAnime(CancellationToken cancelToken, int index, bool approve, bool viewOnly = false)</code></a></td>
+<td style="text-align:right">15/71</td>
+<td style="text-align:right">21.13%</td>
+</tr>
+<tr>
+<td><a href="files/0b3797741beeab40.html">Sekai.Result.State.SoloScoreDetailState</a></td>
+<td><a href="files/0b3797741beeab40.html#R49"><code>protected override UniTaskVoid OnFinishStartAnimationAsync()</code></a></td>
+<td style="text-align:right">8/38</td>
+<td style="text-align:right">21.05%</td>
+</tr>
+<tr>
+<td><a href="files/9e7b1c48c3c91fd6.html">Sekai.TapEffectView</a></td>
+<td><a href="files/9e7b1c48c3c91fd6.html#R451"><code>private void FlickSlash()</code></a></td>
+<td style="text-align:right">11/53</td>
+<td style="text-align:right">20.75%</td>
+</tr>
+<tr>
+<td><a href="files/8a2b36f178f493db.html">Sekai.UserDataManager</a></td>
+<td><a href="files/8a2b36f178f493db.html#R6314"><code>public void UpdateAll(SuiteUser updateData, bool isMysekaiForceReloadEnabled = true)</code></a></td>
+<td style="text-align:right">259/1293</td>
+<td style="text-align:right">20.03%</td>
+</tr>
+</tbody>
+</table>
+</article></main><script src="../../viewer.js"></script></html>
