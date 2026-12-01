@@ -214,7 +214,7 @@ class EventRankingPage
         if (x19 == 0) goto B20;
         if (x8 == 0) goto B20;
         // cmp w9, w10
-        if (ArmCondition.LO) goto B19;
+        if (ArmCondition.LO) goto B32;
         goto B22;
 
     B28:
@@ -228,7 +228,7 @@ class EventRankingPage
         if (ArmCondition.HS) goto B22;
         if (x0 == 0) goto B20;
 
-    B19:
+    B32:
         _ = EventRankingPageViewModel.ShouldShowOwnFrame;
         TailCall(Sekai.EventRanking.EventRankingCell.Setup);
 
@@ -253,7 +253,28 @@ class EventRankingPage
         if (ArmCondition.LO) goto B13;
         // cmp x8, x1
         if (ArmCondition.NE) goto B13;
-        TailCall(Sekai.EventRanking.EventRankingCell.SetReferenceTween);
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (w8 == 0) goto B21;
+
+    B18:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B22;
+
+    B19:
+        return;
+
+    B20:
+        UnresolvedCall();
+        if (w8 != 0) goto B18;
+
+    B21:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B19;
+
+    B22:
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.UIPartsCardThumbnail.SetReferenceTween);
 
     B13:
         UnresolvedCall();
@@ -826,7 +847,7 @@ class EventRankingPage
 
     public void SetupTween()
     {
-        // Generated implementations: 1, 136 bytes total.
+        // Generated implementations: 1, 140 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

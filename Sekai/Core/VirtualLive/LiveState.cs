@@ -3453,6 +3453,7 @@ class LiveState
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B234;
@@ -3482,13 +3483,13 @@ class LiveState
         if (x8 == 0) goto B234;
 
     B247:
-        if ((w9 & (1UL << 0)) != 0) goto B248;
+        if ((w9 & (1UL << 0)) != 0) goto B311;
         if (x0 == 0) goto B234;
         Core.VirtualLive.LivePerformanceData.GetPerformanceArray(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B234;
 
-    B248:
+    B311:
 
     B18:
         if (x8 == 0) goto B234;
@@ -3510,9 +3511,14 @@ class LiveState
         System.String.EndsWith(/* … */);
         if (w0 == 0) goto B39;
         if (x8 == 0) goto B234;
-        if (x9 == 0) goto B234;
+        if (w9 != 0) goto B315;
+        UnresolvedCall();
+
+    B315:
+        VirtualLiveUtility.GetMusicVideoDataId(/* … */);
         if (x8 == 0) goto B234;
-        if (w9 == 0) goto B259;
+        if (x8 == 0) goto B234;
+        if (w9 == 0) goto B318;
         AssetBundleNames.GetVirtualLiveTimelinelName(/* … */);
         if (w9 == 0) goto B260;
 
@@ -3573,7 +3579,7 @@ class LiveState
         if (x8 != 0) goto B18;
         goto B234;
 
-    B259:
+    B318:
         UnresolvedCall();
         AssetBundleNames.GetVirtualLiveTimelinelName(/* … */);
         if (w9 != 0) goto B252;

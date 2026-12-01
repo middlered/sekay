@@ -138,6 +138,13 @@ class NormalCameraState
 
     private bool IsInheritCameraSetting()
     {
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        // cmp w8, #0x15
+        if (ArmCondition.NE) goto B12;
+        return Result();
+
+    B12:
         _ = Mysekai.Site.SiteManager.Instance;
         if (x0 == 0) goto B7;
         // cmp w8, #1
@@ -194,7 +201,7 @@ class NormalCameraState
     public void OnEnter()
     {
         // Generated implementations: 1, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -202,24 +209,16 @@ class NormalCameraState
         UnresolvedCall();
         UnresolvedCall();
 
-    B36:
+    B37:
         UnresolvedCall();
-        CallConstructor<Mysekai.NormalCameraState.<>c__DisplayClass13_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B28;
         UnresolvedCall();
         if (x9 == 0) goto B28;
         if (x8 == 0) goto B28;
         if (x9 == 0) goto B28;
-        _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B28;
-        // cmp w8, #1
-        if (ArmCondition.HI) goto B18;
-        _ = Mysekai.Site.SiteManager.Instance;
-        if (x0 == 0) goto B28;
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B31;
-
-    B10:
+        Mysekai.NormalCameraState.IsInheritCameraSetting(/* … */);
+        if (w0 == 0) goto B31;
         _ = Mysekai.Site.SiteManager.Instance;
         if (x0 == 0) goto B28;
         Mysekai.Site.SiteManager.GetCurrentSiteId(/* … */);
@@ -237,12 +236,6 @@ class NormalCameraState
         CallConstructor<System.Action>(/* … */);
         Mysekai.FieldCameraStateBase.DoTweenCameraSetting(/* … */);
         goto B26;
-
-    B18:
-        if (x8 == 0) goto B28;
-        if (x8 == 0) goto B28;
-        // cmp w8, #0x11
-        if (ArmCondition.NE) goto B10;
 
     B31:
         if ((w8 & (1UL << 0)) != 0) goto B33;
@@ -501,24 +494,31 @@ class NormalCameraState
         if (x8 == 0) goto B40;
         if (x9 == 0) goto B40;
         // cmp w9, #0xa
-        if (ArmCondition.GT) goto B44;
-        // cmp w9, #5
-        if (ArmCondition.GT) goto B51;
-        // cmp w10, #2
-        if (ArmCondition.HS) goto B57;
-        if (x8 == 0) goto B40;
-        if (x9 == 0) goto B40;
-        goto B38;
-
-    B44:
+        if (ArmCondition.LE) goto B42;
         // cmp w9, #0x11
-        if (ArmCondition.GT) goto B56;
+        if (ArmCondition.GT) goto B65;
         // cmp w9, #0xb
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.EQ) goto B73;
         // cmp w9, #0x10
         if (ArmCondition.EQ) goto B25;
         // cmp w9, #0x11
         if (ArmCondition.NE) goto B38;
+        if (x9 == 0) goto B40;
+        if (x8 == 0) goto B40;
+        goto B38;
+
+    B42:
+        // cmp w9, #5
+        if (ArmCondition.GT) goto B51;
+        // cmp w10, #2
+        if (ArmCondition.HS) goto B69;
+        if (x8 == 0) goto B40;
+        if (x9 == 0) goto B40;
+        goto B38;
+
+    B65:
+        // cmp w10, #2
+        if (ArmCondition.HS) goto B71;
         if (x9 == 0) goto B40;
         if (x8 == 0) goto B40;
         goto B38;
@@ -532,16 +532,16 @@ class NormalCameraState
         if (x9 == 0) goto B40;
         goto B58;
 
-    B56:
-        // cmp w9, #2
-        if (ArmCondition.HS) goto B38;
-        if (x9 == 0) goto B40;
-        if (x8 == 0) goto B40;
+    B69:
+        // cmp w9, #5
+        if (ArmCondition.EQ) goto B12;
         goto B38;
 
-    B57:
-        // cmp w9, #5
+    B71:
+        // cmp w9, #0x15
         if (ArmCondition.NE) goto B38;
+
+    B12:
         if (x8 == 0) goto B40;
         if (x9 == 0) goto B40;
         goto B34;
@@ -558,11 +558,6 @@ class NormalCameraState
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Mysekai.FieldCameraStateBase.DoTweenCameraSetting);
 
-    B22:
-        if (x9 == 0) goto B40;
-        if (x8 == 0) goto B40;
-        goto B34;
-
     B25:
         Mysekai.NormalCameraState.GetFollowPlayer(/* … */);
         if (x0 == 0) goto B40;
@@ -578,6 +573,11 @@ class NormalCameraState
         if (x8 == 0) goto B40;
         if (x9 == 0) goto B40;
         if ((w8 & (1UL << 0)) != 0) goto B38;
+        goto B34;
+
+    B73:
+        if (x9 == 0) goto B40;
+        if (x8 == 0) goto B40;
 
     B34:
         return;

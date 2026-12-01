@@ -5,28 +5,20 @@ class CustomProfileSelectHonorSubWindow
 {
     public CustomProfileSelectHonorSubWindow()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B5:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(Sekai.SubWindowDialog..ctor);
+        TailCall(Sekai.CustomProfile.CustomProfileSelectorSubWindowBase..ctor);
     }
 
     public override void Close()
@@ -38,14 +30,18 @@ class CustomProfileSelectHonorSubWindow
     private IEnumerator CreateAssetCacheCoroutine(CustomProfileSelectHonorSubWindow.TabIndex tab)
     {
         // Generated implementations: 13, 3656 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileSelectHonorSubWindow.<CreateAssetCacheCoroutine>d__20>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private List<ValueTuple<HonorUtility.HonorGroupData, ProfileHonorButton.ViewData>> CreateBondsViewData()
@@ -654,12 +650,13 @@ class CustomProfileSelectHonorSubWindow
         if (x0 == 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
 
-    B26:
+    B40:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileSelectHonorSubWindow.<CreateAssetCacheCoroutine>d__20>(/* … */);
+        if (x20 == 0) goto B28;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
 
@@ -749,35 +746,20 @@ class CustomProfileSelectHonorSubWindow
         if (x0 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w22, w8
-        if (ArmCondition.NE) goto B11;
+        // cmp w23, w8
+        if (ArmCondition.NE) goto B26;
         if (x0 == 0) goto B7;
         FixedSizeReuseScroller.Refresh(/* … */);
         goto B23;
 
-    B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        if (x22 == 0) goto B7;
-        FixedSizeReuseScroller.GetScrollPosition(/* … */);
-        if (x21 == 0) goto B7;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+    B26:
+        CustomProfile.CustomProfileSelectorSubWindowBase.SaveTabScrollPosition(/* … */);
         if (x0 == 0) goto B7;
         FixedSizeReuseScroller.Refresh(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        if (x0 == 0) goto B7;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if (w0 == 0) goto B23;
-        if (x21 == 0) goto B7;
-        FixedSizeReuseScroller.SetScrollPosition(/* … */);
+        CustomProfile.CustomProfileSelectorSubWindowBase.RestoreTabScrollPosition(/* … */);
 
     B23:
         if (x0 == 0) goto B7;
@@ -785,8 +767,7 @@ class CustomProfileSelectHonorSubWindow
         UnresolvedCall();
         if (x0 == 0) goto B7;
         // cmp w19, #1
-        UnityEngine.GameObject.SetActive(/* … */);
-        return;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B7:
         UnresolvedCall();

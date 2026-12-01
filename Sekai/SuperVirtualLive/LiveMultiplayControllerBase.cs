@@ -5,7 +5,16 @@ class LiveMultiplayControllerBase
 {
     public LiveMultiplayControllerBase()
     {
-        TailCall(Sekai.SuperVirtualLive.MultiplayControllerBase..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        _ = Core.VirtualLive.VirtualLiveConfig.ItemCommitIntervalSec;
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     protected override void AfterRejoin()
@@ -28,11 +37,11 @@ class LiveMultiplayControllerBase
 
     protected override void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         SuperVirtualLive.MultiplayControllerBase.Awake(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -146,7 +155,16 @@ class LiveMultiplayControllerBase
 
     protected override void OnConnected()
     {
-        TailCall(Sekai.SuperVirtualLive.MultiplayControllerBase.OnConnected);
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B13;
+        if (x0 == 0) goto B14;
+        TailJumpIndirect(x2);
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
     }
 
     protected void OnDisable()
@@ -195,7 +213,11 @@ class LiveMultiplayControllerBase
 
     protected override void OnOffline()
     {
-        TailCall(Sekai.SuperVirtualLive.MultiplayControllerBase.OnOffline);
+        // cmp w8, #4
+        if (ArmCondition.EQ) goto B6;
+
+    B6:
+        return;
     }
 
     protected void OnReceiveRequestGroupConnect()
@@ -276,7 +298,23 @@ class LiveMultiplayControllerBase
 
     protected override void Update()
     {
-        TailCall(Sekai.SuperVirtualLive.MultiplayControllerBase.Update);
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        if (x0 == 0) goto B16;
+        _ = CP.Realtime.MultiplayCore<object>.InRoom;
+        if (w0 == 0) goto B15;
+        _ = UnityEngine.Time.deltaTime;
+        // fcmp s0, #0.0
+        if (ArmCondition.HI) goto B15;
+        SuperVirtualLive.MultiplayControllerBase.SaveConnectData(/* … */);
+
+    B15:
+        return;
+
+    B16:
+        UnresolvedCall();
     }
 
     public void UpdateAvatarMotionProperty(int motionId)

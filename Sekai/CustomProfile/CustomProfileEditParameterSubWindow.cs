@@ -5,15 +5,7 @@ class CustomProfileEditParameterSubWindow
 {
     public CustomProfileEditParameterSubWindow()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B3:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(Sekai.SubWindowDialog..ctor);
+        TailCall(Sekai.CustomProfile.CustomProfileSelectorSubWindowBase..ctor);
     }
 
     private void ApplyShapeParameterLayout(bool isIconOther)

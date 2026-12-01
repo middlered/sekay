@@ -190,7 +190,13 @@ class FrameViewController
     public void ChangeEnableStatus(ProfileContentViewBase content)
     {
         if (x1 == 0) goto B42;
-        _ = CustomProfile.ProfileContentViewBase.IsSelectable;
+        if ((w8 & (1UL << 0)) == 0) goto B55;
+        goto B56;
+
+    B55:
+        _ = CustomProfile.ProfileContentViewBase.IsValid;
+
+    B56:
         if (x8 == 0) goto B42;
         goto B7;
 
@@ -199,7 +205,7 @@ class FrameViewController
 
     B7:
         // cmp x22, x9
-        if (ArmCondition.GE) goto B45;
+        if (ArmCondition.GE) goto B58;
         if (x0 == 0) goto B42;
         // cmp w9, #0xa
         if (ArmCondition.NE) goto B6;
@@ -207,8 +213,14 @@ class FrameViewController
         CustomProfile.FrameViewController.ChangeActiveOf(/* … */);
         goto B6;
 
-    B45:
-        _ = CustomProfile.ProfileContentViewBase.IsSelectable;
+    B58:
+        if ((w8 & (1UL << 0)) == 0) goto B60;
+        goto B61;
+
+    B60:
+        _ = CustomProfile.ProfileContentViewBase.IsValid;
+
+    B61:
         CallIndirect(x9);
         if (x8 == 0) goto B42;
         goto B49;
@@ -218,7 +230,7 @@ class FrameViewController
 
     B49:
         // cmp x23, x9
-        if (ArmCondition.GE) goto B46;
+        if (ArmCondition.GE) goto B62;
         if (x0 == 0) goto B42;
         // cmp w9, #3
         if (ArmCondition.NE) goto B16;
@@ -226,8 +238,14 @@ class FrameViewController
         CustomProfile.FrameViewController.ChangeActiveOf(/* … */);
         goto B16;
 
-    B46:
-        _ = CustomProfile.ProfileContentViewBase.IsSelectable;
+    B62:
+        if ((w8 & (1UL << 0)) == 0) goto B64;
+        goto B65;
+
+    B64:
+        _ = CustomProfile.ProfileContentViewBase.IsValid;
+
+    B65:
         CallIndirect(x9);
         if (x8 == 0) goto B42;
         goto B50;
@@ -237,7 +255,7 @@ class FrameViewController
 
     B50:
         // cmp x23, x9
-        if (ArmCondition.GE) goto B51;
+        if (ArmCondition.GE) goto B66;
         if (x0 == 0) goto B42;
         // cmp w9, #2
         if (ArmCondition.NE) goto B26;
@@ -245,8 +263,14 @@ class FrameViewController
         CustomProfile.FrameViewController.ChangeActiveOf(/* … */);
         goto B26;
 
-    B51:
-        _ = CustomProfile.ProfileContentViewBase.IsSelectable;
+    B66:
+        if ((w8 & (1UL << 0)) == 0) goto B68;
+        goto B69;
+
+    B68:
+        _ = CustomProfile.ProfileContentViewBase.IsValid;
+
+    B69:
         CallIndirect(x9);
         if (x19 == 0) goto B42;
         // cmp w8, #1

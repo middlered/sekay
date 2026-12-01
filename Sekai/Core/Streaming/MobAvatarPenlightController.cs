@@ -24,12 +24,12 @@ class MobAvatarPenlightController
 
     private UniTaskVoid ApplyMcPenlightAsync(Color color, int applyMobCount, float applyInterval, CancellationToken ct)
     {
-        // Async MoveNext: 1384 bytes, 93 blocks, 36 conditional branches.
+        // Async MoveNext: 1380 bytes, 93 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.Core.Streaming.MobAvatar.ChangeMcPenlightColor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_realtimeSinceStartup x2
-        // Generated implementations: 2, 1396 bytes total.
+        // Generated implementations: 2, 1392 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -218,14 +218,14 @@ class MobAvatarPenlightController
 
     private UniTaskVoid ApplyPenlightTalkResetting(float firstWaitDuration, float applyInterval, CancellationToken ct)
     {
-        // Async MoveNext: 1992 bytes, 137 blocks, 55 conditional branches.
+        // Async MoveNext: 1988 bytes, 137 blocks, 55 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.Core.Streaming.MobAvatar.ResetToMcPenlightColor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.Time.get_realtimeSinceStartup x2
-        // Generated implementations: 2, 2004 bytes total.
+        // Generated implementations: 2, 2000 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

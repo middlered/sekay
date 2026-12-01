@@ -5,13 +5,15 @@ class StageManager
 {
     public StageManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -21,7 +23,156 @@ class StageManager
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    private static void AppendContainerStatus(StringBuilder builder, MovieMaterialPlayer.MovieMaterialContainer container, string label)
+    {
+        if (x1 == 0) goto B2;
+        TailCall(Sekai.Core.Streaming.StageManager.AppendManaMovieMaterialStatus);
+
+    B2:
+        return;
+    }
+
+    private static void AppendManaMovieMaterialStatus(StringBuilder builder, CriManaMovieMaterial[] manaMovieMaterials, string[] assetNames, string label)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B42;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B42;
+        if (x22 == 0) goto B32;
+        goto B8;
+
+    B6:
+        System.Text.StringBuilder.Append(/* … */);
+
+    B7:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B42;
+
+    B8:
+        if (w8 == 0) goto B11;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        goto B12;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+
+    B12:
+        if (x24 == 0) goto B41;
+        if (x0 == 0) goto B7;
+        _ = CriWare.CriMana.Player.status;
+        // cmp w0, #0
+        // ccmp w0, #7, #4, ne
+        if (ArmCondition.EQ) goto B7;
+        if (x21 == 0) goto B18;
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B18;
+        goto B19;
+
+    B18:
+
+    B19:
+        System.Text.StringBuilder.Append(/* … */);
+        if (x0 == 0) goto B41;
+        System.Text.StringBuilder.Append(/* … */);
+        if (x0 == 0) goto B41;
+        System.Text.StringBuilder.Append(/* … */);
+        if (x0 == 0) goto B41;
+        System.Text.StringBuilder.Append(/* … */);
+        UnresolvedCall();
+        if (x26 == 0) goto B41;
+        System.Text.StringBuilder.Append(/* … */);
+        if (x0 == 0) goto B41;
+        System.Text.StringBuilder.Append(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if (x26 == 0) goto B41;
+        // cmp w0, #0
+        System.Text.StringBuilder.Append(/* … */);
+        if (x0 == 0) goto B41;
+        System.Text.StringBuilder.Append(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B41;
+        _ = UnityEngine.GameObject.activeInHierarchy;
+        if (x25 == 0) goto B41;
+        System.Text.StringBuilder.Append(/* … */);
+        if (x0 == 0) goto B41;
+        System.Text.StringBuilder.Append(/* … */);
+        _ = UnityEngine.Behaviour.enabled;
+        if (x25 == 0) goto B41;
+        System.Text.StringBuilder.Append(/* … */);
+        if (x0 != 0) goto B6;
+        goto B41;
+
+    B32:
+        goto B34;
+
+    B33:
+        // cmp x21, x8
+        if (ArmCondition.GE) goto B42;
+
+    B34:
+        if (w8 == 0) goto B37;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B33;
+        goto B38;
+
+    B37:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B33;
+
+    B38:
+        if (x20 == 0) goto B41;
+        if (x0 == 0) goto B33;
+        _ = CriWare.CriMana.Player.status;
+        // cmp w0, #0
+        // ccmp w0, #7, #4, ne
+        if (ArmCondition.EQ) goto B33;
+
+    B41:
+        UnresolvedCall();
+
+    B42:
+        return;
+    }
+
+    private static void AppendManaMovieMaterialStatus(StringBuilder builder, MovieMaterialPlayer player)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B8;
+        if (x8 == 0) goto B5;
+        Core.Streaming.StageManager.AppendManaMovieMaterialStatus(/* … */);
+
+    B5:
+        if (x8 == 0) goto B7;
+        TailCall(Sekai.Core.Streaming.StageManager.AppendManaMovieMaterialStatus);
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
     }
 
     private void ApplyScreenFade()
@@ -83,19 +234,37 @@ class StageManager
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B6:
         Core.Streaming.StageManager.BindComponents<object>(/* … */);
         Core.Streaming.StageManager.BindComponents<object>(/* … */);
-        TailCall(Sekai.Core.Streaming.StageManager.BindComponents<object>);
+        Core.Streaming.StageManager.BindComponents<object>(/* … */);
+        if (x20 == 0) goto B13;
+        UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B12;
+
+    B10:
+        if (x0 == 0) goto B13;
+        LivePerformance.ActivationTrackBindSetup.BindTimeline(/* … */);
+        // cmp w21, w8
+        if (ArmCondition.LT) goto B10;
+
+    B12:
+        return;
+
+    B13:
+        UnresolvedCall();
     }
 
     private void BindComponents<T>(GameObject rootObject, Action<T> bindAction)
@@ -524,6 +693,74 @@ class StageManager
         return;
     }
 
+    private void CollectStopWaitMoviePlayer(int index, MovieMaterialPlayer player)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B9;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+
+    B6:
+        if (x19 == 0) goto B12;
+        Core.Streaming.MovieMaterialPlayer.Stop(/* … */);
+        if (x0 == 0) goto B12;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B9:
+        return;
+
+    B10:
+        if (x0 == 0) goto B12;
+        TailCall(Unresolved);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    private void CollectStopWaitMoviePlayers(MovieMaterialManager manager)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x19 == 0) goto B8;
+        TailCall(Sekai.Core.Streaming.MovieMaterialManager.BindMovieMaterialPlayer);
+
+    B8:
+        UnresolvedCall();
+    }
+
     public static StageManager Create(Transform parent)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -628,6 +865,175 @@ class StageManager
         UnresolvedCall();
     }
 
+    public Transform GetDecorationTransformByAssetName(string assetName)
+    {
+        // Generated implementations: 1, 16 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B14;
+        UnresolvedCall();
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if (x20 == 0) goto B13;
+        UnresolvedCall();
+        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
+        System.Array.FindIndex<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B13;
+        if ((w0 & (1UL << 31)) != 0) goto B13;
+        // cmp w0, w9
+        if (ArmCondition.GE) goto B13;
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B13;
+        if (x19 == 0) goto B14;
+        TailCall(UnityEngine.GameObject.get_transform);
+
+    B13:
+        return Result();
+
+    B14:
+        UnresolvedCall();
+    }
+
+    public string GetPendingStopWaitStatusText()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Text.StringBuilder>(/* … */);
+        if (x0 == 0) goto B40;
+        if (x20 == 0) goto B27;
+        goto B6;
+
+    B5:
+        if (x0 == 0) goto B40;
+
+    B6:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B41;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        goto B11;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B11:
+        if (x22 == 0) goto B40;
+        if (x8 == 0) goto B15;
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 != 0) goto B16;
+        goto B20;
+
+    B15:
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 == 0) goto B20;
+
+    B16:
+        if (x8 == 0) goto B19;
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        goto B20;
+
+    B19:
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B20:
+        _ = System.Text.StringBuilder.Length;
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B22;
+        System.Text.StringBuilder.Append(/* … */);
+
+    B22:
+        System.Text.StringBuilder.Append(/* … */);
+        if (x0 == 0) goto B40;
+        System.Text.StringBuilder.Append(/* … */);
+        if (x0 == 0) goto B40;
+        System.Text.StringBuilder.Append(/* … */);
+        Core.Streaming.StageManager.AppendManaMovieMaterialStatus(/* … */);
+        goto B5;
+
+    B25:
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 != 0) goto B39;
+        goto B40;
+
+    B27:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B41;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (w8 == 0) goto B31;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B32;
+        goto B39;
+
+    B31:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B39;
+
+    B32:
+        if (x22 == 0) goto B40;
+        if (x8 == 0) goto B36;
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 != 0) goto B37;
+        goto B40;
+
+    B36:
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 == 0) goto B40;
+
+    B37:
+        if (x8 != 0) goto B25;
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 == 0) goto B40;
+
+    B39:
+        if (x0 != 0) goto B27;
+
+    B40:
+        UnresolvedCall();
+
+    B41:
+        if (x20 == 0) goto B40;
+        _ = System.Text.StringBuilder.Length;
+        // cmp w0, #0
+        if (ArmCondition.LE) goto B45;
+        CallIndirect(x9);
+        if (x0 == 0) goto B40;
+        System.String.TrimEnd(/* … */);
+        goto B46;
+
+    B45:
+
+    B46:
+        return Result();
+    }
+
     public void HideStageDecoration()
     {
         if (x8 == 0) goto B4;
@@ -645,6 +1051,73 @@ class StageManager
         return;
     }
 
+    private static bool IsManaMovieMaterialsStopped(CriManaMovieMaterial[] manaMovieMaterials)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B14;
+        goto B6;
+
+    B5:
+        // cmp x21, x8
+        if (ArmCondition.GE) goto B14;
+
+    B6:
+        if (w8 == 0) goto B9;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        goto B10;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B10:
+        if (x20 == 0) goto B15;
+        if (x0 == 0) goto B5;
+        _ = CriWare.CriMana.Player.status;
+        // cmp w0, #7
+        // ccmp w0, #0, #4, ne
+        if (ArmCondition.EQ) goto B5;
+        return Result();
+
+    B14:
+        return Result();
+
+    B15:
+        UnresolvedCall();
+    }
+
+    private static bool IsMoviePlayerStopped(MovieMaterialPlayer player)
+    {
+        if (x0 == 0) goto B8;
+        if (x8 == 0) goto B5;
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 == 0) goto B6;
+
+    B3:
+        if (x8 == 0) goto B7;
+        TailCall(Sekai.Core.Streaming.StageManager.IsManaMovieMaterialsStopped);
+
+    B5:
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 != 0) goto B3;
+
+    B6:
+        return Result();
+
+    B7:
+        TailCall(Sekai.Core.Streaming.StageManager.IsManaMovieMaterialsStopped);
+
+    B8:
+        UnresolvedCall();
+    }
+
     public bool IsSpotlightTargetCharacter(int index)
     {
         if (x8 == 0) goto B5;
@@ -653,6 +1126,13 @@ class StageManager
 
     B5:
         UnresolvedCall();
+    }
+
+    private static bool IsStopWaitFinishedStatus(Player.Status status)
+    {
+        // cmp w0, #0
+        // ccmp w0, #7, #4, ne
+        return Result();
     }
 
     private Texture2D[] LoadImageSequenceTextures(AssetBundle assetBundle, ImageSequenceBundleBuildData imageSequenceBundleBuildData)
@@ -1343,6 +1823,53 @@ class StageManager
         UnresolvedCall();
     }
 
+    private void RemoveDestroyedStopWaitMoviePlayers()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B15;
+        // cmp w20, #1
+        if (ArmCondition.MI) goto B14;
+        goto B6;
+
+    B5:
+        // cmp w20, #0
+        if (ArmCondition.LE) goto B14;
+
+    B6:
+        if (x0 == 0) goto B15;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        goto B11;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B11:
+        if (x22 == 0) goto B15;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
+        if (x0 == 0) goto B15;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
+        goto B5;
+
+    B14:
+        return;
+
+    B15:
+        UnresolvedCall();
+    }
+
     private void ResetLight()
     {
         if (x0 == 0) goto B5;
@@ -1573,7 +2100,8 @@ class StageManager
         Core.Streaming.StageFactory.CreateStage(/* … */);
         UnresolvedCall();
         _ = Streaming.StreamingLiveData.StageDecorations;
-        if (x0 == 0) goto B55;
+        UnresolvedCall();
+        if (x23 == 0) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         // cmp w9, #1
@@ -2141,6 +2669,81 @@ class StageManager
         TailCall(Sekai.Core.Streaming.StageManager.RefreshManaClips);
     }
 
+    public void StopAllMovies()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (x8 == 0) goto B5;
+
+    B2:
+        Core.Streaming.StageManager.RemoveDestroyedStopWaitMoviePlayers(/* … */);
+        if (x8 != 0) goto B6;
+        goto B21;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        Core.Streaming.StageManager.RemoveDestroyedStopWaitMoviePlayers(/* … */);
+        if (x8 == 0) goto B21;
+
+    B6:
+        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if (w8 == 0) goto B14;
+
+    B8:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+
+    B9:
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+
+    B10:
+        if (w8 == 0) goto B18;
+
+    B11:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B19;
+
+    B12:
+        return;
+
+    B13:
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+
+    B15:
+        if (x20 == 0) goto B21;
+        Core.Streaming.MovieMaterialManager.BindMovieMaterialPlayer(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B18:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B12;
+
+    B19:
+        if (x20 == 0) goto B21;
+        TailCall(Sekai.Core.Streaming.MovieMaterialManager.BindMovieMaterialPlayer);
+
+    B21:
+        UnresolvedCall();
+    }
+
     public void StopMusic(bool isResetLight)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -2269,6 +2872,20 @@ class StageManager
         if (x8 == 0) goto B21;
         if (x8 == 0) goto B21;
         return;
+    }
+
+    public void StopTimelineForExit()
+    {
+        if (x0 == 0) goto B3;
+        Core.Streaming.StreamingLivePerformanceController.StopShortTimeline(/* … */);
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.Core.Streaming.StreamingLivePerformanceController.UnbindShortTimeline);
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
     }
 
     private void UnloadSoundBundles()
@@ -2666,6 +3283,63 @@ class StageManager
 
     public bool get_IsFinishedMoivePreLoad()
     {
+        return Result();
+    }
+
+    public bool get_IsStopWaitCompleted()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B19;
+        goto B6;
+
+    B4:
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 != 0) goto B18;
+        goto B20;
+
+    B6:
+        // cmp w20, w24
+        if (ArmCondition.GE) goto B20;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+        goto B18;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+
+    B11:
+        if (x21 == 0) goto B19;
+        if (x8 == 0) goto B15;
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 != 0) goto B16;
+        goto B20;
+
+    B15:
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 == 0) goto B20;
+
+    B16:
+        if (x8 == 0) goto B4;
+        Core.Streaming.StageManager.IsManaMovieMaterialsStopped(/* … */);
+        if (w0 == 0) goto B20;
+
+    B18:
+        if (x0 != 0) goto B6;
+
+    B19:
+        UnresolvedCall();
+
+    B20:
+        // cmp w20, w24
         return Result();
     }
 

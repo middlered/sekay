@@ -64,18 +64,17 @@ class RenderLightingInterface
 
     B35:
         if (x8 == 0) goto B18;
-        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B18;
+        Core.Rendering.RenderStageAmbientLight.Reset(/* … */);
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
 
-    B40:
-        // cmp w22, w9
+    B55:
+        // cmp w20, w9
         if (ArmCondition.GE) goto B41;
-        if (x20 == 0) goto B18;
-        _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B18;
-        UnityEngine.Transform.set_position(/* … */);
-        if (x8 != 0) goto B40;
+        Core.Rendering.RenderStagePointLight.Reset(/* … */);
+        if (x8 != 0) goto B55;
         goto B18;
 
     B41:
@@ -96,7 +95,7 @@ class RenderLightingInterface
         UnresolvedCall();
         if (w9 == 0) goto B50;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B51;
+        if (w0 == 0) goto B59;
 
     B48:
         if (x0 == 0) goto B18;
@@ -107,7 +106,7 @@ class RenderLightingInterface
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B48;
 
-    B51:
+    B59:
         return;
     }
 
@@ -115,10 +114,11 @@ class RenderLightingInterface
     {
         if (x0 == 0) goto B18;
         Core.Rendering.RenderGlobalSettings.ResetRate(/* … */);
+        if (x0 == 0) goto B18;
+        Core.Rendering.RenderStageAmbientLight.ResetRate(/* … */);
         if (x8 == 0) goto B18;
         // fcmp s8, s0
         // fcmp s8, #0.0
-        if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
 
     B5:
@@ -165,19 +165,18 @@ class RenderLightingInterface
 
     public void SetSwitchPreParameter()
     {
-        if (x9 == 0) goto B17;
-        if (x9 == 0) goto B17;
+        if (x8 == 0) goto B17;
+        if (x0 == 0) goto B17;
+        Core.Rendering.RenderStageAmbientLight.SetSwitchPreParameter(/* … */);
         if (x8 == 0) goto B17;
         if (x8 == 0) goto B17;
 
-    B35:
-        // cmp w22, w9
+    B43:
+        // cmp w20, w9
         if (ArmCondition.GE) goto B36;
-        if (x20 == 0) goto B17;
-        _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B17;
-        _ = UnityEngine.Transform.position;
-        if (x8 != 0) goto B35;
+        Core.Rendering.RenderStagePointLight.SetSwitchPreParameter(/* … */);
+        if (x8 != 0) goto B43;
         goto B17;
 
     B36:

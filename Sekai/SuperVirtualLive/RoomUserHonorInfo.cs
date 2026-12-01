@@ -11,17 +11,51 @@ class RoomUserHonorInfo
 
     public RoomUserHonorInfo(UserProfileHonor profileHonor, UserHonorMission userHonorMission)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x20 == 0) goto B20;
         _ = UserProfileHonor.Type;
         _ = UserProfileHonor.BondsViewType;
-        if (x20 == 0) goto B3;
-        return Result();
+        if (x21 == 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B13;
 
-    B3:
-        return Result();
+    B10:
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B4;
+        goto B14;
+
+    B12:
+        if ((w9 & (1UL << 0)) == 0) goto B10;
+
+    B13:
+        if ((w9 & (1UL << 0)) != 0) goto B14;
 
     B4:
+        UnresolvedCall();
+
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B18;
+        goto B19;
+
+    B17:
+        if ((w9 & (1UL << 0)) != 0) goto B19;
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+
+    B20:
         UnresolvedCall();
     }
 
@@ -47,7 +81,17 @@ class RoomUserHonorInfo
         return Result();
     }
 
+    public int get_HonorBackgroundId()
+    {
+        return Result();
+    }
+
     public int get_HonorMissionProgress()
+    {
+        return Result();
+    }
+
+    public int get_HonorWordId()
     {
         return Result();
     }
@@ -77,7 +121,17 @@ class RoomUserHonorInfo
         return;
     }
 
+    public void set_HonorBackgroundId(int value)
+    {
+        return;
+    }
+
     public void set_HonorMissionProgress(int value)
+    {
+        return;
+    }
+
+    public void set_HonorWordId(int value)
     {
         return;
     }

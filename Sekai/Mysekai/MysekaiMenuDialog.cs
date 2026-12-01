@@ -825,11 +825,11 @@ class MysekaiMenuDialog
 
     private void SetupMysekaiWhiteBluePrintSketchButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);

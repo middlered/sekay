@@ -122,25 +122,84 @@ class VirtualLiveSelectCell
 
     private void SetupGroupingVirtualLive()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B13:
         VirtualLive.LiveSelect.Cell.VirtualLiveSelectBaseCell.LoadAsset(/* … */);
         if (x20 == 0) goto B10;
         UnityEngine.UI.RawImage.set_texture(/* … */);
+        if (x0 == 0) goto B20;
+        _ = ApiData.MasterVirtualLiveGroup.IsSoloVirtualLive;
+        if (w0 == 0) goto B20;
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        VirtualLiveUtility.GetUntilTimeText(/* … */);
+        UnresolvedCall();
+        System.Enum.Equals(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+        System.Enum.Equals(/* … */);
+        if (w0 == 0) goto B24;
+
+    B19:
+        System.String.IsNullOrEmpty(/* … */);
+        goto B25;
+
+    B20:
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B10;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B10;
-        UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B10;
         UI.CustomTextMesh.SetActive(/* … */);
+
+    B22:
+        if (x0 == 0) goto B10;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B10;
+        UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B10;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B10;
         UI.CustomButton.SetActive(/* … */);
         if (x0 == 0) goto B10;
-        TailCall(Sekai.UI.CustomButton.SetActive);
+        UI.CustomButton.SetActive(/* … */);
+        return;
+
+    B24:
+
+    B25:
+        UnresolvedCall();
+        System.Enum.Equals(/* … */);
+        if (x22 == 0) goto B10;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B10;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B10;
+        UI.CustomTextMesh.SetActive(/* … */);
+        if (x0 == 0) goto B10;
+        UI.CustomTextMesh.SetText(/* … */);
+        if (w9 == 0) goto B32;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B33;
+
+    B30:
+        if (x0 == 0) goto B10;
+        UI.CustomTextMesh.SetText(/* … */);
+        goto B22;
+
+    B32:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B30;
+
+    B33:
+        goto B22;
 
     B10:
         UnresolvedCall();

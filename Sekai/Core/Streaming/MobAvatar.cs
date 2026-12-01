@@ -5,26 +5,26 @@ class MobAvatar
 {
     public MobAvatar()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MobAvatar.TextureClipInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MobAvatar.TextureClipInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MobAvatar.TextureClipInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MobAvatar.TextureClipInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(System.Object..ctor);
     }
@@ -369,7 +369,7 @@ class MobAvatar
     B2:
         if (x0 == 0) goto B25;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B33;
         if (x0 == 0) goto B25;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if ((w21 & (1UL << 0)) != 0) goto B7;
@@ -384,26 +384,11 @@ class MobAvatar
     B9:
         return;
 
-    B26:
-        // cmp w19, #2
-        if (ArmCondition.EQ) goto B31;
-        // cmp w19, #1
-        if (ArmCondition.EQ) goto B30;
-        if (w19 != 0) goto B13;
+    B33:
+        // cmp w19, #3
+        if (ArmCondition.HS) goto B13;
         UnresolvedCall();
-        CallConstructor<Core.Streaming.MobHideState>(/* … */);
-        goto B32;
-
-    B30:
-        UnresolvedCall();
-        CallConstructor<Core.Streaming.MobWaitState>(/* … */);
-        goto B32;
-
-    B31:
-        UnresolvedCall();
-        CallConstructor<Core.Streaming.MobWatchState>(/* … */);
-
-    B32:
+        CallConstructor<System.Object>(/* … */);
         Core.Streaming.MobAvatar.ChangeState(/* … */);
         if (x0 == 0) goto B25;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);

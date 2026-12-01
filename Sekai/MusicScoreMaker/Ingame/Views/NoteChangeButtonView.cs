@@ -162,7 +162,9 @@ class NoteChangeButtonView
     B2:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B30;
+
+    B34:
+        return Result();
 
     B4:
         UnresolvedCall();
@@ -173,18 +175,20 @@ class NoteChangeButtonView
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B30;
+        if ((w0 & (1UL << 0)) != 0) goto B34;
 
     B6:
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B30;
-        goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B36:
+        return Result();
 
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B30;
+        if ((w0 & (1UL << 0)) != 0) goto B36;
 
     B10:
         if (w8 != 0) goto B12;
@@ -194,14 +198,12 @@ class NoteChangeButtonView
         UnityEngine.Object.Instantiate<object>(/* … */);
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-
-    B30:
         return Result();
 
     B14:
         if (x19 == 0) goto B18;
         if (x21 == 0) goto B18;
-        MusicScoreMaker.Ingame.Views.SelectedNoteDataButton.SetData(/* … */);
+        MusicScoreMaker.Ingame.Views.SelectedNoteDataButton.SetSprite(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         _ = UnityEngine.Component.gameObject;
@@ -511,55 +513,50 @@ class NoteChangeButtonView
         if (x0 == 0) goto B68;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B134:
+    B159:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B59;
         if ((w9 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B135;
+        goto B160;
 
     B8:
-        if ((w9 & (1UL << 0)) != 0) goto B135;
+        if ((w9 & (1UL << 0)) != 0) goto B160;
 
     B9:
         UnresolvedCall();
 
-    B135:
+    B160:
         UnresolvedCall();
         UnresolvedCall();
         if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
-        goto B136;
+        goto B161;
 
     B13:
-        if ((w9 & (1UL << 0)) != 0) goto B136;
+        if ((w9 & (1UL << 0)) != 0) goto B161;
 
     B14:
         UnresolvedCall();
 
-    B136:
+    B161:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B66;
+        if (x21 == 0) goto B66;
         // cmp w8, #1
         if (x19 == 0) goto B44;
-        if (ArmCondition.LT) goto B134;
-        goto B140;
+        if (ArmCondition.LT) goto B159;
+        goto B163;
 
-    B137:
+    B162:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B159;
 
-    B138:
-        MusicScoreMaker.Ingame.Views.SelectedNoteDataButton.SetSelected(/* … */);
-
-    B139:
-        // cmp w21, w8
-        if (ArmCondition.GE) goto B134;
-
-    B140:
+    B163:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x25 == 0) goto B25;
+        if (x24 == 0) goto B25;
         if (w8 != 0) goto B27;
         goto B26;
 
@@ -571,51 +568,76 @@ class NoteChangeButtonView
 
     B27:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B139;
-        if (x25 == 0) goto B63;
+        if ((w0 & (1UL << 0)) != 0) goto B162;
+        if (x24 == 0) goto B63;
         if (w8 != 0) goto B31;
         UnresolvedCall();
 
     B31:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B139;
+        if ((w0 & (1UL << 0)) != 0) goto B162;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B150;
-        if (x22 == 0) goto B148;
-        goto B145;
+        if (ArmCondition.LT) goto B148;
+        if (x23 == 0) goto B40;
+        goto B168;
 
-    B144:
-        // cmp x25, w8, sxtw
-        if (ArmCondition.GE) goto B150;
+    B167:
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B176;
 
-    B145:
-        if (x1 == 0) goto B144;
-        MusicScoreMaker.Ingame.Views.SelectedNoteDataButton.IsSameNote(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B137;
-        goto B144;
-
-    B148:
+    B168:
+        if (x12 == 0) goto B167;
+        // cmp w14, w13
+        if (ArmCondition.NE) goto B167;
+        // cmp w14, w13
+        if (ArmCondition.NE) goto B167;
+        // cmp w14, w13
+        if (ArmCondition.NE) goto B167;
+        // cmp w14, w13
+        if (ArmCondition.NE) goto B167;
+        // cmp w13, w12
+        if (ArmCondition.NE) goto B167;
+        goto B177;
 
     B40:
         if (x10 != 0) goto B62;
-        // cmp w9, w8
-        if (ArmCondition.LT) goto B40;
+        if (ArmCondition.NE) goto B40;
 
-    B150:
-        if (x22 == 0) goto B64;
-        goto B138;
+    B148:
+
+    B176:
+        if (x23 == 0) goto B64;
+
+    B177:
+        if ((w8 & (1UL << 0)) != 0) goto B179;
+        UnresolvedCall();
+
+    B179:
+        if (w8 != 0) goto B181;
+        UnresolvedCall();
+
+    B181:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B162;
+        if (x0 == 0) goto B64;
+        _ = UnityEngine.GameObject.activeSelf;
+        // cmp w8, w0
+        if (ArmCondition.EQ) goto B162;
+        if (x0 == 0) goto B64;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B162;
 
     B44:
-        if (ArmCondition.LT) goto B134;
-        goto B153;
+        if (ArmCondition.LT) goto B159;
+        goto B187;
 
-    B152:
-        // cmp w21, w8
-        if (ArmCondition.GE) goto B134;
+    B186:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B159;
 
-    B153:
+    B187:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x25 == 0) goto B50;
+        if (x24 == 0) goto B50;
         if (w8 != 0) goto B52;
         goto B51;
 
@@ -627,17 +649,31 @@ class NoteChangeButtonView
 
     B52:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B152;
-        if (x25 == 0) goto B63;
+        if ((w0 & (1UL << 0)) != 0) goto B186;
+        if (x24 == 0) goto B63;
         if (w8 != 0) goto B56;
         UnresolvedCall();
 
     B56:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B152;
-        if (x22 == 0) goto B65;
-        MusicScoreMaker.Ingame.Views.SelectedNoteDataButton.SetSelected(/* … */);
-        goto B152;
+        if ((w0 & (1UL << 0)) != 0) goto B186;
+        if (x23 == 0) goto B65;
+        if ((w8 & (1UL << 0)) != 0) goto B192;
+        UnresolvedCall();
+
+    B192:
+        if (w8 != 0) goto B194;
+        UnresolvedCall();
+
+    B194:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B186;
+        if (x0 == 0) goto B65;
+        _ = UnityEngine.GameObject.activeSelf;
+        if (w0 == 0) goto B186;
+        if (x0 == 0) goto B65;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B186;
 
     B59:
 
@@ -672,7 +708,6 @@ class NoteChangeButtonView
 
     B69:
         UnresolvedCall();
-        goto B89;
         goto B89;
         goto B89;
         goto B89;

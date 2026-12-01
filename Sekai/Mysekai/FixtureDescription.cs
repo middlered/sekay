@@ -126,14 +126,14 @@ class FixtureDescription
 
     private UniTask SetFixturePreview(MasterMysekaiFixture master)
     {
-        // Async MoveNext: 2436 bytes, 152 blocks, 63 conditional branches.
+        // Async MoveNext: 2288 bytes, 150 blocks, 62 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMysekaiBlueprint x1
-        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupAsync x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupAsync x2
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 2448 bytes total.
+        // Generated implementations: 2, 2300 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

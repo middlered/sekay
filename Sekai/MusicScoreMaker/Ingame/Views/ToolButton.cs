@@ -14,10 +14,10 @@ class ToolButton
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetSelectedToolType(/* … */);
         TailCall(Sekai.MusicScoreMaker.Ingame.Views.ToolButton.Setup);
     }
@@ -87,28 +87,28 @@ class ToolButton
         if (ArmCondition.EQ) goto B13;
         // cmp w9, #0x11
         if (ArmCondition.NE) goto B21;
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B11:
+    B30:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.IsRemoveMode(/* … */);
         if (x19 == 0) goto B29;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B13:
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B15:
+    B31:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.IsAreaSelectMode(/* … */);
         if (x19 != 0) goto B20;
         goto B29;
 
     B17:
-        if (w8 != 0) goto B19;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B19:
+    B32:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.IsEditRestricted(/* … */);
         if (x19 == 0) goto B29;
 
@@ -116,7 +116,7 @@ class ToolButton
         TailCall(UnityEngine.GameObject.SetActive);
 
     B21:
-        if (w8 == 0) goto B25;
+        if (w8 == 0) goto B34;
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.IsRemoveMode(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
 
@@ -126,16 +126,16 @@ class ToolButton
     B24:
         TailCall(UnityEngine.GameObject.SetActive);
 
-    B25:
+    B34:
         UnresolvedCall();
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.IsRemoveMode(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B23;
 
     B26:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B28:
+    B35:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetSelectedToolType(/* … */);
         // cmp w0, w8
         if (x19 != 0) goto B24;

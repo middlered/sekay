@@ -64,13 +64,13 @@ class RoadEditStateMachine
 
     private void SetUp(RoadEditState editor)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
         CallConstructor<Mysekai.RoadEditPlanningState>(/* … */);
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
@@ -79,15 +79,18 @@ class RoadEditStateMachine
         UnresolvedCall();
 
     B4:
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<Mysekai.RoadEditSelectState>(/* … */);
+        CallConstructor<Mysekai.GridPosition>(/* … */);
+        CallConstructor<Mysekai.GridPosition>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         return;
     }

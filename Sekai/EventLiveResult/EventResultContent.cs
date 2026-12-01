@@ -441,7 +441,7 @@ class EventResultContent
 
     private IEnumerator PlayCore()
     {
-        // Generated implementations: 8, 1544 bytes total.
+        // Generated implementations: 8, 1472 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -478,7 +478,7 @@ class EventResultContent
         UnresolvedCall();
         if (x8 == 0) goto B63;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<EventLiveResult.EventResultStory.ViewData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B63;
         if (x8 == 0) goto B63;

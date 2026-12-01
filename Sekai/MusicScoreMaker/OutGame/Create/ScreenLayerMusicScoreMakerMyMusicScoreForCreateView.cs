@@ -159,7 +159,7 @@ class ScreenLayerMusicScoreMakerMyMusicScoreForCreateView
 
     public void SetupCategoryTab(MyMusicScoreForCreateConfig.CategoryInfo[] categoryInfos, Action<int> onSelectCategory)
     {
-        // Generated implementations: 2, 248 bytes total.
+        // Generated implementations: 2, 232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

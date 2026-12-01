@@ -14,10 +14,16 @@ class MysekaiGateModel
         if (x0 == 0) goto B6;
         MasterDataManager.GetMysekaiGateByUnitType(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B6;
+        Mysekai.MysekaiGateModel.SetupMasterData(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
-        if (x8 == 0) goto B6;
-        TailCall(Sekai.Mysekai.MysekaiGateModel.SetupUserData);
+
+    B9:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B6;
+        UserDataManager.GetUserMysekaiGateById(/* … */);
+        UnresolvedCall();
+        TailCall(Sekai.Mysekai.MysekaiGateModel.InitializeAllProperties);
 
     B6:
         UnresolvedCall();
@@ -25,21 +31,20 @@ class MysekaiGateModel
 
     public MysekaiGateModel(UserMysekaiGate userMysekaiGate)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         CallConstructor<System.Object>(/* … */);
         _ = UnityEngine.Time.time;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B7;
+        if (x20 == 0) goto B7;
         if (x0 == 0) goto B7;
         MasterDataManager.GetMysekaiGateById(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B7;
+        Mysekai.MysekaiGateModel.SetupMasterData(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B7;
-        TailCall(Sekai.Mysekai.MysekaiGateModel.SetupUserData);
+        TailCall(Sekai.Mysekai.MysekaiGateModel.InitializeAllProperties);
 
     B7:
         UnresolvedCall();
@@ -57,10 +62,16 @@ class MysekaiGateModel
         if (x0 == 0) goto B6;
         MasterDataManager.GetMysekaiGateById(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B6;
+        Mysekai.MysekaiGateModel.SetupMasterData(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
-        if (x8 == 0) goto B6;
-        TailCall(Sekai.Mysekai.MysekaiGateModel.SetupUserData);
+
+    B9:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B6;
+        UserDataManager.GetUserMysekaiGateById(/* … */);
+        UnresolvedCall();
+        TailCall(Sekai.Mysekai.MysekaiGateModel.InitializeAllProperties);
 
     B6:
         UnresolvedCall();
@@ -89,6 +100,27 @@ class MysekaiGateModel
         return Result();
     }
 
+    private void InitializeAllProperties()
+    {
+        // cmp x8, #0
+        if (x8 == 0) goto B2;
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+        Mysekai.MysekaiGateModel.InitializeGateLevelProperties(/* … */);
+        Mysekai.MysekaiGateModel.InitializeMaterialProperties(/* … */);
+        goto B5;
+
+    B4:
+        Mysekai.MysekaiGateModel.InitializeLevellessDefaults(/* … */);
+
+    B5:
+        Mysekai.MysekaiGateModel.InitializeVisitCharacterProperties(/* … */);
+        Mysekai.MysekaiGateModel.InitializeSkinProperties(/* … */);
+        TailCall(Sekai.Mysekai.MysekaiGateModel.SetupInInvitation);
+    }
+
     private void InitializeBasicProperties()
     {
         // cmp x8, #0
@@ -108,16 +140,22 @@ class MysekaiGateModel
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         MasterDataManager.GetMysekaiGateLevels(/* … */);
-        if (w8 == 0) goto B6;
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B20;
+        return;
+
+    B20:
+        if (w8 == 0) goto B22;
         if (x21 != 0) goto B10;
         goto B7;
 
-    B6:
+    B22:
         UnresolvedCall();
         if (x21 != 0) goto B10;
 
@@ -132,7 +170,7 @@ class MysekaiGateModel
 
     B10:
         System.Linq.Enumerable.Max<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B24;
         if (w8 != 0) goto B13;
 
     B12:
@@ -144,12 +182,77 @@ class MysekaiGateModel
         Mysekai.MysekaiGateUtility.GetPowerBonusRate(/* … */);
         return;
 
-    B14:
+    B24:
         if (w8 != 0) goto B13;
         goto B12;
 
     B16:
         UnresolvedCall();
+    }
+
+    private void InitializeLevellessDefaults()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+
+    B4:
+        if (w8 == 0) goto B15;
+
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B16;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+
+    B9:
+        if (w8 == 0) goto B18;
+
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+
+    B11:
+        UnresolvedCall();
+
+    B12:
+        TailCall(Unresolved);
+
+    B13:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+
+    B14:
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
+
+    B15:
+        UnresolvedCall();
+        goto B5;
+
+    B16:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+
+    B18:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+        goto B12;
     }
 
     private void InitializeMaterialProperties()
@@ -161,15 +264,34 @@ class MysekaiGateModel
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B13;
         MasterDataManager.GetMysekaiGateLevel(/* … */);
+        if (x0 == 0) goto B21;
         Mysekai.MysekaiGateModel.SetupMaterialGroupModels(/* … */);
         if (w8 == 0) goto B6;
         if (x21 != 0) goto B14;
         goto B7;
+
+    B21:
+        if (x8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+
+    B23:
+        if (w8 == 0) goto B29;
+
+    B24:
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+
+    B25:
+        UnresolvedCall();
+
+    B26:
+        UnresolvedCall();
+        return;
 
     B6:
         UnresolvedCall();
@@ -195,13 +317,36 @@ class MysekaiGateModel
     B17:
         return;
 
+    B27:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B28:
+        UnresolvedCall();
+        if (w8 != 0) goto B24;
+
+    B29:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+        goto B26;
+
     B13:
         UnresolvedCall();
     }
 
     private void InitializeSkinProperties()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
+        Mysekai.MysekaiGateModel.GetDefaultGateSkinModel(/* … */);
+        UnresolvedCall();
+        if (x8 != 0) goto B8;
+
+    B9:
         UnresolvedCall();
 
     B2:
@@ -220,16 +365,22 @@ class MysekaiGateModel
     B7:
         UnresolvedCall();
         if (x8 == 0) goto B9;
-        TailCall(Unresolved);
 
-    B9:
-        UnresolvedCall();
+    B8:
+        TailCall(Unresolved);
     }
 
     private void InitializeVisitCharacterProperties()
     {
-        // Generated implementations: 2, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 284 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -240,7 +391,22 @@ class MysekaiGateModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
+        Mysekai.MysekaiGateUtility.GetShuffleGateCharacterVisitCountRateDictionary(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B14;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B33;
+        if (w8 == 0) goto B34;
+        if (x21 != 0) goto B38;
+        goto B35;
+
+    B28:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B53;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B14;
         MasterDataManager.GetMysekaiGateLevel(/* … */);
@@ -258,12 +424,79 @@ class MysekaiGateModel
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B16;
+        if (w9 == 0) goto B54;
+        if (x1 != 0) goto B56;
+        goto B55;
+
+    B33:
+        goto B44;
+
+    B34:
+        UnresolvedCall();
+        if (x21 != 0) goto B38;
+
+    B35:
+        if (w9 != 0) goto B37;
         UnresolvedCall();
 
-    B16:
-        if (x1 != 0) goto B19;
-        if (w9 != 0) goto B18;
+    B37:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B38:
+        System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.First<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B41;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B42;
+        goto B43;
+
+    B41:
+        if ((w9 & (1UL << 0)) != 0) goto B43;
+
+    B42:
+        UnresolvedCall();
+
+    B43:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B44:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B14;
+        MasterDataManager.GetMasterMysekaiGateCharacterLottery(/* … */);
+        if (w8 == 0) goto B48;
+        if (x21 != 0) goto B52;
+        goto B49;
+
+    B48:
+        UnresolvedCall();
+        if (x21 != 0) goto B52;
+
+    B49:
+        if (w9 != 0) goto B51;
+        UnresolvedCall();
+
+    B51:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B52:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+
+    B53:
+        return;
+
+    B54:
+        UnresolvedCall();
+        if (x1 != 0) goto B56;
+
+    B55:
+        if (w10 != 0) goto B18;
         UnresolvedCall();
 
     B18:
@@ -271,7 +504,7 @@ class MysekaiGateModel
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B19:
+    B56:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);
@@ -345,9 +578,22 @@ class MysekaiGateModel
 
     private void SetupMasterData()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
         if (x8 == 0) goto B3;
         UnresolvedCall();
-        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        Mysekai.MysekaiGateUtility.IsShuffleGate(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B3;
+        MasterDataManager.GetMysekaiGateLevels(/* … */);
+        if (x0 == 0) goto B2;
+        // cmp w8, #0
+        return;
+
+    B2:
         return;
 
     B3:
@@ -484,15 +730,7 @@ class MysekaiGateModel
         if (x0 == 0) goto B6;
         UserDataManager.GetUserMysekaiGateById(/* … */);
         UnresolvedCall();
-        // cmp x8, #0
-        if (x8 == 0) goto B5;
-
-    B5:
-        Mysekai.MysekaiGateModel.InitializeGateLevelProperties(/* … */);
-        Mysekai.MysekaiGateModel.InitializeMaterialProperties(/* … */);
-        Mysekai.MysekaiGateModel.InitializeVisitCharacterProperties(/* … */);
-        Mysekai.MysekaiGateModel.InitializeSkinProperties(/* … */);
-        TailCall(Sekai.Mysekai.MysekaiGateModel.SetupInInvitation);
+        TailCall(Sekai.Mysekai.MysekaiGateModel.InitializeAllProperties);
 
     B6:
         UnresolvedCall();
@@ -501,15 +739,7 @@ class MysekaiGateModel
     public void SetupUserData(UserMysekaiGate userMysekaiGate)
     {
         UnresolvedCall();
-        // cmp x8, #0
-        if (x8 == 0) goto B2;
-
-    B2:
-        Mysekai.MysekaiGateModel.InitializeGateLevelProperties(/* … */);
-        Mysekai.MysekaiGateModel.InitializeMaterialProperties(/* … */);
-        Mysekai.MysekaiGateModel.InitializeVisitCharacterProperties(/* … */);
-        Mysekai.MysekaiGateModel.InitializeSkinProperties(/* … */);
-        TailCall(Sekai.Mysekai.MysekaiGateModel.SetupInInvitation);
+        TailCall(Sekai.Mysekai.MysekaiGateModel.InitializeAllProperties);
     }
 
     public string get_AssetBundleName()
@@ -533,6 +763,11 @@ class MysekaiGateModel
     }
 
     public string get_GateName()
+    {
+        return Result();
+    }
+
+    public bool get_HasLevel()
     {
         return Result();
     }
@@ -564,6 +799,11 @@ class MysekaiGateModel
     }
 
     public bool get_IsSettingArea()
+    {
+        return Result();
+    }
+
+    public bool get_IsShuffleGate()
     {
         return Result();
     }
@@ -653,6 +893,11 @@ class MysekaiGateModel
         TailCall(Unresolved);
     }
 
+    private void set_HasLevel(bool value)
+    {
+        return;
+    }
+
     private void set_HasSetupOnce(bool value)
     {
         return;
@@ -674,6 +919,11 @@ class MysekaiGateModel
     }
 
     private void set_IsSettingArea(bool value)
+    {
+        return;
+    }
+
+    private void set_IsShuffleGate(bool value)
     {
         return;
     }

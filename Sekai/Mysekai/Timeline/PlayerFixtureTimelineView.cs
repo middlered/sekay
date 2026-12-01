@@ -1885,6 +1885,7 @@ class PlayerFixtureTimelineView
     private void Start()
     {
         Mysekai.Timeline.PlayerFixtureTimelineView.BindEffects(/* … */);
+        Mysekai.Timeline.FixtureTimelineTrackOffsetSanitizer.Sanitize(/* … */);
         if (x0 == 0) goto B2;
         TailCall(UnityEngine.Behaviour.set_enabled);
 

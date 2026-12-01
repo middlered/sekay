@@ -265,7 +265,7 @@ class UserLiveCharacterArchiveVoiceModel
     B2:
         if (x20 == 0) goto B34;
         if (w8 == 0) goto B12;
-        _ = MasterInGameCutInCharactersModel.Id;
+        if (x8 == 0) goto B34;
         if (x21 == 0) goto B34;
         if (x9 == 0) goto B10;
 
@@ -277,7 +277,7 @@ class UserLiveCharacterArchiveVoiceModel
     B10:
         UnresolvedCall();
         CallIndirect(x8);
-        if (w0 != 0) goto B38;
+        if (w0 != 0) goto B43;
 
     B11:
         return Result();
@@ -296,10 +296,10 @@ class UserLiveCharacterArchiveVoiceModel
         UnresolvedCall();
 
     B17:
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B37:
+    B42:
         CP.LogUtility.LogError(/* … */);
         return Result();
 
@@ -307,9 +307,9 @@ class UserLiveCharacterArchiveVoiceModel
         CallIndirect(x8);
         if (w0 == 0) goto B11;
 
-    B38:
-        _ = MasterInGameCutInCharactersModel.Id;
-        if (x21 == 0) goto B34;
+    B43:
+        if (x8 == 0) goto B34;
+        if (x20 == 0) goto B34;
         if (x9 == 0) goto B27;
 
     B25:

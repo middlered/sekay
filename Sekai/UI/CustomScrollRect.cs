@@ -117,6 +117,11 @@ class CustomScrollRect
         UnresolvedCall();
     }
 
+    protected override void OnDisable()
+    {
+        TailCall(UnityEngine.UI.ScrollRect.OnDisable);
+    }
+
     public override void OnDrag(PointerEventData eventData)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -168,6 +173,16 @@ class CustomScrollRect
 
     B9:
         UnresolvedCall();
+    }
+
+    public override void Rebuild(CanvasUpdate executing)
+    {
+        UnityEngine.UI.ScrollRect.Rebuild(/* … */);
+        // cmp w20, #2
+        if (ArmCondition.NE) goto B2;
+
+    B2:
+        return;
     }
 
     protected override void SetContentAnchoredPosition(Vector2 position)
@@ -298,6 +313,88 @@ class CustomScrollRect
         UnresolvedCall();
 
     B29:
+        UnresolvedCall();
+    }
+
+    protected override void SetNormalizedPosition(float value, int axis)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // fcmp s0, s1
+        if (ArmCondition.LE) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnityEngine.UI.CanvasUpdateRegistry.IsRebuildingLayout(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+        UnityEngine.Canvas.ForceUpdateCanvases(/* … */);
+
+    B8:
+        UnityEngine.UI.ScrollRect.UpdateBounds(/* … */);
+        _ = UnityEngine.UI.ScrollRect.viewRect;
+        if (x0 == 0) goto B26;
+        _ = UnityEngine.RectTransform.rect;
+        _ = UnityEngine.UI.ScrollRect.viewRect;
+        if (x0 == 0) goto B26;
+        _ = UnityEngine.RectTransform.rect;
+        // cmp w19, #2
+        if (ArmCondition.EQ) goto B17;
+        // cmp w19, #1
+        if (ArmCondition.EQ) goto B15;
+        if (w19 != 0) goto B28;
+        if (x0 != 0) goto B18;
+        goto B26;
+
+    B15:
+        if (x0 != 0) goto B18;
+        goto B26;
+
+    B17:
+        if (x0 == 0) goto B26;
+
+    B18:
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        // cmp w19, #1
+        if (ArmCondition.EQ) goto B21;
+        if (w19 != 0) goto B27;
+        goto B22;
+
+    B21:
+
+    B22:
+        if (x0 == 0) goto B26;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        // cmp w19, #0
+        // fcmp s0, s1
+        if (ArmCondition.LS) goto B25;
+
+    B24:
+        TailCall(UnityEngine.UI.ScrollRect.SetNormalizedPosition);
+
+    B25:
+        return;
+
+    B26:
+        UnresolvedCall();
+
+    B27:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.IndexOutOfRangeException>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B28:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.IndexOutOfRangeException>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
     }
 

@@ -5,7 +5,7 @@ class MySekaiCommonNoticeViewData
 {
     public MySekaiCommonNoticeViewData()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Mysekai.NoticeViewDataBase..ctor);
     }
 
     public string get_AtlasName()

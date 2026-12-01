@@ -35,7 +35,7 @@ class ScreenLayerRankLiveRecord
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 2840 bytes, 223 blocks, 76 conditional branches.
+        // Async MoveNext: 2844 bytes, 223 blocks, 76 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.FixedSizeReuseScroller.Refresh x1
         // Async call: Sekai.MasterDataManager.GetMasterRankMatchClass x1
@@ -58,7 +58,7 @@ class ScreenLayerRankLiveRecord
         // Async call: UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.AddListener x1
         // Async call: UnityEngine.GameObject.SetActive x12
-        // Generated implementations: 3, 3196 bytes total.
+        // Generated implementations: 3, 3200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

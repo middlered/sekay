@@ -49,17 +49,17 @@ class CharacterOverrideMixerBehaviour
         UnresolvedCall();
         CallIndirect(x9);
         if (x0 != 0) goto B16;
-        goto B113;
+        goto B229;
 
     B217:
         CallIndirect(x9);
-        if (x0 == 0) goto B113;
+        if (x0 == 0) goto B229;
 
     B16:
         goto B18;
 
     B17:
-        if (x21 == 0) goto B113;
+        if (x21 == 0) goto B229;
 
     B18:
         if (x9 == 0) goto B22;
@@ -78,7 +78,7 @@ class CharacterOverrideMixerBehaviour
     B24:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B103;
-        if (x21 == 0) goto B114;
+        if (x21 == 0) goto B230;
         if (x9 == 0) goto B30;
 
     B28:
@@ -99,7 +99,7 @@ class CharacterOverrideMixerBehaviour
 
     B34:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x8 == 0) goto B115;
+        if (x8 == 0) goto B113;
         Core.Setup3DUtility.TimelineTrackNames.GetCharacterTrackName(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B47;
@@ -132,7 +132,7 @@ class CharacterOverrideMixerBehaviour
 
     B49:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x8 == 0) goto B116;
+        if (x8 == 0) goto B114;
         Core.Setup3DUtility.TimelineTrackNames.GetSpringBoneSlowTrackName(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B55;
@@ -141,7 +141,7 @@ class CharacterOverrideMixerBehaviour
 
     B53:
         _ = UnityEngine.Playables.PlayableBinding.sourceObject;
-        if (x21 == 0) goto B123;
+        if (x21 == 0) goto B122;
         UnityEngine.Playables.PlayableDirector.SetGenericBinding(/* … */);
 
     B55:
@@ -150,7 +150,7 @@ class CharacterOverrideMixerBehaviour
 
     B57:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x8 == 0) goto B118;
+        if (x8 == 0) goto B116;
         Core.Setup3DUtility.TimelineTrackNames.GetWaterEyeTrackName(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B63;
@@ -159,7 +159,7 @@ class CharacterOverrideMixerBehaviour
 
     B61:
         _ = UnityEngine.Playables.PlayableBinding.sourceObject;
-        if (x21 == 0) goto B125;
+        if (x21 == 0) goto B124;
         UnityEngine.Playables.PlayableDirector.SetGenericBinding(/* … */);
 
     B63:
@@ -168,7 +168,7 @@ class CharacterOverrideMixerBehaviour
 
     B65:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x8 == 0) goto B119;
+        if (x8 == 0) goto B117;
         Core.Setup3DUtility.TimelineTrackNames.GetMeshOffTrackName(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B71;
@@ -177,7 +177,7 @@ class CharacterOverrideMixerBehaviour
 
     B69:
         _ = UnityEngine.Playables.PlayableBinding.sourceObject;
-        if (x21 == 0) goto B124;
+        if (x21 == 0) goto B123;
         UnityEngine.Playables.PlayableDirector.SetGenericBinding(/* … */);
 
     B71:
@@ -186,7 +186,7 @@ class CharacterOverrideMixerBehaviour
 
     B73:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x8 == 0) goto B122;
+        if (x8 == 0) goto B120;
         Core.Setup3DUtility.TimelineTrackNames.GetHeelOffsetOffTrackName(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B79;
@@ -204,7 +204,25 @@ class CharacterOverrideMixerBehaviour
 
     B81:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x8 == 0) goto B117;
+        if (x8 == 0) goto B115;
+        Core.Setup3DUtility.TimelineTrackNames.GetHeightOverrideTrackName(/* … */);
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B226;
+        if (w8 != 0) goto B224;
+        UnresolvedCall();
+
+    B224:
+        _ = UnityEngine.Playables.PlayableBinding.sourceObject;
+        if (x21 == 0) goto B125;
+        UnityEngine.Playables.PlayableDirector.SetGenericBinding(/* … */);
+
+    B226:
+        if (w8 != 0) goto B228;
+        UnresolvedCall();
+
+    B228:
+        _ = UnityEngine.Playables.PlayableBinding.streamName;
+        if (x8 == 0) goto B119;
         Core.Setup3DUtility.TimelineTrackNames.GetDrawCameraSelectTrackName(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B87;
@@ -213,7 +231,7 @@ class CharacterOverrideMixerBehaviour
 
     B85:
         _ = UnityEngine.Playables.PlayableBinding.sourceObject;
-        if (x21 == 0) goto B126;
+        if (x21 == 0) goto B128;
         UnityEngine.Playables.PlayableDirector.SetGenericBinding(/* … */);
 
     B87:
@@ -222,7 +240,7 @@ class CharacterOverrideMixerBehaviour
 
     B89:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x8 == 0) goto B121;
+        if (x8 == 0) goto B118;
         Core.Setup3DUtility.TimelineTrackNames.GetSpringBoneSlowTrackName(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B95;
@@ -231,7 +249,7 @@ class CharacterOverrideMixerBehaviour
 
     B93:
         _ = UnityEngine.Playables.PlayableBinding.sourceObject;
-        if (x21 == 0) goto B128;
+        if (x21 == 0) goto B126;
         UnityEngine.Playables.PlayableDirector.SetGenericBinding(/* … */);
 
     B95:
@@ -240,7 +258,7 @@ class CharacterOverrideMixerBehaviour
 
     B97:
         _ = UnityEngine.Playables.PlayableBinding.streamName;
-        if (x8 == 0) goto B120;
+        if (x8 == 0) goto B121;
         Core.Setup3DUtility.TimelineTrackNames.GetCharacterPartsAmbientLight(/* … */);
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B17;
@@ -278,6 +296,14 @@ class CharacterOverrideMixerBehaviour
 
     B112:
         return;
+
+    B229:
+        UnresolvedCall();
+        goto B132;
+
+    B230:
+        UnresolvedCall();
+        goto B132;
 
     B113:
         UnresolvedCall();
@@ -361,6 +387,14 @@ class CharacterOverrideMixerBehaviour
 
     B134:
         UnresolvedCall();
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
+        goto B218;
         goto B218;
         goto B218;
         goto B218;
@@ -603,7 +637,7 @@ class CharacterOverrideMixerBehaviour
         if (x22 == 0) goto B70;
         if (x23 == 0) goto B70;
         // cmp w8, w9
-        if (ArmCondition.EQ) goto B36;
+        if (ArmCondition.EQ) goto B89;
 
     B32:
         Core.Live.CharacterOverrideMixerBehaviour.BindCharacter(/* … */);
@@ -614,8 +648,9 @@ class CharacterOverrideMixerBehaviour
         if (x22 == 0) goto B70;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
-    B36:
+    B89:
         Core.CharacterModel.UpdatePosition(/* … */);
+        // cmp w8, #0
         Core.CharacterModel.UpdateMeshView(/* … */);
 
     B37:

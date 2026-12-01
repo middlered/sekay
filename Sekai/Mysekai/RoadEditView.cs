@@ -102,7 +102,7 @@ class RoadEditView
 
     public UniTask<FixtureController> PutFixture(RoadEditState editor, FixtureLayoutData layoutData)
     {
-        // Async MoveNext: 964 bytes, 48 blocks, 14 conditional branches.
+        // Async MoveNext: 980 bytes, 51 blocks, 16 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureController.ForceSetRotate x1
         // Async call: Sekai.Mysekai.FixtureController.PlayScaleAnimation x1
@@ -110,10 +110,10 @@ class RoadEditView
         // Async call: Sekai.Mysekai.FixtureController.SetLocatedSiteType x1
         // Async call: Sekai.Mysekai.FixtureController.SetVisible x1
         // Async call: Sekai.Mysekai.FixtureManager.AddFixture x1
+        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteType x1
         // Async call: Sekai.Mysekai.RoadEditState.CreateRoad x1
         // Async call: Sekai.Mysekai.RoadEditState.UpdateTileData x1
-        // Async call: Sekai.Mysekai.RoadEditState.get_SiteType x1
-        // Generated implementations: 2, 1056 bytes total.
+        // Generated implementations: 2, 1072 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -234,7 +234,7 @@ class RoadEditView
 
     public UniTask UpdatePlannedFixtureList(RoadEditState editor, IReadOnlyList<FixtureLayoutData> selectedTileList, CancellationTokenSource tokenSource)
     {
-        // Async MoveNext: 2372 bytes, 145 blocks, 51 conditional branches.
+        // Async MoveNext: 2368 bytes, 145 blocks, 51 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: ImprovedLinq.Count<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.Mysekai.FixtureController.ForceSetRotate x1
@@ -248,7 +248,7 @@ class RoadEditView
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 4, 2472 bytes total.
+        // Generated implementations: 4, 2468 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

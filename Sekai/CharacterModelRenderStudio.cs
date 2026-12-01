@@ -24,20 +24,12 @@ class CharacterModelRenderStudio
     {
         if (x1 == 0) goto B6;
         LiveCharacterModelData.DeepCopy(/* … */);
-        if (x1 == 0) goto B3;
+        if (x1 == 0) goto B9;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
         UnresolvedCall();
 
-    B3:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+    B9:
+        CharacterModelRenderStudio.ChangeModelCore(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
@@ -47,17 +39,21 @@ class CharacterModelRenderStudio
 
     public IEnumerator ChangeModelCore(LiveCharacterModelData modelData, Action onFinished, bool immediateAssetBundle = true)
     {
-        // Generated implementations: 7, 1708 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 7, 1712 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterModelRenderStudio.<ChangeModelCore>d__15>(/* … */);
+        if (x23 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public override IEnumerator Destroy()

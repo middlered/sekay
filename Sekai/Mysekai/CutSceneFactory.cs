@@ -35,11 +35,11 @@ class CutSceneFactory
 
     public static UniTask<ValueTuple<bool, CutScenePresenter>> DebugCreateAsync(PlayerAvatarPresenter player, int[] characterUnitIds, GameObject cutScenePrefab, Transform parent, Transform startTransform, Camera camera, CancellationToken ct, bool showUI, string voiceAssetBundle)
     {
-        // Async MoveNext: 852 bytes, 27 blocks, 8 conditional branches.
+        // Async MoveNext: 844 bytes, 27 blocks, 8 conditional branches.
+        // Async call: Sekai.Mysekai.CutScenePresenter..ctor x1
         // Async call: Sekai.Mysekai.CutScenePresenter.DebugSetUpAsync x1
-        // Async call: System.Object..ctor x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 944 bytes total.
+        // Generated implementations: 2, 936 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -67,9 +67,9 @@ class CutSceneFactory
 
     public static UniTask<bool> FadeAndSetUpAsync(CutScenePresenter presenter, int[] characterUnitIds, int cutSceneId, Transform parent, Transform startTransform, Camera camera, CancellationToken ct, bool showUI, bool useAlreadyExistCharacter, bool hidePlayer, Func<UniTask> onStartFadeInCallback, Func<UniTask> onEndFadeOutCallback)
     {
-        // Async MoveNext: 676 bytes, 25 blocks, 8 conditional branches.
+        // Async MoveNext: 680 bytes, 25 blocks, 8 conditional branches.
         // Async call: Sekai.Mysekai.CutScenePresenter.FadeAndSetUpAsync x1
-        // Generated implementations: 2, 768 bytes total.
+        // Generated implementations: 2, 772 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -97,9 +97,9 @@ class CutSceneFactory
 
     public static UniTask<bool> FadeAndSetUpTutorialCutSceneAsync(CutScenePresenter presenter, int[] characterUnitIds, int tutorialCutSceneId, Transform parent, Transform startTransform, Camera camera, CancellationToken ct, bool showUI, bool useAlreadyExistCharacter, bool hidePlayer, Func<UniTask> onStartFadeInCallback, Func<UniTask> onEndFadeOutCallback)
     {
-        // Async MoveNext: 676 bytes, 25 blocks, 8 conditional branches.
+        // Async MoveNext: 680 bytes, 25 blocks, 8 conditional branches.
         // Async call: Sekai.Mysekai.CutScenePresenter.FadeAndSetUpForTutorialAsync x1
-        // Generated implementations: 2, 768 bytes total.
+        // Generated implementations: 2, 772 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();

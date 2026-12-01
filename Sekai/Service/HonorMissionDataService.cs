@@ -5,7 +5,7 @@ class HonorMissionDataService
 {
     public HonorMissionDataService()
     {
-        TailCall(Sekai.Service.ServiceBase..ctor);
+        TailCall(System.Object..ctor);
     }
 
     private void OnFinishStampUseAPI(APICore<UserStampUseHistoryRequest, SuiteUserCommonResponse> apiCore)
@@ -30,7 +30,7 @@ class HonorMissionDataService
 
     public UniTask StampUseHistory(bool isClear = false)
     {
-        // Async MoveNext: 1408 bytes, 79 blocks, 31 conditional branches.
+        // Async MoveNext: 1404 bytes, 79 blocks, 31 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
@@ -41,7 +41,7 @@ class HonorMissionDataService
         // Async call: Sekai.StampUtility.ClearUserStampUseHistory x1
         // Async call: Sekai.StampUtility.GetUserStampUseHistory x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1440 bytes total.
+        // Generated implementations: 3, 1436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

@@ -259,6 +259,7 @@ class GroupAreaButton
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -298,6 +299,12 @@ class GroupAreaButton
         if (ArmCondition.NE) goto B7;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B20;
+        if (w8 != 0) goto B69;
+        UnresolvedCall();
+
+    B69:
+        AreaUtility.IsShopReleased(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         if (x0 == 0) goto B39;
@@ -368,6 +375,8 @@ class GroupAreaButton
         UnresolvedCall();
 
     B40:
+        goto B58;
+        goto B58;
         goto B58;
         goto B58;
         goto B58;

@@ -410,21 +410,23 @@ class MCTimelineStateBase
         if (x0 == 0) goto B23;
         CallIndirect(x9);
         if (x0 == 0) goto B23;
-        if (x9 == 0) goto B42;
+        if (x9 == 0) goto B47;
 
     B19:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B43;
+        if (ArmCondition.EQ) goto B48;
         if (ArmCondition.NE) goto B19;
 
-    B42:
+    B47:
         UnresolvedCall();
         CallIndirect(x9);
+        UnityEngine.Resources.UnloadUnusedAssets(/* … */);
         if (x8 != 0) goto B27;
         goto B23;
 
-    B43:
+    B48:
         CallIndirect(x9);
+        UnityEngine.Resources.UnloadUnusedAssets(/* … */);
         if (x8 == 0) goto B23;
 
     B27:

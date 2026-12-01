@@ -14,16 +14,14 @@ class VoicePageOneWordCellViewData
         if (x20 == 0) goto B4;
         _ = MasterLoginBonusLive2DModel.Serif;
         _ = MasterLoginBonusLive2DModel.AssetBundleName;
-        if (w9 != 0) goto B9;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         AssetBundleNames.GetSystemLive2DVoiceBundleName(/* … */);
         _ = MasterLoginBonusLive2DModel.VoiceCueName;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
         CallConstructor<CharacterArchive.Voice.OneWord.VoicePageOneWordCellViewData>(/* … */);
         UnresolvedCall();
         CallConstructor<Live2DViewData>(/* … */);
@@ -44,16 +42,14 @@ class VoicePageOneWordCellViewData
         if (x20 == 0) goto B4;
         _ = MasterSystemLive2DModel.Serif;
         _ = MasterSystemLive2DModel.AssetBundleName;
-        if (w9 != 0) goto B9;
+        if (w9 != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         AssetBundleNames.GetSystemLive2DVoiceBundleName(/* … */);
         _ = MasterSystemLive2DModel.VoiceCueName;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
         CallConstructor<CharacterArchive.Voice.OneWord.VoicePageOneWordCellViewData>(/* … */);
         UnresolvedCall();
         CallConstructor<Live2DViewData>(/* … */);

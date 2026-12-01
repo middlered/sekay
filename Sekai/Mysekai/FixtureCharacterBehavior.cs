@@ -113,15 +113,22 @@ class FixtureCharacterBehavior
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B21;
-        _ = Mysekai.NPCAvatarPresenter.TalkData;
-        if (x0 == 0) goto B5;
-        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
-        if (x0 == 0) goto B5;
-        if (x8 == 0) goto B22;
-        if (x9 == 0) goto B23;
+        _ = Mysekai.NPCAvatarPresenter.TargetFixture;
+        if (x0 == 0) goto B12;
+
+    B14:
+        if (x8 == 0) goto B23;
+        if (x9 == 0) goto B22;
         // cmp w8, w9
         if (ArmCondition.NE) goto B5;
         goto B19;
+
+    B12:
+        _ = Mysekai.NPCAvatarPresenter.TalkData;
+        if (x0 == 0) goto B5;
+        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
+        if (x0 != 0) goto B14;
+        goto B5;
 
     B18:
 
@@ -146,26 +153,27 @@ class FixtureCharacterBehavior
 
     B25:
         UnresolvedCall();
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
-        goto B37;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
+        goto B45;
 
-    B37:
+    B45:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B40;
+        if (ArmCondition.NE) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 != 0) goto B39;
+        if (x19 != 0) goto B47;
         goto B20;
 
-    B39:
+    B47:
         UnresolvedCall();
 
-    B40:
+    B48:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

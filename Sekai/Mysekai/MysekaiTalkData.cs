@@ -19,6 +19,11 @@ class MysekaiTalkData
         return Result();
     }
 
+    public void MarkAsRead()
+    {
+        return;
+    }
+
     public void UpdateRead(bool state)
     {
         return;

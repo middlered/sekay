@@ -117,13 +117,11 @@ class RenderGlobalSettings
         if ((w8 & (1UL << 0)) == 0) goto B8;
 
     B3:
-        if (w8 == 0) goto B9;
+        if (w8 == 0) goto B27;
 
-    B4:
-        if (x8 != 0) goto B10;
-
-    B5:
-        return;
+    B25:
+        if (x20 != 0) goto B28;
+        goto B34;
 
     B6:
         UnresolvedCall();
@@ -136,29 +134,52 @@ class RenderGlobalSettings
 
     B8:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B25;
 
-    B9:
+    B27:
         UnresolvedCall();
-        if (x8 == 0) goto B5;
+        if (x20 == 0) goto B34;
 
-    B10:
-        // cmp w12, w11
-        if (ArmCondition.LO) goto B5;
-        // cmp x10, x9
-        if (ArmCondition.NE) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B5;
-        if (x20 == 0) goto B17;
+    B28:
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B34;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
+        if (x21 == 0) goto B17;
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B23:
+    B32:
         UnityEngine.Quaternion.op_Multiply(/* … */);
+        if (x8 == 0) goto B17;
+
+    B34:
         return;
 
     B17:
         UnresolvedCall();
+    }
+
+    public float get_CharacterContrast()
+    {
+        return Result();
+    }
+
+    public float get_CharacterHue()
+    {
+        return Result();
+    }
+
+    public float get_CharacterSaturation()
+    {
+        return Result();
+    }
+
+    public float get_CharacterValue()
+    {
+        return Result();
     }
 
     public Vector3 get_DirectionalLightVector()
@@ -211,6 +232,56 @@ class RenderGlobalSettings
         return Result();
     }
 
+    public float get_StageContrast()
+    {
+        return Result();
+    }
+
+    public float get_StageHue()
+    {
+        return Result();
+    }
+
+    public float get_StageSaturation()
+    {
+        return Result();
+    }
+
+    public float get_StageValue()
+    {
+        return Result();
+    }
+
+    public bool get_UseCharacterHsvc()
+    {
+        return Result();
+    }
+
+    public bool get_UseStageHsvc()
+    {
+        return Result();
+    }
+
+    public void set_CharacterContrast(float value)
+    {
+        return;
+    }
+
+    public void set_CharacterHue(float value)
+    {
+        return;
+    }
+
+    public void set_CharacterSaturation(float value)
+    {
+        return;
+    }
+
+    public void set_CharacterValue(float value)
+    {
+        return;
+    }
+
     public void set_DirectionalLightVector(Vector3 value)
     {
         return;
@@ -257,6 +328,36 @@ class RenderGlobalSettings
     }
 
     public void set_HeightFogNear(float value)
+    {
+        return;
+    }
+
+    public void set_StageContrast(float value)
+    {
+        return;
+    }
+
+    public void set_StageHue(float value)
+    {
+        return;
+    }
+
+    public void set_StageSaturation(float value)
+    {
+        return;
+    }
+
+    public void set_StageValue(float value)
+    {
+        return;
+    }
+
+    public void set_UseCharacterHsvc(bool value)
+    {
+        return;
+    }
+
+    public void set_UseStageHsvc(bool value)
     {
         return;
     }

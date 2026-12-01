@@ -2186,7 +2186,7 @@ class VLResourceManager
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (w8 == 0) goto B52;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B149;
+        if (w0 == 0) goto B150;
 
     B129:
         if ((w8 & (1UL << 0)) != 0) goto B31;
@@ -2247,9 +2247,9 @@ class VLResourceManager
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B129;
 
-    B149:
+    B150:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.VirtualLive.VLResourceManager.<>c__DisplayClass29_0>(/* … */);
         if (x28 == 0) goto B147;
         if (x26 == 0) goto B147;
         if (x8 == 0) goto B147;

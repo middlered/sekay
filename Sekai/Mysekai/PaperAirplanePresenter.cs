@@ -36,27 +36,10 @@ class PaperAirplanePresenter
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Mysekai.HarvestObjectPresenter>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        if (x24 != 0) goto B8;
-        UnresolvedCall();
-        CallConstructor<Mysekai.HarvestObjectDataManager>(/* … */);
-        UnresolvedCall();
-        if (x24 == 0) goto B17;
-
-    B8:
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
-        if (x22 == 0) goto B13;
+        CallConstructor<System.Object>(/* … */);
+        _ = Mysekai.HarvestObjectDataManager.Instance;
         if (x0 == 0) goto B17;
-        UnresolvedCall();
-
-    B13:
+        Mysekai.HarvestObjectDataManager.AddHarvestObjectPresenter(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         MasterDataManager.GetMasterMysekaiSiteHarvestFixtures(/* … */);
@@ -64,9 +47,12 @@ class PaperAirplanePresenter
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x22 == 0) goto B17;
+        if (x23 == 0) goto B17;
         Mysekai.HarvestObjectPresenter.Setup(/* … */);
-        Mysekai.HarvestObjectPresenter.SetPosition(/* … */);
+        if (x0 == 0) goto B17;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B17;
+        UnityEngine.Transform.set_position(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         SoundManager.PlaySEOneShot(/* … */);

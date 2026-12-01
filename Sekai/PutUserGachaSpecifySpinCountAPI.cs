@@ -71,13 +71,13 @@ class PutUserGachaSpecifySpinCountAPI
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B82;
+        if (w8 != 0) goto B83;
         UnresolvedCall();
 
-    B82:
+    B83:
         CP.LogUtility.LogError(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UserGachaRequest>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B74;
 

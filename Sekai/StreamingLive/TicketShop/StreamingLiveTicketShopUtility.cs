@@ -174,16 +174,19 @@ class StreamingLiveTicketShopUtility
 
     B38:
         TimeUtility.IsWithinCurrentTime(/* … */);
-        goto B44;
+        goto B45;
 
     B26:
 
-    B44:
+    B45:
         // cmp w25, #7
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
-        CallConstructor<StreamingLive.ExchangeButtonView.ViewModel>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         return Result();
 
     B24:

@@ -25,17 +25,14 @@ class MySekaiMissionNoticeCell
 
     private void OnFinishAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x8 == 0) goto B9;
-        // cmp w9, w8
-        if (ArmCondition.GE) goto B5;
-        return;
-
-    B5:
+    B10:
+        if (x0 == 0) goto B9;
+        _ = Mysekai.MySekaiMissionNoticeViewData.IsComplete;
+        if (w0 == 0) goto B4;
         PaletteUtility.GetColor(/* … */);
         if (x20 == 0) goto B9;
         CallIndirect(x9);
@@ -44,6 +41,9 @@ class MySekaiMissionNoticeCell
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         TailCall(Sekai.SoundManager.PlaySEOneShot);
+
+    B4:
+        return;
 
     B9:
         UnresolvedCall();

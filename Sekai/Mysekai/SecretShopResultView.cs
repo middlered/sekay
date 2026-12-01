@@ -68,40 +68,60 @@ class SecretShopResultView
         if (x0 == 0) goto B29;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (w8 == 0) goto B34;
-        if (x1 != 0) goto B36;
-        goto B25;
+        if (x1 == 0) goto B25;
+
+    B38:
+        Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B40;
+        goto B29;
 
     B34:
         UnresolvedCall();
-        if (x1 != 0) goto B36;
+        if (x1 != 0) goto B38;
 
     B25:
-        if (w9 != 0) goto B35;
+        if (w9 != 0) goto B39;
         UnresolvedCall();
 
-    B35:
+    B39:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+        Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B29;
 
-    B36:
-        TailCall(Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType>);
+    B40:
+        UI.UITextureLoader.Unload(/* … */);
+        if (x0 == 0) goto B29;
+        TailCall(Sekai.UI.UITextureLoader.ClearTexture);
 
     B29:
         UnresolvedCall();
     }
 
-    public void Refresh(SecretShopResultViewModel viewModel)
+    public UniTask RefreshAsync(SecretShopResultViewModel viewModel, CancellationToken cancellationToken)
     {
-        if (x1 == 0) goto B7;
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.UI.CustomTextMesh.SetText);
-
-    B7:
-        return;
-
-    B8:
+        // Async MoveNext: 1148 bytes, 79 blocks, 32 conditional branches.
+        // Async call: Sekai.UI.CustomTextMesh.SetText x1
+        // Async call: Sekai.UI.UITextureLoader.ClearTexture x1
+        // Async call: Sekai.UI.UITextureLoader.LoadAsync x1
+        // Async call: Sekai.UI.UITextureLoader.SetLoadOption x1
+        // Async call: Sekai.UI.UITextureLoader.Unload x2
+        // Async call: Sekai.UI.UITextureLoader.get_RawImage x2
+        // Async call: System.String.IsNullOrEmpty x1
+        // Async call: UnityEngine.Behaviour.set_enabled x4
+        // Generated implementations: 2, 1160 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     public void Setup()
@@ -231,6 +251,19 @@ class SecretShopResultView
 
     B44:
         return;
+    }
+
+    private void SwitchThumbnailVisual(bool useThumbnail)
+    {
+        if (x0 == 0) goto B4;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x0 == 0) goto B4;
+        _ = UI.UITextureLoader.RawImage;
+        if (x0 == 0) goto B4;
+        TailCall(UnityEngine.Behaviour.set_enabled);
+
+    B4:
+        UnresolvedCall();
     }
 
 }

@@ -5,12 +5,12 @@ class CustomTextNumberView
 {
     public CustomTextNumberView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
-        TailCall(Sekai.UI.NumberViewBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public override void Setup()

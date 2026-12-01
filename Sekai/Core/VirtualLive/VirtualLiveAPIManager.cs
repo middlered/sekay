@@ -21,9 +21,7 @@ class VirtualLiveAPIManager
     public void ExecuteArchiveCheerMessageAPI(VirtualLiveCurrencyType currencyType, int messageId, int quantity, Action onSuccess, Action onFailed, string requestId)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35,57 +33,63 @@ class VirtualLiveAPIManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B13;
+        if (x20 == 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        Core.VirtualLive.VirtualLiveAPIManager.TryCreateCheerMessageUsage(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         UnresolvedCall();
         CallConstructor<UserVirtualLiveUpdateRequest>(/* … */);
-        UnresolvedCall();
-        CallConstructor<UsedVirtualItemOrCheerMessage>(/* … */);
-        if (x22 == 0) goto B13;
-        Extensions.VirtualLiveCurrencyTypeExtensions.ToResourceType(/* … */);
-        System.Enum.ToString(/* … */);
-        UnresolvedCall();
         if (x1 != 0) goto B6;
         System.Guid.NewGuid(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
 
     B6:
-        if (x21 == 0) goto B13;
+        if (x21 == 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B27;
+        if (x23 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B14;
-        if (w8 == 0) goto B15;
+
+    B9:
+        if (w8 == 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B27;
         PutUserArchiveVirtualLiveScheduleAPI.Setup(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B13;
+        if (x22 == 0) goto B27;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
         CP.API.APIUtility.SetErrorHandlingMessageChangeHandler(/* … */);
+        goto B26;
+
+    B24:
+        if (x8 == 0) goto B26;
+        CallIndirect(x9);
+
+    B26:
         return;
+
+    B27:
+        UnresolvedCall();
 
     B13:
         UnresolvedCall();
 
     B14:
         UnresolvedCall();
-        UnresolvedCall();
-
-    B15:
         UnresolvedCall();
     }
 
@@ -295,9 +299,7 @@ class VirtualLiveAPIManager
     public void ExecuteCheerMessageAPI(VirtualLiveCurrencyType currencyType, int messageId, int quantity, Action onSuccess, Action onFailed, string requestId)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -311,40 +313,36 @@ class VirtualLiveAPIManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B57:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B44;
+        if (x20 == 0) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        Core.VirtualLive.VirtualLiveAPIManager.TryCreateCheerMessageUsage(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B63;
         UnresolvedCall();
         CallConstructor<UserVirtualLiveUpdateRequest>(/* … */);
-        UnresolvedCall();
-        CallConstructor<UsedVirtualItemOrCheerMessage>(/* … */);
-        if (x22 == 0) goto B44;
-        Extensions.VirtualLiveCurrencyTypeExtensions.ToResourceType(/* … */);
-        System.Enum.ToString(/* … */);
-        UnresolvedCall();
         if (x1 != 0) goto B6;
         System.Guid.NewGuid(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
 
     B6:
-        if (x21 == 0) goto B44;
+        if (x21 == 0) goto B71;
         UnresolvedCall();
-        if (x8 == 0) goto B44;
-        if (x0 == 0) goto B44;
+        if (x8 == 0) goto B71;
+        if (x8 == 0) goto B71;
         Core.VirtualLive.VirtualLiveLogManager.GetCheerPointAction(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B44;
-        if (x8 == 0) goto B44;
+        if (x8 == 0) goto B71;
+        if (x8 == 0) goto B71;
         UnresolvedCall();
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B71;
         CallIndirect(x9);
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B71;
         if (x9 == 0) goto B48;
 
     B15:
@@ -356,14 +354,19 @@ class VirtualLiveAPIManager
         UnresolvedCall();
         goto B49;
 
+    B63:
+        if (x8 == 0) goto B70;
+        CallIndirect(x9);
+        goto B70;
+
     B18:
 
     B49:
         CallIndirect(x9);
         UnresolvedCall();
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B71;
         CallIndirect(x9);
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B71;
         if (x9 == 0) goto B51;
 
     B23:
@@ -373,67 +376,72 @@ class VirtualLiveAPIManager
 
     B51:
         UnresolvedCall();
-        goto B52;
+        goto B66;
 
     B26:
 
-    B52:
+    B66:
         CallIndirect(x9);
         UnresolvedCall();
         System.String.Format(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B71;
+        if (x23 == 0) goto B29;
         UnresolvedCall();
         if (x0 == 0) goto B45;
-        if (w8 == 0) goto B46;
+
+    B29:
+        if (w8 == 0) goto B44;
         UnresolvedCall();
         UnresolvedCall();
-        if (x22 == 0) goto B44;
+        if (x22 == 0) goto B71;
         if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
 
     B33:
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B71;
         // cmp w8, #1
         if (ArmCondition.LT) goto B37;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
         if (x0 != 0) goto B53;
-        goto B44;
+        goto B71;
 
     B37:
         UnresolvedCall();
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B71;
 
     B53:
         PutUserVirtualLiveScheduleAPI.Setup(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B44;
+        if (x23 == 0) goto B71;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
         CP.API.APIUtility.SetErrorHandlingMessageChangeHandler(/* … */);
-        if (x19 == 0) goto B44;
+        if (x19 == 0) goto B71;
         if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
     B42:
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B71;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Clear(/* … */);
+
+    B70:
         return;
+
+    B71:
+        UnresolvedCall();
 
     B44:
         UnresolvedCall();
 
     B45:
         UnresolvedCall();
-        UnresolvedCall();
-
-    B46:
         UnresolvedCall();
     }
 
@@ -578,8 +586,14 @@ class VirtualLiveAPIManager
         if (x0 == 0) goto B75;
         Core.VirtualLive.CheerActionStack.Clear(/* … */);
         if (x8 == 0) goto B75;
-        if (x0 == 0) goto B75;
-        Core.VirtualLive.VirtualLiveLogManager.Initialize(/* … */);
+        if (x20 == 0) goto B75;
+        if ((w8 & (1UL << 0)) != 0) goto B95;
+        UnresolvedCall();
+
+    B95:
+        UnresolvedCall();
+        CallConstructor<Core.VirtualLive.VirtualLiveLogManager.Setting>(/* … */);
+        UnresolvedCall();
         if (x0 == 0) goto B75;
         UserVirtualLiveUpdateRequest.DeepCopy(/* … */);
         if (x8 == 0) goto B75;
@@ -818,9 +832,7 @@ class VirtualLiveAPIManager
     public void ExecutePaidCheerMessageAPI(VirtualLiveCurrencyType currencyType, int messageId, int quantity, Action onSuccess, Action onFailed, string requestId)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -835,37 +847,33 @@ class VirtualLiveAPIManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B19;
+        if (x20 == 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        Core.VirtualLive.VirtualLiveAPIManager.TryCreateCheerMessageUsage(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B35;
         UnresolvedCall();
         CallConstructor<UserVirtualLiveUpdateRequest>(/* … */);
-        UnresolvedCall();
-        CallConstructor<UsedVirtualItemOrCheerMessage>(/* … */);
-        if (x22 == 0) goto B19;
-        Extensions.VirtualLiveCurrencyTypeExtensions.ToResourceType(/* … */);
-        System.Enum.ToString(/* … */);
-        UnresolvedCall();
         if (x1 != 0) goto B6;
         System.Guid.NewGuid(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
 
     B6:
-        if (x21 == 0) goto B19;
+        if (x21 == 0) goto B38;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B23:
+    B31:
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B14;
         if (w8 != 0) goto B25;
         UnresolvedCall();
 
@@ -874,34 +882,44 @@ class VirtualLiveAPIManager
         StreamingLive.Utility.StreamingLiveUtility.GetStreamingLiveChapterFromSeconds(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
-    B13:
+    B14:
         UnresolvedCall();
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B38;
+        if (x23 == 0) goto B15;
         UnresolvedCall();
         if (x0 == 0) goto B20;
-        if (w8 == 0) goto B21;
+
+    B15:
+        if (w8 == 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B19;
+        if (x0 == 0) goto B38;
         PutUserPaidVirtualLiveScheduleAPI.Setup(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B19;
+        if (x22 == 0) goto B38;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
         CP.API.APIUtility.SetErrorHandlingMessageChangeHandler(/* … */);
+        goto B37;
+
+    B35:
+        if (x8 == 0) goto B37;
+        CallIndirect(x9);
+
+    B37:
         return;
+
+    B38:
+        UnresolvedCall();
 
     B19:
         UnresolvedCall();
 
     B20:
         UnresolvedCall();
-        UnresolvedCall();
-
-    B21:
         UnresolvedCall();
     }
 
@@ -1335,15 +1353,15 @@ class VirtualLiveAPIManager
 
     private void OnFinishLiveAPI(APICore<UserVirtualLiveUpdateRequest, UserVirtualLiveUpdateResponse> core, Action onFinished)
     {
-        // Async MoveNext: 1996 bytes, 138 blocks, 51 conditional branches.
+        // Async MoveNext: 2060 bytes, 140 blocks, 52 conditional branches.
         // Async call: CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
-        // Async call: Sekai.Core.VirtualLive.VirtualLiveLogManager.Initialize x1
+        // Async call: Sekai.Core.VirtualLive.VirtualLiveLogManager.Setting..ctor x1
         // Async call: Sekai.LiveTransitioner.Destroy x1
         // Async call: Sekai.Purchase.PurchaseManager.Refund x1
         // Async call: Sekai.VirtualLiveRewardData..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 2008 bytes total.
+        // Generated implementations: 2, 2072 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1475,6 +1493,40 @@ class VirtualLiveAPIManager
         return;
 
     B14:
+        UnresolvedCall();
+    }
+
+    private bool TryCreateCheerMessageUsage(VirtualLiveCurrencyType currencyType, int messageId, int quantity, out UsedVirtualItemOrCheerMessage usedVirtualItemOrCheerMessage)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B12;
+        Core.VirtualLive.VirtualLiveController.TryGetConsumedResourceType(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+        UnresolvedCall();
+        CallConstructor<UsedVirtualItemOrCheerMessage>(/* … */);
+        if (x23 == 0) goto B12;
+        System.Enum.ToString(/* … */);
+        UnresolvedCall();
+        // cmp w22, #3
+        if (ArmCondition.NE) goto B9;
+        if (x8 == 0) goto B12;
+        if (x0 == 0) goto B12;
+        _ = Core.VirtualLive.VirtualLiveOverrideCostData.ResourceId;
+
+    B9:
+        goto B11;
+
+    B10:
+
+    B11:
+        UnresolvedCall();
+        return Result();
+
+    B12:
         UnresolvedCall();
     }
 

@@ -879,7 +879,7 @@ class LiveMissionView
         if (ArmCondition.EQ) goto B49;
         // cmp w8, #2
         if (ArmCondition.LS) goto B49;
-        if (ArmCondition.LT) goto B52;
+        if (ArmCondition.LT) goto B57;
         // cmp x10, #8
         if (ArmCondition.HS) goto B37;
         goto B40;
@@ -889,7 +889,7 @@ class LiveMissionView
     B38:
         if (ArmCondition.NE) goto B38;
         // cmp x10, x11
-        if (ArmCondition.EQ) goto B52;
+        if (ArmCondition.EQ) goto B57;
 
     B40:
 
@@ -897,16 +897,9 @@ class LiveMissionView
         // cmp w10, w20
         if (ArmCondition.NE) goto B41;
 
-    B52:
-        if (x19 == 0) goto B48;
-        UI.ListView.SetContentPosition(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B55;
-        UnresolvedCall();
-
-    B55:
-        if (x20 == 0) goto B48;
-        UI.ListView.SetLoopListView(/* … */);
-        UI.ListView.StartSnap(/* … */);
+    B57:
+        if (x0 == 0) goto B48;
+        UI.ListView.SetContentFirstIndex(/* … */);
 
     B47:
         return;

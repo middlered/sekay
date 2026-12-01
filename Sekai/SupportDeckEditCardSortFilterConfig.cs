@@ -35,11 +35,22 @@ class SupportDeckEditCardSortFilterConfig
 
     public override void Save()
     {
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B15;
         UnresolvedCall();
-        TailCall(Sekai.ApplicationLocalSettings.SaveToStorage);
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B4:
+    B13:
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
+        TailCall(Unresolved);
+
+    B15:
         UnresolvedCall();
     }
 

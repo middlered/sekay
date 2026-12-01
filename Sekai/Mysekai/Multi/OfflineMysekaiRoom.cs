@@ -227,12 +227,12 @@ class OfflineMysekaiRoom
 
     public NPCAvatarAITalkDataPayload GetNPCTalkDataChangedPayload(NPCAvatarPresenter npc)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.NPCAvatarAITalkDataPayload>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         return Result();
     }
 
@@ -253,12 +253,12 @@ class OfflineMysekaiRoom
 
     public PlayerInfoData GetPlayerInfo(PlayerAvatarPresenter player)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.PlayerInfoData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         return Result();
     }
 
@@ -428,6 +428,11 @@ class OfflineMysekaiRoom
         UnresolvedCall();
     }
 
+    public void RemoveNPCAITalkData(int characterId)
+    {
+        return;
+    }
+
     public UniTask<bool> RequestSyncRoom(Room.RoomSyncType syncType, CancellationToken ct)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -571,6 +576,11 @@ class OfflineMysekaiRoom
     }
 
     public void SendNpcEmoticon(int characterId, string emotionName, bool isHideEmoticon, bool isPlay = true)
+    {
+        return;
+    }
+
+    public void SendNpcPhotoShotCall(int characterId, Vector3 cameraPosition, int seqNo)
     {
         return;
     }
@@ -730,7 +740,7 @@ class OfflineMysekaiRoom
     private void SetupPlayerProperties()
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B301;
+        if ((w8 & (1UL << 0)) != 0) goto B347;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -768,9 +778,9 @@ class OfflineMysekaiRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B301:
+    B347:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.RoomUserBasicInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B118;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -843,26 +853,26 @@ class OfflineMysekaiRoom
         UnresolvedCall();
         if (x21 == 0) goto B152;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B303;
+        if ((w0 & (1UL << 0)) == 0) goto B349;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B180;
         UserDataManager.GetHonorMissionMap(/* … */);
         if (x0 == 0) goto B181;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B302;
+        if (w8 != 0) goto B348;
         UnresolvedCall();
 
-    B302:
+    B348:
         HonorUtility.TryFindUserHonorMission(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.Multi.RoomUserHonorInfo>(/* … */);
         UnresolvedCall();
         goto B48;
 
-    B303:
+    B349:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.RoomUserHonorInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
 
     B48:
@@ -883,24 +893,24 @@ class OfflineMysekaiRoom
 
     B54:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B306;
+        if ((w0 & (1UL << 0)) == 0) goto B351;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B128;
+        if (x0 == 0) goto B127;
         UserDataManager.GetHonorMissionMap(/* … */);
-        if (x0 == 0) goto B129;
+        if (x0 == 0) goto B128;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B304;
+        if (w8 != 0) goto B350;
         UnresolvedCall();
 
-    B304:
+    B350:
         HonorUtility.TryFindUserHonorMission(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.Multi.RoomUserHonorInfo>(/* … */);
-        if (x27 == 0) goto B127;
+        if (x27 == 0) goto B126;
         if (x24 == 0) goto B323;
         UnresolvedCall();
-        if (x0 == 0) goto B308;
+        if (x0 == 0) goto B309;
 
     B323:
         // cmp x20, x8
@@ -908,17 +918,14 @@ class OfflineMysekaiRoom
         UnresolvedCall();
         goto B322;
 
-    B306:
+    B351:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.RoomUserHonorInfo>(/* … */);
-        if (x25 == 0) goto B130;
-        if (x24 == 0) goto B324;
+        CallConstructor<System.Object>(/* … */);
+        if (x25 == 0) goto B129;
         UnresolvedCall();
-        if (x0 == 0) goto B309;
-
-    B324:
+        if (x0 == 0) goto B352;
         // cmp x20, x8
-        if (ArmCondition.HS) goto B126;
+        if (ArmCondition.HS) goto B130;
         UnresolvedCall();
         goto B322;
 
@@ -1041,6 +1048,11 @@ class OfflineMysekaiRoom
         UnresolvedCall();
         goto B299;
 
+    B352:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B299;
+
     B126:
         UnresolvedCall();
         goto B299;
@@ -1058,11 +1070,6 @@ class OfflineMysekaiRoom
         goto B299;
 
     B130:
-        UnresolvedCall();
-        goto B299;
-
-    B308:
-        UnresolvedCall();
         UnresolvedCall();
         goto B299;
 

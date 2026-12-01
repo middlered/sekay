@@ -5,16 +5,23 @@ class ShapeCommand
 {
     public ShapeCommand(ColorShapeContentViewBase content, GenerateShapeData prevData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<CustomProfile.GenerateShapeData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B5;
+        _ = CustomProfile.ColorShapeContentViewBase.MainAlpha;
+        _ = CustomProfile.ColorShapeContentViewBase.OutlineAlpha;
+        _ = CustomProfile.ColorShapeContentViewBase.OutlineSize;
         TailCall(Unresolved);
+
+    B5:
+        UnresolvedCall();
     }
 
     public ShapeCommand(ColorShapeContentViewBase content, GenerateShapeData prevData, GenerateShapeData newData)

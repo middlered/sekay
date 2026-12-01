@@ -5,7 +5,15 @@ class MysekaiAreaToneView
 {
     public MysekaiAreaToneView()
     {
-        TailCall(Sekai.Mysekai.HarvestBaseView..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void BoostOrEnhanceStaminaDamageEffect()
@@ -41,8 +49,7 @@ class MysekaiAreaToneView
     public override void Dispose()
     {
         Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
-        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
-        TailCall(Sekai.Mysekai.HarvestBaseView.Dispose);
+        TailCall(Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose);
     }
 
     public override void ForceChangeAfterObject()
@@ -142,25 +149,15 @@ class MysekaiAreaToneView
 
     public override void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B15:
+    B18:
         Mysekai.HarvestBaseView.Setup(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        if (x0 != 0) goto B17;
-        UnresolvedCall();
-        CallConstructor<Mysekai.HarvestObjectDataManager>(/* … */);
-        UnresolvedCall();
-        if (x21 == 0) goto B6;
-
-    B17:
-        Mysekai.HarvestObjectDataManager.GetHarvestObjectPresenter(/* … */);
+        _ = Mysekai.HarvestObjectDataManager.Instance;
+        if (x0 == 0) goto B6;
+        Mysekai.HarvestObjectDataManager.GetHarvestObjectModel(/* … */);
         if (x0 == 0) goto B5;
-        if (x8 == 0) goto B5;
         System.String.Concat(/* … */);
         UnresolvedCall();
 

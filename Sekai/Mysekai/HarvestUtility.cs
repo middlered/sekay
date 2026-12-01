@@ -152,7 +152,8 @@ class HarvestUtility
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x1 == 0) goto B25;
+        if (x21 == 0) goto B22;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
@@ -195,6 +196,8 @@ class HarvestUtility
 
     B21:
         if (x1 == 0) goto B25;
+
+    B22:
         if (x19 == 0) goto B32;
         UnresolvedCall();
         goto B25;
@@ -349,70 +352,115 @@ class HarvestUtility
         return Result();
     }
 
-    public static void CreateUnclaimedDropItems(List<UserMysekaiSiteHarvestResourceDrop> targetResourceDrops, int objectHp, Vector3 objectPosition, Transform siteTransform, int siteId)
+    public static UniTask CreateUnclaimedDropItems(List<UserMysekaiSiteHarvestResourceDrop> targetResourceDrops, int objectHp, Vector3 objectPosition, Transform siteTransform, int siteId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B27:
-        if (x0 == 0) goto B17;
+    B36:
+        if (x0 == 0) goto B54;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B4:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B44;
         if ((w9 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B38;
 
     B29:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
 
     B9:
         UnresolvedCall();
 
-    B10:
+    B38:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B16;
+        if (x23 == 0) goto B17;
         // cmp w8, #1
         if (ArmCondition.NE) goto B4;
-        // cmp w8, w21
+        // cmp w8, w22
         if (ArmCondition.LT) goto B4;
+        if (x19 != 0) goto B42;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+
+    B42:
         Mysekai.HarvestUtility.CreateDropItem(/* … */);
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        if (x19 == 0) goto B55;
+        UnresolvedCall();
         goto B4;
 
-    B14:
+    B44:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 != 0) goto B61;
 
-    B15:
-        return;
+    B45:
+        // cmp w21, #5
+        if (ArmCondition.EQ) goto B47;
+        if (w21 != 0) goto B53;
 
-    B16:
+    B47:
+        if (x19 == 0) goto B51;
+        if (w8 != 0) goto B50;
         UnresolvedCall();
+
+    B50:
+        Cysharp.Threading.Tasks.UniTask.WhenAll(/* … */);
+        goto B53;
+
+    B51:
+        if (w8 != 0) goto B52;
+        UnresolvedCall();
+
+    B52:
+
+    B53:
+        return Result();
 
     B17:
         UnresolvedCall();
+        goto B56;
+
+    B54:
+        UnresolvedCall();
+
+    B55:
+        UnresolvedCall();
+
+    B56:
+        goto B58;
+        goto B59;
+
+    B58:
         goto B30;
-        goto B30;
-        goto B30;
-        goto B30;
+        goto B59;
+        goto B59;
+        goto B59;
+
+    B59:
 
     B30:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B33;
+        if (ArmCondition.NE) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B15;
+        if (x20 == 0) goto B45;
+
+    B61:
         UnresolvedCall();
 
-    B33:
+    B62:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -538,6 +586,46 @@ class HarvestUtility
         UnresolvedCall();
     }
 
+    public static int GetBoostStaminaPerGauge()
+    {
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        MasterDataManager.GetMasterMysekaiStaminas(/* … */);
+        if (w8 == 0) goto B6;
+        if (x20 != 0) goto B10;
+        goto B7;
+
+    B6:
+        UnresolvedCall();
+        if (x20 != 0) goto B10;
+
+    B7:
+        if (w9 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B12;
+        return Result();
+
+    B12:
+        UnresolvedCall();
+    }
+
     public static int GetBoostStaminaStockCount(int boostStamina)
     {
         // Generated implementations: 1, 32 bytes total.
@@ -632,6 +720,19 @@ class HarvestUtility
 
     B18:
         UnresolvedCall();
+    }
+
+    public static float GetCurrentStaminaGageRate(StaminaData staminaData)
+    {
+        Mysekai.HarvestUtility.GetBoostStaminaStockCount(/* … */);
+        // cmp w0, #9
+        if (ArmCondition.GT) goto B2;
+        Mysekai.HarvestUtility.GetStaminaGageRate(/* … */);
+        // cmp w21, #0
+        // cmp w19, #0
+
+    B2:
+        return Result();
     }
 
     public static float GetDropHeight(ResourceType resourceType, int resourceId)

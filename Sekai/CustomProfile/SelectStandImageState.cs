@@ -12,13 +12,16 @@ class SelectStandImageState
 
     private SelectContentInfo BuildData(int dataId, string assetBundleName, string fileName, string viewName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
-        CallConstructor<CustomProfile.GenerateImageData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         CP.BinarySerializer.Serialize<__Il2CppFullySharedGenericType>(/* … */);
         CallConstructor<CustomProfile.SelectContentInfo>(/* … */);
         return Result();

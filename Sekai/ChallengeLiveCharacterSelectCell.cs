@@ -5,7 +5,7 @@ class ChallengeLiveCharacterSelectCell
 {
     public ChallengeLiveCharacterSelectCell()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.CharacterSelectCellBase..ctor);
     }
 
     private void InitializeTween()
@@ -160,11 +160,11 @@ class ChallengeLiveCharacterSelectCell
 
     public override void Setup(MasterGameCharacter master, int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B35:
         CharacterSelectCellBase.SetupCharacterInfo(/* … */);
         if (x20 == 0) goto B16;
         if (x21 == 0) goto B16;

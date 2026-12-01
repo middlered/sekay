@@ -51,30 +51,11 @@ class CharacterArchiveVoicePageLiveCell
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         CharacterArchive.Voice.VoicePageCellTagView.SetTag(/* … */);
-        if (x22 == 0) goto B16;
+        if (x21 == 0) goto B16;
         if (x0 == 0) goto B16;
         _ = MasterCharacterArchiveVoiceModel.GameCharacterId;
-        if (x21 == 0) goto B16;
-        if ((w8 & (1UL << 0)) == 0) goto B29;
-        if (w8 == 0) goto B30;
-
-    B27:
-        ColorUtility.GetCharacterColor(/* … */);
-        if (x23 != 0) goto B31;
-        goto B16;
-
-    B29:
-        UnresolvedCall();
-        if (w8 != 0) goto B27;
-
-    B30:
-        UnresolvedCall();
-        ColorUtility.GetCharacterColor(/* … */);
-        if (x23 == 0) goto B16;
-
-    B31:
-        CallIndirect(x9);
-        CharacterArchive.Voice.CharacterArchiveVoiceCellCommonBackground.InitializeUnitIcon(/* … */);
+        if (x22 == 0) goto B16;
+        CharacterArchive.Voice.CharacterArchiveVoiceCellCommonBackground.Initialize(/* … */);
         if (x0 == 0) goto B16;
         _ = UnityEngine.Component.gameObject;
         if (x8 == 0) goto B16;

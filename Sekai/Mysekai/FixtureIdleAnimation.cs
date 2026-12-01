@@ -280,12 +280,12 @@ class FixtureIdleAnimation
 
     private UniTask ChangeMouthTextureRandomTime(int index, int rangeS, int rangeE)
     {
-        // Async MoveNext: 1024 bytes, 65 blocks, 26 conditional branches.
+        // Async MoveNext: 1020 bytes, 65 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.ChangeMouthOffset x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Random.Range x1
-        // Generated implementations: 2, 1036 bytes total.
+        // Generated implementations: 2, 1032 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -564,13 +564,12 @@ class FixtureIdleAnimation
 
     public UniTask Initialize(int fixtureId)
     {
-        // Async MoveNext: 1052 bytes, 63 blocks, 25 conditional branches.
+        // Async MoveNext: 1148 bytes, 65 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.ChangeInitializeAnimation x1
-        // Async call: Sekai.Mysekai.FixtureIdleAnimation.LoadAssetBundle x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.LoadMasterData x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.SetupMaterial x1
         // Async call: UnityEngine.Component.GetComponentInChildren<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1064 bytes total.
+        // Generated implementations: 2, 1160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -602,15 +601,14 @@ class FixtureIdleAnimation
 
     private UniTask LipSync()
     {
-        // Async MoveNext: 2576 bytes, 179 blocks, 75 conditional branches.
+        // Async MoveNext: 2672 bytes, 181 blocks, 76 conditional branches.
         // Async call: CriWare.CriAtomExOutputAnalyzer.GetRms x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.ChangeMouthOffset x3
-        // Async call: Sekai.Mysekai.FixtureIdleAnimation.ChangeMouthTextureRandomTime x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Async call: UnityEngine.Random.Range x1
-        // Generated implementations: 2, 2588 bytes total.
+        // Generated implementations: 2, 2684 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -624,17 +622,19 @@ class FixtureIdleAnimation
 
     private UniTask LoadAssetBundle()
     {
-        // Async MoveNext: 1256 bytes, 65 blocks, 21 conditional branches.
+        // Async MoveNext: 1644 bytes, 93 blocks, 42 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.AssetBundleNames.GetFixtureTimelineAssetBundleName x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsync x1
+        // Async call: Sekai.AssetBundleUtility.UnloadAssetBundle x1
         // Async call: System.String.Concat x1
-        // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x1
-        // Generated implementations: 2, 1268 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Async call: System.Threading.CancellationToken.get_None x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        // Generated implementations: 2, 1656 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1048,13 +1048,13 @@ class FixtureIdleAnimation
 
     public UniTask ShowEmoticonAsync(string emoticonName, bool isPlaySe, Camera camera)
     {
-        // Async MoveNext: 1220 bytes, 64 blocks, 26 conditional branches.
+        // Async MoveNext: 1212 bytes, 64 blocks, 26 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.Mysekai.EmoticonFactory.CreateEmoticonAsync x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.ShowEmoticonParticle x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.ShowEmoticonSprite x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 2, 1232 bytes total.
+        // Generated implementations: 2, 1224 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

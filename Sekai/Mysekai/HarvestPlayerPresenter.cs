@@ -147,6 +147,15 @@ class HarvestPlayerPresenter
         UnresolvedCall();
     }
 
+    public GameObject GetBulkHarvestToolModelObject()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
+    }
+
     public int GetTargetToolDamage(ToolDataModel toolDataModel)
     {
         if (x8 == 0) goto B5;
@@ -182,6 +191,15 @@ class HarvestPlayerPresenter
         TailCall(Sekai.Mysekai.HarvestPlayerModel.GetUsedTools);
 
     B5:
+        UnresolvedCall();
+    }
+
+    public void HideBulkHarvestToolModel()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.PlayerAvatarHarvestView.HideBulkHarvestToolModel);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -519,6 +537,15 @@ class HarvestPlayerPresenter
         TailCall(Sekai.Mysekai.HarvestPlayerModel.SetSelectTool);
 
     B5:
+        UnresolvedCall();
+    }
+
+    public void ShowBulkHarvestToolModel()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.PlayerAvatarHarvestView.ShowBulkHarvestToolModel);
+
+    B2:
         UnresolvedCall();
     }
 

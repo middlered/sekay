@@ -454,7 +454,51 @@ class ScreenLayerPracticeItemSelectBase
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        CallIndirect(x9);
+        if (w8 == 0) goto B5;
+        goto B13;
+
+    B5:
+        if (x8 == 0) goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+
+    B7:
+        if (w8 == 0) goto B16;
+
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        CP.LogUtility.LogError(/* … */);
+
+    B13:
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
+
+    B14:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+
+    B15:
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+
+    B16:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        goto B10;
     }
 
     private void OnChangeSelectedItem()
@@ -577,8 +621,13 @@ class ScreenLayerPracticeItemSelectBase
 
     protected override void OnExited()
     {
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B7;
         if (x0 == 0) goto B5;
         TailCall(Sekai.UIPartsCardSmallStill.Unload);
+
+    B7:
+        return;
 
     B5:
         UnresolvedCall();
@@ -642,7 +691,15 @@ class ScreenLayerPracticeItemSelectBase
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 128 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -650,18 +707,45 @@ class ScreenLayerPracticeItemSelectBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B20;
         CallIndirect(x9);
         CallIndirect(x9);
         if (w8 == 0) goto B5;
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 != 0) goto B6;
-        goto B14;
+        goto B31;
+
+    B20:
+        if (x0 == 0) goto B15;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        _ = ScreenManager.Instance;
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        if (x22 != 0) goto B29;
+        if (w9 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+
+    B29:
+        if (x19 == 0) goto B15;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        return;
 
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Implicit(/* … */);
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B31;
 
     B6:
         UnresolvedCall();
@@ -682,7 +766,7 @@ class ScreenLayerPracticeItemSelectBase
         if (x20 == 0) goto B15;
         UI.ListView.SetContentPosition(/* … */);
 
-    B14:
+    B31:
         TailJumpIndirect(x2);
 
     B15:
@@ -763,11 +847,6 @@ class ScreenLayerPracticeItemSelectBase
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
-    }
-
-    public void SetData(ScreenLayerPracticeItemSelectBase.DataShip data)
-    {
-        return;
     }
 
     private List<UIPartsSelectNumberItemCell.ViewData> SortCalcAutoExpCellDataList(List<UIPartsSelectNumberItemCell.ViewData> cellDataList)

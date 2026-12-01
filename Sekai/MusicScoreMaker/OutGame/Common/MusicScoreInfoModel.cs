@@ -5,16 +5,22 @@ class MusicScoreInfoModel
 {
     public MusicScoreInfoModel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.Common.LiveMusicInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         TailCall(System.Object..ctor);
     }
@@ -77,21 +83,19 @@ class MusicScoreInfoModel
 
     public void ApplyForDetail()
     {
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B3;
-        return;
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.ApplyViewType);
 
-    B3:
+    B6:
         UnresolvedCall();
     }
 
     public void ApplyForList()
     {
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B3;
-        return;
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.ApplyViewType);
 
-    B3:
+    B6:
         UnresolvedCall();
     }
 
@@ -130,18 +134,16 @@ class MusicScoreInfoModel
 
     private void ApplyToViewData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
 
-    B2:
-        if (x20 != 0) goto B4;
-        if (x20 == 0) goto B53;
+    B80:
+        if (x1 != 0) goto B82;
+        if (x1 == 0) goto B53;
 
-    B4:
-        if (x22 == 0) goto B77;
+    B82:
         if (x0 == 0) goto B77;
-        MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.Apply(/* … */);
-        if (x8 == 0) goto B77;
+        MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.ApplyPreviewInfo(/* … */);
         if (x8 == 0) goto B77;
         if (x1 != 0) goto B10;
 
@@ -357,10 +359,16 @@ class MusicScoreInfoModel
 
     public void Dispose()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Common.LiveMusicInfo.Clear);
+        if (x19 == 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
 
-    B2:
+    B6:
+        UnresolvedCall();
+        UnresolvedCall();
+        return;
+
+    B7:
         UnresolvedCall();
     }
 

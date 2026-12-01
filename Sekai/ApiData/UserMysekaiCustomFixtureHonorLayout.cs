@@ -13,6 +13,7 @@ class UserMysekaiCustomFixtureHonorLayout
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         CallConstructor<System.Object>(/* … */);
@@ -42,10 +43,38 @@ class UserMysekaiCustomFixtureHonorLayout
         if (x0 == 0) goto B14;
         _ = Mysekai.FixtureController.CustomData;
         if (x0 == 0) goto B14;
+        _ = Mysekai.FixtureController.CustomData;
+        if (x0 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B25;
+        _ = Mysekai.FixtureController.CustomData;
+        if (x0 == 0) goto B14;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        _ = Mysekai.FixtureController.CustomData;
+        if (x0 != 0) goto B26;
+        goto B14;
+
+    B25:
+        _ = Mysekai.FixtureController.CustomData;
+        if (x0 == 0) goto B14;
+
+    B26:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B30;
+        _ = Mysekai.FixtureController.CustomData;
+        if (x0 == 0) goto B14;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         _ = Mysekai.FixtureController.UId;
         if (x0 == 0) goto B14;
+
+    B29:
         CallIndirect(x9);
-        TailCall(Unresolved);
+        UnresolvedCall();
+        return Result();
+
+    B30:
+        _ = Mysekai.FixtureController.UId;
+        if (x0 != 0) goto B29;
 
     B14:
         UnresolvedCall();

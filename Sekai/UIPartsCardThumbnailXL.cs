@@ -5,13 +5,13 @@ class UIPartsCardThumbnailXL
 {
     public UIPartsCardThumbnailXL()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
-        TailCall(Sekai.UIPartsCardThumbnail..ctor);
+        TailCall(Sekai.UIPartsThumbnail..ctor);
     }
 
     private bool HasCharacterBonusAnimation()
@@ -176,7 +176,10 @@ class UIPartsCardThumbnailXL
         AssetManager.LoadAssetBundleAsync(/* … */);
         UIPartsCardThumbnail.SetupParamaters(/* … */);
         _ = CardViewDataBase.ShouldShowAfterTrainingView;
-        TailCall(Sekai.UIPartsCardThumbnail.RefreshRarity);
+        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B20;
+        if (x0 == 0) goto B20;
+        TailCall(Sekai.UIPartsCardInfoView.RefreshRarity);
 
     B12:
         UnresolvedCall();

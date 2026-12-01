@@ -27,86 +27,43 @@ class ArchiveLocalFileLoader
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B33;
+        if (x19 == 0) goto B30;
         CallIndirect(x9);
         CallIndirect(x9);
-        if ((x0 & (1UL << 63)) != 0) goto B32;
-        goto B7;
+        if ((x0 & (1UL << 63)) != 0) goto B46;
+        goto B42;
 
-    B6:
+    B41:
         CallIndirect(x9);
-        if ((x0 & (1UL << 63)) != 0) goto B26;
+        CallIndirect(x9);
+        if ((x0 & (1UL << 63)) != 0) goto B46;
 
-    B7:
+    B42:
         CallIndirect(x9);
-        // cmp x0, x23
-        if (ArmCondition.GE) goto B26;
-        if (w8 != 0) goto B10;
+        // cmp x0, x21
+        if (ArmCondition.GE) goto B46;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B10:
+    B43:
         Streaming.ReplayFrameDataCache.GetCache(/* … */);
-        if (x0 == 0) goto B33;
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B30;
         ReplayFrameData.Read(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B27;
-        if (x8 == 0) goto B14;
-        CallIndirect(x9);
-        goto B6;
-
-    B14:
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-        if (w8 == 0) goto B20;
-
-    B16:
-        if ((w8 & (1UL << 0)) == 0) goto B37;
-
-    B36:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B6;
-        goto B22;
-
-    B19:
-        UnresolvedCall();
-        if (w8 != 0) goto B16;
-
-    B20:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B36;
-
-    B37:
-        UnresolvedCall();
-        UnresolvedCall();
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B6;
-
-    B22:
-        if (w8 != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
-        if (x0 == 0) goto B33;
-        CP.ExpandableCache<__Il2CppFullySharedGenericType>.RestoreCache(/* … */);
-        goto B6;
-
-    B26:
-        goto B32;
-
-    B27:
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
+        if ((w0 & (1UL << 0)) == 0) goto B47;
+        if (x8 != 0) goto B41;
         Streaming.ReplayFrameDataCache.RestoreCache(/* … */);
+        CallIndirect(x9);
+        if ((x0 & (1UL << 63)) == 0) goto B42;
 
-    B32:
+    B46:
         return Result();
 
-    B33:
+    B47:
+        Streaming.ReplayFrameDataCache.RestoreCache(/* … */);
+        return Result();
+
+    B30:
         UnresolvedCall();
     }
 

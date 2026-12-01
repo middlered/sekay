@@ -93,7 +93,7 @@ class HonorRenderStudio
         UnresolvedCall();
     }
 
-    public static RenderTexture CreateToSetupToStartCapture(MasterHonor master, int level, int missionProgress)
+    public static RenderTexture CreateToSetupToStartCapture(MasterHonor master, int level, int missionProgress, HonorCustomize customize)
     {
         HonorRenderStudio.Create(/* … */);
         if (x0 == 0) goto B6;
@@ -102,10 +102,10 @@ class HonorRenderStudio
 
     B3:
         CP.GameObjectUtility.DestroyInTransform(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
         HonorUtility.Instantiate(/* … */);
         UnresolvedCall();
         TailCall(Sekai.HonorRenderStudio.StartCapture);
@@ -130,17 +130,17 @@ class HonorRenderStudio
         return Result();
     }
 
-    private void Setup(MasterHonor master, int level, int missionProgress)
+    private void Setup(MasterHonor master, int level, int missionProgress, HonorCustomize customize)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
         CP.GameObjectUtility.DestroyInTransform(/* … */);
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
         HonorUtility.Instantiate(/* … */);
         TailCall(Unresolved);
     }

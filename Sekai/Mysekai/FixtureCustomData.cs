@@ -28,6 +28,16 @@ class FixtureCustomData
         return Result();
     }
 
+    public int get_HonorBackgroundId()
+    {
+        return Result();
+    }
+
+    public int get_HonorWordId()
+    {
+        return Result();
+    }
+
     public bool get_IsFullSize()
     {
         return Result();
@@ -64,6 +74,16 @@ class FixtureCustomData
     }
 
     public void set_CustomType(int value)
+    {
+        return;
+    }
+
+    public void set_HonorBackgroundId(int value)
+    {
+        return;
+    }
+
+    public void set_HonorWordId(int value)
     {
         return;
     }

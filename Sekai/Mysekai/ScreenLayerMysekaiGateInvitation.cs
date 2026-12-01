@@ -84,18 +84,13 @@ class ScreenLayerMysekaiGateInvitation
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
         if (x8 == 0) goto B7;
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
         Mysekai.MysekaiGateInvitationPostView.RefreshAnimation(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        TailCall(Sekai.SoundManager.PlaySE);
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiGateInvitationView.PlayViewInAnimationWithSE);
 
     B7:
         UnresolvedCall();

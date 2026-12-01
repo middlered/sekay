@@ -44,7 +44,8 @@ class FieldCameraStateMachine
 
     private void SetUp(FieldCamera camera)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -68,7 +69,7 @@ class FieldCameraStateMachine
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B6:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -140,6 +141,12 @@ class FieldCameraStateMachine
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.DeliveryHonorRewardCameraState>(/* … */);
+        FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        _ = ClientConfig.Mysekai.FieldCameraConfigAddDistanceRatio;
+        _ = ClientConfig.Mysekai.FieldCameraConfigMoveLookAtRatio;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         return;
     }

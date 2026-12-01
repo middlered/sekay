@@ -10,8 +10,8 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     protected override void ChangeContent(ScreenLayerMultiRoomSelectBase.ContentType type, bool isAnim = true)
     {
-        // Generated implementations: 4, 568 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        // Generated implementations: 4, 564 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,9 +24,9 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B32:
+    B33:
         UnresolvedCall();
-        CallConstructor<CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass44_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B29;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -239,7 +239,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
     public void OnClickFreeMatch()
     {
         // Generated implementations: 3, 1404 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -253,9 +253,9 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B42:
+    B43:
         UnresolvedCall();
-        CallConstructor<CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass45_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B38;
         UnresolvedCall();
         EventUtility.TryGetCheerfulCarnivalOwnTeamInSession(/* … */);
@@ -364,7 +364,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
     public void OnClickVeteranMatch()
     {
         // Generated implementations: 3, 1404 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -378,9 +378,9 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B44:
+    B45:
         UnresolvedCall();
-        CallConstructor<CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass47_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B38;
         UnresolvedCall();
         EventUtility.TryGetCheerfulCarnivalOwnTeamInSession(/* … */);
@@ -909,7 +909,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
     private void PlayStateAnimation(string stateName, Action callback)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -917,9 +917,9 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B22:
+    B23:
         UnresolvedCall();
-        CallConstructor<CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass41_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B21;
         UnresolvedCall();
         UnityEngine.Animator.StringToHash(/* … */);

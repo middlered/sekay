@@ -194,19 +194,23 @@ class HarvestSiteController
 
     private UniTask GenerateUnclaimedDropItemsAsync(UserMysekaiHarvestMap userMysekaiHarvest, Transform siteTransform, CancellationToken ct)
     {
-        // Async MoveNext: 2024 bytes, 114 blocks, 45 conditional branches.
+        // Async MoveNext: 2992 bytes, 165 blocks, 67 conditional branches.
+        // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation x1
         // Async call: Sekai.Mysekai.HarvestUtility.CreateUnclaimedDropItems x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 3, 2112 bytes total.
+        // Generated implementations: 3, 3080 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -221,179 +225,35 @@ class HarvestSiteController
         return Result();
     }
 
-    private void GenerateUnclaimedTreasureBox(int siteId, Transform siteTransform)
+    private UniTask GenerateUnclaimedTreasureBox(int siteId, Transform siteTransform)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async MoveNext: 2708 bytes, 170 blocks, 68 conditional branches.
+        // Async call: CP.GameObjectUtility.Instantiate<object> x1
+        // Async call: CP.LogUtility.LogException x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
+        // Async call: Sekai.AssetBundleUtility.LoadAsset<object> x1
+        // Async call: Sekai.Mysekai.HarvestSiteController.PublishRefreshBulkHarvestAvailability x2
+        // Async call: Sekai.Mysekai.HarvestUserDataManager.ExistsUnspawnTresureBox x1
+        // Async call: Sekai.Mysekai.HarvestUserDataManager.FinishSpawnTreasureBox x1
+        // Async call: Sekai.Mysekai.HarvestUserDataManager.GetUnspawnTresureBoxes x1
+        // Async call: Sekai.Mysekai.HarvestUserDataManager.StartSpawnTreasureBox x1
+        // Async call: Sekai.Mysekai.HarvestUserDataManager.StartTresureBox x1
+        // Async call: Sekai.Mysekai.HarvestUserDataManager.get_Instance x5
+        // Async call: Sekai.Mysekai.MysekaiUniqueID..ctor x1
+        // Async call: Sekai.Mysekai.ObjectCollisionManager.RegisterTarget x1
+        // Async call: Sekai.Mysekai.PaperAirplanePresenter.Setup x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
+        // Generated implementations: 2, 2720 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B79;
+        UnresolvedCall();
+
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        _ = Mysekai.HarvestUserDataManager.Instance;
-        if (x0 == 0) goto B50;
-        Mysekai.HarvestUserDataManager.ExistsUnspawnTresureBox(/* … */);
-        if (w0 == 0) goto B43;
-        _ = Mysekai.HarvestUserDataManager.Instance;
-        if (x0 == 0) goto B50;
-        Mysekai.HarvestUserDataManager.GetUnspawnTresureBoxes(/* … */);
-        if (x0 == 0) goto B50;
-        if (x9 == 0) goto B72;
-
-    B8:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B11;
-        if (ArmCondition.NE) goto B8;
-
-    B72:
-        UnresolvedCall();
-        goto B73;
-
-    B11:
-
-    B73:
-        CallIndirect(x9);
-
-    B13:
-        if (x21 == 0) goto B44;
-        if (x9 == 0) goto B18;
-
-    B16:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B19;
-        if (ArmCondition.NE) goto B16;
-
-    B18:
-        UnresolvedCall();
-        goto B20;
-
-    B19:
-
-    B20:
-        CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B34;
-        if (x21 == 0) goto B45;
-        if (x9 == 0) goto B26;
-
-    B24:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B27;
-        if (ArmCondition.NE) goto B24;
-
-    B26:
-        UnresolvedCall();
-        goto B28;
-
-    B27:
-
-    B28:
-        CallIndirect(x8);
-        _ = Mysekai.HarvestUserDataManager.Instance;
-        if (x0 == 0) goto B47;
-        Mysekai.HarvestUserDataManager.StartTresureBox(/* … */);
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        AssetBundleUtility.LoadAsset<object>(/* … */);
-        CP.GameObjectUtility.Instantiate<object>(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B46;
-        if (x0 == 0) goto B48;
-        Mysekai.ObjectCollisionManager.RegisterTarget(/* … */);
-        UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiUniqueID>(/* … */);
-        Mysekai.PaperAirplanePresenter.Setup(/* … */);
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        goto B13;
-
-    B34:
-        if (x20 == 0) goto B42;
-
-    B35:
-        if (x9 == 0) goto B39;
-
-    B37:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B40;
-        if (ArmCondition.NE) goto B37;
-
-    B39:
-        UnresolvedCall();
-        goto B41;
-
-    B40:
-
-    B41:
-        CallIndirect(x8);
-
-    B42:
-        if (x19 != 0) goto B51;
-
-    B43:
-        return;
-
-    B44:
-        UnresolvedCall();
-        goto B49;
-
-    B45:
-        UnresolvedCall();
-        goto B49;
-
-    B46:
-        UnresolvedCall();
-        goto B49;
-
-    B47:
-        UnresolvedCall();
-        goto B49;
-
-    B48:
-        UnresolvedCall();
-
-    B49:
-
-    B50:
-        UnresolvedCall();
-
-    B51:
-        UnresolvedCall();
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-        goto B74;
-
-    B74:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B76;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x20 != 0) goto B35;
-        goto B42;
-
-    B76:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        return Result();
     }
 
     public int GetCurrentTotalPutCost()
@@ -562,16 +422,15 @@ class HarvestSiteController
 
     public UniTask Initialize(int targetSiteId)
     {
-        // Async MoveNext: 2144 bytes, 120 blocks, 40 conditional branches.
+        // Async MoveNext: 2308 bytes, 127 blocks, 42 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x2
-        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x3
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
         // Async call: Sekai.Mysekai.FootSEController..ctor x1
         // Async call: Sekai.Mysekai.HarvestPresenter..ctor x1
         // Async call: Sekai.Mysekai.HarvestSiteController.GenerateUnclaimedDropItemsAsync x1
-        // Async call: Sekai.Mysekai.HarvestSiteController.GenerateUnclaimedTreasureBox x1
         // Async call: Sekai.Mysekai.HarvestSiteController.HideSite x1
         // Async call: Sekai.Mysekai.HarvestSiteController.LoadFixtureParallelAsync x1
         // Async call: Sekai.Mysekai.HarvestSiteModel..ctor x1
@@ -600,8 +459,9 @@ class HarvestSiteController
 
     private UniTask LoadFixtureParallelAsync(UserMysekaiHarvestMap userMysekaiHarvestMap, Transform siteTransform, CancellationToken ct)
     {
-        // Async MoveNext: 2504 bytes, 157 blocks, 62 conditional branches.
+        // Async MoveNext: 2812 bytes, 172 blocks, 66 conditional branches.
         // Async call: CP.LogUtility.LogError x1
+        // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -621,7 +481,7 @@ class HarvestSiteController
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.GameObject.get_activeSelf x1
-        // Generated implementations: 3, 2564 bytes total.
+        // Generated implementations: 3, 2872 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -638,11 +498,12 @@ class HarvestSiteController
 
     public UniTask OnEnterSite()
     {
-        // Async MoveNext: 1588 bytes, 101 blocks, 40 conditional branches.
+        // Async MoveNext: 1628 bytes, 105 blocks, 41 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.HarvestPresenter..ctor x1
         // Async call: Sekai.Mysekai.HarvestPresenter.Initialize x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x1
+        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteType x2
         // Async call: Sekai.Mysekai.Site.SiteManager.HideOtherSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
@@ -650,7 +511,7 @@ class HarvestSiteController
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1600 bytes total.
+        // Generated implementations: 2, 1640 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -689,17 +550,18 @@ class HarvestSiteController
 
     public UniTask OnFinishEnterAsync()
     {
-        // Async MoveNext: 2012 bytes, 142 blocks, 60 conditional branches.
+        // Async MoveNext: 2168 bytes, 148 blocks, 62 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
+        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.GameStateManager.ChangeState x1
         // Async call: Sekai.Mysekai.HarvestObjectPresenter.Show x1
-        // Async call: Sekai.Mysekai.HarvestSiteController.GenerateUnclaimedTreasureBox x1
+        // Async call: Sekai.Mysekai.HarvestPresenter.TryShowBulkHarvestRuleSlide x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteType x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.TryExecuteProcess x1
         // Async call: Sekai.Mysekai.SiteEnvironmentUtility.HasTodayEnvironment x1
         // Async call: UnityEngine.Component.get_transform x1
-        // Generated implementations: 2, 2024 bytes total.
+        // Generated implementations: 2, 2180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -744,6 +606,29 @@ class HarvestSiteController
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    private static void PublishRefreshBulkHarvestAvailability(int siteId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
+        if (w0 == 0) goto B5;
+        UnresolvedCall();
+        CallConstructor<Mysekai.RefreshBulkHarvestAvailabilityEventData>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
+
+    B5:
+        return;
+
+    B6:
+        UnresolvedCall();
     }
 
     public void RebuildNavMeshSurface()

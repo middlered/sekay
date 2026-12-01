@@ -18,8 +18,11 @@ class NPCAvatarAITalkData
 
     public static NPCAvatarAITalkData ConvertNPCAvatarAITalkDataPayloadToNPCAvatarAITalkData(NPCAvatarAITalkDataPayload payload)
     {
-        // Generated implementations: 1, 100 bytes total.
+        // Generated implementations: 2, 108 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -37,11 +40,11 @@ class NPCAvatarAITalkData
     B2:
         if (x19 == 0) goto B21;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B48:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -81,7 +84,7 @@ class NPCAvatarAITalkData
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B27;
         if (w8 == 0) goto B41;
-        if (x1 != 0) goto B43;
+        if (x1 != 0) goto B50;
         goto B23;
 
     B21:
@@ -89,7 +92,7 @@ class NPCAvatarAITalkData
 
     B41:
         UnresolvedCall();
-        if (x1 != 0) goto B43;
+        if (x1 != 0) goto B50;
 
     B23:
         if (w9 != 0) goto B42;
@@ -100,8 +103,27 @@ class NPCAvatarAITalkData
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B43:
+    B50:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B53;
+        if (x1 != 0) goto B57;
+        goto B54;
+
+    B53:
+        UnresolvedCall();
+        if (x1 != 0) goto B57;
+
+    B54:
+        if (w9 != 0) goto B56;
+        UnresolvedCall();
+
+    B56:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B57:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
 
@@ -439,6 +461,29 @@ class NPCAvatarAITalkData
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public static NPCAvatarAITalkData CreateCommonSomeCharacterTalkData(MasterMysekaiCharacterTalk masterMysekaiCharacterTalk, ITalkPreAction preAction, Vector3 targetPosition, NPCAvatarPresenter mainAvatarPresenter, List<NPCAvatarPresenter> npcAvatarPresenters)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -869,6 +914,30 @@ class NPCAvatarAITalkData
         return Result();
     }
 
+    public void ReplaceNPCAvatarCharacters(List<NPCAvatarPresenter> characters)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if (x20 == 0) goto B5;
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x19 == 0) goto B6;
+
+    B4:
+        TailCall(Unresolved);
+
+    B5:
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x19 != 0) goto B4;
+
+    B6:
+        UnresolvedCall();
+    }
+
     public List<FixtureNpcActionLocateData> get_FixtureNpcActionLocateDataList()
     {
         return Result();
@@ -917,12 +986,12 @@ class NPCAvatarAITalkData
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B5;
         // cmp w8, #1
         return Result();
 
-    B4:
-        UnresolvedCall();
+    B5:
+        return Result();
     }
 
     public Quaternion get_LocatorRotation()

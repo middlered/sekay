@@ -48,13 +48,13 @@ class CategoryPresenterBase
 
     private UniTask ChangeContentCoreAsync(Defines.ContentType nextType, IContentBootData bootData, bool pushToStack, CancellationToken ct)
     {
-        // Async MoveNext: 4336 bytes, 270 blocks, 111 conditional branches.
+        // Async MoveNext: 4348 bytes, 270 blocks, 111 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.GetOrCreateContentAsync x2
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.ContentNavigationData..ctor x1
         // Async call: System.Collections.Generic.Stack<__Il2CppFullySharedGenericType>.Push x1
+        // Async call: System.Object..ctor x1
         // Async call: System.String.Format x2
-        // Generated implementations: 2, 4348 bytes total.
+        // Generated implementations: 2, 4360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -134,8 +134,15 @@ class CategoryPresenterBase
     B25:
         if (x0 == 0) goto B29;
         System.Collections.Generic.Stack<__Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (x0 == 0) goto B29;
-        MusicScoreMaker.OutGame.Common.Category.CategoryView.Dispose(/* … */);
+        if (x19 == 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+        UnresolvedCall();
+
+    B46:
+        if (x0 == 0) goto B48;
+        MusicScoreMaker.OutGame.Common.GameObjectPool<__Il2CppFullySharedGenericStructType>.ReleaseAll(/* … */);
+
+    B48:
         return;
 
     B28:
@@ -177,15 +184,15 @@ class CategoryPresenterBase
 
     private UniTask<IContentPresenter> GetOrCreateContentAsync(Defines.ContentType contentType, CancellationToken ct)
     {
-        // Async MoveNext: 1588 bytes, 96 blocks, 38 conditional branches.
+        // Async MoveNext: 1672 bytes, 101 blocks, 41 conditional branches.
         // Async call: CP.LogUtility.LogError x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryView.CreateContent x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.GameObjectPool<__Il2CppFullySharedGenericStructType>.GetOrCreate x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1680 bytes total.
+        // Generated implementations: 2, 1764 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -207,12 +214,13 @@ class CategoryPresenterBase
 
     public UniTask OnEnterAsync(CancellationToken ct)
     {
-        // Async MoveNext: 2904 bytes, 191 blocks, 83 conditional branches.
+        // Async MoveNext: 3008 bytes, 198 blocks, 86 conditional branches.
         // Async call: CP.LogUtility.LogError x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryView.ShowAsync x1
         // Async call: System.Collections.Generic.CollectionExtensions.GetValueOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.String.Format x1
-        // Generated implementations: 2, 2916 bytes total.
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 3020 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -227,10 +235,11 @@ class CategoryPresenterBase
 
     public UniTask OnExitAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1796 bytes, 118 blocks, 51 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryView.HideAsync x1
+        // Async MoveNext: 1900 bytes, 125 blocks, 54 conditional branches.
         // Async call: System.Collections.Generic.CollectionExtensions.GetValueOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1808 bytes total.
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 1912 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -326,12 +335,11 @@ class CategoryPresenterBase
 
     protected UniTask SetupAsync(IScreenNavigator screenNavigator, Defines.ContentType defaultContentType, IContentBootData customBootData, CancellationToken ct)
     {
-        // Async MoveNext: 1584 bytes, 85 blocks, 34 conditional branches.
+        // Async MoveNext: 1460 bytes, 81 blocks, 32 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.GetOrCreateContentAsync x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Content.ContentPool..ctor x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryView.Setup x1
         // Async call: System.String.Format x1
-        // Async call: UnityEngine.Component.get_transform x1
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -348,7 +356,7 @@ class CategoryPresenterBase
 
     public UniTask SetupAsync(IScreenNavigator screenNavigator, Defines.ContentType defaultContentType, CancellationToken ct)
     {
-        // Async MoveNext: 952 bytes, 57 blocks, 24 conditional branches.
+        // Async MoveNext: 948 bytes, 57 blocks, 24 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.SetupAsync x1
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -365,10 +373,10 @@ class CategoryPresenterBase
 
     public UniTask SetupForCustomInitialContentAsync(IScreenNavigator screenNavigator, ContentNavigationData initialContent, ContentNavigationData[] contentsToAddToHistory, CancellationToken ct)
     {
-        // Async MoveNext: 1092 bytes, 74 blocks, 31 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryModel.PushContent x1
+        // Async MoveNext: 1152 bytes, 79 blocks, 34 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.SetupAsync x1
-        // Generated implementations: 2, 1104 bytes total.
+        // Async call: System.Collections.Generic.Stack<__Il2CppFullySharedGenericType>.Push x1
+        // Generated implementations: 2, 1164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -397,7 +397,7 @@ class CanvasPreview
 
     private UniTask SendCraftApi(bool isFirstCraft)
     {
-        // Async MoveNext: 2664 bytes, 153 blocks, 57 conditional branches.
+        // Async MoveNext: 2672 bytes, 153 blocks, 57 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
@@ -412,7 +412,7 @@ class CanvasPreview
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x6
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
-        // Generated implementations: 4, 2936 bytes total.
+        // Generated implementations: 4, 2944 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -555,13 +555,13 @@ class CanvasPreview
 
     private UniTask SetupCanvasSampleAsync(MasterMysekaiFixture master)
     {
-        // Async MoveNext: 1116 bytes, 77 blocks, 30 conditional branches.
+        // Async MoveNext: 1120 bytes, 77 blocks, 30 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMysekaiBlueprint x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupAsync x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1128 bytes total.
+        // Generated implementations: 2, 1132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

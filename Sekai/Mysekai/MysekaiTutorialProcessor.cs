@@ -5,7 +5,7 @@ class MysekaiTutorialProcessor
 {
     public MysekaiTutorialProcessor()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B93;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -71,7 +71,7 @@ class MysekaiTutorialProcessor
         UnresolvedCall();
         UnresolvedCall();
 
-    B55:
+    B93:
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiMissionService>(/* … */);
         UnresolvedCall();
@@ -1164,7 +1164,7 @@ class MysekaiTutorialProcessor
 
     private UniTask Execute10_1(object argObject, CancellationToken ct)
     {
-        // Async MoveNext: 5076 bytes, 312 blocks, 111 conditional branches.
+        // Async MoveNext: 5176 bytes, 324 blocks, 117 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation x1
@@ -1173,22 +1173,20 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x1
         // Async call: Sekai.Mysekai.FixtureController.get_ViewObject x1
         // Async call: Sekai.Mysekai.FixtureManager.GetGateFixture x1
-        // Async call: Sekai.Mysekai.MysekaiTutorialManager.ExecuteProcess x1
-        // Async call: Sekai.Mysekai.MysekaiTutorialManager.SeqNext x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.CreateFixtureNavigateIcon x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.DestroyNavigateIcon x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ResetHUDFollowTarget x1
-        // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.SetEnableTalkIcon x5
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x2
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitToWaitingTalk x5
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeState x2
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetEnableTutorialTalkIcon x5
         // Async call: Sekai.Mysekai.TutorialSetupHomeButtonEventData..ctor x1
         // Async call: System.Action..ctor x5
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x1
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 9, 5616 bytes total.
+        // Generated implementations: 9, 5736 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1221,6 +1219,7 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ShowTutorialSlide x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitToWaitingTalk x3
+        // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass37_0..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeBrightnessAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.DoLookAtAsync x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.PlayAnimation x1
@@ -1240,11 +1239,10 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x4
-        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x1
         // Async call: UnityEngine.Transform.get_forward x1
-        // Generated implementations: 7, 12580 bytes total.
+        // Generated implementations: 7, 12584 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1270,6 +1268,7 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.FindOrCreateNPC x5
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.ReceiveMission x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
+        // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass38_0..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateFreeWalkTutorialObjective x5
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
@@ -1277,7 +1276,6 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Generated implementations: 3, 5172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -1300,9 +1298,9 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.ExecuteProcess x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.SectionNext x1
+        // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass39_0..ctor x1
         // Async call: Sekai.Mysekai.TutorialSetupHomeButtonEventData..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Async call: System.Object..ctor x1
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
         // Generated implementations: 4, 2424 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -1440,14 +1438,14 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.SetEnableTalkIcon x6
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitReadyScreenLayer<object> x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitToWaitingTalk x6
+        // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass44_0..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeState x6
         // Async call: Sekai.Mysekai.TutorialSetupHomeButtonEventData..ctor x1
         // Async call: System.Action..ctor x6
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x4
-        // Async call: System.Object..ctor x1
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x2
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 12, 7816 bytes total.
+        // Generated implementations: 12, 7840 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1697,7 +1695,7 @@ class MysekaiTutorialProcessor
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x2
         // Async call: UnityEngine.GameObject.get_transform x1
-        // Generated implementations: 12, 8420 bytes total.
+        // Generated implementations: 12, 8448 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2022,7 +2020,7 @@ class MysekaiTutorialProcessor
         // Async call: System.Action..ctor x6
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
-        // Generated implementations: 9, 8384 bytes total.
+        // Generated implementations: 9, 8408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2137,7 +2135,7 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.WaitToWaitingOverwriteTalk x1
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass63_0..ctor x1
         // Async call: System.Action..ctor x1
-        // Generated implementations: 3, 1384 bytes total.
+        // Generated implementations: 3, 1536 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2500,7 +2498,7 @@ class MysekaiTutorialProcessor
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x1
-        // Generated implementations: 5, 5272 bytes total.
+        // Generated implementations: 5, 5276 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2535,7 +2533,7 @@ class MysekaiTutorialProcessor
         // Async call: System.Action..ctor x6
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Runtime.CompilerServices.RuntimeHelpers.InitializeArray x1
-        // Generated implementations: 9, 7604 bytes total.
+        // Generated implementations: 9, 7628 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2683,28 +2681,24 @@ class MysekaiTutorialProcessor
 
     private UniTask<NPCAvatarPresenter> FindOrCreateNPC(int gameCharacterUnitId, CancellationToken ct)
     {
-        // Async MoveNext: 1240 bytes, 70 blocks, 25 conditional branches.
+        // Async MoveNext: 448 bytes, 23 blocks, 7 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_ExistsInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
         // Async call: Sekai.Mysekai.AvatarFactory.CreateNPCAvatarForMulti x1
-        // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass94_0..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.Show x1
         // Async call: Sekai.Utility.AvatarUtility.CreateAndSetupNPCAvatarView x1
-        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 540 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
-        UnresolvedCall();
+    B9:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3172,15 +3166,15 @@ class MysekaiTutorialProcessor
     private void OnErrorDownload(AssetBundleManager.DownloadInfo info)
     {
         // Generated implementations: 1, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass65_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -4070,7 +4064,7 @@ class MysekaiTutorialProcessor
 
     private UniTask WaitToWaitingTalk(NPCAvatarPresenter npc, int tutorialTalkId, CancellationToken ct, Action onTalk, float limitTime = 0, int materialId = 0)
     {
-        // Async MoveNext: 3184 bytes, 203 blocks, 75 conditional branches.
+        // Async MoveNext: 3080 bytes, 191 blocks, 71 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
@@ -4080,11 +4074,10 @@ class MysekaiTutorialProcessor
         // Async call: Sekai.Mysekai.MysekaiTutorialProcessor.<>c__DisplayClass87_0..ctor x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateFreeWalkTutorialObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateWaitingTutorialObjective x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x3
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x4
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 6, 3372 bytes total.
+        // Generated implementations: 6, 3268 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

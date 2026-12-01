@@ -25,6 +25,7 @@ class UserProfileHonor
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -35,6 +36,23 @@ class UserProfileHonor
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B11;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B12;
+
+    B10:
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B13;
+
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.GE) goto B10;
+
+    B12:
+
+    B13:
         return;
 
     B4:
@@ -47,6 +65,7 @@ class UserProfileHonor
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -57,6 +76,23 @@ class UserProfileHonor
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B11;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B12;
+
+    B10:
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B13;
+
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.GE) goto B10;
+
+    B12:
+
+    B13:
         return;
 
     B4:
@@ -69,6 +105,7 @@ class UserProfileHonor
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -79,6 +116,23 @@ class UserProfileHonor
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B11;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B12;
+
+    B10:
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B13;
+
+    B11:
+        // cmp w8, #1
+        if (ArmCondition.GE) goto B10;
+
+    B12:
+
+    B13:
         return;
 
     B4:
@@ -120,14 +174,14 @@ class UserProfileHonor
         return Result();
     }
 
-    public UserProfileHonor(int seq, int honorId, int honorLevel)
+    public UserProfileHonor(int seq, int honorId, int honorLevel, Nullable<int> honorBackgroundId, Nullable<int> honorWordId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);

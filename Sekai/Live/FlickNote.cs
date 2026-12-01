@@ -5,21 +5,21 @@ class FlickNote
 {
     public FlickNote()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
-        TailCall(Sekai.Live.NoteBase..ctor);
+        TailCall(System.Object..ctor);
     }
 
     public FlickNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, float speedRatio, NoteType type, NoteDirection direction, float laneOffset, float screenDpiToInch)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Live.NoteBase>(/* … */);
@@ -75,10 +75,10 @@ class FlickNote
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         Live.LiveConfig.CalculateLongStartNoteResult(/* … */);
         return Result();
     }
@@ -92,9 +92,12 @@ class FlickNote
         _ = UnityEngine.Time.frameCount;
         // cmp w8, w0
         if (ArmCondition.GE) goto B5;
-        Live.NoteBase.CalcProgress(/* … */);
+        System.Single.Equals(/* … */);
+        if (w0 != 0) goto B4;
         // fcmp s0, s1
         if (ArmCondition.MI) goto B5;
+
+    B4:
         Live.FlickNote.JudgmentFlick(/* … */);
 
     B5:
@@ -278,10 +281,10 @@ class FlickNote
     B35:
         if ((x21 & (1UL << 32)) == 0) goto B34;
         if (x9 == 0) goto B26;
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B39:
+    B42:
         Live.LiveConfig.CalculateLongEndFlickNoteResult(/* … */);
         goto B41;
 
@@ -290,10 +293,10 @@ class FlickNote
 
     B12:
         if (x9 == 0) goto B22;
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B15:
+    B43:
         Live.LiveConfig.CalculateLongEndFlickNoteResult(/* … */);
         if (x20 == 0) goto B29;
 
@@ -303,19 +306,19 @@ class FlickNote
         return Result();
 
     B22:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B44;
         UnresolvedCall();
 
-    B24:
+    B44:
         Live.LiveConfig.CalculateFlickNoteResult(/* … */);
         if (x20 != 0) goto B16;
         goto B29;
 
     B26:
-        if (w8 != 0) goto B40;
+        if (w8 != 0) goto B45;
         UnresolvedCall();
 
-    B40:
+    B45:
         Live.LiveConfig.CalculateFlickNoteResult(/* … */);
 
     B41:
@@ -327,18 +330,23 @@ class FlickNote
 
     public override void ResetNote()
     {
-        Live.NoteBase.ResetNote(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        CallIndirect(x9);
+        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B4;
 
     B2:
         // cmp x9, x10
-        if (ArmCondition.GE) goto B5;
+        if (ArmCondition.GE) goto B9;
         if (x8 != 0) goto B2;
 
     B4:
         UnresolvedCall();
 
-    B5:
+    B9:
         return;
     }
 
@@ -466,15 +474,32 @@ class FlickNote
     protected override void set_State(NoteState value)
     {
         CallIndirect(x9);
-        // cmp w19, #6
-        if (ArmCondition.NE) goto B11;
+        // cmp w20, #6
+        if (ArmCondition.NE) goto B14;
         // cmp w0, #6
-        if (ArmCondition.EQ) goto B11;
-        if (x0 == 0) goto B11;
+        if (ArmCondition.EQ) goto B14;
+        if (x0 == 0) goto B13;
         CallIndirect(x9);
 
-    B11:
-        TailCall(Sekai.Live.NoteBase.set_State);
+    B13:
+        goto B16;
+
+    B14:
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B18;
+        // cmp w20, #6
+        if (ArmCondition.NE) goto B19;
+
+    B16:
+
+    B17:
+        TailJumpIndirect(x2);
+
+    B18:
+        goto B17;
+
+    B19:
+        return;
     }
 
 }

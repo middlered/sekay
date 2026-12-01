@@ -43,8 +43,13 @@ class MasterVirtualLive
 
     private void MessagePack.IMessagePackSerializationCallbackReceiver.OnAfterDeserialize()
     {
-        // Generated implementations: 1, 24 bytes total.
+        // Generated implementations: 2, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -67,7 +72,7 @@ class MasterVirtualLive
         UnresolvedCall();
 
     B6:
-        if (x21 != 0) goto B10;
+        if (x21 != 0) goto B12;
         if (w9 != 0) goto B9;
         UnresolvedCall();
 
@@ -76,12 +81,61 @@ class MasterVirtualLive
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B12:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+        if (x20 == 0) goto B20;
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        if (x21 != 0) goto B19;
+        if (w9 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B19:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B26;
+
+    B20:
+        if (x8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+
+    B22:
+        if (w8 == 0) goto B29;
+
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+
+    B24:
+        UnresolvedCall();
+
+    B25:
+
+    B26:
+        UnresolvedCall();
         return;
+
+    B27:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+
+    B28:
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+
+    B29:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        goto B25;
     }
 
     private void MessagePack.IMessagePackSerializationCallbackReceiver.OnBeforeSerialize()
@@ -154,6 +208,11 @@ class MasterVirtualLive
         return Result();
     }
 
+    public MasterVirtualLiveTotalCheerPointReward[] get_SortedVirtualLiveTotalCheerPointRewards()
+    {
+        return Result();
+    }
+
     public DateTime get_StartTime()
     {
         return Result();
@@ -180,6 +239,11 @@ class MasterVirtualLive
     }
 
     private void set_SortedVirtualLiveSchedules(MasterVirtualLiveSchedule[] value)
+    {
+        TailCall(Unresolved);
+    }
+
+    private void set_SortedVirtualLiveTotalCheerPointRewards(MasterVirtualLiveTotalCheerPointReward[] value)
     {
         TailCall(Unresolved);
     }

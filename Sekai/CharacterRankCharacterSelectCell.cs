@@ -5,7 +5,7 @@ class CharacterRankCharacterSelectCell
 {
     public CharacterRankCharacterSelectCell()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.CharacterSelectCellBase..ctor);
     }
 
     public override void Setup(MasterGameCharacter master, int index)

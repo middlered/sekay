@@ -5,21 +5,21 @@ class FrictionNote
 {
     public FrictionNote()
     {
-        TailCall(Sekai.Live.ConnectionNote..ctor);
+        TailCall(System.Object..ctor);
     }
 
     public FrictionNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, LiveBundleBuildData bundleBuildData, NoteType type, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B4:
-        if (w8 != 0) goto B6;
+    B8:
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         LiveUtility.GetLaneOffset(/* … */);
-        CallConstructor<Live.ConnectionNote>(/* … */);
+        CallConstructor<Live.NoteBase>(/* … */);
         return Result();
     }
 

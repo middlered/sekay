@@ -12,8 +12,13 @@ class ScreenLayerMusicScoreDetailView
     {
         if (x0 == 0) goto B3;
         MusicScoreMaker.OutGame.MusicScoreDetailInfoView.Dispose(/* … */);
+        if (x19 == 0) goto B3;
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
         if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.Dispose);
+        UI.UITextureLoader.Unload(/* … */);
+        if (x0 == 0) goto B3;
+        MusicScoreMaker.OutGame.MusicScoreTagsView.Dispose(/* … */);
+        TailCall(Unresolved);
 
     B3:
         UnresolvedCall();
@@ -72,10 +77,12 @@ class ScreenLayerMusicScoreDetailView
 
     public void SyncWithMusicPlayback()
     {
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.SyncWithMusicPlayback);
+        if (x8 == 0) goto B12;
+        if (x9 == 0) goto B12;
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.MusicScoreMaker.Ingame.Controllers.StandaloneMusicScorePreviewController.SyncWithMusicPlayback);
 
-    B8:
+    B12:
         UnresolvedCall();
     }
 

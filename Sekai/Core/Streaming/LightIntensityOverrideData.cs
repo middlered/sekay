@@ -5,10 +5,10 @@ class LightIntensityOverrideData
 {
     public LightIntensityOverrideData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<UnityEngine.AnimationCurve>(/* … */);
         UnresolvedCall();
@@ -23,12 +23,12 @@ class LightIntensityOverrideData
         UnresolvedCall();
 
     B3:
-        if (x21 == 0) goto B5;
+        if (x21 == 0) goto B9;
         _ = UnityEngine.AnimationCurve.keys;
         UnresolvedCall();
         CallConstructor<UnityEngine.AnimationCurve>(/* … */);
 
-    B5:
+    B9:
         UnresolvedCall();
         return;
 

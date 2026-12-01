@@ -790,15 +790,8 @@ class BeginnerMissionView
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
-        if (x21 == 0) goto B10;
-        UI.ListView.SetContentPosition(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        if (x22 == 0) goto B10;
-        UI.ListView.SetLoopListView(/* … */);
-        UI.ListView.StartSnap(/* … */);
+        if (x0 == 0) goto B10;
+        UI.ListView.SetContentFirstIndex(/* … */);
         if (x0 == 0) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         return Result();

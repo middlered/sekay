@@ -67,6 +67,77 @@ class CustomButton
         return;
     }
 
+    protected void ForceReleasePress()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B29;
+        InputManager.ReleaseTouchControl(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B29;
+        InputManager.IsControllingSelectable(/* … */);
+        if (w0 == 0) goto B12;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B29;
+        InputManager.FinishControlSelectable(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B29;
+        InputManager.CancelLongPressCheck(/* … */);
+
+    B12:
+        if (x0 == 0) goto B15;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+        if (x0 == 0) goto B15;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
+
+    B15:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        if (x8 == 0) goto B20;
+        goto B26;
+
+    B20:
+        if (w8 == 0) goto B23;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B24;
+        goto B27;
+
+    B23:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B27;
+
+    B24:
+        if (x0 == 0) goto B29;
+
+    B26:
+        CallIndirect(x9);
+
+    B27:
+
+    B28:
+        return;
+
+    B29:
+        UnresolvedCall();
+    }
+
     public void HideCover()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -866,6 +937,11 @@ class CustomButton
     }
 
     public Vector3 get_BaseScale()
+    {
+        return Result();
+    }
+
+    protected ButtonViewInteractionBase get_ButtonViewInteraction()
     {
         return Result();
     }

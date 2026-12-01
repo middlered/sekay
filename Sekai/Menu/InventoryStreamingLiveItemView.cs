@@ -17,12 +17,12 @@ class InventoryStreamingLiveItemView
 
     private void CreateData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Menu.Data.InventoryStreamingLiveItemData>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B4;
         CallIndirect(x9);

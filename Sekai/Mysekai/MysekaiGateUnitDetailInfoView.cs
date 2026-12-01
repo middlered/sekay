@@ -30,10 +30,14 @@ class MysekaiGateUnitDetailInfoView
 
     private void RefreshGateChangeIntervalBalloon()
     {
+        if (x8 == 0) goto B10;
         Mysekai.MysekaiGateUtility.IsAllowedToChangeGate(/* … */);
         if (w0 == 0) goto B3;
         if (x20 == 0) goto B7;
         TailCall(Sekai.UIPartsBalloon.set_Enable);
+
+    B10:
+        return;
 
     B3:
         if (x8 == 0) goto B7;

@@ -1204,7 +1204,7 @@ class MusicScoreMakerUtility
 
     public static ValueTuple<float, float> CalcSkipNoteLane(NoteBase noteBase)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1215,9 +1215,9 @@ class MusicScoreMakerUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B42:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.<>c__DisplayClass53_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B39;
         UnresolvedCall();
         if (x8 == 0) goto B39;
@@ -4123,7 +4123,7 @@ class MusicScoreMakerUtility
     private static ValueTuple<MusicScoreNoteBase, int> GetAdjacentUnselectedNoteWithSkipCount(long actualMoveDelta, MusicScoreNoteBase musicScoreNoteBase, HashSet<int> selectedNoteIds, Dictionary<int, MusicScoreNoteBase> noteIdCache)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4135,9 +4135,9 @@ class MusicScoreMakerUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B26:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.<>c__DisplayClass68_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
@@ -5750,15 +5750,15 @@ class MusicScoreMakerUtility
     public static void RequestTransitionToOutGame(MenuScreenType screenType = (MenuScreenType)3001)
     {
         // Generated implementations: 1, 212 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.<>c__DisplayClass131_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         if (w8 != 0) goto B5;
         UnresolvedCall();

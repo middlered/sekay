@@ -421,7 +421,7 @@ class SiteEditCustomFixtureOrnamentRecordList
     private bool IsValidFilter(MysekaiMusicRecordModel recordModel)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -429,9 +429,9 @@ class SiteEditCustomFixtureOrnamentRecordList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.SiteEditCustomFixtureOrnamentRecordList.<>c__DisplayClass11_0>(/* … */);
         if (x19 == 0) goto B10;
         UnresolvedCall();
         if (x0 == 0) goto B10;
@@ -481,8 +481,7 @@ class SiteEditCustomFixtureOrnamentRecordList
         if (ArmCondition.LE) goto B11;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.ContentList.SiteEditCustomFixtureOrnamentRecordList.SetupCell(/* … */);
-        if (x0 == 0) goto B12;
-        UIPartsItemThumbnail.SetSeName(/* … */);
+        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetClickSe(/* … */);
         if (x8 == 0) goto B11;
         CallIndirect(x9);
         return;
@@ -528,15 +527,15 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     private void SetupCell(UIPartsItemThumbnailListViewItem cell, MysekaiMusicRecordModel recordModel)
     {
-        // Generated implementations: 1, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 52 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ContentList.SiteEditCustomFixtureOrnamentRecordList.<>c__DisplayClass18_0>(/* … */);
         if (x22 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -680,10 +679,9 @@ class SiteEditCustomFixtureOrnamentRecordList
 
     public override void UpdateView()
     {
-        if (x0 == 0) goto B4;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortType;
-        if (x0 == 0) goto B4;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortOrderBy;
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
         Mysekai.ContentList.SiteEditCustomFixtureOrnamentRecordList.UpdateCellDataList(/* … */);
         if (x0 == 0) goto B4;
         // cmp w8, #7

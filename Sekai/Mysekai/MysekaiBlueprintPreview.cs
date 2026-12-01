@@ -449,13 +449,14 @@ class MysekaiBlueprintPreview
 
     public UniTask SetupAsync(MasterMysekaiBlueprint masterMysekaiBlueprint)
     {
-        // Async MoveNext: 1100 bytes, 77 blocks, 31 conditional branches.
+        // Async MoveNext: 1168 bytes, 83 blocks, 33 conditional branches.
         // Async call: Sekai.ApiData.MasterMysekaiBlueprint.get_MysekaiCraftType x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprintPreview.SetFixture x1
         // Async call: Sekai.Mysekai.MysekaiBlueprintPreview.SetTool x1
-        // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1112 bytes total.
+        // Async call: Sekai.Mysekai.SystemFixtureIcon.SetActive x1
+        // Async call: UnityEngine.GameObject.SetActive x2
+        // Generated implementations: 2, 1180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

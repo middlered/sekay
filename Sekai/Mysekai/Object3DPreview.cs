@@ -9,21 +9,25 @@ class Object3DPreview
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    public UniTask<Texture2D> CreateTextureAsync()
+    public UniTask<Texture2D> CreateTextureAsync(CancellationToken ct)
     {
-        // Async MoveNext: 716 bytes, 28 blocks, 9 conditional branches.
+        // Async MoveNext: 1568 bytes, 71 blocks, 23 conditional branches.
+        // Async call: CP.GameObjectUtility.IsNull<object> x3
+        // Async call: Sekai.Mysekai.Object3DPreview.RequestFullMipmapTextures x1
+        // Async call: Sekai.Mysekai.Object3DPreview.WaitFullMipmapLoadedAsync x1
         // Async call: Sekai.ScreenShotUtility.ConvertToTexture2DFromRenderTexture x1
-        // Generated implementations: 2, 808 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1660 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -154,6 +158,149 @@ class Object3DPreview
 
     B13:
         UnresolvedCall();
+    }
+
+    private List<Texture2D> RequestFullMipmapTextures()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (w8 == 0) goto B5;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B52;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B52;
+
+    B6:
+        if (x0 == 0) goto B51;
+        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B51;
+        // cmp w8, #1
+        if (x19 == 0) goto B31;
+        if (ArmCondition.LT) goto B52;
+        goto B12;
+
+    B11:
+        // cmp w9, w8
+        if (ArmCondition.GE) goto B52;
+
+    B12:
+        if (x0 == 0) goto B51;
+        _ = UnityEngine.Renderer.sharedMaterials;
+        if (x0 == 0) goto B51;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B11;
+        goto B17;
+
+    B16:
+        // cmp x20, x8
+        if (ArmCondition.GE) goto B11;
+
+    B17:
+        if (w8 == 0) goto B20;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+        goto B21;
+
+    B20:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B16;
+
+    B21:
+        if (x22 == 0) goto B51;
+        UnityEngine.Material.GetTexturePropertyNameIDs(/* … */);
+        if (x0 == 0) goto B51;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B16;
+        goto B26;
+
+    B25:
+        // cmp x27, x8
+        if (ArmCondition.GE) goto B16;
+
+    B26:
+        UnityEngine.Material.GetTexture(/* … */);
+        if (x0 == 0) goto B25;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B25;
+        _ = UnityEngine.Texture2D.streamingMipmaps;
+        if (w0 == 0) goto B25;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B25;
+        UnityEngine.Texture2D.set_requestedMipmapLevel(/* … */);
+        UnresolvedCall();
+        goto B25;
+
+    B31:
+        if (ArmCondition.LT) goto B52;
+        goto B34;
+
+    B33:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B52;
+
+    B34:
+        if (x0 == 0) goto B51;
+        _ = UnityEngine.Renderer.sharedMaterials;
+        if (x0 == 0) goto B51;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B33;
+        goto B39;
+
+    B38:
+        // cmp x25, x8
+        if (ArmCondition.GE) goto B33;
+
+    B39:
+        if (w8 == 0) goto B42;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B38;
+        goto B43;
+
+    B42:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B38;
+
+    B43:
+        if (x22 == 0) goto B51;
+        UnityEngine.Material.GetTexturePropertyNameIDs(/* … */);
+        if (x0 == 0) goto B51;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B38;
+        goto B48;
+
+    B47:
+        // cmp x27, x8
+        if (ArmCondition.GE) goto B38;
+
+    B48:
+        UnityEngine.Material.GetTexture(/* … */);
+        if (x0 == 0) goto B47;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B47;
+        _ = UnityEngine.Texture2D.streamingMipmaps;
+        if ((w0 & (1UL << 0)) == 0) goto B47;
+
+    B51:
+        UnresolvedCall();
+
+    B52:
+        return Result();
     }
 
     public void ResetRotation()
@@ -549,6 +696,36 @@ class Object3DPreview
 
     B5:
         UnresolvedCall();
+    }
+
+    private static UniTask<bool> WaitFullMipmapLoadedAsync(List<Texture2D> textures, CancellationToken ct)
+    {
+        // Async MoveNext: 1668 bytes, 93 blocks, 34 conditional branches.
+        // Async call: CP.GameObjectUtility.IsNull<object> x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.NextFrame x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x2
+        // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x2
+        // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
+        // Async call: UnityEngine.Texture2D.IsRequestedMipmapLevelLoaded x1
+        // Generated implementations: 2, 1760 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     public Vector3 get_CameraForward()

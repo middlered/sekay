@@ -38,10 +38,10 @@ class MysekaiDropItemManager
 
     public UniTask AllCollectCollisionDropItemAsync()
     {
-        // Async MoveNext: 1660 bytes, 103 blocks, 38 conditional branches.
+        // Async MoveNext: 1588 bytes, 98 blocks, 36 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
-        // Async call: Sekai.Mysekai.HarvestObjectDataManager..ctor x1
         // Async call: Sekai.Mysekai.HarvestObjectDataManager.GetMysekaiDropItemModel x1
+        // Async call: Sekai.Mysekai.HarvestObjectDataManager.get_Instance x1
         // Async call: Sekai.Mysekai.HarvestUserDataManager.CanCollectResource x1
         // Async call: Sekai.Mysekai.HarvestUserDataManager.get_Instance x1
         // Async call: Sekai.Mysekai.HarvestUtility.OnCollectDropItem x1
@@ -52,7 +52,7 @@ class MysekaiDropItemManager
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.Object.Destroy x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1672 bytes total.
+        // Generated implementations: 2, 1600 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -114,16 +114,16 @@ class MysekaiDropItemManager
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (w8 == 0) goto B118;
-        if (x21 == 0) goto B7;
+        if (w8 == 0) goto B144;
+        if (x22 == 0) goto B7;
 
     B4:
-        if (x20 != 0) goto B10;
+        if (x20 != 0) goto B145;
         goto B75;
 
-    B118:
+    B144:
         UnresolvedCall();
-        if (x21 != 0) goto B4;
+        if (x22 != 0) goto B4;
 
     B7:
         if (w9 != 0) goto B9;
@@ -135,20 +135,20 @@ class MysekaiDropItemManager
         UnresolvedCall();
         if (x20 == 0) goto B75;
 
-    B10:
+    B145:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAll(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B75;
+        if (x21 == 0) goto B75;
         UnresolvedCall();
         if (x0 == 0) goto B75;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B15;
 
-    B121:
-        if (x24 == 0) goto B40;
+    B147:
+        if (x23 == 0) goto B152;
 
-    B14:
+    B148:
         Mysekai.MysekaiAreaDropItemView.MoveItemTowardsPlayer(/* … */);
 
     B15:
@@ -174,21 +174,12 @@ class MysekaiDropItemManager
     B23:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B123;
-        UnresolvedCall();
-
-    B123:
-        if (x24 != 0) goto B125;
-        UnresolvedCall();
-        CallConstructor<Mysekai.HarvestObjectDataManager>(/* … */);
-        UnresolvedCall();
-
-    B125:
-        if (x23 == 0) goto B68;
-        if (x24 == 0) goto B69;
+        _ = Mysekai.HarvestObjectDataManager.Instance;
+        if (x22 == 0) goto B68;
+        if (x0 == 0) goto B69;
         Mysekai.HarvestObjectDataManager.GetMysekaiDropItemModel(/* … */);
         _ = Mysekai.HarvestUserDataManager.Instance;
-        if (x24 == 0) goto B66;
+        if (x23 == 0) goto B66;
         if (x0 == 0) goto B67;
         Mysekai.HarvestUserDataManager.CanCollectResource(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B130;
@@ -197,25 +188,25 @@ class MysekaiDropItemManager
         if (x0 == 0) goto B70;
         _ = Mysekai.PlayerAvatarPresenter.CurrentState;
         // cmp w0, #1
-        if (ArmCondition.EQ) goto B121;
+        if (ArmCondition.EQ) goto B147;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B72;
         if (x0 == 0) goto B73;
         _ = Mysekai.PlayerAvatarPresenter.CurrentState;
         // cmp w0, #0x17
         if (ArmCondition.NE) goto B15;
-        goto B121;
+        goto B147;
 
-    B40:
+    B152:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        goto B14;
+        goto B148;
 
     B60:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B42:
+    B153:
         if (x0 == 0) goto B75;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -225,32 +216,23 @@ class MysekaiDropItemManager
         if ((w9 & (1UL << 0)) != 0) goto B127;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B49;
-        goto B50;
+        goto B155;
 
     B127:
-        if ((w9 & (1UL << 0)) != 0) goto B50;
+        if ((w9 & (1UL << 0)) != 0) goto B155;
 
     B49:
         UnresolvedCall();
 
-    B50:
+    B155:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B52;
-        UnresolvedCall();
-
-    B52:
-        if (x22 != 0) goto B54;
-        UnresolvedCall();
-        CallConstructor<Mysekai.HarvestObjectDataManager>(/* … */);
-        UnresolvedCall();
-
-    B54:
-        if (x21 == 0) goto B64;
-        if (x22 == 0) goto B65;
+        _ = Mysekai.HarvestObjectDataManager.Instance;
+        if (x20 == 0) goto B64;
+        if (x0 == 0) goto B65;
         Mysekai.HarvestObjectDataManager.GetMysekaiDropItemModel(/* … */);
         _ = Mysekai.HarvestUserDataManager.Instance;
-        if (x22 == 0) goto B62;
+        if (x21 == 0) goto B62;
         if (x0 == 0) goto B63;
         Mysekai.HarvestUserDataManager.CanCollectResource(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B44;
@@ -332,8 +314,6 @@ class MysekaiDropItemManager
         goto B112;
         goto B112;
         goto B112;
-        goto B137;
-        goto B137;
         goto B112;
         goto B112;
         goto B112;
@@ -344,36 +324,38 @@ class MysekaiDropItemManager
         goto B112;
         goto B137;
         goto B137;
-        goto B137;
-        goto B137;
-        goto B137;
-        goto B137;
-        goto B137;
         goto B112;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
+        goto B137;
         goto B137;
         goto B112;
         goto B137;
 
-    B137:
+    B112:
         // cmp w1, #1
         if (ArmCondition.NE) goto B140;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B61;
+        if (x21 == 0) goto B153;
         UnresolvedCall();
 
     B140:
         UnresolvedCall();
         goto B116;
 
-    B112:
+    B137:
         // cmp w1, #1
         if (ArmCondition.NE) goto B110;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x22 == 0) goto B42;
+        if (x19 == 0) goto B61;
         UnresolvedCall();
 
     B110:

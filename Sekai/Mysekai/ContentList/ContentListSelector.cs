@@ -501,6 +501,64 @@ class ContentListSelector
         UnresolvedCall();
     }
 
+    protected void SetTabCellHorizontalFitUnconstrained()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x21 == 0) goto B20;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B20;
+        goto B7;
+
+    B5:
+        UnityEngine.UI.ContentSizeFitter.set_horizontalFit(/* … */);
+
+    B6:
+        // cmp x22, x8
+        if (ArmCondition.GE) goto B20;
+
+    B7:
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        goto B11;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B11:
+        if (x20 == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        if (w9 == 0) goto B17;
+
+    B14:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        goto B18;
+
+    B16:
+        UnresolvedCall();
+        if (w9 != 0) goto B14;
+
+    B17:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B18:
+        if (x0 != 0) goto B5;
+
+    B19:
+        UnresolvedCall();
+
+    B20:
+        return;
+    }
+
     public void SetTabClickSe(string seName)
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;

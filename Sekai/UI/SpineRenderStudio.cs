@@ -167,19 +167,15 @@ class SpineRenderStudio
     private IEnumerator LoadBaseModel(Action onError, bool isV2SpineModel)
     {
         // Generated implementations: 6, 1224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<UI.SpineRenderStudio.<LoadBaseModel>d__21>(/* … */);
-        if (x22 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public void LoadModel(string assetBundleName, Action<bool> onFinished)
@@ -195,37 +191,29 @@ class SpineRenderStudio
     B4:
         UI.SpineRenderStudio.UnloadModel(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
-        CallConstructor<UI.SpineRenderStudio.<LoadModelCore>d__18>(/* … */);
-        if (x21 == 0) goto B9;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B9:
-        UnresolvedCall();
     }
 
     private IEnumerator LoadModelCore(Action<bool> onFinished)
     {
-        // Generated implementations: 9, 1980 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 9, 2060 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<UI.SpineRenderStudio.<LoadModelCore>d__18>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private void UnloadModel()

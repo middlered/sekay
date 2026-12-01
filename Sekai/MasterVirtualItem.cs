@@ -14,6 +14,7 @@ class MasterVirtualItem
         CP.TextUtility.Intern(/* … */);
         CP.TextUtility.Intern(/* … */);
         CP.TextUtility.Intern(/* … */);
+        CP.TextUtility.Intern(/* … */);
         TailCall(CP.TextUtility.Intern);
     }
 
@@ -91,6 +92,16 @@ class MasterVirtualItem
     }
 
     public VirtualItemLabelType get_VirtualItemLabelType()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+        return Result();
+    }
+
+    public VirtualItemType get_VirtualItemType()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

@@ -8,6 +8,112 @@ class UIPartsTabGroup
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    private void ApplyLineVisibility(int selectIndex)
+    {
+        UI.UIPartsTabGroup.IsActiveCell(/* … */);
+        if (x8 == 0) goto B24;
+
+    B2:
+        // cmp w22, w9
+        if (ArmCondition.LT) goto B5;
+        goto B25;
+
+    B4:
+        if (x8 == 0) goto B24;
+
+    B5:
+        // cmp w21, w25
+        if (ArmCondition.GE) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        // cmn w8, #1
+        if (ArmCondition.LT) goto B4;
+        if (x8 == 0) goto B24;
+        // cmp w21, w9
+        if (ArmCondition.GE) goto B4;
+        if (w8 == 0) goto B14;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B4;
+        goto B15;
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B4;
+
+    B15:
+        if (x8 == 0) goto B24;
+        // cmp w21, w9
+        if (ArmCondition.HS) goto B33;
+        if (x0 == 0) goto B24;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B24;
+        _ = UnityEngine.GameObject.activeSelf;
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if (x8 == 0) goto B24;
+
+    B21:
+        // cmp w22, w10
+        // cmp w22, w9
+        if (ArmCondition.HS) goto B33;
+        UI.UIPartsTabGroup.IsActiveCell(/* … */);
+        if (x26 == 0) goto B24;
+        // cmp w21, w25
+        if (x8 != 0) goto B2;
+
+    B24:
+        UnresolvedCall();
+
+    B25:
+        if (w8 == 0) goto B32;
+
+    B26:
+        if (ArmCondition.MI) goto B32;
+        UI.UIPartsTabGroup.IsActiveCell(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B26;
+        if (x8 == 0) goto B24;
+        // cmp w19, w9
+        if (ArmCondition.HS) goto B33;
+        if (x8 == 0) goto B24;
+
+    B32:
+        return;
+
+    B33:
+        UnresolvedCall();
+    }
+
+    private int GetNextActiveCellIndex(int index)
+    {
+    B1:
+        if (x8 == 0) goto B6;
+        // cmp w19, w8
+        if (ArmCondition.GE) goto B5;
+        UI.UIPartsTabGroup.IsActiveCell(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B1;
+        return Result();
+
+    B5:
+        return Result();
+
+    B6:
+        UnresolvedCall();
+    }
+
+    private int GetPreviousActiveCellIndex(int index)
+    {
+    B1:
+        if (ArmCondition.MI) goto B4;
+        UI.UIPartsTabGroup.IsActiveCell(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B1;
+        return Result();
+
+    B4:
+        return Result();
+    }
+
     public void Hide()
     {
         _ = UnityEngine.Component.gameObject;
@@ -15,6 +121,44 @@ class UIPartsTabGroup
         TailCall(UnityEngine.GameObject.SetActive);
 
     B2:
+        UnresolvedCall();
+    }
+
+    private bool IsActiveCell(int index)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w19 & (1UL << 31)) != 0) goto B13;
+        if (x8 == 0) goto B14;
+        // cmp w9, w19
+        if (ArmCondition.LE) goto B13;
+        if (w8 == 0) goto B12;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B13;
+
+    B7:
+        if (x8 == 0) goto B14;
+        // cmp w9, w19
+        if (ArmCondition.LS) goto B15;
+        if (x0 == 0) goto B14;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B14;
+        TailCall(UnityEngine.GameObject.get_activeSelf);
+
+    B12:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B7;
+
+    B13:
+        return Result();
+
+    B14:
+        UnresolvedCall();
+
+    B15:
         UnresolvedCall();
     }
 
@@ -49,6 +193,38 @@ class UIPartsTabGroup
         return;
 
     B9:
+        UnresolvedCall();
+    }
+
+    public void RefreshLines()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+
+    B3:
+        return;
+
+    B4:
+        UI.UIPartsTabGroup.ApplyLineVisibility(/* … */);
+        if (x8 == 0) goto B12;
+
+    B6:
+        // cmp w9, w10
+        if (ArmCondition.GE) goto B3;
+        if (x10 == 0) goto B12;
+        // cmp w9, w11
+        if (ArmCondition.GE) goto B3;
+        if (x9 == 0) goto B12;
+        if (x0 == 0) goto B12;
+        UI.UIPartsSelectorCellBase<object>.ShowsLine(/* … */);
+        if (x8 != 0) goto B6;
+
+    B12:
         UnresolvedCall();
     }
 
@@ -193,32 +369,23 @@ class UIPartsTabGroup
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if ((w0 & (1UL << 0)) == 0) goto B29;
 
     B3:
         return;
 
-    B4:
-        if (x8 == 0) goto B21;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B10;
+    B29:
+        if (x9 == 0) goto B21;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B33;
 
     B25:
         if (x12 == 0) goto B21;
-        // cmp w11, w10
-        if (x13 == 0) goto B21;
-        // cmp w10, w13
-        // ccmp w11, w10, #4, ne
-        // cmp w9, w10
+        // cmp w11, #0
         if (ArmCondition.NE) goto B25;
 
-    B10:
-        if (ArmCondition.LT) goto B14;
-        // cmp w10, w9
-        if (ArmCondition.HS) goto B22;
-        if (x8 == 0) goto B21;
-
-    B14:
+    B33:
+        UI.UIPartsTabGroup.ApplyLineVisibility(/* … */);
         if (x8 == 0) goto B21;
 
     B16:
@@ -232,9 +399,6 @@ class UIPartsTabGroup
         if (x8 != 0) goto B16;
 
     B21:
-        UnresolvedCall();
-
-    B22:
         UnresolvedCall();
     }
 

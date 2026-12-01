@@ -34,4 +34,9 @@ class SEClip
         return Result();
     }
 
+    public bool get_StopOnClipExit()
+    {
+        return Result();
+    }
+
 }

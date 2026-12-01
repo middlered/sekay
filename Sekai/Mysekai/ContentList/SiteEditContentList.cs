@@ -5,7 +5,7 @@ class SiteEditContentList
 {
     public SiteEditContentList()
     {
-        TailCall(Sekai.Mysekai.ContentList.ContentListBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private int CalcColumnCount()
@@ -78,7 +78,7 @@ class SiteEditContentList
         CallIndirect(x9);
         if (x0 == 0) goto B7;
         CallIndirect(x9);
-        TailCall(Sekai.Mysekai.ContentList.ContentListBase.Dispose);
+        TailCall(Unresolved);
 
     B7:
         UnresolvedCall();
@@ -107,7 +107,9 @@ class SiteEditContentList
 
     public override void Hide()
     {
-        Mysekai.ContentList.ContentListBase.Hide(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B3;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B3;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B3;
@@ -150,7 +152,7 @@ class SiteEditContentList
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -159,7 +161,7 @@ class SiteEditContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         Mysekai.ContentList.ContentListBase.Initialize(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -194,7 +196,7 @@ class SiteEditContentList
 
     private void InitializeTab()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -203,7 +205,7 @@ class SiteEditContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         Mysekai.ContentList.ContentListBase.GenerateTabCellDataList(/* … */);
         UnresolvedCall();
         Mysekai.ContentList.SiteEditContentList.SetupMissionInfoForSideTab(/* … */);
@@ -482,7 +484,6 @@ class SiteEditContentList
 
     public override void ResetContentPositionOnUnScrollable()
     {
-        Mysekai.ContentList.ContentListBase.ResetContentPositionOnUnScrollable(/* … */);
         if (x8 == 0) goto B10;
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
@@ -527,11 +528,10 @@ class SiteEditContentList
 
     public override void SetOnSearch(Action onSearch)
     {
-        if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(Sekai.UIPartsFilterButton.SetCallback);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Mysekai.ContentList.SiteEditFixtureContentListView.SetOnSearch);
 
-    B3:
+    B5:
         UnresolvedCall();
     }
 
@@ -931,7 +931,9 @@ class SiteEditContentList
 
     public override void Show()
     {
-        Mysekai.ContentList.ContentListBase.Show(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B3;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B3;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B3;
@@ -957,15 +959,14 @@ class SiteEditContentList
 
     public override void UpdateView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B64:
         Mysekai.ContentList.SiteEditContentList.SetupMissionInfoForSideTab(/* … */);
-        Mysekai.ContentList.ContentListBase.UpdateView(/* … */);
         Mysekai.ContentList.SiteEditContentList.HideContentListAll(/* … */);
         if (x1 == 0) goto B42;
         // cmp w8, #1

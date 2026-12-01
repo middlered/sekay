@@ -22,18 +22,19 @@ class Live2DMotionLoader
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
         AssetManager.DisposeImmediate(/* … */);
-        TailCall(Unresolved);
+        UnresolvedCall();
+        goto B31;
 
     B6:
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B10;
-        goto B28;
+        goto B31;
 
     B9:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B28;
+        if (w0 == 0) goto B31;
 
     B10:
         if (x8 == 0) goto B29;
@@ -63,7 +64,7 @@ class Live2DMotionLoader
     B23:
         if (x20 == 0) goto B29;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B28;
+        if (ArmCondition.LT) goto B31;
 
     B26:
         if (x8 == 0) goto B29;
@@ -71,8 +72,8 @@ class Live2DMotionLoader
         // cmp w21, w8
         if (ArmCondition.LT) goto B26;
 
-    B28:
-        return;
+    B31:
+        TailCall(Unresolved);
 
     B29:
         UnresolvedCall();
@@ -211,7 +212,7 @@ class Live2DMotionLoader
 
     public IEnumerator LoadAssetBundleAsync(string assetBundleName)
     {
-        // Generated implementations: 6, 1776 bytes total.
+        // Generated implementations: 6, 1852 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -306,7 +307,7 @@ class Live2DMotionLoader
 
     public IEnumerator LoadAssetBundleSimpleAsync(string assetBundleName)
     {
-        // Generated implementations: 6, 656 bytes total.
+        // Generated implementations: 6, 720 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 

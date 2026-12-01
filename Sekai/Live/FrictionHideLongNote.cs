@@ -5,12 +5,21 @@ class FrictionHideLongNote
 {
     public FrictionHideLongNote()
     {
-        TailCall(Sekai.Live.FrictionLongNote..ctor);
+        TailCall(System.Object..ctor);
     }
 
     public FrictionHideLongNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, LiveBundleBuildData bundleBuildData, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        CallConstructor<Live.FrictionLongNote>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        LiveUtility.GetLaneOffset(/* … */);
+        CallConstructor<Live.NoteBase>(/* … */);
         return Result();
     }
 
@@ -34,12 +43,15 @@ class FrictionHideLongNote
     B67:
         CallIndirect(x9);
         // cmp w0, #5
-        if (ArmCondition.NE) goto B66;
+        if (ArmCondition.NE) goto B75;
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         CallIndirect(x9);
 
-    B66:
-        Live.NoteBase.CalcProgress(/* … */);
+    B75:
+        System.Single.Equals(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B77;
+
+    B77:
         if (x0 == 0) goto B70;
 
     B10:
@@ -180,69 +192,44 @@ class FrictionHideLongNote
     B2:
         CallIndirect(x9);
         // cmp w0, #6
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B33;
         CallIndirect(x9);
         // cmp w0, #4
         if (ArmCondition.EQ) goto B5;
         CallIndirect(x9);
         // cmp w0, #2
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B30;
 
     B5:
         CallIndirect(x9);
 
-    B28:
+    B30:
         _ = UnityEngine.Time.frameCount;
         Live.LongNote.ConnectionNoteJudgment(/* … */);
         if (x0 == 0) goto B27;
         CallIndirect(x9);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B33;
         if (x8 == 0) goto B27;
-        if (w8 == 0) goto B14;
-        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (w8 == 0) goto B32;
+        Live.LiveConfig.IsLongEndJudgeTime(/* … */);
+        if (w0 != 0) goto B21;
+        goto B33;
 
-    B11:
-        if (w8 == 0) goto B16;
-
-    B12:
-        // fcmp s9, s0
-        if (ArmCondition.PL) goto B17;
-        goto B26;
-
-    B14:
+    B32:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-
-    B15:
-        UnresolvedCall();
-        if (w8 != 0) goto B12;
-
-    B16:
-        UnresolvedCall();
-        // fcmp s9, s0
-        if (ArmCondition.MI) goto B26;
-
-    B17:
-        if (w9 == 0) goto B20;
-        // fcmp s0, s9
-        if (ArmCondition.PL) goto B21;
-        goto B26;
-
-    B20:
-        UnresolvedCall();
-        // fcmp s0, s9
-        if (ArmCondition.MI) goto B26;
+        Live.LiveConfig.IsLongEndJudgeTime(/* … */);
+        if (w0 == 0) goto B33;
 
     B21:
         if (x0 == 0) goto B27;
         CallIndirect(x9);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B33;
         if (x0 == 0) goto B27;
         CallIndirect(x9);
-        if (w0 == 0) goto B26;
+        if (w0 == 0) goto B33;
         CallIndirect(x9);
 
-    B26:
+    B33:
         // cmp w21, #6
         return Result();
 
@@ -261,10 +248,10 @@ class FrictionHideLongNote
 
     protected override void OnUnSpawnNote()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         Live.LongNote.ConnectionNoteTerminate(/* … */);
         TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
     }

@@ -112,15 +112,15 @@ class EditShapeParameterViewController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B27;
 
-    B22:
+    B34:
         UnresolvedCall();
         CallConstructor<CustomProfile.GenerateShapeData>(/* … */);
-        if (x20 == 0) goto B18;
+        if (x21 == 0) goto B18;
         CustomProfile.GenerateShapeData.Equals(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         CallConstructor<CustomProfile.ShapeCommand>(/* … */);
-        if (x21 != 0) goto B5;
+        if (x20 != 0) goto B38;
         goto B18;
 
     B25:
@@ -134,12 +134,12 @@ class EditShapeParameterViewController
     B26:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B22;
+        if (w0 != 0) goto B34;
 
     B27:
         if (w8 == 0) goto B30;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B31;
+        if (w0 != 0) goto B36;
         goto B6;
 
     B30:
@@ -147,18 +147,20 @@ class EditShapeParameterViewController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B6;
 
-    B31:
+    B36:
         UnresolvedCall();
         CallConstructor<CustomProfile.GenerateIconShapeData>(/* … */);
-        if (x20 == 0) goto B18;
+        if (x21 == 0) goto B18;
         CustomProfile.GenerateIconShapeData.Equals(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         CallConstructor<CustomProfile.IconShapeCommand>(/* … */);
-        if (x21 == 0) goto B18;
+        if (x20 == 0) goto B18;
 
-    B5:
-        CustomProfile.ScreenLayerCustomProfileCardEditor.ExecuteControlCommand(/* … */);
+    B38:
+        if (x0 == 0) goto B18;
+        CustomProfile.EditCommandController.Execute(/* … */);
+        CustomProfile.ScreenLayerCustomProfileCardEditor.UpdateUndoRedoStatus(/* … */);
 
     B6:
         if (x8 == 0) goto B18;

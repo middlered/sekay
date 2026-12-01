@@ -118,7 +118,7 @@ class PageController
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x22 == 0) goto B11;
-        UnresolvedCall();
+        CharacterArchive.CharacterArchivePageBase.SetOnRenderEnd(/* … */);
         return Result();
 
     B11:
@@ -379,15 +379,15 @@ class PageController
 
     private void RefreshPage(CharacterArchivePageBase page, int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.PageController.<>c__DisplayClass36_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B12;
         UnityEngine.Object.GetInstanceID(/* … */);
         if (x23 == 0) goto B12;
@@ -409,7 +409,7 @@ class PageController
         UI.RenderTextureRenderer.SetNeedRender(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
+        CharacterArchive.CharacterArchivePageBase.SetOnRenderEnd(/* … */);
         return;
 
     B12:
@@ -640,8 +640,8 @@ class PageController
         UI.RenderTextureRenderer.SetCanvasEnable(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B8;
-        UnresolvedCall();
+        if (x22 == 0) goto B8;
+        CharacterArchive.CharacterArchivePageBase.SetOnRenderEnd(/* … */);
         return;
 
     B8:
@@ -716,7 +716,7 @@ class PageController
     private void SetInputActions(CharacterArchivePageBase page, int dummyIndex)
     {
         // Generated implementations: 11, 2664 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B93;
+        if ((w8 & (1UL << 0)) != 0) goto B98;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -748,9 +748,9 @@ class PageController
         UnresolvedCall();
         UnresolvedCall();
 
-    B93:
+    B98:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.PageController.<>c__DisplayClass37_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
@@ -789,7 +789,7 @@ class PageController
         // cmp x24, x8
         if (ArmCondition.GE) goto B8;
         UnresolvedCall();
-        CallConstructor<CharacterArchive.PageController.<>c__DisplayClass37_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B57;
         UnresolvedCall();
         if (x8 == 0) goto B57;
@@ -848,7 +848,7 @@ class PageController
         // cmp w24, w0
         if (ArmCondition.GE) goto B34;
         UnresolvedCall();
-        CallConstructor<CharacterArchive.PageController.<>c__DisplayClass37_4>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B57;
         UnresolvedCall();
         if (x0 == 0) goto B57;
@@ -910,7 +910,7 @@ class PageController
         // cmp w22, w8
         if (ArmCondition.GE) goto B32;
         UnresolvedCall();
-        CallConstructor<CharacterArchive.PageController.<>c__DisplayClass37_2>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B57;
         UnresolvedCall();
         if (x8 == 0) goto B57;
@@ -933,7 +933,7 @@ class PageController
         // cmp w22, w8
         if (ArmCondition.GE) goto B33;
         UnresolvedCall();
-        CallConstructor<CharacterArchive.PageController.<>c__DisplayClass37_3>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B57;
         UnresolvedCall();
         if (x8 == 0) goto B57;

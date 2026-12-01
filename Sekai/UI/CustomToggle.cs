@@ -42,17 +42,17 @@ class CustomToggle
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
         UnityEngine.UI.Selectable.Awake(/* … */);
-        if (w8 == 0) goto B4;
+        if (w8 == 0) goto B6;
 
-    B2:
+    B5:
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
 
     B3:
         UnresolvedCall();
         UnityEngine.UI.Selectable.Awake(/* … */);
-        if (w8 != 0) goto B2;
+        if (w8 != 0) goto B5;
 
-    B4:
+    B6:
         UnresolvedCall();
         TailCall(Sekai.UI.CustomSelectableDefine.SetDefalutValue);
     }
@@ -189,7 +189,7 @@ class CustomToggle
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
-        goto B7;
+        goto B15;
 
     B4:
         UnresolvedCall();
@@ -200,23 +200,18 @@ class CustomToggle
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B15;
 
     B14:
         if ((w8 & (1UL << 0)) != 0) goto B13;
 
-    B7:
-        if (w8 == 0) goto B10;
-        UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
-        if (w0 != 0) goto B11;
-        goto B13;
-
-    B10:
+    B15:
+        if (w8 != 0) goto B17;
         UnresolvedCall();
+
+    B17:
         UI.CustomSelectableDefine.CheckPointerClickAction(/* … */);
         if (w0 == 0) goto B13;
-
-    B11:
         UnityEngine.UI.Toggle.OnPointerClick(/* … */);
         if (x8 == 0) goto B13;
         TailJumpIndirect(x2);
@@ -258,7 +253,7 @@ class CustomToggle
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B9;
 
     B3:
         return;
@@ -272,10 +267,9 @@ class CustomToggle
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
-        if (x20 == 0) goto B8;
-        UITextUtility.ChangeNonBreakingSpace(/* … */);
-        TailJumpIndirect(x3);
+    B9:
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.UI.CustomTextMesh.SetText);
 
     B8:
         UnresolvedCall();

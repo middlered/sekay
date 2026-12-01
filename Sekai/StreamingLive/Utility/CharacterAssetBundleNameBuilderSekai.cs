@@ -67,12 +67,15 @@ class CharacterAssetBundleNameBuilderSekai
         if (ArmCondition.LT) goto B31;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (w9 != 0) goto B47;
+        // cmp w10, #1
+        if (ArmCondition.NE) goto B53;
+        if (w9 != 0) goto B50;
         UnresolvedCall();
 
-    B47:
-        AssetBundleNames.GetLiveMusicItemModelName(/* … */);
-        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+    B50:
+        AssetBundleNames.GetStreamingLiveMusicItemModelName(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B56;
         goto B31;
 
     B23:
@@ -91,11 +94,24 @@ class CharacterAssetBundleNameBuilderSekai
         UnresolvedCall();
 
     B28:
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B52;
         UnresolvedCall();
 
-    B30:
+    B52:
         CP.LogUtility.LogError(/* … */);
+        goto B31;
+
+    B53:
+        if (w9 != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        AssetBundleNames.GetLiveMusicItemModelName(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B31;
+
+    B56:
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
 
     B31:
         return;

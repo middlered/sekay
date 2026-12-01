@@ -239,7 +239,6 @@ class LongNoteLinesPreview
         if (x20 == 0) goto B17;
         MusicScoreMaker.Ingame.Views.LongNoteLinePreview.IsPointerOver(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
-        _ = MusicScoreMaker.Ingame.Views.LongNoteLinePreview.NoteId;
         goto B15;
 
     B14:
@@ -255,7 +254,6 @@ class LongNoteLinesPreview
 
     B18:
         UnresolvedCall();
-        goto B22;
         goto B22;
         goto B22;
         goto B22;
@@ -347,7 +345,7 @@ class LongNoteLinesPreview
 
     B4:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B71;
+        if ((w0 & (1UL << 0)) == 0) goto B87;
         if ((w9 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
@@ -365,54 +363,69 @@ class LongNoteLinesPreview
         if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
-        goto B66;
+        goto B75;
 
     B13:
-        if ((w9 & (1UL << 0)) != 0) goto B66;
+        if ((w9 & (1UL << 0)) != 0) goto B75;
 
     B14:
         UnresolvedCall();
 
-    B66:
+    B75:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B35;
-        MusicScoreMaker.Ingame.Views.LongNoteLinePreview.SetActive(/* … */);
+        if (x21 == 0) goto B34;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        _ = UnityEngine.GameObject.activeSelf;
+        if (w0 == 0) goto B80;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B34;
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B80:
         if ((w9 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B20;
-        goto B68;
+        goto B81;
 
     B19:
-        if ((w9 & (1UL << 0)) != 0) goto B68;
+        if ((w9 & (1UL << 0)) != 0) goto B81;
 
     B20:
         UnresolvedCall();
 
-    B68:
+    B81:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B36;
-        MusicScoreMaker.Ingame.Views.LongNoteLinePreview.ResetForPool(/* … */);
+        if (x21 == 0) goto B35;
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B84;
+        UnresolvedCall();
+
+    B84:
+        if (x21 == 0) goto B35;
+        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B26;
-        goto B70;
+        goto B86;
 
     B25:
-        if ((w9 & (1UL << 0)) != 0) goto B70;
+        if ((w9 & (1UL << 0)) != 0) goto B86;
 
     B26:
         UnresolvedCall();
 
-    B70:
+    B86:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B34;
+        if (x21 == 0) goto B36;
         UnresolvedCall();
         goto B4;
 
-    B71:
+    B87:
         System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B30:
@@ -464,7 +477,7 @@ class LongNoteLinesPreview
 
     private void HidePreviouslyActiveLines()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B59;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -478,7 +491,7 @@ class LongNoteLinesPreview
         UnresolvedCall();
         UnresolvedCall();
 
-    B59:
+    B67:
         if (x20 == 0) goto B31;
         UnresolvedCall();
         if (w0 == 0) goto B6;
@@ -495,7 +508,7 @@ class LongNoteLinesPreview
 
     B9:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B60;
+        if ((w0 & (1UL << 0)) == 0) goto B68;
         if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B14;
@@ -517,7 +530,7 @@ class LongNoteLinesPreview
         UnresolvedCall();
         goto B9;
 
-    B60:
+    B68:
         System.Collections.Generic.HashSet.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B20:
@@ -537,10 +550,25 @@ class LongNoteLinesPreview
         if (x0 == 0) goto B31;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if (w0 == 0) goto B23;
+        if (x22 == 0) goto B31;
+        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B31;
-        MusicScoreMaker.Ingame.Views.LongNoteLinePreview.SetActive(/* … */);
+        _ = UnityEngine.GameObject.activeSelf;
+        if (w0 == 0) goto B75;
+        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B31;
-        MusicScoreMaker.Ingame.Views.LongNoteLinePreview.ResetForPool(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B75:
+        if (x22 == 0) goto B31;
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B78;
+        UnresolvedCall();
+
+    B78:
+        if (x22 == 0) goto B31;
+        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
         if (x0 == 0) goto B31;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
         if (x0 != 0) goto B22;

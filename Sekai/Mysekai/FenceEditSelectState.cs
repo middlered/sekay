@@ -54,8 +54,8 @@ class FenceEditSelectState
     B22:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B116:
-        // cmp w28, w8
+    B122:
+        // cmp w27, w8
         if (ArmCondition.EQ) goto B114;
 
     B15:
@@ -70,24 +70,24 @@ class FenceEditSelectState
         Mysekai.MysekaiSiteModel.GetTileData(/* … */);
         if (w8 == 0) goto B30;
         _ = Mysekai.TileData.IsNull;
-        if ((w0 & (1UL << 0)) != 0) goto B116;
+        if ((w0 & (1UL << 0)) != 0) goto B122;
         goto B31;
 
     B30:
         UnresolvedCall();
         _ = Mysekai.TileData.IsNull;
-        if ((w0 & (1UL << 0)) != 0) goto B116;
+        if ((w0 & (1UL << 0)) != 0) goto B122;
 
     B31:
         if (w8 == 0) goto B34;
         _ = Mysekai.TileData.IsJointExists;
-        if (w0 == 0) goto B116;
+        if (w0 == 0) goto B122;
         goto B35;
 
     B34:
         UnresolvedCall();
         _ = Mysekai.TileData.IsJointExists;
-        if (w0 == 0) goto B116;
+        if (w0 == 0) goto B122;
 
     B35:
         if (w8 != 0) goto B37;
@@ -106,18 +106,18 @@ class FenceEditSelectState
         if ((w9 & (1UL << 0)) != 0) goto B118;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B44;
-        goto B119;
+        goto B123;
 
     B118:
-        if ((w9 & (1UL << 0)) != 0) goto B119;
+        if ((w9 & (1UL << 0)) != 0) goto B123;
 
     B44:
         UnresolvedCall();
 
-    B119:
+    B123:
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 == 0) goto B62;
+        if (x20 == 0) goto B62;
         UnresolvedCall();
         if (x8 == 0) goto B63;
         if (x0 == 0) goto B61;
@@ -131,7 +131,7 @@ class FenceEditSelectState
         Mysekai.FixtureManager.GetFixture(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B39;
-        if (x21 == 0) goto B65;
+        if (x20 == 0) goto B65;
         _ = Mysekai.FixtureController.FixtureId;
         if (w8 != 0) goto B54;
         UnresolvedCall();
@@ -141,9 +141,10 @@ class FenceEditSelectState
         if (w0 == 0) goto B39;
         Mysekai.FixtureController.GetGridPosition(/* … */);
         UnresolvedCall();
-        CallConstructor<Mysekai.LayoutPlanningData>(/* … */);
-        if (x8 == 0) goto B66;
-        if (x0 == 0) goto B67;
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B67;
+        if (x0 == 0) goto B66;
         Mysekai.FenceEditModel.AddPlanningData(/* … */);
         goto B39;
 
@@ -201,7 +202,7 @@ class FenceEditSelectState
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x21 == 0) goto B116;
+        if (x20 == 0) goto B122;
         UnresolvedCall();
 
     B90:
@@ -299,14 +300,8 @@ class FenceEditSelectState
         if (x8 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.NE) goto B11;
-        if (x8 == 0) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
-        if (x8 == 0) goto B12;
+        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -386,14 +381,8 @@ class FenceEditSelectState
         if (w8 == 0) goto B62;
         // cmp w8, #2
         if (ArmCondition.NE) goto B55;
-        if (x8 == 0) goto B56;
-        if ((w8 & (1UL << 0)) != 0) goto B59;
-        UnresolvedCall();
-
-    B59:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
-        if (x8 == 0) goto B56;
+        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -417,14 +406,15 @@ class FenceEditSelectState
         Mysekai.SiteLayoutUtility.HideLongTouchGauge(/* … */);
         if (x0 == 0) goto B56;
         Mysekai.LayoutEditorStateBase.SelectFixtureIfNeeded(/* … */);
-        if (x8 == 0) goto B56;
-        if (x8 == 0) goto B79;
+        if (x0 == 0) goto B56;
+        if (x8 == 0) goto B89;
         if (x0 == 0) goto B56;
         Mysekai.FixtureController.GetGridPosition(/* … */);
         if (x8 == 0) goto B56;
         if (x8 == 0) goto B56;
         UnresolvedCall();
-        CallConstructor<Mysekai.LayoutPlanningData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x8 == 0) goto B56;
         if (x0 == 0) goto B56;
         Mysekai.FenceEditModel.ClearPlanningData(/* … */);
@@ -456,14 +446,8 @@ class FenceEditSelectState
         if (w8 != 0) goto B15;
         goto B14;
 
-    B79:
-        if ((w8 & (1UL << 0)) != 0) goto B81;
-        UnresolvedCall();
-
-    B81:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B56;
-        if (x8 == 0) goto B56;
+    B89:
+        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B56;
         SoundManager.PlaySEOneShot(/* … */);
@@ -720,7 +704,7 @@ class FenceEditSelectState
         UnresolvedCall();
 
     B6:
-        if (x21 != 0) goto B16;
+        if (x21 != 0) goto B24;
         if (w9 != 0) goto B9;
         UnresolvedCall();
 
@@ -729,23 +713,12 @@ class FenceEditSelectState
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B24:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B13;
-        if (x8 == 0) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B21;
-        return;
-
-    B21:
-        if (x1 == 0) goto B13;
         if (x0 == 0) goto B13;
-        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetFocus);
+        if (x8 == 0) goto B13;
+        TailCall(Sekai.Mysekai.LayoutEditorStateBase.SetFocus);
 
     B13:
         UnresolvedCall();

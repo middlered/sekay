@@ -33,11 +33,33 @@ class RoadEditSelectState
 
     B2:
         if (x8 == 0) goto B94;
-        if (x0 == 0) goto B94;
-        Mysekai.RoadEditModel.ClearPlanningData(/* … */);
+        if (x20 == 0) goto B94;
+        if ((w8 & (1UL << 0)) != 0) goto B118;
+        UnresolvedCall();
+
+    B118:
+        if (x20 == 0) goto B94;
+        UnresolvedCall();
+        if (w0 == 0) goto B122;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B123;
+        System.Array.Clear(/* … */);
+        goto B123;
+
+    B122:
+
+    B123:
         if (x8 == 0) goto B94;
-        if (x0 == 0) goto B94;
-        Mysekai.RoadEditModel.CreateGridBound(/* … */);
+        if (x21 == 0) goto B94;
+        if ((w8 & (1UL << 0)) != 0) goto B127;
+        UnresolvedCall();
+
+    B127:
+        if (w8 != 0) goto B129;
+        UnresolvedCall();
+
+    B129:
+        Mysekai.FieldUtility.CreateGridBound(/* … */);
         // cmp w8, #1
         if (ArmCondition.LT) goto B93;
         // cmp w8, #1
@@ -68,59 +90,33 @@ class RoadEditSelectState
         if (x8 == 0) goto B94;
         if (x0 == 0) goto B94;
         Mysekai.MysekaiSiteModel.GetTileData(/* … */);
-        if (w8 == 0) goto B103;
-        // tst x22, #0xff
-        if (ArmCondition.NE) goto B22;
-        goto B100;
+        if (w8 == 0) goto B131;
+        _ = Mysekai.TileData.IsNull;
+        if ((w0 & (1UL << 0)) != 0) goto B100;
+        goto B22;
 
-    B103:
+    B131:
         UnresolvedCall();
-        // tst x22, #0xff
-        if (ArmCondition.EQ) goto B100;
+        _ = Mysekai.TileData.IsNull;
+        if ((w0 & (1UL << 0)) != 0) goto B100;
 
     B22:
-        if (w8 == 0) goto B105;
-        if (x23 == 0) goto B100;
-        goto B106;
-
-    B105:
-        UnresolvedCall();
-        if (x23 == 0) goto B100;
-
-    B106:
-        if ((w8 & (1UL << 0)) != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        if (x0 == 0) goto B94;
-        Mysekai.TileDataPool.IsKeyExist(/* … */);
+        if (w8 == 0) goto B133;
+        _ = Mysekai.TileData.IsJointExists;
         if (w0 == 0) goto B100;
-        if ((w8 & (1UL << 0)) != 0) goto B32;
-        UnresolvedCall();
+        goto B134;
 
-    B32:
-        if (x0 == 0) goto B94;
-        Mysekai.TileDataPool.IsJointValueExist(/* … */);
+    B133:
+        UnresolvedCall();
+        _ = Mysekai.TileData.IsJointExists;
         if (w0 == 0) goto B100;
-        if (w8 == 0) goto B109;
-        if ((w8 & (1UL << 0)) == 0) goto B39;
 
-    B36:
-        if (x8 != 0) goto B40;
-        goto B94;
-
-    B109:
+    B134:
+        if (w8 != 0) goto B136;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B36;
 
-    B39:
-        UnresolvedCall();
-        if (x8 == 0) goto B94;
-
-    B40:
-        if (x8 == 0) goto B94;
-        // cmp w23, w9
-        if (ArmCondition.HS) goto B95;
+    B136:
+        _ = Mysekai.TileData.JointFixtureUIDs;
         if (x0 == 0) goto B94;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -146,8 +142,7 @@ class RoadEditSelectState
         if (x22 == 0) goto B64;
         UnresolvedCall();
         if (x8 == 0) goto B65;
-        if (x0 == 0) goto B63;
-        _ = Mysekai.RoadEditModel.PlanningDataList;
+        if (x8 == 0) goto B63;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
@@ -168,9 +163,14 @@ class RoadEditSelectState
         Mysekai.FixtureController.GetGridPosition(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.LayoutPlanningData>(/* … */);
-        if (x8 == 0) goto B68;
-        if (x0 == 0) goto B69;
-        Mysekai.RoadEditModel.AddPlanningData(/* … */);
+        if (x8 == 0) goto B69;
+        if (x22 == 0) goto B68;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
+        UnresolvedCall();
+
+    B61:
+        if (x0 == 0) goto B68;
+        UnresolvedCall();
         goto B44;
 
     B63:
@@ -219,7 +219,6 @@ class RoadEditSelectState
         goto B90;
         goto B90;
         goto B90;
-        goto B90;
 
     B90:
         // cmp w1, #1
@@ -234,9 +233,6 @@ class RoadEditSelectState
         return;
 
     B94:
-        UnresolvedCall();
-
-    B95:
         UnresolvedCall();
 
     B96:
@@ -289,13 +285,12 @@ class RoadEditSelectState
         Mysekai.GridPosition.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B29;
         if (x8 == 0) goto B22;
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B28:
+    B30:
         Mysekai.GridPosition.op_Addition(/* … */);
-        if (x21 == 0) goto B22;
-        Mysekai.RoadEditModel.SetDragEnd(/* … */);
+        if (x22 == 0) goto B22;
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
@@ -328,8 +323,14 @@ class RoadEditSelectState
         if (x8 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.NE) goto B11;
+        if (x8 == 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
-        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
+        if (x8 == 0) goto B12;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -374,16 +375,11 @@ class RoadEditSelectState
 
     public void OnEnter()
     {
-        if (x20 == 0) goto B7;
         if (x0 == 0) goto B7;
-        Mysekai.RoadEditModel.ClearPlanningData(/* … */);
-        if (x0 == 0) goto B7;
-        Mysekai.RoadEditModel.ClearSelectedTile(/* … */);
-        if (x0 == 0) goto B7;
-        Mysekai.RoadEditView.RemovePlannedData(/* … */);
+        Mysekai.RoadEditState.RemovePlannedData(/* … */);
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        TailCall(Sekai.Mysekai.RoadEditModel.ClearTargetData);
+        TailCall(Unresolved);
 
     B7:
         UnresolvedCall();
@@ -412,8 +408,14 @@ class RoadEditSelectState
         if (w8 == 0) goto B11;
         // cmp w8, #2
         if (ArmCondition.NE) goto B32;
+        if (x8 == 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+        UnresolvedCall();
+
+    B45:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
-        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
+        if (x8 == 0) goto B37;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -427,7 +429,7 @@ class RoadEditSelectState
 
     B11:
         if (x8 == 0) goto B37;
-        if (x8 == 0) goto B33;
+        if (x8 == 0) goto B56;
         if (w8 != 0) goto B15;
 
     B14:
@@ -437,8 +439,8 @@ class RoadEditSelectState
         Mysekai.SiteLayoutUtility.HideLongTouchGauge(/* … */);
         if (x0 == 0) goto B37;
         Mysekai.LayoutEditorStateBase.SelectFixtureIfNeeded(/* … */);
-        if (x0 == 0) goto B37;
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B37;
+        if (x8 == 0) goto B57;
         if (x0 == 0) goto B37;
         Mysekai.FixtureController.GetGridPosition(/* … */);
         if (x8 == 0) goto B37;
@@ -446,11 +448,50 @@ class RoadEditSelectState
         UnresolvedCall();
         CallConstructor<Mysekai.LayoutPlanningData>(/* … */);
         if (x8 == 0) goto B37;
+        if (x21 == 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B52;
+        UnresolvedCall();
+
+    B52:
+        if (x21 == 0) goto B37;
+        UnresolvedCall();
+        if (w0 == 0) goto B63;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B64;
+        System.Array.Clear(/* … */);
+        goto B64;
+
+    B56:
+        if (w8 != 0) goto B15;
+        goto B14;
+
+    B57:
+        if ((w8 & (1UL << 0)) != 0) goto B59;
+        UnresolvedCall();
+
+    B59:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
-        Mysekai.RoadEditModel.ClearPlanningData(/* … */);
         if (x8 == 0) goto B37;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
-        Mysekai.RoadEditModel.AddPlanningData(/* … */);
+        SoundManager.PlaySEOneShot(/* … */);
+        Mysekai.RoadEditSelectState.ShowMultiSelectArea(/* … */);
+
+    B32:
+        return;
+
+    B63:
+
+    B64:
+        if (x8 == 0) goto B37;
+        if (x21 == 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        if (x0 == 0) goto B37;
+        UnresolvedCall();
         if (x19 == 0) goto B37;
         if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
@@ -469,20 +510,6 @@ class RoadEditSelectState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
         Mysekai.EventDispatcher.Publish(/* … */);
-
-    B32:
-        return;
-
-    B33:
-        if (w8 != 0) goto B15;
-        goto B14;
-
-    B35:
-        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B37;
-        SoundManager.PlaySEOneShot(/* … */);
-        Mysekai.RoadEditSelectState.ShowMultiSelectArea(/* … */);
         return;
 
     B37:
@@ -647,8 +674,7 @@ class RoadEditSelectState
     B2:
         Mysekai.RoadEditSelectState.CreatePlannedLayoutDataList(/* … */);
         if (x8 == 0) goto B15;
-        if (x0 == 0) goto B15;
-        _ = Mysekai.RoadEditModel.PlanningDataList;
+        if (x8 == 0) goto B15;
         if (x0 == 0) goto B14;
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B14;
@@ -703,17 +729,15 @@ class RoadEditSelectState
         Mysekai.GridPosition.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B31;
         if (x8 == 0) goto B24;
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B30:
+    B32:
         Mysekai.GridPosition.op_Addition(/* … */);
-        if (x21 == 0) goto B24;
-        Mysekai.RoadEditModel.SetDragStart(/* … */);
+        if (x22 == 0) goto B24;
         if (x8 == 0) goto B24;
         Mysekai.GridPosition.op_Addition(/* … */);
         if (x21 == 0) goto B24;
-        Mysekai.RoadEditModel.SetDragEnd(/* … */);
         if (w8 != 0) goto B18;
         UnresolvedCall();
 

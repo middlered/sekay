@@ -932,28 +932,66 @@ class FixtureController
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+
+    B11:
+        if (x0 == 0) goto B2;
+        Mysekai.NPCAvatarPresenter.OnReservedFixtureDestroyed(/* … */);
+
+    B13:
+        UnresolvedCall();
+        if (x19 != 0) goto B18;
 
     B2:
         if (x8 == 0) goto B4;
         CallIndirect(x9);
 
     B4:
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B16;
         Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
 
-    B9:
+    B16:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B8;
+        if (x20 == 0) goto B8;
         Mysekai.EventDispatcher.Remove(/* … */);
-        TailCall(Sekai.Mysekai.FixtureController.Destroy);
+        Mysekai.FixtureController.Destroy(/* … */);
+        return;
 
     B8:
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B23;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B21;
+        UnresolvedCall();
+        goto B13;
+
+    B21:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B23;
+        UnresolvedCall();
+
+    B23:
+        // cmp w1, w8
+        if (ArmCondition.NE) goto B26;
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B13;
+
+    B26:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -1889,6 +1927,129 @@ class FixtureController
         goto B31;
 
     B60:
+        UnresolvedCall();
+    }
+
+    public bool IsAnyActionSlotUsing()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B42;
+        if (x20 == 0) goto B42;
+        if (x9 == 0) goto B8;
+
+    B6:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.NE) goto B6;
+
+    B8:
+        UnresolvedCall();
+        goto B10;
+
+    B9:
+
+    B10:
+        CallIndirect(x8);
+
+    B11:
+        if (x20 == 0) goto B39;
+        if (x9 == 0) goto B16;
+
+    B14:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.NE) goto B14;
+
+    B16:
+        UnresolvedCall();
+        goto B18;
+
+    B17:
+
+    B18:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B29;
+        if (x21 == 0) goto B40;
+        if (x9 == 0) goto B24;
+
+    B22:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.NE) goto B22;
+
+    B24:
+        UnresolvedCall();
+        goto B26;
+
+    B25:
+
+    B26:
+        CallIndirect(x8);
+        Mysekai.FixtureController.IsUsingActionSlot(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if (x21 != 0) goto B30;
+        goto B37;
+
+    B29:
+        if (x21 == 0) goto B37;
+
+    B30:
+        if (x9 == 0) goto B34;
+
+    B32:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.NE) goto B32;
+
+    B34:
+        UnresolvedCall();
+        goto B36;
+
+    B35:
+
+    B36:
+        CallIndirect(x8);
+
+    B37:
+        if (x19 != 0) goto B43;
+        return Result();
+
+    B39:
+        UnresolvedCall();
+        goto B41;
+
+    B40:
+        UnresolvedCall();
+
+    B41:
+
+    B42:
+        UnresolvedCall();
+
+    B43:
+        UnresolvedCall();
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+
+    B47:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B51;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 != 0) goto B30;
+        goto B37;
+
+    B51:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -3522,13 +3683,23 @@ class FixtureController
 
     public void SetupCustomFixtureAttachBondsHonorData(int bondsHonorId, bool isFullSize, int bondsHonorWordId, bool isInverse, bool isUnitVirtualSinger)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<Mysekai.CustomFixtureAttachBondsHonorData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
+    }
+
+    public void SetupCustomFixtureHonorCustomize(int honorBackgroundId, int honorWordId)
+    {
+        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B3;
+        return;
+
+    B3:
+        UnresolvedCall();
     }
 
     public void SetupCustomFixtureResourceId(int resourceId)
@@ -4104,6 +4275,29 @@ class FixtureController
 
     B17:
         UnresolvedCall();
+    }
+
+    public bool TryReserve(NPCAvatarPresenter npc)
+    {
+        if (x1 == 0) goto B3;
+        // cmp x8, #0
+        // ccmp x8, x1, #4, ne
+        if (ArmCondition.NE) goto B3;
+        UnresolvedCall();
+        return Result();
+
+    B3:
+        return Result();
+    }
+
+    public void Unreserve(NPCAvatarPresenter npc)
+    {
+        // cmp x8, x1
+        if (ArmCondition.EQ) goto B2;
+        return;
+
+    B2:
+        TailCall(Unresolved);
     }
 
     private void UpdateAddUsingGridBoundList()
@@ -4902,6 +5096,12 @@ class FixtureController
 
     B5:
         UnresolvedCall();
+    }
+
+    public bool get_IsReserved()
+    {
+        // cmp x8, #0
+        return Result();
     }
 
     public FixtureLayoutData get_LayoutData()

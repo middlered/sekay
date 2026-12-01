@@ -47,6 +47,39 @@ class SekaiRenderLoop
         UnresolvedCall();
     }
 
+    private void BlitCompositeToCameraTarget(ScriptableRenderContext context)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B11;
+        UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
+        CallConstructor<UnityEngine.Rendering.RenderTargetIdentifier>(/* … */);
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x8 == 0) goto B11;
+        // cmp w9, #0xb
+        if (ArmCondition.LS) goto B12;
+        if (x20 == 0) goto B11;
+        UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
+        return;
+
+    B11:
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+    }
+
     private void BlitLowToBase(ScriptableRenderContext context, Camera camera)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -84,6 +117,61 @@ class SekaiRenderLoop
 
     B17:
         UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+    }
+
+    private void CaptureScreenshot(ScriptableRenderContext context, RenderTexture screenShotRenderTexture)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x8 == 0) goto B18;
+        if (w8 != 0) goto B3;
+        if (x0 == 0) goto B18;
+        UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
+        CallConstructor<UnityEngine.Rendering.RenderTargetIdentifier>(/* … */);
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        if (x21 == 0) goto B18;
+        UnityEngine.Rendering.CommandBuffer.GetTemporaryRT(/* … */);
+        UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
+        if (x21 == 0) goto B18;
+        UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
+        UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
+        UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
+        if (x21 == 0) goto B18;
+        UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
+        if (x0 == 0) goto B18;
+        UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
+        return;
 
     B18:
         UnresolvedCall();
@@ -233,7 +321,7 @@ class SekaiRenderLoop
         UnresolvedCall();
     }
 
-    private void DrawBlend(ScriptableRenderContext context, Camera camera)
+    private void DrawBlend(ScriptableRenderContext context, Camera camera, bool drawToComposite = false)
     {
         if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
@@ -248,23 +336,38 @@ class SekaiRenderLoop
         UnresolvedCall();
 
     B4:
-        if (w8 != 0) goto B52;
+        if (w8 != 0) goto B69;
         UnresolvedCall();
 
-    B52:
+    B69:
         CallConstructor<UnityEngine.Rendering.DrawingSettings>(/* … */);
         UnityEngine.Rendering.DrawingSettings.set_enableInstancing(/* … */);
         UnityEngine.Rendering.DrawingSettings.set_enableDynamicBatching(/* … */);
         CallConstructor<UnityEngine.Rendering.RenderQueueRange>(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x20 == 0) goto B48;
+        if (x21 == 0) goto B48;
         _ = UnityEngine.Camera.cullingMask;
         CallConstructor<UnityEngine.Rendering.FilteringSettings>(/* … */);
+        if ((w20 & (1UL << 0)) == 0) goto B8;
+        if (x0 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
+        if (w8 != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
+        if (x8 == 0) goto B48;
+        // cmp w9, #0xb
+        if (ArmCondition.LS) goto B49;
+        if (x20 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.SetRenderTarget(/* … */);
+        goto B82;
+
+    B8:
         if (x8 == 0) goto B48;
         if (x8 == 0) goto B48;
         if (x0 == 0) goto B48;
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
-        // cmp w21, #1
+        // cmp w20, #1
         if (ArmCondition.NE) goto B60;
         if (w8 != 0) goto B13;
         UnresolvedCall();
@@ -291,6 +394,8 @@ class SekaiRenderLoop
     B60:
         Core.Rendering.SekaiRenderLoop.SetRenderTarget(/* … */);
 
+    B82:
+
     B25:
         if (x8 == 0) goto B48;
         if (x8 == 0) goto B48;
@@ -307,13 +412,13 @@ class SekaiRenderLoop
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
 
     B33:
-        if (w8 != 0) goto B66;
+        if (w8 != 0) goto B83;
         UnresolvedCall();
 
-    B66:
+    B83:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         UnityEngine.Rendering.ScriptableRenderContext.DrawRenderers(/* … */);
-        if (w21 == 0) goto B46;
+        if (w22 == 0) goto B46;
         if (x0 == 0) goto B48;
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
         if (w8 != 0) goto B39;
@@ -409,6 +514,8 @@ class SekaiRenderLoop
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B23:
         if (x0 == 0) goto B21;
@@ -421,8 +528,8 @@ class SekaiRenderLoop
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         CallConstructor<UnityEngine.Rendering.SortingSettings>(/* … */);
         UnityEngine.Rendering.SortingSettings.set_criteria(/* … */);
-        if (w8 == 0) goto B17;
-        if (w8 == 0) goto B18;
+        if (w8 == 0) goto B37;
+        if (w8 == 0) goto B38;
 
     B7:
         CallConstructor<UnityEngine.Rendering.DrawingSettings>(/* … */);
@@ -431,18 +538,63 @@ class SekaiRenderLoop
         UnityEngine.Rendering.DrawingSettings.SetShaderPassName(/* … */);
         UnityEngine.Rendering.DrawingSettings.SetShaderPassName(/* … */);
         if (x8 == 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        if (w8 == 0) goto B19;
-        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B18;
 
     B11:
         UnityEngine.Rendering.DrawingSettings.SetShaderPassName(/* … */);
 
-    B12:
-        CallConstructor<UnityEngine.Rendering.RenderQueueRange>(/* … */);
-        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+    B30:
         if (x20 == 0) goto B21;
         _ = UnityEngine.Camera.cullingMask;
+        if (w8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) == 0) goto B40;
+
+    B33:
+        if (w8 == 0) goto B41;
+
+    B34:
+        if (w8 == 0) goto B42;
+
+    B35:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B43;
+        goto B45;
+
+    B37:
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B38:
+        UnresolvedCall();
+        goto B7;
+
+    B39:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+
+    B40:
+        UnresolvedCall();
+        if (w8 != 0) goto B34;
+
+    B41:
+        UnresolvedCall();
+        if (w8 != 0) goto B35;
+
+    B42:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B45;
+
+    B43:
+        if (x21 == 0) goto B21;
+        _ = Core.Streaming.MirrorPortalManager.HasClones;
+        // cmp w0, #0
+
+    B45:
+        CallConstructor<UnityEngine.Rendering.RenderQueueRange>(/* … */);
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         CallConstructor<UnityEngine.Rendering.FilteringSettings>(/* … */);
         if (w8 != 0) goto B27;
         UnresolvedCall();
@@ -455,17 +607,9 @@ class SekaiRenderLoop
 
     B17:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
-
-    B18:
-        UnresolvedCall();
-        goto B7;
-
-    B19:
-        UnresolvedCall();
         if (w8 != 0) goto B11;
 
-    B20:
+    B18:
         UnresolvedCall();
         goto B11;
 
@@ -537,10 +681,12 @@ class SekaiRenderLoop
         CallConstructor<UnityEngine.Rendering.RenderTargetIdentifier>(/* … */);
         if (x0 == 0) goto B13;
         UnityEngine.Rendering.CommandBuffer.SetRenderTarget(/* … */);
-        if (w8 != 0) goto B6;
+        if (x0 == 0) goto B13;
+        UnityEngine.Rendering.CommandBuffer.ClearRenderTarget(/* … */);
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B6:
+    B21:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         CallConstructor<UnityEngine.Rendering.SortingSettings>(/* … */);
         UnityEngine.Rendering.SortingSettings.set_criteria(/* … */);
@@ -548,10 +694,10 @@ class SekaiRenderLoop
         UnresolvedCall();
 
     B8:
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B10:
+    B23:
         CallConstructor<UnityEngine.Rendering.DrawingSettings>(/* … */);
         UnityEngine.Rendering.DrawingSettings.set_enableInstancing(/* … */);
         UnityEngine.Rendering.DrawingSettings.set_enableDynamicBatching(/* … */);
@@ -626,6 +772,11 @@ class SekaiRenderLoop
         if (x0 == 0) goto B54;
         UnityEngine.Rendering.CommandBuffer.GetTemporaryRT(/* … */);
         if (x8 == 0) goto B54;
+        // cmp w9, #0xb
+        if (ArmCondition.LS) goto B55;
+        if (x0 == 0) goto B54;
+        UnityEngine.Rendering.CommandBuffer.GetTemporaryRT(/* … */);
+        if (x8 == 0) goto B54;
         // cmp w9, #6
         if (ArmCondition.LS) goto B55;
         if (x0 == 0) goto B54;
@@ -684,66 +835,154 @@ class SekaiRenderLoop
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B22;
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (w8 != 0) goto B19;
+        if (x0 == 0) goto B22;
+        UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
+        if (w8 != 0) goto B21;
         UnresolvedCall();
 
-    B19:
+    B21:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         return;
 
-    B15:
+    B22:
         UnresolvedCall();
     }
 
     public void Render(ScriptableRenderContext context, Camera camera, RenderTexture screenShotRenderTexture)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
+        UnresolvedCall();
+        if (w8 == 0) goto B48;
+
+    B42:
+        if ((w8 & (1UL << 0)) == 0) goto B2;
+
+    B43:
+        if (w8 == 0) goto B49;
+
+    B44:
+        if (w8 == 0) goto B50;
+
+    B45:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B51;
+        goto B58;
+
+    B47:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B42;
+
+    B48:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B43;
 
     B2:
         UnresolvedCall();
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B44;
+
+    B49:
+        UnresolvedCall();
+        if (w8 != 0) goto B45;
+
+    B50:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B58;
+
+    B51:
+        if (x23 == 0) goto B32;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B58;
+        if (w8 == 0) goto B57;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B58;
+
+    B55:
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B33;
+        TailCall(Sekai.Core.Rendering.SekaiRenderLoop.RenderMirrorCamera);
+
+    B57:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B55;
+
+    B58:
+        if (w8 != 0) goto B59;
         UnresolvedCall();
 
-    B4:
+    B59:
         UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
         UnresolvedCall();
         Core.Rendering.SekaiRenderLoop.SetupRenderPassData(/* … */);
+        if (w8 == 0) goto B62;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B63;
+        goto B72;
+
+    B62:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B72;
+
+    B63:
+        if (x19 == 0) goto B32;
+        _ = UnityEngine.Camera.targetTexture;
+        if (w9 == 0) goto B67;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B68;
+        goto B72;
+
+    B67:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B72;
+
+    B68:
+        if (x8 == 0) goto B32;
+        if (w8 != 0) goto B72;
+        if (x23 == 0) goto B32;
+        Core.Streaming.MirrorPortalManager.SetViewCamera(/* … */);
+
+    B72:
         Core.Rendering.SekaiRenderLoop.GetRenderTextures(/* … */);
-        if (w8 != 0) goto B6;
+        if (w8 != 0) goto B73;
         UnresolvedCall();
 
-    B6:
+    B73:
         UnityEngine.Rendering.ScriptableRenderContext.SetupCameraProperties(/* … */);
-        if (x20 == 0) goto B32;
+        if (x19 == 0) goto B32;
         UnityEngine.Camera.TryGetCullingParameters(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
         if (w8 != 0) goto B10;
@@ -762,35 +1001,41 @@ class SekaiRenderLoop
         Core.Rendering.SekaiRenderLoop.DrawOpaque(/* … */);
         _ = UnityEngine.Camera.clearFlags;
         // cmp w0, #1
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B74;
         if (w8 != 0) goto B16;
         UnresolvedCall();
 
     B16:
         UnityEngine.Rendering.ScriptableRenderContext.DrawSkybox(/* … */);
 
-    B17:
-        Core.Rendering.SekaiRenderLoop.DrawBlend(/* … */);
+    B74:
         if (x8 == 0) goto B32;
-        if (w8 != 0) goto B36;
-        if (x0 == 0) goto B32;
-        CallIndirect(x9);
+        if (w8 != 0) goto B75;
         if (x0 == 0) goto B32;
         CallIndirect(x9);
         if (x8 == 0) goto B32;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B36;
+        if (ArmCondition.NE) goto B75;
         if (x0 == 0) goto B32;
         CallIndirect(x9);
 
-    B36:
-        Core.Rendering.SekaiRenderLoop.RestoreCameraTarget(/* … */);
+    B75:
+        Core.Rendering.SekaiRenderLoop.RestoreCompositeColor(/* … */);
+        Core.Rendering.SekaiRenderLoop.DrawBlend(/* … */);
+        if (x8 == 0) goto B32;
+        if (w8 != 0) goto B79;
+        if (x0 == 0) goto B32;
+        Core.Rendering.ChromaticAberrationPass.ExecuteOnComposite(/* … */);
+
+    B79:
+        Core.Rendering.SekaiRenderLoop.BlitCompositeToCameraTarget(/* … */);
+        Core.Rendering.SekaiRenderLoop.CaptureScreenshot(/* … */);
         Core.Rendering.SekaiRenderLoop.DrawUI(/* … */);
         Core.Rendering.SekaiRenderLoop.ReleaseRenderTexture(/* … */);
-        if (w9 != 0) goto B38;
+        if (w8 != 0) goto B81;
         UnresolvedCall();
 
-    B38:
+    B81:
         UnityEngine.Rendering.CommandBufferPool.Release(/* … */);
         goto B30;
 
@@ -813,129 +1058,174 @@ class SekaiRenderLoop
         UnresolvedCall();
     }
 
-    private void RestoreCameraTarget(ScriptableRenderContext context, RenderTexture screenShotRenderTexture, FlareLightPass flareLightPass, Camera camera)
+    private static void RenderMirrorCamera(ScriptableRenderContext context, Camera camera, MirrorPortalManager manager)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
-        CallConstructor<UnityEngine.Rendering.RenderTargetIdentifier>(/* … */);
-        if (x0 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.SetRenderTarget(/* … */);
-        if (x0 == 0) goto B55;
+        UnresolvedCall();
+        if (x20 == 0) goto B20;
+        Core.Streaming.MirrorPortalManager.SyncTransformToTargetCamera(/* … */);
+        if (w0 == 0) goto B18;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnityEngine.Rendering.ScriptableRenderContext.SetupCameraProperties(/* … */);
+        if (x19 == 0) goto B20;
+        UnityEngine.Camera.TryGetCullingParameters(/* … */);
+        if (w0 == 0) goto B18;
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnityEngine.Rendering.ScriptableRenderContext.Cull(/* … */);
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
+        if (x0 == 0) goto B20;
         UnityEngine.Rendering.CommandBuffer.ClearRenderTarget(/* … */);
-        if (x8 == 0) goto B55;
-        if (w9 == 0) goto B14;
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        if (x8 == 0) goto B55;
-        if (w9 == 0) goto B56;
-        if (x23 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
-        if (w8 != 0) goto B42;
-        goto B41;
-
-    B14:
-        if (w8 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        if (x8 == 0) goto B55;
-        // cmp w10, #6
-        if (ArmCondition.LS) goto B56;
-        if (x23 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
-        if (x8 == 0) goto B55;
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B66;
-        if (w9 != 0) goto B23;
-        UnresolvedCall();
-
-    B23:
-        if (x8 == 0) goto B55;
-        // cmp w10, #8
-        if (ArmCondition.LS) goto B56;
-        if (x0 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
-        if (x8 == 0) goto B55;
-        if (x0 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.SetGlobalFloat(/* … */);
-        if (x0 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.EnableShaderKeyword(/* … */);
-        if (w8 != 0) goto B31;
-        goto B30;
-
-    B66:
-        if (x0 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.DisableShaderKeyword(/* … */);
-        if (w8 != 0) goto B31;
-
-    B30:
-        UnresolvedCall();
-
-    B31:
-        if (x8 == 0) goto B55;
-        if (w9 == 0) goto B56;
-        if (x23 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
-        if (w8 != 0) goto B36;
-        UnresolvedCall();
-
-    B36:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
-        if (x0 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
-        if (x22 == 0) goto B55;
-        CallIndirect(x9);
-        if (w8 == 0) goto B46;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B47;
-
-    B40:
-        if (w8 != 0) goto B42;
-
-    B41:
+        UnityEngine.Rendering.CommandBufferPool.Release(/* … */);
+        CallConstructor<UnityEngine.Rendering.SortingSettings>(/* … */);
+        UnityEngine.Rendering.SortingSettings.set_criteria(/* … */);
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B42:
-        UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
+    B15:
+        if (w8 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        CallConstructor<UnityEngine.Rendering.DrawingSettings>(/* … */);
+        UnityEngine.Rendering.DrawingSettings.set_enableInstancing(/* … */);
+        UnityEngine.Rendering.DrawingSettings.set_enableDynamicBatching(/* … */);
+        UnityEngine.Rendering.DrawingSettings.SetShaderPassName(/* … */);
+        UnityEngine.Rendering.DrawingSettings.SetShaderPassName(/* … */);
+        CallConstructor<UnityEngine.Rendering.RenderQueueRange>(/* … */);
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        _ = UnityEngine.Camera.cullingMask;
+        CallConstructor<UnityEngine.Rendering.FilteringSettings>(/* … */);
+        UnityEngine.Rendering.ScriptableRenderContext.DrawRenderers(/* … */);
+
+    B18:
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B21;
         return;
 
-    B46:
+    B20:
         UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B40;
+
+    B21:
+        UnresolvedCall();
+    }
+
+    private void RestoreCompositeColor(ScriptableRenderContext context, FlareLightPass flareLightPass, Camera camera)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x8 == 0) goto B48;
+        // cmp w9, #0xb
+        if (ArmCondition.LS) goto B49;
+        if (x0 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.SetRenderTarget(/* … */);
+        if (x0 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.ClearRenderTarget(/* … */);
+        if (x8 == 0) goto B48;
+        if (w9 == 0) goto B19;
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        if (x8 == 0) goto B48;
+        if (w9 == 0) goto B49;
+        if (x22 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
+        goto B47;
+
+    B19:
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        if (x8 == 0) goto B48;
+        // cmp w10, #6
+        if (ArmCondition.LS) goto B49;
+        if (x22 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
+        if (x8 == 0) goto B48;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B36;
+        if (w9 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        if (x8 == 0) goto B48;
+        // cmp w10, #8
+        if (ArmCondition.LS) goto B49;
+        if (x0 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
+        if (x8 == 0) goto B48;
+        if (x0 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.SetGlobalFloat(/* … */);
+        if (x0 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.EnableShaderKeyword(/* … */);
+        if (w8 != 0) goto B39;
+        goto B38;
+
+    B36:
+        if (x0 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.DisableShaderKeyword(/* … */);
+        if (w8 != 0) goto B39;
+
+    B38:
+        UnresolvedCall();
+
+    B39:
+        if (x8 == 0) goto B48;
+        if (w9 == 0) goto B49;
+        if (x22 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
+        if (w8 != 0) goto B44;
+        UnresolvedCall();
+
+    B44:
+        UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
+        if (x0 == 0) goto B48;
+        UnityEngine.Rendering.CommandBuffer.Clear(/* … */);
+        if (x21 == 0) goto B48;
+        Core.Rendering.FlareLightPass.Execute(/* … */);
 
     B47:
-        if (w8 != 0) goto B49;
+        return;
+
+    B48:
         UnresolvedCall();
 
     B49:
-        if (x21 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.GetTemporaryRT(/* … */);
-        UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
-        if (x21 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
-        UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
-        UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
-        if (x21 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
-        if (x0 == 0) goto B55;
-        UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (w8 != 0) goto B42;
-        goto B41;
-
-    B55:
-        UnresolvedCall();
-
-    B56:
         UnresolvedCall();
     }
 

@@ -18,16 +18,18 @@ class HarvestUserDataManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B9:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B10:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.HarvestService>(/* … */);
@@ -49,6 +51,9 @@ class HarvestUserDataManager
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
     }
 
@@ -345,6 +350,33 @@ class HarvestUserDataManager
         return Result();
 
     B16:
+        UnresolvedCall();
+    }
+
+    public void FinishSpawnTreasureBox(int siteId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B7;
+        if (ArmCondition.LE) goto B8;
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+
+    B7:
+        return;
+
+    B8:
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
+        return;
+
+    B10:
         UnresolvedCall();
     }
 
@@ -1025,6 +1057,21 @@ class HarvestUserDataManager
         UnresolvedCall();
     }
 
+    public bool IsSpawningTreasureBox(int siteId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w8, #0
+        return Result();
+
+    B4:
+        UnresolvedCall();
+    }
+
     public void MarkEarnedMaterial(int resourceId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1279,6 +1326,23 @@ class HarvestUserDataManager
         UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
+    }
+
+    public void StartSpawnTreasureBox(int siteId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B5;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (x0 == 0) goto B5;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        return;
+
+    B5:
+        UnresolvedCall();
     }
 
     public void StartTresureBox(UserMysekaiTreasureBox box)

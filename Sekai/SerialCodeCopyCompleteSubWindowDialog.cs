@@ -5,7 +5,7 @@ class SerialCodeCopyCompleteSubWindowDialog
 {
     public SerialCodeCopyCompleteSubWindowDialog()
     {
-        TailCall(Sekai.DialogBase..ctor);
+        TailCall(Sekai.SubWindowDialog..ctor);
     }
 
     public void Setup(string serialCode)

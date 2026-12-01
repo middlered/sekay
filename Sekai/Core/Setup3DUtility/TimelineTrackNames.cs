@@ -164,6 +164,21 @@ class TimelineTrackNames
         return Result();
     }
 
+    public static string GetHeightOverrideTrackName(int trackCharacterIndex, bool isInsert)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        System.Int32.ToString(/* … */);
+        // cmp w19, #0
+        System.String.Concat(/* … */);
+        return Result();
+    }
+
     public static string GetMeshOffTrackName(int trackCharacterIndex, bool isInsert)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

@@ -10,10 +10,11 @@ class MysekaiGateInvitationPostView
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -28,11 +29,23 @@ class MysekaiGateInvitationPostView
         UnresolvedCall();
     }
 
-    private Color GetIdleParticleColor(UnitType unitType)
+    private ParticleSystem.MinMaxGradient GetIdleParticleStartColor(UnitType unitType, MysekaiGateViewType viewType)
     {
-        // Generated implementations: 1, 36 bytes total.
+        // cmp w2, #1
+        if (ArmCondition.NE) goto B2;
+        Mysekai.MysekaiGateInvitationPostView.GetShuffleIdleParticleGradient(/* … */);
+        CallConstructor<UnityEngine.ParticleSystem.MinMaxGradient>(/* … */);
+        UnityEngine.ParticleSystem.MinMaxGradient.set_mode(/* … */);
+        return Result();
+
+    B2:
+        Mysekai.MysekaiGateInvitationPostView.GetUnitIdleParticleColor(/* … */);
+        TailCall(UnityEngine.ParticleSystem.MinMaxGradient..ctor);
+    }
+
+    private Gradient GetShuffleIdleParticleGradient()
+    {
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -43,23 +56,21 @@ class MysekaiGateInvitationPostView
         UnresolvedCall();
 
     B2:
+        if (x0 != 0) goto B44;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B19;
+        CallConstructor<UnityEngine.Gradient>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B5;
-        return Result();
-
-    B5:
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x8 == 0) goto B15;
-        if ((w8 & (1UL << 0)) == 0) goto B16;
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B20;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B31;
+        _ = UnityEngine.Object.name;
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B32;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
 
     B7:
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B34;
 
     B8:
         if ((w8 & (1UL << 0)) != 0) goto B10;
@@ -73,26 +84,205 @@ class MysekaiGateInvitationPostView
 
     B12:
         CP.LogUtility.LogError(/* … */);
+        UnresolvedCall();
         if (w8 != 0) goto B14;
         UnresolvedCall();
 
     B14:
-        return Result();
+        CallConstructor<UnityEngine.GradientColorKey>(/* … */);
+        if (x21 == 0) goto B31;
+        if (w8 == 0) goto B47;
+        UnresolvedCall();
+        CallConstructor<UnityEngine.GradientAlphaKey>(/* … */);
+        if (x22 == 0) goto B31;
+        if (w8 == 0) goto B47;
+        if (x20 == 0) goto B31;
+        UnityEngine.Gradient.SetKeys(/* … */);
+        goto B43;
 
-    B15:
+    B20:
+        if (x8 == 0) goto B31;
+        UnresolvedCall();
+        if (x8 == 0) goto B31;
+        UnresolvedCall();
+        if (x8 == 0) goto B31;
+        if (x21 == 0) goto B36;
+        if (x22 == 0) goto B39;
+
+    B26:
+        // cmp x10, w9, sxtw
+        if (ArmCondition.GE) goto B40;
+        if (x8 == 0) goto B31;
+        CallConstructor<UnityEngine.GradientColorKey>(/* … */);
+        // cmp x25, x8
+        if (ArmCondition.HS) goto B47;
+        CallConstructor<UnityEngine.GradientAlphaKey>(/* … */);
+        // cmp x25, x8
+        if (ArmCondition.HS) goto B47;
+        if (x8 != 0) goto B26;
+
+    B31:
+        UnresolvedCall();
+
+    B32:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B7;
 
-    B16:
+    B33:
         UnresolvedCall();
         if (w8 != 0) goto B8;
 
-    B17:
+    B34:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B9;
         goto B10;
 
-    B19:
+    B36:
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B40;
+        if (x8 == 0) goto B31;
+        CallConstructor<UnityEngine.GradientColorKey>(/* … */);
+        UnresolvedCall();
+
+    B39:
+        // cmp w9, #1
+        if (ArmCondition.GE) goto B45;
+
+    B40:
+        if (x0 == 0) goto B31;
+        UnityEngine.Gradient.SetKeys(/* … */);
+        if (x0 == 0) goto B31;
+        UnityEngine.Gradient.set_mode(/* … */);
+
+    B43:
+
+    B44:
+        return Result();
+
+    B45:
+        if (x8 == 0) goto B31;
+        CallConstructor<UnityEngine.GradientColorKey>(/* … */);
+        if (w8 != 0) goto B48;
+
+    B47:
+        UnresolvedCall();
+
+    B48:
+        CallConstructor<UnityEngine.GradientAlphaKey>(/* … */);
+        UnresolvedCall();
+    }
+
+    private Color GetUnitIdleParticleColor(UnitType unitType)
+    {
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B33;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B5;
+        return Result();
+
+    B5:
+        UnresolvedCall();
+        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B8;
+        UnresolvedCall();
+        if (x0 == 0) goto B35;
+
+    B8:
+        if (w8 == 0) goto B34;
+        UnresolvedCall();
+        if (x0 == 0) goto B11;
+        UnresolvedCall();
+        if (x0 == 0) goto B35;
+
+    B11:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B34;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B14;
+        UnresolvedCall();
+        if (x0 == 0) goto B35;
+
+    B14:
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B34;
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B33;
+        _ = UnityEngine.Object.name;
+        if (x0 == 0) goto B18;
+        UnresolvedCall();
+        if (x0 == 0) goto B35;
+
+    B18:
+        // tst w8, #0xfffffffc
+        if (ArmCondition.EQ) goto B34;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+
+    B21:
+        if (w8 == 0) goto B31;
+
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+
+    B23:
+        UnresolvedCall();
+
+    B24:
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        CP.LogUtility.LogError(/* … */);
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        return Result();
+
+    B29:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+
+    B30:
+        UnresolvedCall();
+        if (w8 != 0) goto B22;
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        goto B24;
+
+    B33:
+        UnresolvedCall();
+
+    B34:
+        UnresolvedCall();
+
+    B35:
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -188,6 +378,43 @@ class MysekaiGateInvitationPostView
 
     B15:
         UnresolvedCall();
+    }
+
+    public void RefreshAppearance(UnitType unitType, MysekaiGateViewType viewType)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B6:
+        if (w8 == 0) goto B9;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B10:
+        Mysekai.MysekaiGateInvitationPostView.SetupPostImage(/* … */);
+        TailCall(Sekai.Mysekai.MysekaiGateInvitationPostView.SetupIdleParticleColor);
     }
 
     private void Setup()
@@ -308,7 +535,7 @@ class MysekaiGateInvitationPostView
         UnresolvedCall();
     }
 
-    public void Setup(UnitType unitType, bool inInvitation)
+    public void Setup(UnitType unitType, MysekaiGateViewType viewType, bool inInvitation)
     {
         Mysekai.MysekaiGateInvitationPostView.Setup(/* … */);
         Mysekai.MysekaiGateInvitationPostView.SetupPostImage(/* … */);
@@ -320,15 +547,27 @@ class MysekaiGateInvitationPostView
         TailCall(Sekai.Mysekai.MysekaiGateInvitationPostView.RefreshAnimation);
     }
 
-    private void SetupIdleParticleColor(UnitType unitType)
+    private void SetupIdleParticleColor(UnitType unitType, MysekaiGateViewType viewType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B34;
+        Mysekai.MysekaiGateInvitationPostView.GetShuffleIdleParticleGradient(/* … */);
+        CallConstructor<UnityEngine.ParticleSystem.MinMaxGradient>(/* … */);
+        UnityEngine.ParticleSystem.MinMaxGradient.set_mode(/* … */);
+        goto B35;
+
+    B34:
+        Mysekai.MysekaiGateInvitationPostView.GetUnitIdleParticleColor(/* … */);
+        CallConstructor<UnityEngine.ParticleSystem.MinMaxGradient>(/* … */);
+
+    B35:
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
@@ -352,8 +591,6 @@ class MysekaiGateInvitationPostView
         UnresolvedCall();
         if (x0 == 0) goto B15;
         _ = UnityEngine.ParticleSystem.main;
-        Mysekai.MysekaiGateInvitationPostView.GetIdleParticleColor(/* … */);
-        UnityEngine.ParticleSystem.MinMaxGradient.op_Implicit(/* … */);
         UnityEngine.ParticleSystem.MainModule.set_startColor(/* … */);
         goto B5;
 
@@ -368,8 +605,6 @@ class MysekaiGateInvitationPostView
 
     B16:
         UnresolvedCall();
-        goto B27;
-        goto B27;
         goto B27;
         goto B27;
         goto B27;
@@ -390,27 +625,20 @@ class MysekaiGateInvitationPostView
         UnresolvedCall();
     }
 
-    private void SetupPostImage(UnitType unitType)
+    private void SetupPostImage(UnitType unitType, MysekaiGateViewType viewType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        UnitUtility.GetImageRuleName(/* … */);
-        System.String.Format(/* … */);
-        if (x20 == 0) goto B7;
+    B10:
+        Mysekai.MysekaiGateUtility.GetPostImageName(/* … */);
+        if (x20 == 0) goto B3;
         UnresolvedCall();
         CallIndirect(x8);
-        if (x19 == 0) goto B7;
+        if (x19 == 0) goto B3;
         TailCall(UnityEngine.UI.Image.set_sprite);
 
-    B7:
+    B3:
         UnresolvedCall();
     }
 

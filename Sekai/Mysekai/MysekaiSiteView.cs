@@ -238,9 +238,9 @@ class MysekaiSiteView
         return Result();
     }
 
-    public UniTask<FixtureController> CreateCustomizedHonorFixture(int customFixtureId, int resourceId, int honorLevel, int missionProgress, int fixtureID, MysekaiLayoutType layoutType, CancellationToken token)
+    public UniTask<FixtureController> CreateCustomizedHonorFixture(int customFixtureId, int resourceId, int honorLevel, int missionProgress, int fixtureID, MysekaiLayoutType layoutType, CancellationToken token, int honorBackgroundId = 0, int honorWordId = 0)
     {
-        // Async MoveNext: 776 bytes, 30 blocks, 9 conditional branches.
+        // Async MoveNext: 784 bytes, 30 blocks, 9 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureManager.CreateUniqueId x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateCustomizedHonorFixture x1
@@ -250,10 +250,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B5:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -263,9 +263,9 @@ class MysekaiSiteView
         return Result();
     }
 
-    public UniTask<FixtureController> CreateCustomizedHonorFixture(int customFixtureId, int resourceId, int honorLevel, int missionProgress, int fixtureID, MysekaiLayoutType layoutType, MysekaiUniqueID uid, CancellationToken token)
+    public UniTask<FixtureController> CreateCustomizedHonorFixture(int customFixtureId, int resourceId, int honorLevel, int missionProgress, int fixtureID, MysekaiLayoutType layoutType, MysekaiUniqueID uid, CancellationToken token, int honorBackgroundId = 0, int honorWordId = 0)
     {
-        // Async MoveNext: 1016 bytes, 47 blocks, 14 conditional branches.
+        // Async MoveNext: 1044 bytes, 47 blocks, 14 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureController.ForceSetRotate x1
         // Async call: Sekai.Mysekai.FixtureController.HidePreviewObject x1
@@ -279,10 +279,10 @@ class MysekaiSiteView
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B5:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -624,7 +624,7 @@ class MysekaiSiteView
         if (x20 == 0) goto B23;
         _ = Mysekai.FixtureController.ViewObject;
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if (w0 == 0) goto B15;
+        if (w0 == 0) goto B24;
         if (x8 == 0) goto B19;
         if ((w8 & (1UL << 0)) == 0) goto B20;
 
@@ -644,8 +644,9 @@ class MysekaiSiteView
     B14:
         TailCall(CP.LogUtility.LogError);
 
-    B15:
+    B24:
         Mysekai.FixtureController.SetVisible(/* … */);
+        Mysekai.FixtureController.RemoveObjectCollisionTarget(/* … */);
         if (x0 == 0) goto B23;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
         if (x8 == 0) goto B23;

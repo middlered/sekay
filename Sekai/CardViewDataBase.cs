@@ -102,7 +102,7 @@ class CardViewDataBase
         UnresolvedCall();
     }
 
-    public CardViewDataBase(UserCard userCard, MasterCard[] deckInfo)
+    public CardViewDataBase(UserCard userCard, MasterCard[] deckInfo, CardUtility.MultiUnitBonusEvaluation multiUnitEval = (CardUtility.MultiUnitBonusEvaluation)0)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -180,7 +180,7 @@ class CardViewDataBase
         UnresolvedCall();
     }
 
-    public CardViewDataBase(UserCard userCard, bool isIllustNormal, MasterCard[] deckInfo)
+    public CardViewDataBase(UserCard userCard, bool isIllustNormal, MasterCard[] deckInfo, CardUtility.MultiUnitBonusEvaluation multiUnitEval = (CardUtility.MultiUnitBonusEvaluation)0)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -195,35 +195,35 @@ class CardViewDataBase
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B23;
+        if (x21 == 0) goto B24;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B10;
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B24;
         UnresolvedCall();
         CardViewDataBase.SetupCardIdData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B23;
-        if (x0 == 0) goto B23;
+        if (x8 == 0) goto B24;
+        if (x0 == 0) goto B24;
         UserDataManager.GetCharacter(/* … */);
         UnresolvedCall();
         CardViewDataBase.SetupUserCardData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B23;
+        if (x0 == 0) goto B24;
         if (x20 == 0) goto B18;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        return Result();
+        goto B19;
 
     B10:
-        if (x8 == 0) goto B19;
-        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (x8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
 
     B12:
-        if (w8 == 0) goto B21;
+        if (w8 == 0) goto B22;
 
     B13:
         if ((w8 & (1UL << 0)) != 0) goto B15;
@@ -239,22 +239,24 @@ class CardViewDataBase
         TailCall(CP.LogUtility.LogError);
 
     B18:
-        return Result();
 
     B19:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        return Result();
 
     B20:
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
 
     B21:
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+
+    B22:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B14;
         goto B15;
 
-    B23:
+    B24:
         UnresolvedCall();
     }
 
@@ -709,10 +711,10 @@ class CardViewDataBase
     B50:
         System.String.op_Equality(/* … */);
         if (x1 == 0) goto B49;
-        if (w9 != 0) goto B53;
+        if (w9 != 0) goto B58;
         UnresolvedCall();
 
-    B53:
+    B58:
         CardUtility.GetTotalPower(/* … */);
         CardUtility.GetAreaItemPower(/* … */);
         CardUtility.GetCharacterRankBonusPower(/* … */);
@@ -1088,6 +1090,11 @@ class CardViewDataBase
         return Result();
     }
 
+    public CardUtility.MultiUnitBonusEvaluation get_MultiUnitEval()
+    {
+        return Result();
+    }
+
     public bool get_ShouldShowAfterTrainingView()
     {
         // cmp w8, #1
@@ -1235,6 +1242,11 @@ class CardViewDataBase
     public void set_MasterSkill(MasterSkill value)
     {
         TailCall(Unresolved);
+    }
+
+    public void set_MultiUnitEval(CardUtility.MultiUnitBonusEvaluation value)
+    {
+        return;
     }
 
     public void set_SkillLv(int value)

@@ -6,18 +6,18 @@ class MusicShopCellView
     public MusicShopCellView()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B10;
 
-    B7:
-        TailCall(Sekai.UI.ButtonViewInteractionCellView..ctor);
+    B9:
+        TailCall(UnityEngine.MonoBehaviour..ctor);
 
     B3:
         UnresolvedCall();
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B9;
 
-    B8:
+    B10:
         UnresolvedCall();
-        TailCall(Sekai.UI.ButtonViewInteractionCellView..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void Awake()

@@ -661,35 +661,36 @@ class SiteEditCustomFixtureOrnamentHonorList
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B21;
+        if (x21 == 0) goto B27;
         _ = UserResource.ResourceType;
         // cmp w0, #0x20
         if (ArmCondition.EQ) goto B19;
         // cmp w0, #0x10
         if (ArmCondition.NE) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B27;
         MasterDataManager.GetMasterHonor(/* … */);
-        if (x0 == 0) goto B21;
-        if (x22 == 0) goto B21;
+        if (x0 == 0) goto B27;
+        if (x22 == 0) goto B27;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B27;
         MasterDataManager.GetMasterHonorGroup(/* … */);
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B27;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
         System.String.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B20;
+        if (w0 == 0) goto B23;
 
     B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B27;
         MasterDataManager.GetMasterHonor(/* … */);
         UnresolvedCall();
         CallConstructor<HonorUtility.ViewData>(/* … */);
@@ -708,14 +709,24 @@ class SiteEditCustomFixtureOrnamentHonorList
     B19:
         TailCall(Sekai.Mysekai.ContentList.SiteEditCustomFixtureOrnamentHonorList.OpenBondsHonorRarityAndSizeSelectDialog);
 
-    B20:
+    B23:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        HonorUtility.CanSelectHonorBackgroundAndWord(/* … */);
+        if (w0 == 0) goto B26;
+        Mysekai.ContentList.SiteEditCustomFixtureOrnamentHonorList.ShowHonorBackgroundAndWordSelectDialog(/* … */);
+        return;
+
+    B26:
         Mysekai.ContentList.SiteEditCustomFixtureOrnamentHonorList.ShowHonorRaritySelectDialog(/* … */);
         return;
 
-    B21:
+    B27:
         UnresolvedCall();
     }
 
@@ -749,6 +760,97 @@ class SiteEditCustomFixtureOrnamentHonorList
         TailCall(Sekai.HonorGroupFilterDialog.Setup);
 
     B8:
+        UnresolvedCall();
+    }
+
+    private void ShowHonorBackgroundAndWordSelectDialog(HonorUtility.HonorGroupData honorGroupData, int index)
+    {
+        // Generated implementations: 2, 440 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B28;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B28;
+        ScreenManager.Show2ButtonDialog<object>(/* … */);
+        if (x0 == 0) goto B28;
+        _ = HonorUtility.HonorGroupData.MainViewData;
+        if (x0 == 0) goto B28;
+        if (x8 == 0) goto B28;
+        if (w9 == 0) goto B18;
+        HonorUtility.FindEquippedProfileHonor(/* … */);
+        if (x0 == 0) goto B19;
+
+    B11:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B28;
+        MasterDataManager.GetMasterHonor(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B20;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x23 == 0) goto B28;
+        MasterDataManager.GetMasterHonorBackground(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        goto B22;
+
+    B18:
+        UnresolvedCall();
+        HonorUtility.FindEquippedProfileHonor(/* … */);
+        if (x0 != 0) goto B11;
+
+    B19:
+        goto B26;
+
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+
+    B21:
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B25;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x24 == 0) goto B28;
+        MasterDataManager.GetMasterHonorWord(/* … */);
+        goto B26;
+
+    B25:
+
+    B26:
+        if (x20 == 0) goto B28;
+        HonorBackgroundAndWordSelectDialog.Setup(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        return;
+
+    B28:
         UnresolvedCall();
     }
 
@@ -870,10 +972,9 @@ class SiteEditCustomFixtureOrnamentHonorList
 
     public override void UpdateView()
     {
-        if (x0 == 0) goto B4;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortType;
-        if (x0 == 0) goto B4;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortOrderBy;
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
         Mysekai.ContentList.SiteEditCustomFixtureOrnamentHonorList.UpdateCellDataList(/* … */);
         if (x0 == 0) goto B4;
         // cmp w8, #0

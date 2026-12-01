@@ -5,20 +5,25 @@ class OnlineMysekaiRoom
 {
     public OnlineMysekaiRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.LobbyChatData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -307,17 +312,22 @@ class OnlineMysekaiRoom
 
     public MysekaiNPCAvatarAITalkPayloadDictionary GetMysekaiNPCAvatarAITalkPayloadDictionary()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B12:
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B14;
+
+    B5:
+        return Result();
+
+    B14:
         CP.Realtime.Room.GetPlayer(/* … */);
         if (x0 == 0) goto B5;
         if (x0 == 0) goto B6;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-
-    B5:
         return Result();
 
     B6:
@@ -450,24 +460,24 @@ class OnlineMysekaiRoom
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B15;
+        if (x19 == 0) goto B18;
         _ = Mysekai.PlayerAvatarPresenter.UserId;
         if (x21 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B16;
+        if (w0 == 0) goto B19;
         _ = Mysekai.PlayerAvatarPresenter.UserId;
         if (x20 == 0) goto B14;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         return Result();
 
-    B15:
+    B18:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.PlayerInfoData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         return Result();
 
-    B16:
+    B19:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.PlayerInfoData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = Mysekai.PlayerAvatarPresenter.UserId;
         CP.Realtime.Room.GetPlayer(/* … */);
         if (x0 == 0) goto B14;
@@ -577,7 +587,8 @@ class OnlineMysekaiRoom
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -597,8 +608,11 @@ class OnlineMysekaiRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
         Mysekai.Multi.RoomBase.Initialize(/* … */);
+        UnresolvedCall();
+        CallConstructor<CP.Realtime.Room.MessageReceiverHandler>(/* … */);
+        CP.Realtime.Room.RegisterMessageReceiver(/* … */);
         UnresolvedCall();
         CallConstructor<CP.Realtime.Room.MessageReceiverHandler>(/* … */);
         CP.Realtime.Room.RegisterMessageReceiver(/* … */);
@@ -719,6 +733,91 @@ class OnlineMysekaiRoom
     B13:
         Mysekai.Multi.RoomBase.InstantiateNetworkObject(/* … */);
         return;
+    }
+
+    private void MarkAITalkDataDictionarySent()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = System.DateTime.Now;
+        if (x0 != 0) goto B6;
+        goto B19;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = System.DateTime.Now;
+        if (x0 == 0) goto B19;
+
+    B6:
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Keys;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x22 == 0) goto B19;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B8:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B16;
+        if ((w9 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B13;
+        goto B14;
+
+    B12:
+        if ((w9 & (1UL << 0)) != 0) goto B14;
+
+    B13:
+        UnresolvedCall();
+
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B18;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B8;
+
+    B16:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B17:
+        return;
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        goto B22;
+        goto B22;
+        goto B22;
+
+    B22:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B25;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B17;
+        UnresolvedCall();
+
+    B25:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     protected override void OnEnterPlayer(string userId)
@@ -984,9 +1083,9 @@ class OnlineMysekaiRoom
 
     B2:
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B33;
+        if ((w0 & (1UL << 0)) != 0) goto B45;
         System.String.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B33;
+        if ((w0 & (1UL << 0)) != 0) goto B45;
         CP.Realtime.MessagePacketData.GetObject<__Il2CppFullySharedGenericType>(/* … */);
         _ = Mysekai.Multi.NpcLeavePayload.LeaveType;
         // cmp w0, #2
@@ -994,47 +1093,27 @@ class OnlineMysekaiRoom
         // cmp w0, #1
         if (ArmCondition.NE) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B39;
         UnresolvedCall();
 
-    B8:
+    B39:
         WordingManager.Get(/* … */);
-        if (x20 == 0) goto B34;
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B11:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        goto B22;
+        if (x19 == 0) goto B34;
+        goto B43;
 
     B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B16:
+    B41:
         WordingManager.Get(/* … */);
-        if (x20 == 0) goto B34;
-        if ((w8 & (1UL << 0)) != 0) goto B19;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if (x19 == 0) goto B34;
 
-    B19:
-        if (w8 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-
-    B22:
-        Mysekai.MysekaiUtility.DefaultNotice(/* … */);
+    B43:
+        Mysekai.Multi.MysekaiMultiplayNPCController.NoticeLeave(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B31;
+        if (x0 != 0) goto B44;
         goto B34;
 
     B24:
@@ -1057,13 +1136,13 @@ class OnlineMysekaiRoom
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B34;
 
-    B31:
+    B44:
         Mysekai.Multi.MysekaiMultiplayNPCController.ShowNpcWarpEffectAllImmediately(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B34;
         Mysekai.Multi.MysekaiMultiplayRoomController.DestroySpawnedNpcImmediately(/* … */);
 
-    B33:
+    B45:
         return;
 
     B34:
@@ -1172,6 +1251,49 @@ class OnlineMysekaiRoom
         return;
     }
 
+    private void OnMessageReceiveNPCPhotoShotCall(ref MessagePacketData receiveData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B15;
+        CP.Realtime.MessagePacketData.GetObject<__Il2CppFullySharedGenericType>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B16;
+        Mysekai.AvatarDataStore.FindNPC(/* … */);
+        if (x0 == 0) goto B15;
+        _ = Mysekai.NPCAvatarPresenter.IsInFixtureTimeline;
+        if ((w0 & (1UL << 0)) != 0) goto B15;
+        if (x8 == 0) goto B10;
+        if (x10 == 0) goto B10;
+        // cmp w12, w11
+        if (ArmCondition.LO) goto B10;
+        // cmp x10, x9
+        if (ArmCondition.EQ) goto B11;
+
+    B10:
+        Mysekai.NPCAvatarPresenter.ChangeState(/* … */);
+        if (x8 == 0) goto B15;
+
+    B11:
+        if (x0 == 0) goto B15;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B15;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B15;
+        Mysekai.PhotoShotLowerState.PlayRemoteCall(/* … */);
+
+    B15:
+        return;
+
+    B16:
+        UnresolvedCall();
+    }
+
     private void OnMessageReceiveNPCStateChanges(ref MessagePacketData receiveData)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1234,11 +1356,22 @@ class OnlineMysekaiRoom
 
     private void OnMessageReceiveNPCTalkResponse(ref MessagePacketData receiveData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         CP.Realtime.MessagePacketData.GetObject<__Il2CppFullySharedGenericType>(/* … */);
+        if ((x20 & (1UL << 32)) == 0) goto B12;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B12;
+        Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B12;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B13;
+        Mysekai.Multi.MysekaiMultiplayNPCController.RotateNpcTowardTalkingPlayer(/* … */);
+
+    B12:
         System.String.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
         if (x8 == 0) goto B5;
@@ -1246,6 +1379,9 @@ class OnlineMysekaiRoom
 
     B5:
         return;
+
+    B13:
+        UnresolvedCall();
     }
 
     private void OnMessageReceivePeerAction(ref MessagePacketData receiveData)
@@ -2042,6 +2178,8 @@ class OnlineMysekaiRoom
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -2069,6 +2207,13 @@ class OnlineMysekaiRoom
         if (x8 == 0) goto B37;
         if (x0 == 0) goto B37;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B44;
+        if (x22 == 0) goto B44;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B44:
         if (x8 == 0) goto B37;
         if (x0 == 0) goto B37;
         CP.Realtime.SyncProperty.AddSendData<__Il2CppFullySharedGenericType>(/* … */);
@@ -2208,6 +2353,64 @@ class OnlineMysekaiRoom
         UnresolvedCall();
     }
 
+    public void RemoveNPCAITalkData(int characterId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        System.String.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B15;
+        if (x0 == 0) goto B15;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
+        if (w0 == 0) goto B15;
+        if (x0 == 0) goto B18;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryAdd(/* … */);
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        _ = System.DateTime.Now;
+        if (x0 == 0) goto B18;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        System.DateTime.op_Subtraction(/* … */);
+        if (w8 == 0) goto B16;
+        _ = System.TimeSpan.TotalSeconds;
+        // fcmp d0, d1
+        if (ArmCondition.PL) goto B17;
+
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
+
+    B15:
+        return;
+
+    B16:
+        UnresolvedCall();
+        _ = System.TimeSpan.TotalSeconds;
+        // fcmp d0, d1
+        if (ArmCondition.MI) goto B11;
+
+    B17:
+        Mysekai.Multi.OnlineMysekaiRoom.SendAITalkDataDictionary(/* … */);
+        return;
+
+    B18:
+        UnresolvedCall();
+    }
+
     public UniTask<bool> RequestSyncRoom(Room.RoomSyncType syncType, CancellationToken ct)
     {
         // Async MoveNext: 1220 bytes, 68 blocks, 25 conditional branches.
@@ -2289,6 +2492,73 @@ class OnlineMysekaiRoom
     B19:
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    private void ScheduleAITalkDataTrailingSend()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
+
+    B4:
+        return;
+    }
+
+    private void SendAITalkDataDictionary()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B8;
+        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        CP.Realtime.SyncProperty.ClearSendData(/* … */);
+        _ = CP.Realtime.Room.MyPlayer;
+        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        CP.Realtime.SyncProperty.AddSendData<__Il2CppFullySharedGenericType>(/* … */);
+        CP.Realtime.Room.SendPlayerProperty(/* … */);
+        Mysekai.Multi.OnlineMysekaiRoom.MarkAITalkDataDictionarySent(/* … */);
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
+    private UniTaskVoid SendAITalkDataTrailingAsync()
+    {
+        // Async MoveNext: 1668 bytes, 109 blocks, 42 conditional branches.
+        // Async call: CP.Realtime.Room.get_MyPlayer x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Sekai.Mysekai.Multi.OnlineMysekaiRoom.SendAITalkDataDictionary x1
+        // Async call: System.DateTime.get_Now x1
+        // Async call: System.DateTime.op_Subtraction x1
+        // Async call: System.Math.Max x1
+        // Async call: System.String.op_Inequality x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Async call: System.TimeSpan.get_TotalSeconds x1
+        // Generated implementations: 2, 1680 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
     }
 
     public void SendAllNPCWarpAndDestroy()
@@ -2408,12 +2678,7 @@ class OnlineMysekaiRoom
 
     public void SendNPCAITalkData(int characterId, NPCAvatarAITalkDataPayload data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2422,22 +2687,43 @@ class OnlineMysekaiRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B9;
-        if (w8 != 0) goto B5;
+    B32:
+        if (x21 == 0) goto B9;
+        System.String.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+        if (x0 != 0) goto B36;
         UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B12;
 
-    B5:
-        if (x22 == 0) goto B30;
+    B36:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryAdd(/* … */);
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
         _ = System.DateTime.Now;
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         System.DateTime.op_Subtraction(/* … */);
         if (w8 == 0) goto B10;
         _ = System.TimeSpan.TotalSeconds;
         // fcmp d0, d1
-        if (ArmCondition.PL) goto B11;
+        if (ArmCondition.PL) goto B43;
+
+    B39:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
+        UnresolvedCall();
+
+    B42:
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
 
     B9:
         return;
@@ -2446,58 +2732,13 @@ class OnlineMysekaiRoom
         UnresolvedCall();
         _ = System.TimeSpan.TotalSeconds;
         // fcmp d0, d1
-        if (ArmCondition.MI) goto B9;
+        if (ArmCondition.MI) goto B39;
 
-    B11:
-        if (w8 != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        _ = System.DateTime.Now;
-        if (x22 == 0) goto B30;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B17:
-        CP.Realtime.Room.GetPlayer(/* … */);
-        if (x0 == 0) goto B20;
-        if (x0 == 0) goto B30;
-        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B21;
-
-    B20:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (x0 == 0) goto B30;
-
-    B21:
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B24;
-        if (x0 == 0) goto B30;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // cmp x8, x20
-        if (ArmCondition.EQ) goto B9;
-
-    B24:
-        if (x0 == 0) goto B30;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B30;
-        if (x0 == 0) goto B30;
-        CP.Realtime.SyncProperty.ClearSendData(/* … */);
-        _ = CP.Realtime.Room.MyPlayer;
-        if (x0 == 0) goto B30;
-        if (x0 == 0) goto B30;
-        CP.Realtime.SyncProperty.AddSendData<__Il2CppFullySharedGenericType>(/* … */);
-        CP.Realtime.Room.SendPlayerProperty(/* … */);
+    B43:
+        Mysekai.Multi.OnlineMysekaiRoom.SendAITalkDataDictionary(/* … */);
         return;
 
-    B30:
+    B12:
         UnresolvedCall();
     }
 
@@ -2550,7 +2791,7 @@ class OnlineMysekaiRoom
     public void SendNPCFixtureTimelineOccuredMessage(string assetBundleName, string assetName, MysekaiUniqueID fixtureUniqueId, int[] characterIds, List<FixtureNpcActionLocateData> fixtureNpcActionLocateData, NPCAvatarAITalkDataPayload npcAvatarAITalkDataPayload, bool isImmediatelyPlayTimeline)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2571,7 +2812,7 @@ class OnlineMysekaiRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         Mysekai.Multi.OnlineMysekaiRoom.GetNPCFixtureTimelineOccuredPayloadDictionary(/* … */);
         if (x0 != 0) goto B29;
         UnresolvedCall();
@@ -2614,18 +2855,7 @@ class OnlineMysekaiRoom
         if (x21 == 0) goto B28;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B17:
-        CP.Realtime.Room.GetPlayer(/* … */);
-        if (x0 == 0) goto B20;
-        if (x0 == 0) goto B28;
-        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 != 0) goto B21;
-
-    B20:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -2646,6 +2876,7 @@ class OnlineMysekaiRoom
         if (x0 == 0) goto B28;
         CP.Realtime.SyncProperty.AddSendData<__Il2CppFullySharedGenericType>(/* … */);
         CP.Realtime.Room.SendPlayerProperty(/* … */);
+        Mysekai.Multi.OnlineMysekaiRoom.MarkAITalkDataDictionarySent(/* … */);
         return;
 
     B28:
@@ -2747,6 +2978,21 @@ class OnlineMysekaiRoom
         Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
         if (w0 == 0) goto B4;
         UnresolvedCall();
+        CP.Realtime.Room.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
+
+    B4:
+        return;
+    }
+
+    public void SendNpcPhotoShotCall(int characterId, Vector3 cameraPosition, int seqNo)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
+        if (w0 == 0) goto B4;
+        CallConstructor<CP.Realtime.Vec3D>(/* … */);
         CP.Realtime.Room.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
 
     B4:
@@ -3354,6 +3600,21 @@ class OnlineMysekaiRoom
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    private bool ShouldRotateNpcOnTalkResponse(NpcTalkResponsePayload payload)
+    {
+        if ((x2 & (1UL << 32)) != 0) goto B2;
+        return Result();
+
+    B2:
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return Result();
+
+    B4:
+        Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
+        return Result();
     }
 
     public bool get_IsSyncPlayer()

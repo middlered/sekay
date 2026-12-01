@@ -9,14 +9,18 @@ class PostEffectV2
         UnresolvedCall();
 
     B8:
-        if ((w9 & (1UL << 0)) != 0) goto B9;
+        if ((w9 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+    B12:
+        if ((w9 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B10:
+    B13:
+        if ((w22 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         return Result();
     }
 
@@ -29,10 +33,10 @@ class PostEffectV2
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<Rendering.SekaiVolume>(/* … */);
         UnresolvedCall();
@@ -102,7 +106,7 @@ class PostEffectV2
 
     private void LateUpdate()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B225;
         if (w8 == 0) goto B11;
 
     B2:
@@ -129,7 +133,8 @@ class PostEffectV2
         // tst w0, #1
         goto B14;
 
-    B10:
+    B225:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -213,6 +218,13 @@ class PostEffectV2
         if (x8 == 0) goto B224;
         if (x0 == 0) goto B224;
         CallIndirect(x9);
+        if (w8 != 0) goto B228;
+        UnresolvedCall();
+
+    B228:
+        UnityEngine.Shader.SetGlobalVector(/* … */);
+        UnityEngine.Shader.SetGlobalInt(/* … */);
+        UnityEngine.Shader.SetGlobalInt(/* … */);
         if (x8 == 0) goto B224;
         if (x8 == 0) goto B224;
         if (x0 == 0) goto B224;
@@ -455,10 +467,11 @@ class PostEffectV2
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
 
-    B4:
+    B23:
+        Core.Graphics.PostEffectV2.ResetMainCameraUvScroll(/* … */);
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B21;
@@ -495,6 +508,29 @@ class PostEffectV2
 
     B20:
         UnresolvedCall();
+    }
+
+    private void ResetMainCameraUvScroll()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        if (w9 == 0) goto B6;
+        goto B7;
+
+    B6:
+        UnresolvedCall();
+
+    B7:
+        UnityEngine.Shader.SetGlobalVector(/* … */);
+        UnityEngine.Shader.SetGlobalInt(/* … */);
+        TailCall(UnityEngine.Shader.SetGlobalInt);
     }
 
     public void SetAntiAliasing(AntialiasingMode mode)
@@ -772,6 +808,21 @@ class PostEffectV2
     }
 
     public void SetLightOverlayDarkPosition(Vector2 darkPosition)
+    {
+        return;
+    }
+
+    public void SetMainCameraUvScrollApplyToScreenPos(bool enable)
+    {
+        return;
+    }
+
+    public void SetMainCameraUvScrollOffset(Vector2 offset)
+    {
+        return;
+    }
+
+    public void SetMainCameraUvScrollWrapMode(MainCameraUvScrollWrapMode wrapMode)
     {
         return;
     }

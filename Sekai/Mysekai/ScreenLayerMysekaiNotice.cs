@@ -29,7 +29,7 @@ class ScreenLayerMysekaiNotice
     public void DefaultNotice(string description, string assetBundleName, string resourceName, ColorEntry colorEntry, string seName)
     {
         // Generated implementations: 2, 292 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -38,9 +38,9 @@ class ScreenLayerMysekaiNotice
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiNotice.<>c__DisplayClass59_0>(/* … */);
         if (x20 == 0) goto B19;
         UnresolvedCall();
         if (x0 == 0) goto B19;
@@ -369,7 +369,7 @@ class ScreenLayerMysekaiNotice
 
     public UniTask NoticeMissionProgress(MasterMysekaiNormalMission mission, int before, int after)
     {
-        // Async MoveNext: 1708 bytes, 106 blocks, 39 conditional branches.
+        // Async MoveNext: 1712 bytes, 106 blocks, 39 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiNotice.GetPlayingMissionData x1
@@ -378,7 +378,7 @@ class ScreenLayerMysekaiNotice
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1856 bytes total.
+        // Generated implementations: 4, 1860 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -569,7 +569,7 @@ class ScreenLayerMysekaiNotice
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B26;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiNotice.<>c__DisplayClass73_0>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B12;
@@ -1031,7 +1031,7 @@ class ScreenLayerMysekaiNotice
 
     public UniTask ShowOtherMysekaiNameNotice(float delay, float duration)
     {
-        // Async MoveNext: 1192 bytes, 74 blocks, 25 conditional branches.
+        // Async MoveNext: 1200 bytes, 74 blocks, 25 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOAnchorPosY x1
         // Async call: DG.Tweening.ShortcutExtensions46.DOFade x1
@@ -1046,7 +1046,7 @@ class ScreenLayerMysekaiNotice
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.RectTransform.set_anchoredPosition x1
-        // Generated implementations: 2, 1204 bytes total.
+        // Generated implementations: 2, 1212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

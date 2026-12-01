@@ -2727,6 +2727,25 @@ class MysekaiFixtureUtility
         UnresolvedCall();
     }
 
+    public static bool IsBirthDayFixture(int fixtureId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B6;
+        MasterDataManager.GetMasterSystemFixtureByFixtureId(/* … */);
+        if (x0 == 0) goto B5;
+        // cmp w8, #8
+
+    B5:
+        return Result();
+
+    B6:
+        UnresolvedCall();
+    }
+
     public static bool IsBlock(int fixtureId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

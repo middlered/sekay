@@ -31,7 +31,7 @@ class SiteMoveActionExecutor
         // tst w8, w9
         if (ArmCondition.EQ) goto B6;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MoveSiteUseCannonActionState>(/* … */);
         return Result();
 
     B6:
@@ -90,7 +90,7 @@ class SiteMoveActionExecutor
         // tst w8, w9
         if (ArmCondition.EQ) goto B6;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MoveSiteUseCannonActionState>(/* … */);
         return Result();
 
     B6:
@@ -143,16 +143,16 @@ class SiteMoveActionExecutor
     B2:
         if (x19 == 0) goto B9;
         // cmn w8, #4
-        if (ArmCondition.HI) goto B6;
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B8;
-        goto B7;
-
-    B6:
-
-    B7:
+        if (ArmCondition.HI) goto B12;
+        // cmp w8, #5
+        if (ArmCondition.HS) goto B8;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MoveSiteUseCannonActionState>(/* … */);
+        return Result();
+
+    B12:
+        UnresolvedCall();
+        CallConstructor<Mysekai.HomeToMyRoomActionState>(/* … */);
         return Result();
 
     B8:
@@ -225,7 +225,7 @@ class SiteMoveActionExecutor
     B42:
         if (w8 != 0) goto B40;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MyRoomToHomeActionState>(/* … */);
         return Result();
 
     B43:
@@ -335,32 +335,13 @@ class SiteMoveActionExecutor
         TailCall(Sekai.Mysekai.SiteMoveActionExecutor.CaseMyRoomSite);
 
     B19:
-        if (w8 != 0) goto B22;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B7:
-        if (x19 == 0) goto B15;
-        // cmn w8, #4
-        if (ArmCondition.HI) goto B13;
-        // cmp w8, #4
-        if (ArmCondition.HI) goto B23;
-        goto B21;
+        if (w8 != 0) goto B23;
+        TailCall(Sekai.Mysekai.SiteMoveActionExecutor.CaseHomeSite);
 
     B20:
         // cmp w8, #8
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B23;
         TailCall(Sekai.Mysekai.SiteMoveActionExecutor.CaseDeliverySite);
-
-    B13:
-
-    B21:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-
-    B22:
-        return Result();
 
     B23:
         return Result();

@@ -851,19 +851,16 @@ class ScreenLayerCardDetail
         // cmp w8, #1
         if (ArmCondition.EQ) goto B11;
         if (w8 != 0) goto B17;
-        if (x8 == 0) goto B24;
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B7:
+    B29:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B24;
-        ScreenManager.PushUIScreen(/* … */);
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B24;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B24;
-        return;
+        if (x8 == 0) goto B24;
+        UnresolvedCall();
+        CallConstructor<ScreenLayerPracticeItemSelect.BootArgs>(/* … */);
+        if (x20 == 0) goto B24;
+        TailCall(Sekai.ScreenManager.PushUIScreen);
 
     B11:
         if (w8 != 0) goto B27;
@@ -912,26 +909,31 @@ class ScreenLayerCardDetail
 
     private void OnClickSkillPractice()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if (w8 == 0) goto B15;
 
-    B2:
-        if (x8 == 0) goto B9;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+    B12:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B9;
-        ScreenManager.PushUIScreen(/* … */);
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B9;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B9;
-        return;
+        if (x8 != 0) goto B16;
+        goto B4;
 
-    B9:
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+
+    B15:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x8 == 0) goto B4;
+
+    B16:
+        UnresolvedCall();
+        CallConstructor<ScreenLayerSkillPracticeItemSelect.BootArgs>(/* … */);
+        if (x20 == 0) goto B4;
+        TailCall(Sekai.ScreenManager.PushUIScreen);
+
+    B4:
         UnresolvedCall();
     }
 
@@ -1847,26 +1849,31 @@ class ScreenLayerCardDetail
 
     private void PushMasterLessonScreen()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+        if (w8 == 0) goto B15;
 
-    B2:
-        if (x8 == 0) goto B9;
-        if (w8 != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
+    B12:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B9;
-        ScreenManager.PushUIScreen(/* … */);
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B9;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B9;
-        return;
+        if (x8 != 0) goto B16;
+        goto B4;
 
-    B9:
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
+
+    B15:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x8 == 0) goto B4;
+
+    B16:
+        UnresolvedCall();
+        CallConstructor<ScreenLayerMasterLesson.BootArgs>(/* … */);
+        if (x20 == 0) goto B4;
+        TailCall(Sekai.ScreenManager.PushUIScreen);
+
+    B4:
         UnresolvedCall();
     }
 

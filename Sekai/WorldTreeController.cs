@@ -267,9 +267,11 @@ class WorldTreeController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
 
-    B4:
+    B12:
+        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        TailCall(Sekai.AreaObjectWorldTree.PlayEffect);
+        if (x8 == 0) goto B10;
+        TailCall(Sekai.AreaObjectWorldTreeView.PlayTreeEffect);
 
     B7:
         UnresolvedCall();
@@ -278,7 +280,7 @@ class WorldTreeController
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B4;
+        if (w0 != 0) goto B12;
 
     B9:
         return;
@@ -296,9 +298,10 @@ class WorldTreeController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B8;
 
-    B4:
+    B11:
+        if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
-        TailCall(Sekai.AreaObjectWorldTree.PlayEffect);
+        TailCall(Sekai.AreaObjectWorldTreeView.PlayTreeEffect);
 
     B6:
         UnresolvedCall();
@@ -307,7 +310,7 @@ class WorldTreeController
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B4;
+        if (w0 != 0) goto B11;
 
     B8:
         return;

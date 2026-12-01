@@ -5,20 +5,12 @@ class CustomProfileSelectCollectionSubWindow
 {
     public CustomProfileSelectCollectionSubWindow()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B5:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(Sekai.SubWindowDialog..ctor);
+        TailCall(Sekai.CustomProfile.CustomProfileSelectorSubWindowBase..ctor);
     }
 
     private SelectContentInfo BuildData(int dataId, ResourceCollectionType collectionType, int targetId)

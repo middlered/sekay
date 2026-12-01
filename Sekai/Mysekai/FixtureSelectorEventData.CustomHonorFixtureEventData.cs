@@ -3,13 +3,23 @@ namespace Sekai.Mysekai;
 
 class FixtureSelectorEventData.CustomHonorFixtureEventData
 {
-    public CustomHonorFixtureEventData(int level, int wordID, bool isBondsHonor, bool isReverse, HonorViewType honorViewType, int missionProgress)
+    public CustomHonorFixtureEventData(int level, int wordID, bool isBondsHonor, bool isReverse, HonorViewType honorViewType, int missionProgress, int honorBackgroundId = 0, int honorWordId = 0)
     {
         CallConstructor<System.Object>(/* … */);
         return Result();
     }
 
+    public int get_HonorBackgroundId()
+    {
+        return Result();
+    }
+
     public HonorViewType get_HonorViewType()
+    {
+        return Result();
+    }
+
+    public int get_HonorWordId()
     {
         return Result();
     }
@@ -39,7 +49,17 @@ class FixtureSelectorEventData.CustomHonorFixtureEventData
         return Result();
     }
 
+    private void set_HonorBackgroundId(int value)
+    {
+        return;
+    }
+
     private void set_HonorViewType(HonorViewType value)
+    {
+        return;
+    }
+
+    private void set_HonorWordId(int value)
     {
         return;
     }

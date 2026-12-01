@@ -463,6 +463,20 @@ class FieldCamera
         UnresolvedCall();
     }
 
+    public IState get_CurrentStateInstance()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        UnresolvedCall();
+        return Result();
+
+    B4:
+        UnresolvedCall();
+    }
+
     public Vector3 get_Forward()
     {
         if (x0 == 0) goto B3;

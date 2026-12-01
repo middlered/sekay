@@ -32,25 +32,46 @@ class MysekaiSecretShopModel
         return Result();
     }
 
-    public SecretShopListViewModel CreateSecretShopListViewModel(Action<MysekaiBlueprintShopItemModel> onSelected)
+    public SecretShopItemDetailViewModel CreateSecretShopItemDetailViewModel(MysekaiSecretShopResourceItemModel shopItemModel, Action<MysekaiSecretShopResourceItemModel> onPurchase)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B4;
-        Mysekai.SecretShopListViewModel.DisposeListItemViewModelsIfNeeded(/* … */);
+        UnresolvedCall();
+        CallConstructor<Mysekai.SecretShopItemDetailViewModel>(/* … */);
+        return Result();
+    }
 
-    B4:
+    public SecretShopListViewModel CreateSecretShopListViewModel(Action<MysekaiBlueprintShopItemModel> onSelected, Action<MysekaiSecretShopResourceItemModel> onSelectedResourceItem)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        Mysekai.SecretShopListViewModel.CreateSecretShopItemModels(/* … */);
+
+    B6:
+        if (x22 == 0) goto B8;
+        Mysekai.SecretShopListViewModel.DisposeListItemViewModelsIfNeeded(/* … */);
+        Mysekai.SecretShopListViewModel.DisposeResourceListItemViewModelsIfNeeded(/* … */);
+
+    B8:
         UnresolvedCall();
+        CallConstructor<Mysekai.SecretShopListViewModel>(/* … */);
         UnresolvedCall();
         return Result();
     }
 
     public SecretShopPurchaseConfirmViewModel CreateSecretShopPurchaseConfirmViewModel(MysekaiBlueprintShopItemModel shopItemModel, Action<MysekaiBlueprintShopItemModel> onPurchase, Action toCrystalShop)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<Mysekai.SecretShopPurchaseConfirmViewModel>(/* … */);
+        return Result();
+    }
+
+    public SecretShopPurchaseConfirmViewModel CreateSecretShopPurchaseConfirmViewModel(MysekaiSecretShopResourceItemModel shopItemModel, Action<MysekaiSecretShopResourceItemModel, int> onPurchase, Action toCrystalShop)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -78,12 +99,24 @@ class MysekaiSecretShopModel
         UnresolvedCall();
     }
 
-    public void Dispose()
+    public SecretShopResultViewModel CreateSecretShopResultViewModel(MysekaiSecretShopResourceItemModel shopItemModel)
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.Mysekai.SecretShopListViewModel.DisposeListItemViewModelsIfNeeded);
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
 
     B2:
+        UnresolvedCall();
+        CallConstructor<Mysekai.SecretShopResultViewModel>(/* … */);
+        return Result();
+    }
+
+    public void Dispose()
+    {
+        if (x19 == 0) goto B5;
+        Mysekai.SecretShopListViewModel.DisposeListItemViewModelsIfNeeded(/* … */);
+        TailCall(Sekai.Mysekai.SecretShopListViewModel.DisposeResourceListItemViewModelsIfNeeded);
+
+    B5:
         return;
     }
 

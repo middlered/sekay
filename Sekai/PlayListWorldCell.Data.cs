@@ -5,8 +5,9 @@ class PlayListWorldCell.Data
 {
     public Data(int index, MasterAreaPlaylist masterPlayList, MasterAreaModel masterAreaModel, UserArea userArea, MasterReleaseCondition masterReleaseConditionData, AreaTimeType areaTimeType)
     {
-        // Generated implementations: 2, 84 bytes total.
+        // Generated implementations: 3, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -228,16 +229,38 @@ class PlayListWorldCell.Data
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B70;
         MasterDataManager.GetMasterShopMap(/* … */);
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B100;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B101;
+        if (x1 != 0) goto B105;
+        goto B102;
+
+    B100:
+        goto B69;
+
+    B101:
+        UnresolvedCall();
+        if (x1 != 0) goto B105;
+
+    B102:
+        if (w9 != 0) goto B104;
+        UnresolvedCall();
+
+    B104:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B105:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B81;
         UnresolvedCall();
 
     B81:
-        if (x1 != 0) goto B84;
+        if (x1 != 0) goto B106;
         if (w9 != 0) goto B83;
         UnresolvedCall();
 
@@ -246,12 +269,9 @@ class PlayListWorldCell.Data
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B84:
+    B106:
         CP.IEnumerableExtensions.Distinct<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
-        goto B69;
-
-    B68:
 
     B69:
         UnresolvedCall();

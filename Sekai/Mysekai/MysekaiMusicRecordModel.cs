@@ -61,16 +61,16 @@ class MysekaiMusicRecordModel
     private MasterMusicVocalModel GetDefaultMusicVocalModel(MasterMusicAllModel musicAllModel)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B39:
+    B40:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiMusicRecordModel.<>c__DisplayClass70_0>(/* … */);
         if (x19 == 0) goto B12;
         _ = MasterMusicAllModel.ExistsMultipleMusicVocals;
         if ((w0 & (1UL << 0)) == 0) goto B9;
@@ -433,7 +433,7 @@ class MysekaiMusicRecordModel
     public void SetupMusicVocalInfo(int vocalId)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -446,9 +446,9 @@ class MysekaiMusicRecordModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B20:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiMusicRecordModel.<>c__DisplayClass71_0>(/* … */);
         if (x20 == 0) goto B17;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = MusicViewDataBase.MusicId;

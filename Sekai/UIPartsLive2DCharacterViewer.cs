@@ -243,6 +243,8 @@ class UIPartsLive2DCharacterViewer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B20;
@@ -254,18 +256,53 @@ class UIPartsLive2DCharacterViewer
         if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B9;
-        goto B10;
+        goto B30;
 
     B26:
-        if ((w9 & (1UL << 0)) != 0) goto B10;
+        if ((w9 & (1UL << 0)) != 0) goto B30;
 
     B9:
         UnresolvedCall();
 
-    B10:
+    B30:
         UnresolvedCall();
         UnresolvedCall();
-        if (x1 == 0) goto B4;
+        if (x21 == 0) goto B4;
+        if (w8 != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        if (w8 == 0) goto B38;
+        if (w8 != 0) goto B40;
+        goto B39;
+
+    B38:
+        UnresolvedCall();
+        if (w8 != 0) goto B40;
+
+    B39:
+        UnresolvedCall();
+
+    B40:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if (w8 != 0) goto B43;
+        UnresolvedCall();
+
+    B43:
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+        UnresolvedCall();
+
+    B45:
+        if (w8 != 0) goto B47;
+        UnresolvedCall();
+
+    B47:
+        if (x0 == 0) goto B50;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
         goto B4;
 
@@ -289,21 +326,29 @@ class UIPartsLive2DCharacterViewer
         UIPartsLive2DCharacterViewer.DestroyModel(/* … */);
         return;
 
+    B50:
+        UnresolvedCall();
+
     B20:
         UnresolvedCall();
-        goto B22;
-        goto B22;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
+        goto B56;
 
-    B22:
+    B56:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B25;
+        if (ArmCondition.NE) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
 
-    B25:
+    B59:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -653,7 +698,7 @@ class UIPartsLive2DCharacterViewer
 
     private IEnumerator LoadModel(Action onFinished)
     {
-        // Generated implementations: 6, 1640 bytes total.
+        // Generated implementations: 6, 1844 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -672,6 +717,7 @@ class UIPartsLive2DCharacterViewer
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B17;
@@ -686,16 +732,19 @@ class UIPartsLive2DCharacterViewer
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
     B8:
-        if (x1 == 0) goto B18;
+        if (x1 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Sekai.UIPartsLive2DCharacterViewer.StartDownload);
 
-    B18:
-        if ((w8 & (1UL << 0)) != 0) goto B19;
-        UnresolvedCall();
+    B21:
+        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
 
-    B19:
+    B23:
+        if (w8 == 0) goto B27;
+
+    B24:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B14;
@@ -710,6 +759,18 @@ class UIPartsLive2DCharacterViewer
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         if (x20 == 0) goto B17;
         TailCall(Unresolved);
+
+    B25:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B26:
+        UnresolvedCall();
+        if (w8 != 0) goto B24;
+
+    B27:
+        UnresolvedCall();
+        goto B24;
 
     B17:
         UnresolvedCall();
@@ -1059,16 +1120,20 @@ class UIPartsLive2DCharacterViewer
     private void StartDownload()
     {
         // Generated implementations: 1, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if (w8 == 0) goto B19;
+
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+
+    B3:
         UnresolvedCall();
 
-    B10:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+    B15:
+        if (w8 != 0) goto B17;
         UnresolvedCall();
 
-    B11:
+    B17:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B6;
@@ -1083,6 +1148,18 @@ class UIPartsLive2DCharacterViewer
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         if (x20 == 0) goto B9;
         TailCall(Unresolved);
+
+    B18:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B19:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        goto B15;
 
     B9:
         UnresolvedCall();

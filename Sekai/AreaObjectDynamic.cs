@@ -6,18 +6,18 @@ class AreaObjectDynamic
     public AreaObjectDynamic()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (w8 == 0) goto B6;
+        if (w8 == 0) goto B8;
 
-    B5:
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+    B7:
+        TailCall(Sekai.AreaObjectBase..ctor);
 
     B3:
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B7;
 
-    B6:
+    B8:
         UnresolvedCall();
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.AreaObjectBase..ctor);
     }
 
     protected override void Awake()
@@ -32,17 +32,12 @@ class AreaObjectDynamic
 
     protected virtual void LateUpdate()
     {
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B3;
-        TailCall(UnityEngine.Transform.set_localPosition);
-
-    B3:
-        UnresolvedCall();
+        TailCall(Sekai.AreaObjectBase.UpdateViewPosition);
     }
 
     protected override void Start()
     {
-        return;
+        TailCall(Sekai.AreaObjectBase.Start);
     }
 
     protected virtual void Update()

@@ -54,7 +54,7 @@ class DescriptionCell
         goto B32;
 
     B14:
-        if (x21 == 0) goto B24;
+        if (x21 == 0) goto B43;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B32;
@@ -72,17 +72,9 @@ class DescriptionCell
         if (x0 == 0) goto B32;
         goto B40;
 
-    B24:
-        if (x21 == 0) goto B32;
-        if ((w8 & (1UL << 0)) != 0) goto B36;
-        UnresolvedCall();
-
-    B36:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+    B43:
+        if (x0 == 0) goto B32;
+        Mysekai.Inventory.HashTagListView.Setup(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x0 == 0) goto B32;
         _ = UnityEngine.Component.gameObject;
@@ -102,8 +94,7 @@ class DescriptionCell
         UnityEngine.GameObject.SetActive(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B32;
-        UnityEngine.GameObject.SetActive(/* … */);
-        return;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B32:
         UnresolvedCall();

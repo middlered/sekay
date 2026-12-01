@@ -1536,21 +1536,23 @@ class MCState
         if (x0 == 0) goto B21;
         CallIndirect(x9);
         if (x0 == 0) goto B21;
-        if (x9 == 0) goto B40;
+        if (x9 == 0) goto B45;
 
     B17:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B41;
+        if (ArmCondition.EQ) goto B46;
         if (ArmCondition.NE) goto B17;
 
-    B40:
+    B45:
         UnresolvedCall();
         CallIndirect(x9);
+        UnityEngine.Resources.UnloadUnusedAssets(/* … */);
         if (x8 != 0) goto B25;
         goto B21;
 
-    B41:
+    B46:
         CallIndirect(x9);
+        UnityEngine.Resources.UnloadUnusedAssets(/* … */);
         if (x8 == 0) goto B21;
 
     B25:

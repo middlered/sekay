@@ -327,10 +327,10 @@ class SelectedNoteDataButton
         // tst w9, #1
         // cmp w8, #8
         // cmp w20, #0
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B32;
         UnresolvedCall();
 
-    B28:
+    B32:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetNoteTypeIconSpriteName(/* … */);
 
     B7:
@@ -357,12 +357,12 @@ class SelectedNoteDataButton
         if (x20 == 0) goto B23;
         _ = UnityEngine.Transform.localScale;
         if ((w8 & (1UL << 0)) != 0) goto B21;
-        if (w8 != 0) goto B31;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B31:
-        // cmp w19, #2
-        // ccmp w21, #3, #0, eq
+    B35:
+        MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.ShouldFlipNoteIcon(/* … */);
+        // cmp w0, #0
 
     B21:
         UnityEngine.Transform.set_localScale(/* … */);

@@ -869,15 +869,8 @@ class SuperVirtualLiveController
         SuperVirtualLive.PlayerControllerBase.SendTransformForce(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B119;
-        if ((w8 & (1UL << 0)) != 0) goto B143;
-        UnresolvedCall();
-
-    B143:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        if (x20 == 0) goto B119;
+        SuperVirtualLive.MultiplayControllerBase.CheckConnectionStatus(/* … */);
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B119:
@@ -1951,15 +1944,8 @@ class SuperVirtualLiveController
         if ((w0 & (1UL << 0)) == 0) goto B188;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B213;
-        if ((w8 & (1UL << 0)) != 0) goto B230;
-        UnresolvedCall();
-
-    B230:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        if (x20 == 0) goto B213;
+        SuperVirtualLive.MultiplayControllerBase.CheckConnectionStatus(/* … */);
         goto B192;
 
     B224:

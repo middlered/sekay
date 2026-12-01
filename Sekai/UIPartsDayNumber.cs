@@ -133,15 +133,15 @@ class UIPartsDayNumber
 
     private void SetDay(string day, List<CustomImage> days, List<CustomImage> outlineDays)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsDayNumber.<>c__DisplayClass45_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UIPartsDayNumber.GetSpriteNames(/* … */);
@@ -157,15 +157,15 @@ class UIPartsDayNumber
 
     private void SetDay(string day, List<CustomImage> days, List<CustomImage> outlineDays, UIPartsDayNumber.LetterColor color)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsDayNumber.<>c__DisplayClass46_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UIPartsDayNumber.GetColor(/* … */);
@@ -183,15 +183,15 @@ class UIPartsDayNumber
 
     private void SetHour(string hour, List<CustomImage> hours, List<CustomImage> outlineHours)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsDayNumber.<>c__DisplayClass47_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UIPartsDayNumber.GetSpriteNames(/* … */);
@@ -207,15 +207,15 @@ class UIPartsDayNumber
 
     private void SetHour(string hour, List<CustomImage> hours, List<CustomImage> outlineHours, UIPartsDayNumber.LetterColor color)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsDayNumber.<>c__DisplayClass48_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UIPartsDayNumber.GetColor(/* … */);
@@ -233,15 +233,15 @@ class UIPartsDayNumber
 
     private void SetMinute(string minute, List<CustomImage> minutes, List<CustomImage> outlineMinutes)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsDayNumber.<>c__DisplayClass49_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UIPartsDayNumber.GetSpriteNames(/* … */);
@@ -257,15 +257,15 @@ class UIPartsDayNumber
 
     private void SetMinute(string minute, List<CustomImage> minutes, List<CustomImage> outlineMinutes, UIPartsDayNumber.LetterColor color)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsDayNumber.<>c__DisplayClass50_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UIPartsDayNumber.GetColor(/* … */);
@@ -283,15 +283,15 @@ class UIPartsDayNumber
 
     private void SetMonth(string month, List<CustomImage> months, List<CustomImage> outlineMonths)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsDayNumber.<>c__DisplayClass43_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UIPartsDayNumber.GetSpriteNames(/* … */);
@@ -307,15 +307,15 @@ class UIPartsDayNumber
 
     private void SetMonth(string month, List<CustomImage> months, List<CustomImage> outlineMonths, UIPartsDayNumber.LetterColor color)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsDayNumber.<>c__DisplayClass44_0>(/* … */);
         if (x22 == 0) goto B4;
         UnresolvedCall();
         UIPartsDayNumber.GetColor(/* … */);
@@ -398,15 +398,15 @@ class UIPartsDayNumber
 
     private void SetYear(string year, List<CustomImage> years, List<CustomImage> outlineYears)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsDayNumber.<>c__DisplayClass41_0>(/* … */);
         if (x23 == 0) goto B5;
         UnresolvedCall();
         UIPartsDayNumber.GetSpriteNames(/* … */);
@@ -424,15 +424,15 @@ class UIPartsDayNumber
 
     private void SetYear(string year, List<CustomImage> years, List<CustomImage> outlineYears, UIPartsDayNumber.LetterColor color)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UIPartsDayNumber.<>c__DisplayClass42_0>(/* … */);
         if (x23 == 0) goto B5;
         UnresolvedCall();
         UIPartsDayNumber.GetColor(/* … */);

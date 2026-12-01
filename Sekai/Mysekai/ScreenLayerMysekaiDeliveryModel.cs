@@ -48,7 +48,7 @@ class ScreenLayerMysekaiDeliveryModel
 
     public int[] GetBirthdayDeliveryIdArray()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -141,8 +141,8 @@ class ScreenLayerMysekaiDeliveryModel
 
     public void Setup(IReadOnlyList<BirthdayPartySiteData> siteDataList)
     {
-        // Generated implementations: 4, 416 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 424 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -165,9 +165,9 @@ class ScreenLayerMysekaiDeliveryModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B109:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiDeliveryModel.<>c__DisplayClass9_0>(/* … */);
         if (x22 == 0) goto B77;
         UnresolvedCall();
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
@@ -220,7 +220,7 @@ class ScreenLayerMysekaiDeliveryModel
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B42;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiDeliveryModel.<>c__DisplayClass9_2>(/* … */);
         if (x21 == 0) goto B68;
         if (x9 == 0) goto B28;
 

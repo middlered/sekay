@@ -5,7 +5,15 @@ class MysekaiAreaStoneView
 {
     public MysekaiAreaStoneView()
     {
-        TailCall(Sekai.Mysekai.HarvestBaseView..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void BoostOrEnhanceStaminaDamageEffect(int effectId)
@@ -583,10 +591,10 @@ class MysekaiAreaStoneView
 
     public override void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B20:
+    B21:
         Mysekai.HarvestBaseView.Setup(/* … */);
         Mysekai.HarvestBaseView.SetupScaleRandom(/* … */);
         if (w8 != 0) goto B4;

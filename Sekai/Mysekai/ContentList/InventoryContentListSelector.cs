@@ -526,7 +526,8 @@ class InventoryContentListSelector
     public override void Setup(ContentListType[] tabGroupTypes, Action<ContentListBase, object, int> selectContent, bool isCalcColumnCount = true, Action onSelectNull, Action onSelectGenreTab)
     {
         Mysekai.ContentList.InventoryContentListSelector.SetupFixtureFilterToggle(/* … */);
-        TailCall(Sekai.Mysekai.ContentList.ContentListSelector.Setup);
+        Mysekai.ContentList.ContentListSelector.Setup(/* … */);
+        TailCall(Sekai.Mysekai.ContentList.ContentListSelector.SetTabCellHorizontalFitUnconstrained);
     }
 
     private void SetupFixtureFilterToggle()

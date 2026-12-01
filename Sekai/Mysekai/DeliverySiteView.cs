@@ -5,11 +5,11 @@ class DeliverySiteView
 {
     public DeliverySiteView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -19,7 +19,15 @@ class DeliverySiteView
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.Mysekai.MysekaiSiteView..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void AddDropItemView(MysekaiAreaDropItemView itemView)
@@ -55,15 +63,15 @@ class DeliverySiteView
     public MysekaiAreaDropItemView GetDropItemView(MysekaiUniqueID uniqueId)
     {
         // Generated implementations: 1, 124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.DeliverySiteView.<>c__DisplayClass26_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();

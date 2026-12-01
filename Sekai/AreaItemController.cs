@@ -370,7 +370,7 @@ class AreaItemController
 
     public IEnumerator PlaySpawnAnimation(AreaObjectAreaItem areaItem, int areaItemId, Action onFinished)
     {
-        // Generated implementations: 6, 836 bytes total.
+        // Generated implementations: 6, 824 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

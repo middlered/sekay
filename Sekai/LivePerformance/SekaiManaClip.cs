@@ -432,10 +432,12 @@ class SekaiManaClip
         UnresolvedCall();
     }
 
-    public void SetupManaMaterial(CriManaMovieMaterial movieMaterial, bool setTargetMeshMaterial, Texture gridTexture)
+    public void SetupManaMaterial(CriManaMovieMaterial movieMaterial, bool setTargetMeshMaterial, Texture gridTexture, Nullable<Vector2> gridTiling)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B89;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -444,10 +446,10 @@ class SekaiManaClip
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B89:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B71;
+        if (x22 == 0) goto B71;
         UnresolvedCall();
         // cmp w8, #0
         if (x9 == 0) goto B71;
@@ -459,17 +461,17 @@ class SekaiManaClip
         if (w0 == 0) goto B10;
         if (x8 == 0) goto B71;
         UnityEngine.Shader.Find(/* … */);
-        if (x25 == 0) goto B71;
+        if (x27 == 0) goto B71;
         UnityEngine.Material.set_shader(/* … */);
 
     B10:
         if (x8 == 0) goto B71;
         // cmp w8, #0
-        if (w9 != 0) goto B75;
+        if (w9 != 0) goto B91;
         UnresolvedCall();
 
-    B75:
-        if (x24 == 0) goto B71;
+    B91:
+        if (x26 == 0) goto B71;
         UnityEngine.Material.SetFloat(/* … */);
         // cmp w8, #1
         if (ArmCondition.NE) goto B77;
@@ -480,85 +482,121 @@ class SekaiManaClip
         // cmp w9, #1
         if (ArmCondition.NE) goto B39;
         if (x8 == 0) goto B71;
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B92;
         UnresolvedCall();
 
-    B26:
-        if (x24 == 0) goto B71;
+    B92:
+        if (x26 == 0) goto B71;
         UnityEngine.Material.EnableKeyword(/* … */);
         // cmp w9, #1
         if (ArmCondition.EQ) goto B44;
 
     B28:
         if (x8 == 0) goto B71;
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B93;
         UnresolvedCall();
 
-    B31:
-        if (x24 == 0) goto B71;
+    B93:
+        if (x26 == 0) goto B71;
         UnityEngine.Material.DisableKeyword(/* … */);
         // cmp w9, #1
         if (ArmCondition.EQ) goto B49;
 
     B33:
         if (x8 == 0) goto B71;
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B94;
         UnresolvedCall();
 
-    B36:
-        if (x24 == 0) goto B71;
+    B94:
+        if (x26 == 0) goto B71;
         UnityEngine.Material.DisableKeyword(/* … */);
         goto B84;
 
     B39:
         if (x8 == 0) goto B71;
-        if (w8 != 0) goto B42;
+        if (w8 != 0) goto B95;
         UnresolvedCall();
 
-    B42:
-        if (x24 == 0) goto B71;
+    B95:
+        if (x26 == 0) goto B71;
         UnityEngine.Material.DisableKeyword(/* … */);
         // cmp w9, #1
         if (ArmCondition.NE) goto B28;
 
     B44:
         if (x8 == 0) goto B71;
-        if (w8 != 0) goto B47;
+        if (w8 != 0) goto B96;
         UnresolvedCall();
 
-    B47:
-        if (x24 == 0) goto B71;
+    B96:
+        if (x26 == 0) goto B71;
         UnityEngine.Material.EnableKeyword(/* … */);
         // cmp w9, #1
         if (ArmCondition.NE) goto B33;
 
     B49:
         if (x8 == 0) goto B71;
-        if (w8 != 0) goto B52;
+        if (w8 != 0) goto B97;
         UnresolvedCall();
 
-    B52:
-        if (x24 == 0) goto B71;
+    B97:
+        if (x26 == 0) goto B71;
         UnityEngine.Material.EnableKeyword(/* … */);
 
     B84:
         if (x8 == 0) goto B71;
-        if (w8 != 0) goto B56;
+        if (w8 != 0) goto B98;
         UnresolvedCall();
 
-    B56:
-        if (x24 == 0) goto B71;
+    B98:
+        if (x26 == 0) goto B71;
         UnityEngine.Material.SetInt(/* … */);
         if (x8 == 0) goto B71;
         if (x0 == 0) goto B71;
         UnityEngine.Material.SetTexture(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B101;
+        UnresolvedCall();
+
+    B101:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B105;
+        if ((w9 & (1UL << 0)) != 0) goto B108;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B109;
+        goto B110;
+
+    B105:
+        if ((w8 & (1UL << 0)) != 0) goto B107;
+        UnresolvedCall();
+
+    B107:
+        goto B111;
+
+    B108:
+        if ((w9 & (1UL << 0)) != 0) goto B110;
+
+    B109:
+        UnresolvedCall();
+
+    B110:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B111:
+        if (x8 == 0) goto B71;
+        if (w8 != 0) goto B114;
+        UnresolvedCall();
+
+    B114:
+        if (x23 == 0) goto B71;
+        UnityEngine.Material.SetTextureScale(/* … */);
         if (x8 == 0) goto B71;
         UnresolvedCall();
         CallConstructor<CriWare.CriMana.Player.ShaderDispatchCallback>(/* … */);
-        if (x21 == 0) goto B71;
+        if (x23 == 0) goto B71;
         UnresolvedCall();
-        if (w20 == 0) goto B68;
-        if (x20 == 0) goto B68;
+        if (w20 == 0) goto B118;
+        if (x20 == 0) goto B118;
         if (x9 == 0) goto B67;
 
     B65:
@@ -568,15 +606,15 @@ class SekaiManaClip
 
     B67:
         UnresolvedCall();
-        goto B70;
-
-    B68:
-        return;
+        goto B117;
 
     B69:
 
-    B70:
-        TailJumpIndirect(x4);
+    B117:
+        CallIndirect(x8);
+
+    B118:
+        return;
 
     B71:
         UnresolvedCall();

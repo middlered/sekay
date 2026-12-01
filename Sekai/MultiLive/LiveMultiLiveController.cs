@@ -114,7 +114,14 @@ class LiveMultiLiveController
         if (x20 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveRoom>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        CallConstructor<MultiLive.MultiLiveRoomBase>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B11;
         TailCall(CP.Realtime.MultiplayCore<object>.TakeOverRoomModule);

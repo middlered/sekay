@@ -45,6 +45,7 @@ class ScreenLayerMysekaiGateInvitationView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B4;
@@ -82,6 +83,10 @@ class ScreenLayerMysekaiGateInvitationView
     B17:
         if (x0 == 0) goto B27;
         Mysekai.MysekaiGateInvitationPostView.Dispose(/* … */);
+        if (x0 == 0) goto B31;
+        UI.GenericTabList<object, object>.Dispose(/* … */);
+
+    B31:
         if (w8 != 0) goto B20;
         UnresolvedCall();
 
@@ -168,10 +173,36 @@ class ScreenLayerMysekaiGateInvitationView
         UnresolvedCall();
     }
 
+    public void PlayViewInAnimationWithSE()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B8;
+        _ = UnityEngine.Behaviour.enabled;
+        if (w0 == 0) goto B7;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B8;
+        SoundManager.PlaySE(/* … */);
+        if (x0 == 0) goto B8;
+        TailCall(UnityEngine.Animator.Play);
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
+    }
+
     public void Refresh()
     {
+        Mysekai.ScreenLayerMysekaiGateInvitationView.RefreshUnitVisuals(/* … */);
         Mysekai.ScreenLayerMysekaiGateInvitationView.RefreshCharacterSelectCells(/* … */);
-        Mysekai.ScreenLayerMysekaiGateInvitationView.RefreshReserveWaitingTime(/* … */);
+        Mysekai.ScreenLayerMysekaiGateInvitationView.RefreshReserveWaitingTimeBalloon(/* … */);
+        Mysekai.ScreenLayerMysekaiGateInvitationView.RefreshUnitTabListVisible(/* … */);
         Mysekai.ScreenLayerMysekaiGateInvitationView.SetupReserveButton(/* … */);
         Mysekai.ScreenLayerMysekaiGateInvitationView.SetupCancelReserveButton(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -283,37 +314,88 @@ class ScreenLayerMysekaiGateInvitationView
 
     public void RefreshReserveWaitingTime()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        Mysekai.ScreenLayerMysekaiGateInvitationView.RefreshReserveWaitingTimeBalloon(/* … */);
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiGateInvitationView.RefreshUnitTabListVisible);
+    }
+
+    private void RefreshReserveWaitingTimeBalloon()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
 
     B2:
-        if (x0 == 0) goto B6;
-        _ = ScreenLayerMysekaiGateInvitationViewModel.IsWaitingToReserve;
-        if (x20 == 0) goto B6;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B6;
-        if (w8 == 0) goto B15;
-        _ = System.TimeSpan.TotalSeconds;
-        if (w8 == 0) goto B16;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
 
-    B14:
-        // fcmp d0, d1
-        TimeUtility.SecToTimeString(/* … */);
-        if (x19 == 0) goto B6;
-        UI.CustomTextMesh.SetText(/* … */);
+    B3:
         return;
 
-    B15:
+    B4:
         UnresolvedCall();
-        _ = System.TimeSpan.TotalSeconds;
-        if (w8 != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
 
-    B16:
+    B5:
         UnresolvedCall();
-        goto B14;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
 
     B6:
+        if (x0 == 0) goto B24;
+        _ = ScreenLayerMysekaiGateInvitationViewModel.IsWaitingToReserve;
+        if (w0 == 0) goto B24;
+        if (x8 == 0) goto B26;
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        _ = System.TimeSpan.TotalSeconds;
+        // fcmp d0, d1
+        // cmp x22, x8
+        if (ArmCondition.EQ) goto B22;
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        TimeUtility.SecToTimeString(/* … */);
+        if (x21 == 0) goto B26;
+        if (x0 == 0) goto B17;
+        UnresolvedCall();
+        if (x0 == 0) goto B28;
+
+    B17:
+        if (w8 == 0) goto B27;
+        UnresolvedCall();
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        WordingManager.GetFormat(/* … */);
+        if (x20 == 0) goto B26;
+        UIPartsBalloon.set_MessageText(/* … */);
+
+    B22:
+        if (x0 == 0) goto B26;
+        UIPartsBalloon.set_Enable(/* … */);
+        return;
+
+    B24:
+        if (x0 == 0) goto B26;
+        TailCall(Sekai.UIPartsBalloon.set_Enable);
+
+    B26:
+        UnresolvedCall();
+
+    B27:
+        UnresolvedCall();
+
+    B28:
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -358,6 +440,83 @@ class ScreenLayerMysekaiGateInvitationView
         UnresolvedCall();
     }
 
+    private void RefreshUnitTabListVisible()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B12;
+        _ = ScreenLayerMysekaiGateInvitationViewModel.ShowsUnitTabList;
+        if (w8 == 0) goto B10;
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.UI.GenericTabList<object, object>.Show);
+
+    B10:
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.UI.GenericTabList<object, object>.Hide);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    private void RefreshUnitVisuals()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B15;
+        if (x0 == 0) goto B15;
+        UnitLogoLoader.Load(/* … */);
+        if (x22 == 0) goto B15;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B12;
+        goto B8;
+
+    B7:
+        UnitUtility.GetUnitColor(/* … */);
+        CallIndirect(x9);
+        Extensions.GraphicExtensions.SetOpacity(/* … */);
+        // cmp w23, w8
+        if (ArmCondition.GE) goto B12;
+
+    B8:
+        if (x20 == 0) goto B15;
+        CallIndirect(x9);
+        if (x8 == 0) goto B15;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+        goto B7;
+
+    B12:
+        if (x0 == 0) goto B15;
+        _ = ScreenLayerMysekaiGateInvitationViewModel.GateViewType;
+        if (x19 == 0) goto B15;
+        TailCall(Sekai.Mysekai.MysekaiGateInvitationPostView.RefreshAppearance);
+
+    B15:
+        UnresolvedCall();
+    }
+
     private void SetCanvasGroupInteractivity(bool isActive)
     {
         if (x0 == 0) goto B3;
@@ -391,12 +550,8 @@ class ScreenLayerMysekaiGateInvitationView
         AssetManager.LoadAssetBundle(/* … */);
         UnresolvedCall();
         Mysekai.ScreenLayerMysekaiGateInvitationView.SetupImages(/* … */);
-        if (x0 == 0) goto B6;
-        _ = ScreenLayerMysekaiGateInvitationViewModel.InInvitation;
-        if (x20 == 0) goto B6;
-        Mysekai.MysekaiGateInvitationPostView.Setup(/* … */);
-        Mysekai.MysekaiGateInvitationPostView.SetupPostImage(/* … */);
-        Mysekai.MysekaiGateInvitationPostView.SetupIdleParticleColor(/* … */);
+        Mysekai.ScreenLayerMysekaiGateInvitationView.SetupPost(/* … */);
+        Mysekai.ScreenLayerMysekaiGateInvitationView.SetupUnitTabList(/* … */);
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiGateInvitationView.Refresh);
 
     B6:
@@ -533,6 +688,8 @@ class ScreenLayerMysekaiGateInvitationView
     private void SetupPost()
     {
         if (x0 == 0) goto B3;
+        _ = ScreenLayerMysekaiGateInvitationViewModel.GateViewType;
+        if (x0 == 0) goto B3;
         _ = ScreenLayerMysekaiGateInvitationViewModel.InInvitation;
         if (x19 == 0) goto B3;
         Mysekai.MysekaiGateInvitationPostView.Setup(/* … */);
@@ -563,6 +720,79 @@ class ScreenLayerMysekaiGateInvitationView
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
 
     B7:
+        UnresolvedCall();
+    }
+
+    private void SetupUnitTabList()
+    {
+        // Generated implementations: 1, 228 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x8 == 0) goto B22;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        Mysekai.ScreenLayerMysekaiGateInvitationView.RefreshUnitTabListVisible(/* … */);
+        if (x8 == 0) goto B22;
+        if (w8 == 0) goto B14;
+        if (x21 != 0) goto B18;
+        goto B15;
+
+    B12:
+        if (x0 == 0) goto B22;
+        TailCall(Sekai.UI.GenericTabList<object, object>.Hide);
+
+    B14:
+        UnresolvedCall();
+        if (x21 != 0) goto B18;
+
+    B15:
+        if (w9 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B18:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x8 == 0) goto B22;
+        if (x21 == 0) goto B22;
+        UI.GenericTabList<object, object>.Setup(/* … */);
+        if (x0 == 0) goto B22;
+        TailCall(Sekai.UI.GenericTabList<object, object>.Refresh);
+
+    B22:
         UnresolvedCall();
     }
 

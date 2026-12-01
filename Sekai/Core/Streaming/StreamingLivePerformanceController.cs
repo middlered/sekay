@@ -209,12 +209,12 @@ class StreamingLivePerformanceController
         TailCall(Sekai.Core.Streaming.StreamingLivePerformanceController.BindTimeline);
     }
 
-    bool Sekai_Core_Streaming_StreamingLivePerformanceController__BindShortTimeline_object_ (Sekai_Core_Streaming_StreamingLivePerformanceController_o* __this, Il2CppObject* model, System_String_o* key, const MethodInfo_463AAC8* method) // Native signature
+    bool Sekai_Core_Streaming_StreamingLivePerformanceController__BindShortTimeline_object_ (Sekai_Core_Streaming_StreamingLivePerformanceController_o* __this, Il2CppObject* model, System_String_o* key, const MethodInfo_46E0320* method) // Native signature
     {
-        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B8;
         TailCall(Sekai.Core.Streaming.StreamingLivePerformanceController.BindTimeline<object>);
 
-    B5:
+    B8:
         UnresolvedCall();
         TailCall(Sekai.Core.Streaming.StreamingLivePerformanceController.BindTimeline<object>);
     }
@@ -424,7 +424,7 @@ class StreamingLivePerformanceController
         UnresolvedCall();
     }
 
-    bool Sekai_Core_Streaming_StreamingLivePerformanceController__BindTimeline_object_ (Sekai_Core_Streaming_StreamingLivePerformanceController_o* __this, Il2CppObject* model, System_String_o* key, UnityEngine_Playables_PlayableDirector_o* playable, const MethodInfo_463AB1C* method) // Native signature
+    bool Sekai_Core_Streaming_StreamingLivePerformanceController__BindTimeline_object_ (Sekai_Core_Streaming_StreamingLivePerformanceController_o* __this, Il2CppObject* model, System_String_o* key, UnityEngine_Playables_PlayableDirector_o* playable, const MethodInfo_46E15DC* method) // Native signature
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
@@ -1977,6 +1977,11 @@ class StreamingLivePerformanceController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B68;
@@ -1992,15 +1997,21 @@ class StreamingLivePerformanceController
     B133:
         UnresolvedCall();
         CallIndirect(x9);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B140;
         goto B66;
 
     B135:
         CallIndirect(x9);
         if (x0 == 0) goto B66;
 
-    B11:
+    B140:
         goto B13;
+
+    B141:
+        if (w8 == 0) goto B171;
+
+    B142:
+        CP.LogUtility.LogError(/* … */);
 
     B12:
         if (x20 == 0) goto B66;
@@ -2064,15 +2075,24 @@ class StreamingLivePerformanceController
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
         Core.Streaming.MovieMaterialManager.GetPath(/* … */);
-        if (x21 == 0) goto B76;
-        if (x8 == 0) goto B77;
-        if (x9 == 0) goto B78;
-        if (w10 == 0) goto B72;
-        if (x9 == 0) goto B73;
-        if (x0 == 0) goto B74;
-        if (w8 == 0) goto B79;
+        CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B149;
         UnresolvedCall();
-        if (x24 == 0) goto B75;
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B165;
+        if ((w8 & (1UL << 0)) == 0) goto B166;
+        goto B167;
+
+    B149:
+        if (x21 == 0) goto B77;
+        if (x8 == 0) goto B72;
+        if (x9 == 0) goto B73;
+        if (w10 == 0) goto B78;
+        if (x9 == 0) goto B74;
+        if (x0 == 0) goto B75;
+        if (w8 == 0) goto B76;
+        UnresolvedCall();
+        if (x25 == 0) goto B79;
         CriWare.CriMana.Player.Stop(/* … */);
         CriWare.CriMana.Player.SetFile(/* … */);
         CriWare.CriMana.Player.Loop(/* … */);
@@ -2081,16 +2101,64 @@ class StreamingLivePerformanceController
         CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
         Core.Streaming.MovieMaterialManager.GetPath(/* … */);
+        CP.Extensions.StringExtensions.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B172;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 != 0) goto B156;
+        UnresolvedCall();
+
+    B156:
+        if ((w8 & (1UL << 0)) != 0) goto B158;
+        UnresolvedCall();
+
+    B158:
+        if (w8 != 0) goto B160;
+        UnresolvedCall();
+
+    B160:
+        if ((w8 & (1UL << 0)) != 0) goto B162;
+        UnresolvedCall();
+
+    B162:
+        if (w8 != 0) goto B164;
+        UnresolvedCall();
+
+    B164:
+        CP.LogUtility.LogError(/* … */);
+        goto B12;
+
+    B165:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B167;
+
+    B166:
+        UnresolvedCall();
+
+    B167:
+        if (w8 != 0) goto B169;
+        UnresolvedCall();
+
+    B169:
+        if ((w8 & (1UL << 0)) != 0) goto B141;
+        UnresolvedCall();
+        goto B141;
+
+    B171:
+        UnresolvedCall();
+        goto B142;
+
+    B172:
         if (x8 == 0) goto B84;
-        if (x9 == 0) goto B81;
+        if (x9 == 0) goto B80;
         // tst w10, #0xfffffffe
-        if (ArmCondition.EQ) goto B85;
-        if (x9 == 0) goto B82;
-        if (x0 == 0) goto B83;
+        if (ArmCondition.EQ) goto B81;
+        if (x9 == 0) goto B85;
+        if (x0 == 0) goto B82;
         // tst w8, #0xfffffffe
         if (ArmCondition.EQ) goto B86;
         UnresolvedCall();
-        if (x21 == 0) goto B80;
+        if (x21 == 0) goto B83;
         CriWare.CriMana.Player.Stop(/* … */);
         CriWare.CriMana.Player.SetFile(/* … */);
         CriWare.CriMana.Player.Loop(/* … */);
@@ -2204,6 +2272,14 @@ class StreamingLivePerformanceController
         UnresolvedCall();
 
     B87:
+        goto B136;
+        goto B136;
+        goto B136;
+        goto B136;
+        goto B136;
+        goto B136;
+        goto B136;
+        goto B136;
         goto B136;
         goto B136;
         goto B136;

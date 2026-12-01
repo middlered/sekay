@@ -86,10 +86,10 @@ class RankLiveRewardCell
         MasterDataManager.GetMasterHonor(/* … */);
         if (x0 == 0) goto B31;
         _ = UnityEngine.GameObject.transform;
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B65;
         UnresolvedCall();
 
-    B24:
+    B65:
         HonorUtility.Instantiate(/* … */);
         UnresolvedCall();
         goto B13;
@@ -122,6 +122,7 @@ class RankLiveRewardCell
         UnresolvedCall();
 
     B34:
+        goto B61;
         goto B61;
         goto B61;
         goto B61;

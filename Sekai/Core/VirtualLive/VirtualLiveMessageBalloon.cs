@@ -187,32 +187,56 @@ class VirtualLiveMessageBalloon
         UnresolvedCall();
     }
 
-    private void SetCurrencyImage(VirtualLiveCurrencyType currencyType, bool isEmpty)
+    private void SetCurrencyImage(VirtualLiveCurrencyType currencyType, bool isEmpty, string overrideCostAssetbundleName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         // cmp w21, #0
+        if (x21 == 0) goto B9;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B9;
+        // cmp w19, #3
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w8 == 0) goto B19;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B20;
+
+    B16:
+        if (w19 == 0) goto B22;
+
+    B17:
         // cmp w19, #1
-        if (ArmCondition.EQ) goto B6;
-        if (w19 != 0) goto B8;
-        if (x0 == 0) goto B9;
+        if (ArmCondition.NE) goto B23;
+        goto B5;
+
+    B19:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B16;
+
+    B20:
+        if (x22 == 0) goto B9;
+        // cmp w19, #3
+        UIPartsVirtualLiveOverrideCostIcon.Setup(/* … */);
+        if (w19 != 0) goto B17;
+
+    B22:
+
+    B5:
         TailCall(Sekai.AtlasImage.set_SpriteName);
 
-    B6:
-        if (x0 == 0) goto B9;
-        TailCall(Sekai.AtlasImage.set_SpriteName);
-
-    B8:
+    B23:
         return;
 
     B9:
         UnresolvedCall();
     }
 
-    public void Setup(MasterVirtualLiveCheerMessage master, string userName, string userId, VirtualLiveCurrencyType currencyType, int quantity, string message, Vector2 position, Action onFinished)
+    public void Setup(MasterVirtualLiveCheerMessage master, string userName, string userId, VirtualLiveCurrencyType currencyType, string overrideCostAssetbundleName, int quantity, string message, Vector2 position, Action onFinished)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -224,13 +248,13 @@ class VirtualLiveMessageBalloon
 
     B2:
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B5;
-        if (x21 == 0) goto B41;
+        if ((w0 & (1UL << 0)) == 0) goto B47;
+        if (x20 == 0) goto B41;
         System.String.Concat(/* … */);
         goto B7;
 
-    B5:
-        if (x21 == 0) goto B41;
+    B47:
+        if (x20 == 0) goto B41;
 
     B7:
         if (w8 != 0) goto B9;
@@ -253,7 +277,7 @@ class VirtualLiveMessageBalloon
         if (x8 == 0) goto B41;
         if (x0 == 0) goto B41;
         _ = UnityEngine.Sprite.rect;
-        if (x19 == 0) goto B41;
+        if (x22 == 0) goto B41;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x0 == 0) goto B41;
         _ = UnityEngine.Component.gameObject;
@@ -264,46 +288,26 @@ class VirtualLiveMessageBalloon
         if (x0 == 0) goto B41;
         UnityEngine.GameObject.SetActive(/* … */);
         UnresolvedCall();
-        if ((w24 & (1UL << 0)) == 0) goto B43;
+        if ((w24 & (1UL << 0)) == 0) goto B51;
         if (x0 == 0) goto B41;
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x19 == 0) goto B41;
-        UI.CustomTextMesh.SetText(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if (x22 == 0) goto B41;
+        goto B54;
 
-    B31:
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B32:
-        // cmp w24, #0
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B36;
-        if (w8 != 0) goto B39;
-        if (x0 == 0) goto B41;
-        goto B38;
-
-    B43:
+    B51:
         if (x0 == 0) goto B41;
         UI.CustomTextMesh.SetText(/* … */);
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x19 == 0) goto B41;
+        if (x22 == 0) goto B41;
         UI.CustomTextMesh.SetText(/* … */);
         if (x0 == 0) goto B41;
+
+    B54:
         UI.CustomTextMesh.SetText(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B31;
-        goto B32;
-
-    B36:
-        if (x0 == 0) goto B41;
-
-    B38:
-        AtlasImage.set_SpriteName(/* … */);
-
-    B39:
+        Core.VirtualLive.VirtualLiveMessageBalloon.SetCurrencyImage(/* … */);
         if (x0 == 0) goto B41;
         UnityEngine.GameObject.SetActive(/* … */);
         Core.VirtualLive.VirtualLiveMessageBalloon.PlayTween(/* … */);

@@ -5,10 +5,14 @@ class CharacterMonitorTrack
 {
     public CharacterMonitorTrack()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B5:
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
         if (w8 == 0) goto B4;
         TailCall(UnityEngine.Timeline.TrackAsset..ctor);
 
@@ -162,7 +166,7 @@ class CharacterMonitorTrack
 
     B4:
         UnityEngine.Playables.ScriptPlayable<object>.Create(/* … */);
-        if (x20 == 0) goto B168;
+        if (x20 == 0) goto B181;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -181,7 +185,7 @@ class CharacterMonitorTrack
         UnresolvedCall();
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         if (x0 == 0) goto B169;
-        if (x23 == 0) goto B168;
+        if (x23 == 0) goto B181;
         UnityEngine.Playables.PlayableDirector.GetGenericBinding(/* … */);
         if (x0 == 0) goto B15;
         // cmp w11, w9
@@ -205,7 +209,7 @@ class CharacterMonitorTrack
 
     B18:
         UnresolvedCall();
-        if (x8 == 0) goto B168;
+        if (x8 == 0) goto B181;
         if (w8 != 0) goto B21;
         UnresolvedCall();
 
@@ -213,10 +217,11 @@ class CharacterMonitorTrack
         UnityEngine.Playables.ScriptPlayable<object>.GetBehaviour(/* … */);
         UnityEngine.Timeline.TrackAsset.GetClips(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 == 0) goto B168;
+        if (x24 == 0) goto B181;
         UnresolvedCall();
         UnresolvedCall();
-        LivePerformance.CharacterMonitorMixerBehaviour.Setup(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         if (x9 == 0) goto B26;
 
     B24:
@@ -307,12 +312,20 @@ class CharacterMonitorTrack
         UnresolvedCall();
 
     B63:
-        if (x8 == 0) goto B168;
-        if (x23 == 0) goto B168;
+        if (x8 == 0) goto B181;
+        if (x23 == 0) goto B181;
         UnityEngine.Material.SetTexture(/* … */);
-        if (x0 == 0) goto B168;
+        if (x0 == 0) goto B181;
         UnityEngine.Material.SetTexture(/* … */);
-        if (x8 == 0) goto B168;
+        // fcmp s0, #0.0
+        // fcmp s1, #0.0
+        if (w8 != 0) goto B177;
+        UnresolvedCall();
+
+    B177:
+        if (x23 == 0) goto B181;
+        UnityEngine.Material.SetTextureScale(/* … */);
+        if (x8 == 0) goto B181;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -340,10 +353,10 @@ class CharacterMonitorTrack
         if (w0 == 0) goto B134;
 
     B132:
-        if (x21 == 0) goto B168;
+        if (x21 == 0) goto B181;
 
     B134:
-        if (x20 == 0) goto B168;
+        if (x20 == 0) goto B181;
         // cmp w8, #1
         if (ArmCondition.LT) goto B154;
         goto B71;
@@ -353,14 +366,11 @@ class CharacterMonitorTrack
         if (ArmCondition.GE) goto B154;
 
     B71:
-        if (x28 == 0) goto B168;
-        if (x25 == 0) goto B168;
+        if (x28 == 0) goto B181;
+        if (x25 == 0) goto B181;
         // cmp w8, #1
         if (ArmCondition.LT) goto B70;
         goto B76;
-
-    B166:
-        UnresolvedCall();
 
     B108:
         // cmp x26, x8
@@ -369,14 +379,13 @@ class CharacterMonitorTrack
     B76:
         LivePerformance.CharacterMonitorTrack.CreateMeshInfo(/* … */);
         if (x0 == 0) goto B108;
-        if (x0 == 0) goto B168;
+        if (x0 == 0) goto B181;
         UnityEngine.Renderer.set_sharedMaterial(/* … */);
-        if (x0 == 0) goto B168;
+        if (x0 == 0) goto B181;
         Core.ShaderProperty.OnUpdate(/* … */);
-        if (x0 != 0) goto B166;
-
-    B168:
+        if (x0 == 0) goto B181;
         UnresolvedCall();
+        goto B108;
 
     B154:
 
@@ -389,6 +398,9 @@ class CharacterMonitorTrack
 
     B141:
         return Result();
+
+    B181:
+        UnresolvedCall();
 
     B172:
         UnresolvedCall();

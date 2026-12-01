@@ -414,7 +414,7 @@ class MyRoomSiteController
 
     public UniTask Initialize(MysekaiSiteType mysekaiSiteType)
     {
-        // Async MoveNext: 2872 bytes, 174 blocks, 69 conditional branches.
+        // Async MoveNext: 2876 bytes, 174 blocks, 69 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
@@ -425,7 +425,7 @@ class MyRoomSiteController
         // Async call: Sekai.Mysekai.MysekaiSiteModel.UpdateWalkableGridPositionList x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetGridDataAll x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 2884 bytes total.
+        // Generated implementations: 2, 2888 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -509,10 +509,11 @@ class MyRoomSiteController
 
     public UniTask OnFinishEnterAsync()
     {
-        // Async MoveNext: 1156 bytes, 66 blocks, 28 conditional branches.
+        // Async MoveNext: 1040 bytes, 64 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.MyRoomSiteController.SetupLockAtCameraBounds x1
         // Async call: Sekai.Mysekai.MyRoomSiteController.SetupScreenLayerMysekaiMyRoom x1
-        // Generated implementations: 2, 1168 bytes total.
+        // Async call: Sekai.Mysekai.RoomSitePerformExecutor.PlayRoomSiteExpansionPerformAsync x1
+        // Generated implementations: 2, 1052 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1456,19 +1457,18 @@ class MyRoomSiteController
 
     private UniTask SetupNavMeshField()
     {
-        // Async MoveNext: 2792 bytes, 178 blocks, 67 conditional branches.
+        // Async MoveNext: 2816 bytes, 182 blocks, 70 conditional branches.
         // Async call: CP.GameObjectUtility.DestroyInTransform x1
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AssetManager.LoadAssetBundleAsync x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x2
+        // Async call: Sekai.Mysekai.MyRoomSiteController.<>c__DisplayClass22_0..ctor x1
         // Async call: Sekai.Mysekai.NavMeshField.InitializeAsync x1
         // Async call: Sekai.Mysekai.NavMeshField.SetUpMyRoomField x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.GameObject..ctor x1
@@ -1476,7 +1476,7 @@ class MyRoomSiteController
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Object.set_name x1
         // Async call: UnityEngine.Transform.SetParent x1
-        // Generated implementations: 4, 3304 bytes total.
+        // Generated implementations: 4, 3328 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1490,7 +1490,7 @@ class MyRoomSiteController
 
     private UniTask SetupRoomView()
     {
-        // Async MoveNext: 2672 bytes, 157 blocks, 61 conditional branches.
+        // Async MoveNext: 2556 bytes, 160 blocks, 64 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
@@ -1498,14 +1498,14 @@ class MyRoomSiteController
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSiteLevel x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSites x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x2
+        // Async call: Sekai.Mysekai.MyRoomSiteController.UpdateRoomView x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.SetupRoom x1
         // Async call: Sekai.Mysekai.MysekaiTopicsManager.GetSiteUnlockedLevel x1
         // Async call: Sekai.Mysekai.MysekaiTopicsManager.HasTopic x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetMysekaiRank x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Math.Min x1
-        // Generated implementations: 3, 2744 bytes total.
+        // Generated implementations: 3, 2628 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1601,10 +1601,10 @@ class MyRoomSiteController
 
     public UniTask TutorialDeployFixture(GridPosition position, MysekaiLayoutType layoutType, int fixtureId, int colorId, Direction direction, CancellationToken ct)
     {
-        // Async MoveNext: 988 bytes, 63 blocks, 26 conditional branches.
+        // Async MoveNext: 992 bytes, 63 blocks, 26 conditional branches.
         // Async call: Sekai.Mysekai.MyRoomSiteController.RebuildNavMeshSurface x1
         // Async call: Sekai.Mysekai.SiteLayoutEditor.TutorialDeployFixture x1
-        // Generated implementations: 2, 1000 bytes total.
+        // Generated implementations: 2, 1004 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1637,13 +1637,13 @@ class MyRoomSiteController
 
     private UniTask UpdateRoomSite()
     {
-        // Async MoveNext: 1100 bytes, 72 blocks, 28 conditional branches.
+        // Async MoveNext: 1104 bytes, 72 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.MyRoomSiteController.CullingWallFixture x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1112 bytes total.
+        // Generated implementations: 2, 1116 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1657,13 +1657,11 @@ class MyRoomSiteController
 
     public UniTask UpdateRoomView(int siteLevel)
     {
-        // Async MoveNext: 1200 bytes, 85 blocks, 33 conditional branches.
+        // Async MoveNext: 1064 bytes, 71 blocks, 29 conditional branches.
         // Async call: Sekai.Mysekai.MyRoomSiteController.SetCurrentFloorAppearanceId x1
         // Async call: Sekai.Mysekai.MyRoomSiteController.SetCurrentWallAppearanceId x1
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SurfaceAppearanceFloorData x2
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SurfaceAppearanceWallData x2
         // Async call: Sekai.Mysekai.MysekaiSiteView.SetupRoom x1
-        // Generated implementations: 2, 1212 bytes total.
+        // Generated implementations: 2, 1076 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1677,7 +1675,7 @@ class MyRoomSiteController
 
     public UniTask UpdateSite()
     {
-        // Async MoveNext: 4996 bytes, 344 blocks, 138 conditional branches.
+        // Async MoveNext: 4728 bytes, 347 blocks, 142 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Sekai.Mysekai.FixtureController.Dispose x1
         // Async call: Sekai.Mysekai.FixtureManager.ClearCachedFixtureData x1
@@ -1685,9 +1683,10 @@ class MyRoomSiteController
         // Async call: Sekai.Mysekai.MyRoomSiteController.RebuildNavMeshSurface x1
         // Async call: Sekai.Mysekai.MyRoomSiteController.RemoveUnusedShowActionButtonStack x1
         // Async call: Sekai.Mysekai.MyRoomSiteController.SetupLockAtCameraBounds x1
+        // Async call: Sekai.Mysekai.MyRoomSiteController.SetupNavMeshField x1
+        // Async call: Sekai.Mysekai.MyRoomSiteController.SetupRoomView x1
+        // Async call: Sekai.Mysekai.MyRoomSiteController.SetupSiteLayoutEditor x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.ClearAllTileData x1
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteType x3
         // Async call: Sekai.Mysekai.MysekaiSiteView.RemoveFixtureAll x1
         // Async call: Sekai.Mysekai.ObjectCollisionManager.ForceUpdate x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.TeleportIfCurrentPositionIsNotMovable x1
@@ -1700,7 +1699,7 @@ class MyRoomSiteController
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: UnityEngine.Component.get_transform x1
-        // Generated implementations: 2, 5008 bytes total.
+        // Generated implementations: 2, 4740 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

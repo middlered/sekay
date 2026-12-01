@@ -238,18 +238,17 @@ class SiteEditCustomFixtureOrnamentPenlightList
         if (x0 == 0) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.ContentList.SiteEditCustomFixtureOrnamentPenlightList.SetupCell(/* … */);
-        if (x0 == 0) goto B10;
-        UIPartsItemThumbnail.SetSeName(/* … */);
+        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetClickSe(/* … */);
         if (x8 == 0) goto B9;
         CallIndirect(x9);
 
     B9:
         return;
 
-    B10:
+    B11:
         UnresolvedCall();
 
-    B11:
+    B10:
         UnresolvedCall();
     }
 
@@ -430,10 +429,9 @@ class SiteEditCustomFixtureOrnamentPenlightList
 
     public override void UpdateView()
     {
-        if (x0 == 0) goto B4;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortType;
-        if (x0 == 0) goto B4;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortOrderBy;
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
         Mysekai.ContentList.SiteEditCustomFixtureOrnamentPenlightList.UpdateCellDataList(/* … */);
         if (x0 == 0) goto B4;
         // cmp w8, #7

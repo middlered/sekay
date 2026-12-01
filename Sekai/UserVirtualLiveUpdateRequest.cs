@@ -10,7 +10,7 @@ class UserVirtualLiveUpdateRequest
 
     public void DeepCopy(UserVirtualLiveUpdateRequest target)
     {
-        // Generated implementations: 1, 144 bytes total.
+        // Generated implementations: 1, 152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

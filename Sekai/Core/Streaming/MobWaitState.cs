@@ -29,10 +29,10 @@ class MobWaitState
         // cmp w8, #1
         if (ArmCondition.EQ) goto B9;
         UnityEngine.Random.Range(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B14;
         TailCall(Sekai.Core.Streaming.MobAvatar.Play);
 
-    B12:
+    B14:
         Core.Streaming.MobAvatar.Play(/* … */);
         if (x8 == 0) goto B10;
         UnityEngine.Random.Range(/* … */);
@@ -53,8 +53,21 @@ class MobWaitState
 
     B2:
         if (x19 == 0) goto B61;
-        if ((w8 & (1UL << 0)) == 0) goto B75;
-        _ = Core.Streaming.MobAvatar.CurrentClipName;
+        if ((w8 & (1UL << 0)) == 0) goto B91;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
+        UnresolvedCall();
+
+    B88:
+        if (x8 == 0) goto B61;
+        if (x9 == 0) goto B92;
+        goto B93;
+
+    B91:
+        TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);
+
+    B92:
+
+    B93:
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B56;
         if (x8 == 0) goto B61;
@@ -91,7 +104,7 @@ class MobWaitState
         UnresolvedCall();
         // fcmp s0, s11
         if (ArmCondition.LE) goto B76;
-        if (x21 == 0) goto B61;
+        if (x20 == 0) goto B61;
         _ = UnityEngine.Transform.forward;
         UnityEngine.Quaternion.LookRotation(/* … */);
         UnityEngine.Quaternion.LookRotation(/* … */);
@@ -119,9 +132,6 @@ class MobWaitState
         if (x19 == 0) goto B61;
         TailCall(UnityEngine.Transform.set_localEulerAngles);
 
-    B75:
-        TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);
-
     B76:
         if ((w8 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
@@ -133,7 +143,7 @@ class MobWaitState
     B41:
         // fcmp s0, s1
         if (ArmCondition.LE) goto B80;
-        if (w8 != 0) goto B81;
+        if (w8 != 0) goto B95;
         goto B47;
 
     B80:
@@ -141,14 +151,14 @@ class MobWaitState
         UnresolvedCall();
 
     B46:
-        if (w8 != 0) goto B81;
+        if (w8 != 0) goto B95;
 
     B47:
         UnresolvedCall();
 
-    B81:
+    B95:
         _ = UnityEngine.Time.deltaTime;
-        if (x20 == 0) goto B61;
+        if (x21 == 0) goto B61;
         // fcmp s9, s2
         _ = UnityEngine.Transform.localPosition;
         UnityEngine.Transform.set_localPosition(/* … */);

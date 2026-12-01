@@ -64,27 +64,18 @@ class FenceEditStateMachine
 
     private void SetUp(FenceEditState editor)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CallConstructor<Mysekai.FenceEditPlanningState>(/* … */);
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<Mysekai.FenceEditConfirmState>(/* … */);
         FSM.StateMachine<__Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.FenceEditSelectState>(/* … */);

@@ -78,7 +78,7 @@ class FixtureSelectorEventData
         UnresolvedCall();
     }
 
-    public FixtureSelectorEventData(int fixtureId, int textureId, int resourceId, int customFixtureId, int level, int attachFixtureAngle, bool isBondsHonor = false, int wordID = 0, Nullable<int> musicAssetVariantId, string photoImagePath = "", int photoSeq = 0, int photoFlameID = 0, bool isHonorReverse = false, HonorViewType honorViewType = (HonorViewType)0, int missionProgress = 0)
+    public FixtureSelectorEventData(int fixtureId, int textureId, int resourceId, int customFixtureId, int level, int attachFixtureAngle, bool isBondsHonor = false, int wordID = 0, Nullable<int> musicAssetVariantId, string photoImagePath = "", int photoSeq = 0, int photoFlameID = 0, bool isHonorReverse = false, HonorViewType honorViewType = (HonorViewType)0, int missionProgress = 0, int honorBackgroundId = 0, int honorWordId = 0)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

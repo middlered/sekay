@@ -10,32 +10,38 @@ class UIPartsBondsHonorWordImage
 
     public void ChangeRarity(int rarity)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-
-    B2:
-        if (x8 != 0) goto B6;
-        goto B8;
-
-    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
 
-    B5:
+    B15:
+        // cmp w8, #2
+        if (ArmCondition.NE) goto B17;
+        return;
+
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
-        if (x8 == 0) goto B8;
 
-    B6:
+    B19:
+        if (x8 == 0) goto B21;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
-    B8:
+    B21:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        goto B25;
+
+    B23:
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+
+    B24:
         UnresolvedCall();
 
-    B10:
+    B25:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -68,7 +74,33 @@ class UIPartsBondsHonorWordImage
 
     private IEnumerator LoadAsync()
     {
-        // Generated implementations: 7, 872 bytes total.
+        // Generated implementations: 7, 1408 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        return Result();
+    }
+
+    private IEnumerator LoadHonorBackgroundAsync(HonorSlot honorSlot)
+    {
+        // Generated implementations: 7, 1676 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        return Result();
+    }
+
+    private IEnumerator LoadHonorWordAsync()
+    {
+        // Generated implementations: 7, 1408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -173,6 +205,84 @@ class UIPartsBondsHonorWordImage
         UnresolvedCall();
 
     B15:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B12;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UIPartsBondsHonorWordImage.SetSlot(/* … */);
+        UIPartsBondsHonorWordImage.SetScale(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x8 == 0) goto B8;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+
+    B8:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    public void Setup(MasterHonorBackground honorBackground, HonorSlot honorSlot)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B12;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UIPartsBondsHonorWordImage.SetSlot(/* … */);
+        UIPartsBondsHonorWordImage.SetScale(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x8 == 0) goto B8;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+
+    B8:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    public void Setup(MasterHonorWord honorWord, HonorSlot honorSlot, int rarity)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
         UnresolvedCall();
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;

@@ -268,6 +268,97 @@ class UIPartsCharacterIconSelectButtonUnit
         UnresolvedCall();
     }
 
+    public bool TrySelectCharacter(int characterId)
+    {
+        if (x8 == 0) goto B32;
+        goto B5;
+
+    B2:
+        // cmp w27, w20
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B3:
+        // cmp w27, w20
+
+    B4:
+        if (x8 == 0) goto B30;
+
+    B5:
+        // cmp w23, w9
+        if (ArmCondition.GE) goto B31;
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.GameObject.activeSelf;
+        if (w0 == 0) goto B4;
+        if (x8 == 0) goto B30;
+        // cmp w23, w9
+        if (ArmCondition.HS) goto B34;
+        if (x26 == 0) goto B30;
+        // cmp w27, w20
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        if (w9 == 0) goto B17;
+
+    B14:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B18;
+        goto B20;
+
+    B16:
+        UnresolvedCall();
+        if (w9 != 0) goto B14;
+
+    B17:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B20;
+
+    B18:
+        if (x0 == 0) goto B30;
+        // cmp w27, w20
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B20:
+        if (x8 == 0) goto B30;
+        // cmp w23, w9
+        if (ArmCondition.HS) goto B34;
+        if (x26 == 0) goto B30;
+        if ((w8 & (1UL << 0)) == 0) goto B27;
+        if (w9 == 0) goto B28;
+
+    B25:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B3;
+        goto B29;
+
+    B27:
+        UnresolvedCall();
+        if (w9 != 0) goto B25;
+
+    B28:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B3;
+
+    B29:
+        if (x0 != 0) goto B2;
+
+    B30:
+        UnresolvedCall();
+
+    B31:
+        // tst w22, #1
+        goto B33;
+
+    B32:
+
+    B33:
+        return Result();
+
+    B34:
+        UnresolvedCall();
+    }
+
     public int get_SelectedCharacterId()
     {
         return Result();

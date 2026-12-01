@@ -46,6 +46,13 @@ class PresentRewardDialog
         if (x8 == 0) goto B9;
         // cmp w9, w10
         if (ArmCondition.HS) goto B10;
+        PresentRewardDialog.ShouldShowCaution(/* … */);
+        if (w0 == 0) goto B13;
+        goto B14;
+
+    B13:
+
+    B14:
         UI.PresentRewardCell.Setup(/* … */);
         return;
 
@@ -189,20 +196,46 @@ class PresentRewardDialog
         return Result();
     }
 
-    public UniTask Setup(UserResource[] resources)
+    public UniTask Setup(UserResource[] resources, HashSet<int> cautionMusicVocalIds, string cautionText)
     {
-        // Async MoveNext: 960 bytes, 58 blocks, 24 conditional branches.
+        // Async MoveNext: 1000 bytes, 60 blocks, 24 conditional branches.
         // Async call: Sekai.PresentRewardDialog.SetCellDataForUserResource x1
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    private bool ShouldShowCaution(UserResource resource)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+        if (x8 == 0) goto B8;
+        if (x19 == 0) goto B9;
+        _ = UserResource.ResourceType;
+        // cmp w0, #5
+        if (ArmCondition.NE) goto B8;
+        if (x0 == 0) goto B9;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        return Result();
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     // Generated implementations without a unique parent method: 4.

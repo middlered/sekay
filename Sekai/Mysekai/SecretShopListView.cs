@@ -5,21 +5,94 @@ class SecretShopListView
 {
     public SecretShopListView()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour..ctor);
+    }
+
+    private void BuildTabIfNeeded(SecretShopListView.SecretShopTabType tabType)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B19;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B18;
+        if (x0 == 0) goto B19;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        // cmp w20, #2
+        if (ArmCondition.EQ) goto B14;
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B11;
+        if (w20 != 0) goto B18;
+        if (x8 == 0) goto B19;
+        if (x0 == 0) goto B19;
+        goto B17;
+
+    B11:
+        if (x8 == 0) goto B19;
+        if (x0 == 0) goto B19;
+        goto B17;
+
+    B14:
+        if (x8 == 0) goto B19;
+        if (x0 == 0) goto B19;
+
+    B17:
+        Mysekai.SecretShopContentListView.BuildListContent(/* … */);
+
+    B18:
+        return;
+
+    B19:
+        UnresolvedCall();
+    }
+
+    private void ClearAllListContents()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B7;
+        Extensions.TransformExtensions.DestroyAllChildren(/* … */);
+        if (x8 == 0) goto B7;
+        Extensions.TransformExtensions.DestroyAllChildren(/* … */);
+        if (x8 == 0) goto B7;
+        Extensions.TransformExtensions.DestroyAllChildren(/* … */);
+        if (x0 == 0) goto B7;
+        TailCall(System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Clear);
+
+    B7:
+        UnresolvedCall();
     }
 
     public void Dispose()
     {
-        if (x20 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (x0 == 0) goto B6;
+        Mysekai.SecretShopContentListView.Dispose(/* … */);
+        if (x0 == 0) goto B6;
+        Mysekai.SecretShopContentListView.Dispose(/* … */);
+        if (x0 == 0) goto B6;
+        Mysekai.SecretShopContentListView.Dispose(/* … */);
         if (x0 == 0) goto B6;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B6;
         UnityEngine.UI.RawImage.set_texture(/* … */);
         if (x0 == 0) goto B6;
-        UnityEngine.UI.RawImage.set_texture(/* … */);
-        if (x0 == 0) goto B6;
-        UnityEngine.UI.RawImage.set_texture(/* … */);
-        TailCall(Sekai.Extensions.TransformExtensions.DestroyAllChildren);
+        TailCall(System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Clear);
 
     B6:
         UnresolvedCall();
@@ -61,140 +134,58 @@ class SecretShopListView
         return Result();
     }
 
-    public void Refresh(SecretShopListViewModel listViewModel)
+    private void OnSelectTab(UIPartsTabListCellBase.ViewData viewData)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
 
     B2:
-        Extensions.TransformExtensions.DestroyAllChildren(/* … */);
-        if (x20 == 0) goto B44;
-        if (x20 == 0) goto B44;
-        if (x9 == 0) goto B8;
+        if (x20 == 0) goto B6;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B6;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B6;
+        // cmp w8, #0
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        // cmp w8, #1
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        // cmp w8, #2
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        TailCall(Sekai.Mysekai.SecretShopListView.BuildTabIfNeeded);
 
     B6:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B9;
-        if (ArmCondition.NE) goto B6;
-
-    B8:
         UnresolvedCall();
-        goto B10;
+    }
 
-    B9:
-
-    B10:
-        CallIndirect(x8);
-
-    B11:
-        if (x20 == 0) goto B40;
-        if (x9 == 0) goto B16;
-
-    B14:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B17;
-        if (ArmCondition.NE) goto B14;
-
-    B16:
+    public void Refresh(SecretShopListViewModel listViewModel)
+    {
         UnresolvedCall();
-        goto B18;
+        Mysekai.SecretShopListView.ClearAllListContents(/* … */);
+        Mysekai.SecretShopListView.SetupTabList(/* … */);
+        // cmp w8, #0
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        // cmp w8, #1
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        // cmp w8, #2
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        TailCall(Sekai.Mysekai.SecretShopListView.BuildTabIfNeeded);
+    }
 
-    B17:
+    private void SetActiveContentListView(SecretShopContentListView contentListView, bool isActive)
+    {
+        if (w2 == 0) goto B4;
+        if (x1 == 0) goto B7;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B7;
+        TailCall(UnityEngine.GameObject.SetActive);
 
-    B18:
-        CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B30;
-        if (x20 == 0) goto B41;
-        if (x9 == 0) goto B24;
+    B4:
+        if (x1 == 0) goto B7;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B7;
+        TailCall(UnityEngine.GameObject.SetActive);
 
-    B22:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B25;
-        if (ArmCondition.NE) goto B22;
-
-    B24:
-        UnresolvedCall();
-        goto B26;
-
-    B25:
-
-    B26:
-        CallIndirect(x8);
-        if (w8 != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        UnityEngine.Object.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B42;
-        Mysekai.SecretShopListItemView.Setup(/* … */);
-        goto B11;
-
-    B30:
-        if (x20 == 0) goto B38;
-
-    B31:
-        if (x9 == 0) goto B35;
-
-    B33:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B36;
-        if (ArmCondition.NE) goto B33;
-
-    B35:
-        UnresolvedCall();
-        goto B37;
-
-    B36:
-
-    B37:
-        CallIndirect(x8);
-
-    B38:
-        if (x19 != 0) goto B45;
-        return;
-
-    B40:
-        UnresolvedCall();
-        goto B43;
-
-    B41:
-        UnresolvedCall();
-        goto B43;
-
-    B42:
-        UnresolvedCall();
-
-    B43:
-
-    B44:
-        UnresolvedCall();
-
-    B45:
-        UnresolvedCall();
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-        goto B57;
-
-    B57:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B59;
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x20 != 0) goto B31;
-        goto B38;
-
-    B59:
-        UnresolvedCall();
-        UnresolvedCall();
+    B7:
         UnresolvedCall();
     }
 
@@ -208,16 +199,87 @@ class SecretShopListView
 
     B2:
         if (x0 == 0) goto B7;
-        Mysekai.SecretShopHeaderView.Setup(/* … */);
-        if (w8 != 0) goto B5;
+        Mysekai.SecretShopContentListView.Setup(/* … */);
+        if (x0 == 0) goto B7;
+        Mysekai.SecretShopContentListView.Setup(/* … */);
+        if (x0 == 0) goto B7;
+        Mysekai.SecretShopContentListView.Setup(/* … */);
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B5:
+    B11:
         AssetBundleUtility.LoadAsset<object>(/* … */);
-        if (x19 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        UnityEngine.UI.RawImage.set_texture(/* … */);
+        if (x0 == 0) goto B7;
         TailCall(UnityEngine.UI.RawImage.set_texture);
 
     B7:
+        UnresolvedCall();
+    }
+
+    private void SetupTabList()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        CallConstructor<UIPartsTabListCellBase.ViewData>(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B17;
+        UnresolvedCall();
+        if (x0 == 0) goto B16;
+        if (w8 == 0) goto B15;
+        UnresolvedCall();
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        CallConstructor<UIPartsTabListCellBase.ViewData>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B16;
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B15;
+        UnresolvedCall();
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        CallConstructor<UIPartsTabListCellBase.ViewData>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B16;
+        // cmp w8, #2
+        if (ArmCondition.LS) goto B15;
+        UnresolvedCall();
+        // cmp w8, w9
+        if (ArmCondition.HS) goto B15;
+        if (x0 == 0) goto B17;
+        UIPartsTabList.Initialize(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B17;
+        TailCall(Unresolved);
+
+    B15:
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B17:
         UnresolvedCall();
     }
 
@@ -255,6 +317,17 @@ class SecretShopListView
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    private void ShowSelectedTab()
+    {
+        // cmp w8, #0
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        // cmp w8, #1
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        // cmp w8, #2
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        TailCall(Sekai.Mysekai.SecretShopListView.BuildTabIfNeeded);
     }
 
 }

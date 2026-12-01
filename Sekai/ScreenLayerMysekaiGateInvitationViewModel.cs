@@ -3,19 +3,55 @@ namespace Sekai;
 
 class ScreenLayerMysekaiGateInvitationViewModel
 {
-    public ScreenLayerMysekaiGateInvitationViewModel(UnitType unitType, int[] visitGameCharacterUnitIdArray, int gameCharacterUnitIdInInvitation, int selectedGameCharacterUnitId, TimeSpan reserveWaitingTime, Action<int> onSelectCharacter, Action onRefreshReserveWaitingTime, Action onReserve, Action onCancelReserve, Action onClickInfo)
+    public ScreenLayerMysekaiGateInvitationViewModel(UnitType unitType, int[] visitGameCharacterUnitIdArray, int gameCharacterUnitIdInInvitation, int selectedGameCharacterUnitId, TimeSpan reserveWaitingTime, bool isShuffleGate, IReadOnlyList<UnitType> shuffleGateUnitTypes, Action<int> onSelectCharacter, Action onRefreshReserveWaitingTime, Action onReserve, Action onCancelReserve, Action onClickInfo, Action<int> onSwitchUnit)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
         CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        if (x26 != 0) goto B10;
+        if (x8 == 0) goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+
+    B6:
+        if (w8 == 0) goto B13;
+
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+
+    B8:
+        UnresolvedCall();
+
+    B9:
+
+    B10:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
+
+    B11:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+
+    B12:
+        UnresolvedCall();
+        if (w8 != 0) goto B7;
+
+    B13:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        goto B9;
     }
 
     public void Dispose()
     {
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -102,6 +138,20 @@ class ScreenLayerMysekaiGateInvitationViewModel
         return;
     }
 
+    public void InvokeOnSwitchUnit(int index)
+    {
+        if (x8 == 0) goto B2;
+        CallIndirect(x9);
+
+    B2:
+        return;
+    }
+
+    public void SetCurrentUnitIndex(int currentUnitIndex)
+    {
+        return;
+    }
+
     public void SetGameCharacterUnitIdInInvitation(int gameCharacterUnitId)
     {
         return;
@@ -117,7 +167,27 @@ class ScreenLayerMysekaiGateInvitationViewModel
         return;
     }
 
+    public void SetUnitType(UnitType unitType)
+    {
+        return;
+    }
+
+    public void SetVisitGameCharacterUnitIdArray(int[] visitGameCharacterUnitIdArray)
+    {
+        TailCall(Unresolved);
+    }
+
+    public int get_CurrentUnitIndex()
+    {
+        return Result();
+    }
+
     public int get_GameCharacterUnitIdInInvitation()
+    {
+        return Result();
+    }
+
+    public MysekaiGateViewType get_GateViewType()
     {
         return Result();
     }
@@ -184,6 +254,11 @@ class ScreenLayerMysekaiGateInvitationViewModel
         return Result();
     }
 
+    public bool get_IsShuffleGate()
+    {
+        return Result();
+    }
+
     public bool get_IsWaitingToReserve()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -226,6 +301,22 @@ class ScreenLayerMysekaiGateInvitationViewModel
         return Result();
     }
 
+    public bool get_ShowsUnitTabList()
+    {
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B2;
+        // cmp w8, #1
+        return Result();
+
+    B2:
+        return Result();
+    }
+
+    public IReadOnlyList<UnitType> get_ShuffleGateUnitTypes()
+    {
+        return Result();
+    }
+
     public UnitType get_UnitType()
     {
         return Result();
@@ -236,7 +327,17 @@ class ScreenLayerMysekaiGateInvitationViewModel
         return Result();
     }
 
+    private void set_CurrentUnitIndex(int value)
+    {
+        return;
+    }
+
     private void set_GameCharacterUnitIdInInvitation(int value)
+    {
+        return;
+    }
+
+    private void set_IsShuffleGate(bool value)
     {
         return;
     }
@@ -249,6 +350,11 @@ class ScreenLayerMysekaiGateInvitationViewModel
     private void set_SelectedGameCharacterUnitId(int value)
     {
         return;
+    }
+
+    private void set_ShuffleGateUnitTypes(IReadOnlyList<UnitType> value)
+    {
+        TailCall(Unresolved);
     }
 
     private void set_UnitType(UnitType value)

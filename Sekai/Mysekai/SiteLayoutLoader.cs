@@ -289,7 +289,7 @@ class SiteLayoutLoader
 
     private static UniTask PutFloorFixtureCaseHonor(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2724 bytes, 170 blocks, 54 conditional branches.
+        // Async MoveNext: 3064 bytes, 188 blocks, 62 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -310,7 +310,7 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2736 bytes total.
+        // Generated implementations: 2, 3076 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -548,7 +548,7 @@ class SiteLayoutLoader
 
     private static UniTask PutWallCustomFixtureHonor(UserMysekaiSiteHousingLayoutData layoutData, MysekaiSiteView view, MysekaiSiteModel model)
     {
-        // Async MoveNext: 2832 bytes, 183 blocks, 59 conditional branches.
+        // Async MoveNext: 3192 bytes, 198 blocks, 66 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ApiData.UserMysekaiFixturePosition.ToGridPosition x1
@@ -571,7 +571,7 @@ class SiteLayoutLoader
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 2844 bytes total.
+        // Generated implementations: 2, 3204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

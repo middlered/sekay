@@ -305,6 +305,17 @@ class ScreenLayerMysekaiInfo
         return;
     }
 
+    private void OnClickBulkHarvestTargetSettingButton()
+    {
+        _ = Mysekai.Site.SiteManager.Instance;
+        if (x0 == 0) goto B2;
+        Mysekai.Site.SiteManager.GetCurrentSiteId(/* … */);
+        TailCall(Sekai.Mysekai.BulkHarvestTargetSettingDialog.Show);
+
+    B2:
+        UnresolvedCall();
+    }
+
     private void OnClickRankInfoButton()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -614,6 +625,7 @@ class ScreenLayerMysekaiInfo
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B15;
@@ -643,6 +655,14 @@ class ScreenLayerMysekaiInfo
         if (x8 == 0) goto B15;
         if (x20 == 0) goto B15;
         Mysekai.MysekaiInfoOption1Page.SetupConvertFixtureNotificationToogle(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B15;
+        Mysekai.MysekaiInfoOption1Page.SetupBulkHarvestTargetSetting(/* … */);
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B15;
         if (x8 == 0) goto B15;

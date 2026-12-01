@@ -53,14 +53,14 @@ class FlareLightPass
         TailCall(UnityEngine.Object.DestroyImmediate);
     }
 
-    public override void Execute(ScriptableRenderContext context, Camera camera, RenderPassData renderPassData)
+    internal void Execute(ScriptableRenderContext context, Camera camera, RenderPassData renderPassData, RenderTargetIdentifier target)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
     B2:
         UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
-        if (x0 != 0) goto B17;
+        if (x0 != 0) goto B6;
         goto B16;
 
     B4:
@@ -75,23 +75,23 @@ class FlareLightPass
         UnityEngine.Rendering.CommandBufferPool.Get(/* … */);
         if (x0 == 0) goto B16;
 
-    B17:
+    B6:
         UnityEngine.Rendering.CommandBuffer.SetRenderTarget(/* … */);
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B18:
+    B8:
         UnityEngine.Rendering.RenderTargetIdentifier.op_Implicit(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalTexture(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B19:
+    B10:
         UnityEngine.Rendering.CommandBuffer.SetViewProjectionMatrices(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B20:
+    B12:
         UnityEngine.Rendering.CommandBuffer.DrawMesh(/* … */);
         if (x20 == 0) goto B16;
         _ = UnityEngine.Camera.worldToCameraMatrix;
@@ -107,6 +107,12 @@ class FlareLightPass
 
     B16:
         UnresolvedCall();
+    }
+
+    public override void Execute(ScriptableRenderContext context, Camera camera, RenderPassData renderPassData)
+    {
+        Core.Rendering.FlareLightPass.Execute(/* … */);
+        return;
     }
 
     public override void Setup()

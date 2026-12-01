@@ -37,6 +37,19 @@ class MysekaiGateListViewController
         UnresolvedCall();
     }
 
+    public void Setup(MysekaiGateShuffleListCell.ViewData[] shuffleListCellViewDataArray)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.Mysekai.MysekaiGateListViewBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Setup);
+
+    B4:
+        UnresolvedCall();
+    }
+
     public void Setup(MysekaiGateSkinListCell.ViewData[] skinListCellViewDataArray)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -172,9 +185,16 @@ class MysekaiGateListViewController
 
     B43:
         if (x21 != 0) goto B57;
-        if (w20 != 0) goto B58;
+        if (w20 == 0) goto B77;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B79;
+        goto B45;
+
+    B77:
+
+    B45:
         UnresolvedCall();
-        if (x19 == 0) goto B59;
+        if (x19 == 0) goto B78;
         if (x9 == 0) goto B50;
 
     B48:
@@ -208,14 +228,14 @@ class MysekaiGateListViewController
     B57:
         UnresolvedCall();
 
-    B58:
+    B78:
+        UnresolvedCall();
+
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
         UnresolvedCall();
-        UnresolvedCall();
-
-    B59:
         UnresolvedCall();
         goto B71;
         goto B71;
@@ -238,7 +258,7 @@ class MysekaiGateListViewController
 
     private IEnumerable<IMysekaiGateListView> get_GateListViews()
     {
-        // Generated implementations: 8, 504 bytes total.
+        // Generated implementations: 8, 536 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

@@ -998,7 +998,7 @@ class ScreenLayerInsertNoti
 
     public void UpdateCharacterMissionData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B86;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1009,9 +1009,9 @@ class ScreenLayerInsertNoti
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B86:
         UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B38;
         UserDataManager.GetCharacterMissionAll(/* … */);
@@ -1026,16 +1026,16 @@ class ScreenLayerInsertNoti
 
     B7:
         if (x22 == 0) goto B37;
-        if (x21 == 0) goto B6;
+        if (x19 == 0) goto B6;
         // cmp w8, #1
         if (ArmCondition.LT) goto B6;
-        goto B12;
+        goto B92;
 
-    B11:
-        // cmp w19, w8
+    B91:
+        // cmp w21, w8
         if (ArmCondition.GE) goto B6;
 
-    B12:
+    B92:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x23 == 0) goto B28;
         if (x0 == 0) goto B29;
@@ -1045,42 +1045,55 @@ class ScreenLayerInsertNoti
         UnresolvedCall();
         CallConstructor<NotifiedAchievedMissionCache>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B31;
+        if (x0 == 0) goto B100;
         UserDataManager.IsNoticedMission(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w0 & (1UL << 0)) != 0) goto B91;
         _ = UserCharacterMissionV2.CharacterMissionType;
         // cmp w0, #0xa
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B95;
         _ = UserCharacterMissionV2.CharacterMissionType;
         // cmp w0, #0xc
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B95;
         _ = UserCharacterMissionV2.CharacterMissionType;
         // cmp w0, #0xb
+        if (ArmCondition.EQ) goto B95;
+        _ = UserCharacterMissionV2.CharacterMissionType;
+        // cmp w0, #0x17
         if (ArmCondition.NE) goto B23;
 
-    B20:
+    B95:
         _ = UserCharacterMissionV2.CharacterMissionType;
-        if (x20 == 0) goto B36;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if (x8 == 0) goto B31;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B99;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B36;
+        UserDataManager.AddNotifiedMissionCache(/* … */);
+        goto B91;
+
+    B99:
         _ = UserCharacterMissionV2.CharacterMissionType;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
 
     B23:
         UnresolvedCall();
         CallConstructor<MissionNoticeViewData>(/* … */);
-        if (x27 == 0) goto B33;
+        if (x27 == 0) goto B34;
         _ = UserCharacterMissionV2.CharacterMissionType;
         CharacterArchiveMissionUtility.IsExMissionByMissionType(/* … */);
-        if (x24 == 0) goto B32;
+        if (x24 == 0) goto B35;
         CharacterArchiveMissionUtility.ReplaceMissionSentence(/* … */);
         UnresolvedCall();
-        if (x26 == 0) goto B35;
+        if (x26 == 0) goto B33;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B34;
+        if (x0 == 0) goto B32;
         UserDataManager.AddNotifiedMissionCache(/* … */);
-        goto B11;
+        goto B91;
+
+    B100:
+        UnresolvedCall();
+        goto B85;
 
     B28:
         UnresolvedCall();
@@ -1129,6 +1142,11 @@ class ScreenLayerInsertNoti
     B39:
         UnresolvedCall();
         goto B85;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
         goto B82;
         goto B82;
         goto B82;

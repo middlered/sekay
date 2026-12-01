@@ -73,6 +73,13 @@ class MysekaiAfterEditNPCUtility
         UnresolvedCall();
     }
 
+    private static bool CanReplayReadTalk()
+    {
+        _ = UnityEngine.Random.value;
+        // fcmp s0, s1
+        return Result();
+    }
+
     private static bool CanUpdateObjectiveInTutorial(NPCAvatarPresenter npc)
     {
         if ((w8 & (1UL << 0)) != 0) goto B20;
@@ -115,19 +122,16 @@ class MysekaiAfterEditNPCUtility
 
     private static UniTask ExecuteAfterEditLayout(List<NPCAvatarPresenter> afterEditCharacters, CancellationToken ct)
     {
-        // Async MoveNext: 1668 bytes, 93 blocks, 38 conditional branches.
+        // Async MoveNext: 1596 bytes, 90 blocks, 38 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.Mysekai.MysekaiAfterEditNPCUtility.CanUpdateObjectiveInTutorial x1
-        // Async call: Sekai.Mysekai.NPCAvatarAITalkDataFactory.CreateAfterEditTalkData x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceSetAITalkData x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateAfterEditReactionObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_Position x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: UnityEngine.Random.Range x1
-        // Generated implementations: 2, 1680 bytes total.
+        // Generated implementations: 2, 1608 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -142,19 +146,20 @@ class MysekaiAfterEditNPCUtility
 
     private static UniTask<List<NPCAvatarPresenter>> ExecuteAfterEditNPCAction(FixtureController[] updateFixtures, MysekaiSiteType editedSiteType, CancellationToken ct)
     {
-        // Async MoveNext: 2420 bytes, 130 blocks, 50 conditional branches.
+        // Async MoveNext: 2476 bytes, 132 blocks, 52 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x2
         // Async call: Sekai.ApiData.MasterMysekaiCharacterTalk.GetMysekaiGameCharacterUnitGroup x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPCs x1
         // Async call: Sekai.Mysekai.MysekaiAfterEditNPCUtility.ExecuteHighPriorityTalk x1
         // Async call: Sekai.Mysekai.MysekaiAfterEditNPCUtility.LotteryAfterEditReactionCharacters x1
-        // Async call: Sekai.Mysekai.MysekaiAfterEditNPCUtility.LotteryHighPriorityReactionTalk x1
+        // Async call: Sekai.Mysekai.MysekaiAfterEditNPCUtility.LotteryReactionTalk x2
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x2
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 5, 2612 bytes total.
+        // Async call: UnityEngine.Random.get_value x1
+        // Generated implementations: 5, 2884 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -176,24 +181,20 @@ class MysekaiAfterEditNPCUtility
 
     private static UniTask ExecuteHighPriorityTalk(MasterMysekaiCharacterTalk highPriorityTalk, List<NPCAvatarPresenter> characters, FixtureController[] updateFixtures, CancellationToken ct)
     {
-        // Async MoveNext: 1276 bytes, 71 blocks, 25 conditional branches.
+        // Async MoveNext: 1184 bytes, 68 blocks, 25 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: ImprovedLinq.First<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ApiData.MasterMysekaiCharacterTalk.GetMysekaiCharacterTalkConditions x1
         // Async call: Sekai.MasterDataManager.GetAllMysekaiTalkSomeCharacterTimeline x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
         // Async call: Sekai.Mysekai.MysekaiAfterEditNPCUtility.GetTargetCharacterTalkFixture x1
-        // Async call: Sekai.Mysekai.NPCAvatarAITalkDataFactory.CreateHighPriorityTalkData x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceSetAITalkData x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.GetAIModelForCreateTalk x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.IsOverPrioritySomeCharacter x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateHighPriorityFixtureReactionObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Linq.Enumerable.First<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1368 bytes total.
+        // Generated implementations: 4, 1276 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -239,7 +240,7 @@ class MysekaiAfterEditNPCUtility
         UnresolvedCall();
     }
 
-    private static MysekaiTalkData[] GetMatchConditionTalkDataList(FixtureController[] updateFixtures)
+    private static MysekaiTalkData[] GetMatchConditionTalkDataList(FixtureController[] updateFixtures, bool targetsReadTalks)
     {
         // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -263,7 +264,7 @@ class MysekaiAfterEditNPCUtility
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B58;
-        if (x21 == 0) goto B58;
+        if (x22 == 0) goto B58;
         if (x9 == 0) goto B8;
 
     B6:
@@ -279,11 +280,11 @@ class MysekaiAfterEditNPCUtility
 
     B10:
         CallIndirect(x8);
-        if (x0 == 0) goto B53;
+        if (x0 == 0) goto B52;
         goto B13;
 
-    B12:
-        if (x21 == 0) goto B53;
+    B109:
+        if (x22 == 0) goto B52;
 
     B13:
         if (x9 == 0) goto B17;
@@ -302,7 +303,7 @@ class MysekaiAfterEditNPCUtility
     B19:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B82;
-        if (x21 == 0) goto B54;
+        if (x22 == 0) goto B54;
         if (x9 == 0) goto B25;
 
     B23:
@@ -319,19 +320,19 @@ class MysekaiAfterEditNPCUtility
     B27:
         CallIndirect(x8);
         if (x0 == 0) goto B55;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B12;
+        // cmp w8, w20
+        if (ArmCondition.NE) goto B109;
         _ = Mysekai.MysekaiTalkData.MasterMysekaiCharacterTalk;
         if (x0 == 0) goto B56;
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiCharacterTalkConditions(/* … */);
-        if (x0 == 0) goto B12;
-        if (w8 == 0) goto B96;
-        if (x23 != 0) goto B99;
+        if (x0 == 0) goto B109;
+        if (w8 == 0) goto B113;
+        if (x24 != 0) goto B114;
         goto B35;
 
-    B96:
+    B113:
         UnresolvedCall();
-        if (x23 != 0) goto B99;
+        if (x24 != 0) goto B114;
 
     B35:
         if (w9 != 0) goto B98;
@@ -342,20 +343,20 @@ class MysekaiAfterEditNPCUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B99:
+    B114:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x24 == 0) goto B12;
-        if (x20 == 0) goto B57;
+        if (x25 == 0) goto B119;
+        if (x21 == 0) goto B57;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B12;
-        goto B43;
+        if (ArmCondition.LT) goto B119;
+        goto B116;
 
     B42:
         // cmp w27, w8
-        if (ArmCondition.GE) goto B12;
+        if (ArmCondition.GE) goto B119;
 
-    B43:
-        if (x22 == 0) goto B52;
+    B116:
+        if (x23 == 0) goto B53;
         _ = Mysekai.FixtureController.FixtureId;
         // cmp w0, w8
         if (ArmCondition.NE) goto B42;
@@ -369,7 +370,9 @@ class MysekaiAfterEditNPCUtility
         if ((w0 & (1UL << 0)) == 0) goto B42;
         if (x0 == 0) goto B59;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B12;
+
+    B119:
+        if (x22 != 0) goto B13;
 
     B52:
         UnresolvedCall();
@@ -595,6 +598,19 @@ class MysekaiAfterEditNPCUtility
 
     private static MasterMysekaiCharacterTalk LotteryHighPriorityReactionTalk(FixtureController[] updateFixtures)
     {
+        Mysekai.MysekaiAfterEditNPCUtility.LotteryReactionTalk(/* … */);
+        if (x0 != 0) goto B78;
+        _ = UnityEngine.Random.value;
+        // fcmp s0, s1
+        if (ArmCondition.PL) goto B78;
+        TailCall(Sekai.Mysekai.MysekaiAfterEditNPCUtility.LotteryReactionTalk);
+
+    B78:
+        return Result();
+    }
+
+    private static MasterMysekaiCharacterTalk LotteryReactionTalk(FixtureController[] updateFixtures, bool targetsReadTalks)
+    {
         // Generated implementations: 2, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -624,20 +640,20 @@ class MysekaiAfterEditNPCUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B49;
-        if (x9 == 0) goto B69;
+        if (x9 == 0) goto B9;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B71;
+        if (ArmCondition.EQ) goto B11;
         if (ArmCondition.NE) goto B7;
 
-    B69:
+    B9:
         UnresolvedCall();
         CallIndirect(x9);
         if (x0 != 0) goto B12;
         goto B46;
 
-    B71:
+    B11:
         CallIndirect(x9);
         if (x0 == 0) goto B46;
 
@@ -745,27 +761,27 @@ class MysekaiAfterEditNPCUtility
         UnresolvedCall();
 
     B52:
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
-        goto B72;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
+        goto B63;
 
-    B72:
+    B63:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B74;
+        if (ArmCondition.NE) goto B66;
         UnresolvedCall();
         UnresolvedCall();
         if (x21 != 0) goto B37;
         goto B44;
 
-    B74:
+    B66:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

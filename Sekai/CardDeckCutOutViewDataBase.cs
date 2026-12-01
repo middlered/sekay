@@ -10,10 +10,10 @@ class CardDeckCutOutViewDataBase
 
     public CardDeckCutOutViewDataBase(AnotherUserCard userCard, int deckIndex, int memberIndex, MasterCard[] deckInfo)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<UserCard>(/* … */);
         CallConstructor<CardViewDataBase>(/* … */);
@@ -48,7 +48,7 @@ class CardDeckCutOutViewDataBase
         return Result();
     }
 
-    public CardDeckCutOutViewDataBase(UserCard userCard, int deckIndex, int memberIndex, MasterCard[] deckInfo)
+    public CardDeckCutOutViewDataBase(UserCard userCard, int deckIndex, int memberIndex, MasterCard[] deckInfo, CardUtility.MultiUnitBonusEvaluation multiUnitEval = (CardUtility.MultiUnitBonusEvaluation)0)
     {
         CallConstructor<CardViewDataBase>(/* … */);
         return Result();

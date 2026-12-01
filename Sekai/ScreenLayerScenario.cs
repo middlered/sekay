@@ -514,6 +514,7 @@ class ScreenLayerScenario
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B77;
@@ -556,7 +557,7 @@ class ScreenLayerScenario
 
     B17:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B26;
+        if ((w0 & (1UL << 0)) == 0) goto B113;
         if ((w9 & (1UL << 0)) != 0) goto B105;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B22;
@@ -577,15 +578,33 @@ class ScreenLayerScenario
         AssetManager.DisposeImmediate(/* … */);
         goto B17;
 
-    B26:
+    B113:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B106:
-        if ((w8 & (1UL << 0)) != 0) goto B107;
-        UnresolvedCall();
+    B114:
+        if (w8 == 0) goto B119;
+        if ((w8 & (1UL << 0)) == 0) goto B120;
 
-    B107:
+    B116:
+        if (w8 == 0) goto B121;
+
+    B117:
+        if (x0 != 0) goto B30;
+        goto B77;
+
+    B119:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B116;
+
+    B120:
+        UnresolvedCall();
+        if (w8 != 0) goto B117;
+
+    B121:
+        UnresolvedCall();
         if (x0 == 0) goto B77;
+
+    B30:
         Live2D.Live2DManager.DestroyLoaderAll(/* … */);
         if (x8 == 0) goto B77;
         if (x0 == 0) goto B43;
@@ -720,20 +739,20 @@ class ScreenLayerScenario
     B87:
         UnresolvedCall();
         goto B103;
-        goto B109;
-        goto B109;
-        goto B109;
-        goto B109;
-        goto B109;
+        goto B122;
+        goto B122;
+        goto B122;
+        goto B122;
+        goto B122;
         goto B99;
 
-    B109:
+    B122:
         // cmp w1, #1
         if (ArmCondition.NE) goto B111;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B106;
+        if (x20 == 0) goto B114;
         goto B101;
 
     B111:

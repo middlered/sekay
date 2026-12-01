@@ -5,15 +5,7 @@ class CustomProfileSelectGeneralSubWindow
 {
     public CustomProfileSelectGeneralSubWindow()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B3:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        TailCall(Sekai.SubWindowDialog..ctor);
+        TailCall(Sekai.CustomProfile.CustomProfileSelectorSubWindowBase..ctor);
     }
 
     private SelectContentInfo BuildData(string resourceFolderPath, string fileName, string viewName, int resourceID)

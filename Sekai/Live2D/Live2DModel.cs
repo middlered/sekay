@@ -1684,6 +1684,11 @@ class Live2DModel
         return Result();
     }
 
+    public string get_SourceBundleName()
+    {
+        return Result();
+    }
+
     public Live2DVoice get_Voice()
     {
         return Result();
@@ -1788,6 +1793,11 @@ class Live2DModel
 
     B8:
         UnresolvedCall();
+    }
+
+    internal void set_SourceBundleName(string value)
+    {
+        TailCall(Unresolved);
     }
 
 }

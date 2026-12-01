@@ -22,15 +22,15 @@ class BlendShapeController
     public int GetBlendShapeIndex(string blendShapeName)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Streaming.BlendShapeController.<>c__DisplayClass11_0>(/* … */);
         if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();

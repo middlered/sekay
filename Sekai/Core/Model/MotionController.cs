@@ -45,6 +45,8 @@ class MotionController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -59,10 +61,13 @@ class MotionController
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -96,8 +101,6 @@ class MotionController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         // cmp w21, #3
@@ -114,11 +117,7 @@ class MotionController
         if (x0 == 0) goto B39;
         CP.PlayableAnimator.ExistsAnimation(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B15;
-        if (w8 != 0) goto B9;
-        UnresolvedCall();
-
-    B9:
-        AssetBundleUtility.LoadAsset<object>(/* … */);
+        Core.Model.MotionController.LoadMotionClip(/* … */);
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B13;
@@ -254,29 +253,23 @@ class MotionController
 
     public void CreateMotion(MotionController.PLAYABLE_LAYER layer, string bundleName, string motionName, bool isAddMixer)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        AssetBundleUtility.LoadAsset<object>(/* … */);
+    B13:
+        Core.Model.MotionController.LoadMotionClip(/* … */);
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
 
-    B6:
+    B14:
         return;
 
     B7:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if ((w0 & (1UL << 0)) != 0) goto B14;
 
     B8:
         System.String.Concat(/* … */);
@@ -414,6 +407,41 @@ class MotionController
         TailCall(Sekai.Core.Model.MotionController.UpdateMoveEye);
     }
 
+    private AnimationClip LoadMotionClip(string bundleName, string motionName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B12;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        AssetManager.LoadAssetBundle(/* … */);
+        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B12;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+
+    B8:
+        if (x20 == 0) goto B12;
+        UnresolvedCall();
+        CallIndirect(x8);
+        return Result();
+
+    B10:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        AssetManager.DisposeImmediate(/* … */);
+        return Result();
+
+    B12:
+        UnresolvedCall();
+    }
+
     public void MoveEye(Vector2 late)
     {
         // cmp w8, #1
@@ -421,6 +449,81 @@ class MotionController
 
     B2:
         return;
+    }
+
+    private void OnDestroy()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
+        if (w0 == 0) goto B15;
+        if (x0 == 0) goto B18;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Keys;
+        if (x0 == 0) goto B18;
+        System.Collections.Generic.Dictionary.KeyCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B6:
+        System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+        if ((w9 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B11;
+        goto B12;
+
+    B10:
+        if ((w9 & (1UL << 0)) != 0) goto B12;
+
+    B11:
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B17;
+        AssetManager.DisposeImmediate(/* … */);
+        goto B6;
+
+    B14:
+        System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B15:
+        if (x0 == 0) goto B18;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        return;
+
+    B17:
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        goto B22;
+        goto B22;
+        goto B22;
+        goto B22;
+
+    B22:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B25;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.Dictionary.KeyCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B15;
+        UnresolvedCall();
+
+    B25:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     private void OnFinishBlink()
@@ -699,19 +802,13 @@ class MotionController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         System.String.Concat(/* … */);
         if (x0 == 0) goto B15;
         CP.PlayableAnimator.ExistsAnimation(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B13;
-        if (w8 != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        AssetBundleUtility.LoadAsset<object>(/* … */);
+        Core.Model.MotionController.LoadMotionClip(/* … */);
         if (w8 == 0) goto B10;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B11;
@@ -1290,15 +1387,15 @@ class MotionController
     {
         // Generated implementations: 1, 324 bytes total.
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.EQ) goto B12;
         // cmp w8, #1
         if (ArmCondition.NE) goto B4;
         _ = UnityEngine.Time.deltaTime;
-        TailCall(Sekai.Core.Model.MotionController.<UpdateBlink>g__UpdateFacialControll|95_0);
+        TailCall(Sekai.Core.Model.MotionController.<UpdateBlink>g__UpdateFacialControll|98_0);
 
-    B10:
+    B12:
         _ = UnityEngine.Time.deltaTime;
-        Core.Model.MotionController.<UpdateBlink>g__UpdateFacialControll|95_0(/* … */);
+        Core.Model.MotionController.<UpdateBlink>g__UpdateFacialControll|98_0(/* … */);
         _ = UnityEngine.Time.deltaTime;
         // fcmp s0, s1
         if (ArmCondition.GE) goto B5;

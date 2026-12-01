@@ -5,10 +5,10 @@ class ScreenLayerMusicScoreDetailModel
 {
     public ScreenLayerMusicScoreDetailModel(MusicScoreData musicScoreData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.MusicScoreDetailViewData>(/* … */);
         UnresolvedCall();

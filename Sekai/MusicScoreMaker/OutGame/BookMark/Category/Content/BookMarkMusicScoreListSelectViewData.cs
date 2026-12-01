@@ -27,14 +27,14 @@ class BookMarkMusicScoreListSelectViewData
         if (w8 == 0) goto B18;
 
     B9:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
 
     B10:
         UnresolvedCall();
 
-    B11:
+    B20:
         UnresolvedCall();
-        TailCall(Sekai.MusicScoreMaker.OutGame.Common.Content.ContentViewDataBase..ctor);
+        TailCall(System.Object..ctor);
 
     B12:
         UnresolvedCall();
@@ -64,7 +64,7 @@ class BookMarkMusicScoreListSelectViewData
     B18:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+        goto B20;
     }
 
 }

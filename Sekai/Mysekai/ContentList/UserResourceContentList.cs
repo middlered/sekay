@@ -1397,26 +1397,28 @@ class UserResourceContentList
         // cmp w8, #1
         if (ArmCondition.NE) goto B10;
         Mysekai.ContentList.UserResourceContentList.SetupCellInPlaceable(/* … */);
-        goto B17;
+        goto B19;
 
     B9:
         Mysekai.ContentList.UserResourceContentList.SetupCellInPlaced(/* … */);
-        goto B17;
+        goto B19;
 
     B10:
         Mysekai.ContentList.UserResourceContentList.SetupCellInDefault(/* … */);
 
-    B17:
-        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetClickSe(/* … */);
+    B19:
+        if (x0 == 0) goto B14;
+        UIPartsItemThumbnail.SetSeName(/* … */);
+        if (x0 == 0) goto B14;
         // cmp w8, w9
-        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetSelected(/* … */);
+        UnityEngine.GameObject.SetActive(/* … */);
         Mysekai.ContentList.ContentListBase.OnCreateCell(/* … */);
         return;
 
-    B15:
+    B14:
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
     }
 
@@ -1684,14 +1686,19 @@ class UserResourceContentList
         _ = UserResource.ResourceType;
         UnresolvedCall();
         // cmp w24, #0x1c
-        if (ArmCondition.NE) goto B16;
+        if (ArmCondition.NE) goto B23;
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B12;
+        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.Setup(/* … */);
         if (x22 == 0) goto B12;
-        TailCall(Sekai.Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetupCustomProfileCollectionResource);
+        if (x0 == 0) goto B12;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.UIPartsThumbnail.set_VisibleInnerText);
 
-    B16:
+    B23:
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B12;
+        if (x21 == 0) goto B12;
         TailCall(Sekai.Mysekai.ContentList.UIPartsItemThumbnailListViewItem.Setup);
 
     B12:
@@ -1742,8 +1749,13 @@ class UserResourceContentList
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B23;
+        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.Setup(/* … */);
         if (x22 == 0) goto B23;
-        TailCall(Sekai.Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetupCustomProfileCollectionResource);
+        if (x0 == 0) goto B23;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (x0 == 0) goto B23;
+        TailCall(Sekai.UIPartsThumbnail.set_VisibleInnerText);
 
     B20:
         if (x22 == 0) goto B23;
@@ -1800,8 +1812,13 @@ class UserResourceContentList
         if (x8 == 0) goto B23;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B23;
+        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.Setup(/* … */);
         if (x22 == 0) goto B23;
-        TailCall(Sekai.Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetupCustomProfileCollectionResource);
+        if (x0 == 0) goto B23;
+        UIPartsThumbnail.SetQuantity(/* … */);
+        if (x0 == 0) goto B23;
+        TailCall(Sekai.UIPartsThumbnail.set_VisibleInnerText);
 
     B20:
         if (x22 == 0) goto B23;

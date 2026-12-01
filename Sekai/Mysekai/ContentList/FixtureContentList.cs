@@ -13,11 +13,11 @@ class FixtureContentList
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B7:
-        TailCall(Sekai.Mysekai.ContentList.ContentListBase..ctor);
+    B8:
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void AddListCell(FixtureSelectCell cell, int index, UpdateFixtureEventData eventData, int placeableCount)
@@ -267,13 +267,13 @@ class FixtureContentList
 
     public override void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
-        Mysekai.ContentList.ContentListBase.Dispose(/* … */);
+    B7:
+        UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
@@ -440,7 +440,9 @@ class FixtureContentList
 
     public override void Hide()
     {
-        Mysekai.ContentList.ContentListBase.Hide(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B4;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B4;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B4;
@@ -552,7 +554,7 @@ class FixtureContentList
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -560,7 +562,7 @@ class FixtureContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B9:
         Mysekai.ContentList.ContentListBase.Initialize(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -802,9 +804,14 @@ class FixtureContentList
 
     public override void OnClickCell(object obj, int index)
     {
-        Mysekai.ContentList.ContentListBase.OnClickCell(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B9;
+        CallIndirect(x9);
+
+    B9:
         if (x0 == 0) goto B4;
-        TailCall(Sekai.UI.UIPartsLeftTabListController.HideSubTabList);
+        UI.UIPartsLeftTabListController.HideSubTabList(/* … */);
+        return;
 
     B4:
         UnresolvedCall();
@@ -813,7 +820,7 @@ class FixtureContentList
     protected virtual void OnCreateCell(ListViewItem item, int listIndex)
     {
         // Generated implementations: 2, 96 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -822,12 +829,12 @@ class FixtureContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B28:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B18;
+        if (x20 == 0) goto B18;
         UnresolvedCall();
-        if (x19 == 0) goto B10;
+        if (x21 == 0) goto B10;
         // cmp w10, w8
         if (ArmCondition.LO) goto B19;
         // cmp x9, x1
@@ -848,7 +855,7 @@ class FixtureContentList
         if (x0 == 0) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        if (x22 == 0) goto B18;
+        if (x21 == 0) goto B18;
         if (x0 == 0) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
@@ -857,9 +864,12 @@ class FixtureContentList
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         CallConstructor<Mysekai.MysekaiEventAction>(/* … */);
-        if (x22 == 0) goto B18;
+        if (x21 == 0) goto B18;
         UI.FixtureSelectCell.RemoveAllAndSetupEventDispatcher(/* … */);
-        Mysekai.ContentList.ContentListBase.OnCreateCell(/* … */);
+        if (x8 == 0) goto B34;
+        CallIndirect(x9);
+
+    B34:
         return;
 
     B18:
@@ -1077,7 +1087,6 @@ class FixtureContentList
 
     public override void ResetContentPositionOnUnScrollable()
     {
-        Mysekai.ContentList.ContentListBase.ResetContentPositionOnUnScrollable(/* … */);
         if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
         _ = UI.CustomScrollRect.Scrollable;
@@ -1437,7 +1446,9 @@ class FixtureContentList
 
     public override void Show()
     {
-        Mysekai.ContentList.ContentListBase.Show(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B4;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B4;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B4;
@@ -1757,10 +1768,9 @@ class FixtureContentList
     public override void UpdateCellDataList()
     {
         Mysekai.ContentList.FixtureContentList.CreateCellDataList(/* … */);
-        if (x0 == 0) goto B4;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortType;
-        if (x0 == 0) goto B4;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortOrderBy;
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
         TailJumpIndirect(x4);
 
     B4:
@@ -1775,13 +1785,11 @@ class FixtureContentList
 
     public override void UpdateView()
     {
-        Mysekai.ContentList.ContentListBase.UpdateView(/* … */);
         Mysekai.ContentList.FixtureContentList.InitListView(/* … */);
         Mysekai.ContentList.FixtureContentList.SetupMissionInfoForSideTab(/* … */);
-        if (x0 == 0) goto B6;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortType;
-        if (x0 == 0) goto B6;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortOrderBy;
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
+        if (x8 == 0) goto B6;
         CallIndirect(x9);
         Mysekai.MysekaiFixtureFilteredData.LoadFromStorage(/* … */);
         UnresolvedCall();

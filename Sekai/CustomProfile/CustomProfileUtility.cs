@@ -79,7 +79,7 @@ class CustomProfileUtility
 
     private static Task AddUserProfileHonors(List<ValueTuple<ProfileContentViewBase, ObjectData>> buildContents, GetAnotherProfileResponse anotherProfileResponse, ProfileCardData profileCardData, bool ignoreHideContent, CancellationTokenSource cancelToken)
     {
-        // Async MoveNext: 2172 bytes, 129 blocks, 49 conditional branches.
+        // Async MoveNext: 2508 bytes, 143 blocks, 55 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
@@ -95,7 +95,7 @@ class CustomProfileUtility
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2316 bytes total.
+        // Generated implementations: 3, 2652 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -251,7 +251,7 @@ class CustomProfileUtility
 
     public static UniTask<List<ValueTuple<ProfileContentViewBase, ObjectData>>> BuildCardObjectsAsync(GetAnotherProfileResponse profileData, ProfileCardData profileCardData, DynamicAtlasStudio atlasStudio, List<DynamicAtlasStudio.RendererInfo> refereceDynamicContents, Action<List<DynamicAtlasStudio.RendererInfo>> onCreatedDynamicContent, bool ignoreHideContent, CancellationTokenSource cancelToken, bool showCreatedDynamicContent = true)
     {
-        // Async MoveNext: 15580 bytes, 1129 blocks, 405 conditional branches.
+        // Async MoveNext: 15668 bytes, 1129 blocks, 405 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x6
@@ -275,6 +275,7 @@ class CustomProfileUtility
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateShapeContent x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateStampContent x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateTextContent x1
+        // Async call: Sekai.CustomProfile.CustomProfileUtility.<>c__DisplayClass99_0..ctor x1
         // Async call: Sekai.CustomProfile.GenerateCardMemberData..ctor x1
         // Async call: Sekai.CustomProfile.GenerateCollectionData..ctor x1
         // Async call: Sekai.CustomProfile.GenerateGeneralData..ctor x1
@@ -294,7 +295,6 @@ class CustomProfileUtility
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x25
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.String.Format x2
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x9
         // Async call: System.Threading.CancellationTokenSource.get_Token x6
@@ -351,7 +351,7 @@ class CustomProfileUtility
 
     public static UniTask<List<ValueTuple<ProfileContentViewBase, ObjectData>>> BuildCardObjectsAsync(GetUserProfileResponse profileData, ProfileCardData profileCardData, DynamicAtlasStudio atlasStudio, List<DynamicAtlasStudio.RendererInfo> refereceDynamicContents, Action<List<DynamicAtlasStudio.RendererInfo>> onCreatedDynamicContent, bool ignoreHideContent, CancellationTokenSource cancelToken, bool showCreatedDynamicContent = true)
     {
-        // Async MoveNext: 19344 bytes, 1444 blocks, 521 conditional branches.
+        // Async MoveNext: 19844 bytes, 1476 blocks, 533 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType> x1
@@ -395,7 +395,7 @@ class CustomProfileUtility
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Values x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Sort x1
-        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x36
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x38
         // Async call: System.Comparison<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x2
@@ -462,7 +462,7 @@ class CustomProfileUtility
 
     private static UniTask BuildIconItemContentViewInternal(List<ValueTuple<ProfileContentViewBase, ObjectData>> list, List<ImageData> images, bool ignoreHideContent, CancellationTokenSource cancelToken)
     {
-        // Async MoveNext: 2840 bytes, 178 blocks, 70 conditional branches.
+        // Async MoveNext: 2848 bytes, 178 blocks, 70 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
@@ -481,7 +481,7 @@ class CustomProfileUtility
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 2852 bytes total.
+        // Generated implementations: 2, 2860 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -497,7 +497,7 @@ class CustomProfileUtility
 
     private static UniTask BuildIconOtherContentViewInternal(List<ValueTuple<ProfileContentViewBase, ObjectData>> list, List<IconShapeData> iconOthers, bool ignoreHideContent, CancellationTokenSource cancelToken)
     {
-        // Async MoveNext: 1580 bytes, 101 blocks, 41 conditional branches.
+        // Async MoveNext: 1584 bytes, 101 blocks, 41 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateIconShapeContent x1
         // Async call: Sekai.CustomProfile.GenerateIconShapeData..ctor x1
@@ -505,7 +505,7 @@ class CustomProfileUtility
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1592 bytes total.
+        // Generated implementations: 2, 1596 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -586,7 +586,7 @@ class CustomProfileUtility
 
     private static UniTask BuildImageContentViewInternal(List<ValueTuple<ProfileContentViewBase, ObjectData>> list, ContentType type, List<ImageData> images, List<MasterResource> resources, bool ignoreHideContent, CancellationTokenSource cancelToken)
     {
-        // Async MoveNext: 2584 bytes, 170 blocks, 65 conditional branches.
+        // Async MoveNext: 2588 bytes, 170 blocks, 65 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.InstantiateImageContent x1
@@ -599,7 +599,7 @@ class CustomProfileUtility
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x2
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 2596 bytes total.
+        // Generated implementations: 2, 2600 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -616,7 +616,7 @@ class CustomProfileUtility
 
     private static UniTask BuildMemberIconContentViewInternal(List<ValueTuple<ProfileContentViewBase, ObjectData>> list, List<ImageData> images, bool ignoreHideContent, CancellationTokenSource cancelToken)
     {
-        // Async MoveNext: 2840 bytes, 178 blocks, 70 conditional branches.
+        // Async MoveNext: 2848 bytes, 178 blocks, 70 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
@@ -635,7 +635,7 @@ class CustomProfileUtility
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 2852 bytes total.
+        // Generated implementations: 2, 2860 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -802,7 +802,7 @@ class CustomProfileUtility
 
     public static UniTask<bool> ChangeProfileNameAPI(int profileId, string name)
     {
-        // Async MoveNext: 944 bytes, 46 blocks, 13 conditional branches.
+        // Async MoveNext: 952 bytes, 46 blocks, 13 conditional branches.
         // Async call: Sekai.CustomProfile.CustomProfileUtility.GetCardOrdersFrom x1
         // Async call: Sekai.CustomProfile.CustomProfileUtility.SaveProfileAPI x1
         // Async call: Sekai.NGWordChecker.CheckNGWords x1
@@ -811,7 +811,7 @@ class CustomProfileUtility
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 2, 1036 bytes total.
+        // Generated implementations: 2, 1044 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1238,7 +1238,7 @@ class CustomProfileUtility
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         _ = CustomProfile.ProfileCardView.ContentCount;
         // cmp w0, #1
-        if (ArmCondition.LT) goto B82;
+        if (ArmCondition.LT) goto B83;
         if (x21 == 0) goto B61;
 
     B52:
@@ -1248,7 +1248,7 @@ class CustomProfileUtility
         // cmp w23, w0
         if (ArmCondition.LT) goto B52;
 
-    B82:
+    B83:
         UnresolvedCall();
         CallConstructor<CustomProfile.CustomProfileSubWindowData>(/* … */);
         if (x22 == 0) goto B60;
@@ -2238,12 +2238,12 @@ class CustomProfileUtility
     public static IEnumerator GetCacheOrDownloadProfileThumbnailTexture(string imagePath, Action<Texture2D> callback)
     {
         // Generated implementations: 7, 2724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<CustomProfile.CustomProfileUtility.<GetCacheOrDownloadProfileThumbnailTexture>d__169>(/* … */);
+        CallConstructor<CustomProfile.CustomProfileUtility.<GetCacheOrDownloadProfileThumbnailTexture>d__170>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -4228,6 +4228,7 @@ class CustomProfileUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B34;
         MasterDataManager.GetMasterHonor(/* … */);
+        CallConstructor<HonorCustomize>(/* … */);
         if (x19 == 0) goto B34;
         CustomProfile.HonorContentView.Refresh(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -4272,7 +4273,7 @@ class CustomProfileUtility
 
     B39:
         CP.LogUtility.LogError(/* … */);
-        goto B29;
+        goto B43;
 
     B27:
         System.String.Concat(/* … */);
@@ -4280,7 +4281,7 @@ class CustomProfileUtility
     B28:
         UnityEngine.Object.set_name(/* … */);
 
-    B29:
+    B43:
         return Result();
 
     B30:
@@ -5069,6 +5070,39 @@ class CustomProfileUtility
         return Result();
 
     B16:
+        UnresolvedCall();
+    }
+
+    public static HonorBackgroundAndWordSelectDialog OpenHonorBackgroundAndWordSelectDialog(HonorUtility.HonorGroupData groupData, Action<HonorUtility.HonorCustomizeSelect> onSelected)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        _ = ScreenManager.Instance;
+        if (x0 != 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B8;
+
+    B6:
+        ScreenManager.Show2ButtonDialog<object>(/* … */);
+        if (x0 == 0) goto B8;
+        HonorBackgroundAndWordSelectDialog.Setup(/* … */);
+        UnresolvedCall();
+        HonorBackgroundAndWordSelectDialog.ChangeDecideButtonSE(/* … */);
+        return Result();
+
+    B8:
         UnresolvedCall();
     }
 

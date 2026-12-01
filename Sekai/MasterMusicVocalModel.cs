@@ -5,7 +5,7 @@ class MasterMusicVocalModel
 {
     public MasterMusicVocalModel(MasterMusicVocal masterMusicVocal)
     {
-        // Generated implementations: 1, 104 bytes total.
+        // Generated implementations: 1, 100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -153,7 +153,7 @@ class MasterMusicVocalModel
 
     public bool ExistsCharacterByUnitType(UnitType unitType)
     {
-        // Generated implementations: 1, 60 bytes total.
+        // Generated implementations: 1, 156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -174,7 +174,7 @@ class MasterMusicVocalModel
 
     private string GetVocalInfoStr()
     {
-        // Generated implementations: 1, 28 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -282,22 +282,24 @@ class MasterMusicVocalModel
     B34:
         CallIndirect(x8);
         if (x0 == 0) goto B86;
-        if (w8 == 0) goto B137;
+        if (w8 == 0) goto B149;
         // cmp w8, #1
         if (ArmCondition.NE) goto B45;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        _ = MasterMusicVocalCharacterModel.CharacterId;
-        if (x22 == 0) goto B90;
+        // cmp x8, #0
+        // ccmp x0, #0, #4, ne
+        if (ArmCondition.EQ) goto B89;
         MasterDataManager.GetMasterOutsideCharacter(/* … */);
-        if (x0 == 0) goto B142;
+        if (x0 == 0) goto B150;
         goto B46;
 
-    B137:
+    B149:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        _ = MasterMusicVocalCharacterModel.CharacterId;
-        if (x22 == 0) goto B89;
+        // cmp x8, #0
+        // ccmp x0, #0, #4, ne
+        if (ArmCondition.EQ) goto B154;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (x0 == 0) goto B143;
+        if (x0 == 0) goto B152;
         if ((w8 & (1UL << 0)) != 0) goto B141;
         UnresolvedCall();
 
@@ -312,16 +314,16 @@ class MasterMusicVocalModel
         System.Text.StringBuilder.AppendFormat(/* … */);
         goto B134;
 
-    B142:
-        _ = MasterMusicVocalCharacterModel.CharacterId;
+    B150:
+        if (x8 == 0) goto B90;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (w8 != 0) goto B18;
         UnresolvedCall();
         goto B18;
 
-    B143:
-        _ = MasterMusicVocalCharacterModel.CharacterId;
+    B152:
+        if (x8 == 0) goto B155;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (w8 != 0) goto B54;
@@ -422,6 +424,14 @@ class MasterMusicVocalModel
         UnresolvedCall();
         goto B91;
 
+    B154:
+        UnresolvedCall();
+        goto B91;
+
+    B155:
+        UnresolvedCall();
+        goto B91;
+
     B90:
         UnresolvedCall();
 
@@ -432,8 +442,6 @@ class MasterMusicVocalModel
 
     B93:
         UnresolvedCall();
-        goto B124;
-        goto B124;
         goto B124;
         goto B124;
         goto B124;

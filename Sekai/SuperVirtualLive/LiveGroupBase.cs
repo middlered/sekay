@@ -325,6 +325,26 @@ class LiveGroupBase
         UnresolvedCall();
     }
 
+    private void GetMatchingCondition(out int scheduleId, out int channelNo)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B5;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (x0 == 0) goto B6;
+        TailCall(System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue);
+
+    B5:
+        return;
+
+    B6:
+        UnresolvedCall();
+    }
+
     public override void Initialize()
     {
         TailCall(CP.Realtime.Group.Initialize);
@@ -353,12 +373,14 @@ class LiveGroupBase
         if (x0 == 0) goto B7;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         System.String.IsNullOrEmpty(/* … */);
+        if (w0 == 0) goto B10;
         CallIndirect(x9);
-        if (w21 == 0) goto B6;
+        SuperVirtualLive.LiveGroupBase.GetMatchingCondition(/* … */);
         CP.Realtime.Group.MatchingJoinOrCreate(/* … */);
         return;
 
-    B6:
+    B10:
+        CallIndirect(x9);
         CP.Realtime.Group.DirectJoin(/* … */);
         return;
 
@@ -437,7 +459,9 @@ class LiveGroupBase
     private void MatchingJoin()
     {
         CallIndirect(x9);
-        TailCall(CP.Realtime.Group.MatchingJoinOrCreate);
+        SuperVirtualLive.LiveGroupBase.GetMatchingCondition(/* … */);
+        CP.Realtime.Group.MatchingJoinOrCreate(/* … */);
+        return;
     }
 
     protected override void OnFindGroupId(string[] groupIds)
@@ -574,6 +598,8 @@ class LiveGroupBase
         if ((w21 & (1UL << 0)) == 0) goto B3;
         CallIndirect(x9);
         UnresolvedCall();
+        UnresolvedCall();
+        SuperVirtualLive.LiveGroupBase.GetMatchingCondition(/* … */);
         CP.Realtime.Group.RegisterChannel(/* … */);
         CP.Realtime.Group.InvokeJoinGroup(/* … */);
         return;

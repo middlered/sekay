@@ -10,7 +10,7 @@ class AreaExpUnitCell
 
     private IEnumerator AbsoluteExpCore(Action onFinished)
     {
-        // Generated implementations: 8, 2048 bytes total.
+        // Generated implementations: 8, 1956 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -42,14 +42,18 @@ class AreaExpUnitCell
     private IEnumerator AnimateGauge()
     {
         // Generated implementations: 6, 648 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaExpUnitCell.<AnimateGauge>d__23>(/* … */);
+        if (x20 == 0) goto B8;
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     private void ClearElements()
@@ -172,12 +176,13 @@ class AreaExpUnitCell
         return;
 
     B3:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaExpUnitCell.<AnimateGauge>d__23>(/* … */);
+        if (x21 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -188,12 +193,13 @@ class AreaExpUnitCell
 
     public void Play(Action onFinished)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaExpUnitCell.<PlayCore>d__19>(/* … */);
+        if (x22 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         if (x19 == 0) goto B5;
@@ -206,15 +212,19 @@ class AreaExpUnitCell
     private IEnumerator PlayCore(Action onFinished)
     {
         // Generated implementations: 7, 1216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<AreaExpUnitCell.<PlayCore>d__19>(/* … */);
+        if (x21 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     public void Setup(AreaExpUnitCell.ViewData viewData)

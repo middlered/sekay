@@ -5,14 +5,14 @@ class VirtualLiveBootData
 {
     public VirtualLiveBootData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
-        CallConstructor<BootDataBase>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnityEngine.Resources.Load<object>(/* … */);
         TailCall(Unresolved);
     }
@@ -1281,7 +1281,7 @@ class VirtualLiveBootData
 
     private List<string> GetPreDownloadAssetBundleNameList()
     {
-        // Generated implementations: 10, 1860 bytes total.
+        // Generated implementations: 10, 1980 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

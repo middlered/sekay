@@ -24,6 +24,7 @@ class CameraNodeBase
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -71,6 +72,9 @@ class CameraNodeBase
         UnresolvedCall();
         // cmp w8, #0xe
         if (ArmCondition.LS) goto B19;
+        UnresolvedCall();
+        // tst w8, #0xfffffff0
+        if (ArmCondition.EQ) goto B19;
         UnresolvedCall();
         System.Array.AsReadOnly<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(Unresolved);

@@ -71,6 +71,44 @@ class MasterMysekaiCharacterTalk
         UnresolvedCall();
     }
 
+    private bool DecideIsCommonSomeCharacterTalk()
+    {
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = ApiData.MasterMysekaiCharacterTalk.IsFixtureActionTalk;
+        if ((w0 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        MasterDataManager.GetMysekaiGameCharacterUnitGroup(/* … */);
+        if (x0 == 0) goto B11;
+        _ = ApiData.MasterMysekaiGameCharacterUnitGroup.None0GameCharacterUnitIds;
+        if (x0 == 0) goto B12;
+        // cmp w8, #3
+        if (ArmCondition.HI) goto B11;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        MasterDataManager.GetAllMysekaiTalkSomeCharacterTimeline(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        TailCall(System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>);
+
+    B11:
+        return Result();
+
+    B12:
+        UnresolvedCall();
+    }
+
     public bool ExistsCharacter(int character2DId)
     {
         if (x20 != 0) goto B2;
@@ -629,6 +667,45 @@ class MasterMysekaiCharacterTalk
 
     B40:
         UnresolvedCall();
+    }
+
+    public bool get_IsCommonSomeCharacterTalk()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+
+    B3:
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        ApiData.MasterMysekaiCharacterTalk.DecideIsCommonSomeCharacterTalk(/* … */);
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B8:
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        return Result();
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B10:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        goto B4;
     }
 
     public bool get_IsFixtureActionTalk()

@@ -130,7 +130,7 @@ class ScreenLayerCustomProfileSelectTemplateLayout
 
     B27:
         if (x8 == 0) goto B74;
-        // cmp w27, w8
+        // cmp w26, w8
         if (ArmCondition.GE) goto B40;
         if (x23 == 0) goto B74;
         _ = UnityEngine.Component.transform;
@@ -170,11 +170,11 @@ class ScreenLayerCustomProfileSelectTemplateLayout
         UnresolvedCall();
         if (x0 == 0) goto B74;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B74;
-        if (x8 == 0) goto B74;
+        if (x0 == 0) goto B74;
+        _ = CustomProfile.TemplateLayoutButton.OnSelected;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x23 == 0) goto B74;
+        if (x24 == 0) goto B74;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x22 != 0) goto B42;
 

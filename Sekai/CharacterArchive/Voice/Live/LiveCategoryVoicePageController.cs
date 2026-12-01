@@ -19,38 +19,22 @@ class LiveCategoryVoicePageController
 
     private CharacterArchiveVoicePlayDialogViewData CreateVoicePlayDialogViewData(VoicePageLiveCellViewData viewData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
-        if (x20 == 0) goto B9;
-        _ = CharacterArchive.Voice.Live.VoicePageLiveCellViewData.IsPairVoice;
+    B27:
+        if (x19 == 0) goto B9;
+        System.String.IsNullOrEmpty(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogVoiceConfiguration>(/* … */);
+        if ((w22 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w21 & (1UL << 0)) == 0) goto B19;
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B9;
-        UnresolvedCall();
-        goto B23;
+        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogVoiceConfiguration>(/* … */);
 
-    B19:
+    B30:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B9;
-        UnresolvedCall();
-
-    B23:
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Voice.CharacterArchiveVoicePlayDialogViewData>(/* … */);
         return Result();
 
     B9:
@@ -213,7 +197,7 @@ class LiveCategoryVoicePageController
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B26;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
-        if (x23 == 0) goto B26;
+        if (x22 == 0) goto B26;
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
@@ -222,7 +206,7 @@ class LiveCategoryVoicePageController
         if (x0 == 0) goto B26;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B26;
-        if (x25 == 0) goto B26;
+        if (x23 == 0) goto B26;
         if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
@@ -243,9 +227,7 @@ class LiveCategoryVoicePageController
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B26;
-        UnresolvedCall();
-        UnresolvedCall();
-        CharacterArchive.CharacterArchiveVoiceLiveCategoryFilterDialog.InitializeComponent(/* … */);
+        CharacterArchive.CharacterArchiveVoiceLiveCategoryFilterDialog.Setup(/* … */);
         return;
 
     B26:

@@ -335,9 +335,9 @@ class DialogUtility
         return Result();
     }
 
-    public static UniTask ShowGetResourceScrollDialogAsync(UserResource[] userResources, string mainText, CancellationToken ct)
+    public static UniTask ShowGetResourceScrollDialogAsync(UserResource[] userResources, string mainText, HashSet<int> cautionMusicVocalIds, string cautionText, CancellationToken ct)
     {
-        // Async MoveNext: 1888 bytes, 104 blocks, 42 conditional branches.
+        // Async MoveNext: 1892 bytes, 104 blocks, 42 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Common1ButtonDialog.SetMessageBodyText x1
         // Async call: Sekai.PresentRewardDialog.Setup x1
@@ -346,11 +346,13 @@ class DialogUtility
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 1920 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 1924 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B2:
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

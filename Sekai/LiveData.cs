@@ -248,8 +248,11 @@ class LiveData
 
     public override void Setup()
     {
-        // Generated implementations: 2, 272 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 40 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B101;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -281,7 +284,9 @@ class LiveData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B101:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<Core.VirtualLive.StageModelData>(/* … */);
         UnresolvedCall();
@@ -291,26 +296,28 @@ class LiveData
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B70;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x20 == 0) goto B70;
+        if (x21 == 0) goto B70;
         MasterDataManager.GetMasterMusicVocal(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B72;
+        if (x8 != 0) goto B103;
         if (x8 == 0) goto B70;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         UnresolvedCall();
         System.String.Format(/* … */);
         BaseVirtualLiveData.LogError(/* … */);
 
-    B72:
+    B103:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B70;
+        if (x21 == 0) goto B70;
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B80;
-        if (w9 != 0) goto B75;
+        if (w9 != 0) goto B106;
+        UnresolvedCall();
 
-    B74:
+    B106:
+        VirtualLiveUtility.GetMusicVideoDataId(/* … */);
+        if (w9 != 0) goto B75;
         UnresolvedCall();
 
     B75:
@@ -334,11 +341,7 @@ class LiveData
 
     B18:
         if (x8 == 0) goto B70;
-        goto B26;
-
-    B80:
-        if (w9 != 0) goto B75;
-        goto B74;
+        goto B107;
 
     B81:
         UnresolvedCall();
@@ -357,15 +360,18 @@ class LiveData
 
     B25:
 
-    B26:
+    B107:
+        System.Int32.ToString(/* … */);
+        if (x20 == 0) goto B70;
+        UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B70;
-        if (w8 != 0) goto B85;
+        if (w9 != 0) goto B111;
         UnresolvedCall();
 
-    B85:
+    B111:
         AssetBundleNames.GetVirtualLiveTimelinelName(/* … */);
-        if (x21 == 0) goto B70;
+        if (x22 == 0) goto B70;
         AssetBundleManager.ExistsBundleFile(/* … */);
         if (w0 == 0) goto B38;
         if (w8 != 0) goto B33;
@@ -377,12 +383,12 @@ class LiveData
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B70;
-        if (w8 != 0) goto B87;
+        if (w9 != 0) goto B114;
         UnresolvedCall();
 
-    B87:
+    B114:
         AssetBundleNames.GetVirtualLiveTimelinelName(/* … */);
-        if (x21 == 0) goto B70;
+        if (x20 == 0) goto B70;
         UnresolvedCall();
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         goto B94;
@@ -447,22 +453,22 @@ class LiveData
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B70;
-        if (w8 != 0) goto B63;
+        if (w8 != 0) goto B116;
         UnresolvedCall();
 
-    B63:
+    B116:
         AssetBundleNames.GetVirtualLiveAddonSettingsBundleName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B70;
         AssetBundleManager.ExistsBundleFile(/* … */);
-        if (w0 == 0) goto B98;
+        if (w0 == 0) goto B117;
         if (w8 != 0) goto B97;
         UnresolvedCall();
 
     B97:
         AssetBundleUtility.LoadAsset<object>(/* … */);
 
-    B98:
+    B117:
         UnresolvedCall();
         return;
 

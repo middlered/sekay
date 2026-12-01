@@ -100,9 +100,7 @@ class FloorGridController
 
     B7:
         if (x0 == 0) goto B16;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B16;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.Mysekai.HUD.FloorTileGridController.SetHide);
 
     B10:
         UnresolvedCall();
@@ -149,9 +147,7 @@ class FloorGridController
 
     B7:
         if (x0 == 0) goto B16;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B16;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.Mysekai.HUD.FloorTileGridController.SetShow);
 
     B10:
         UnresolvedCall();

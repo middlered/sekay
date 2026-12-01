@@ -129,7 +129,6 @@ class NotePreviewPool
     B13:
         if (x20 == 0) goto B18;
         MusicScoreMaker.Ingame.Views.NotePreview.Setup(/* … */);
-        MusicScoreMaker.Ingame.Views.NotePreview.SetNoteScaleMultiplier(/* … */);
         return Result();
 
     B15:
@@ -211,7 +210,9 @@ class NotePreviewPool
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
         if (x21 == 0) goto B45;
-        MusicScoreMaker.Ingame.Views.NotePreview.Dispose(/* … */);
+        if (x0 == 0) goto B45;
+        MusicScoreMaker.Ingame.Input.ToolInputHandler.RemoveAllListeners(/* … */);
+        MusicScoreMaker.Ingame.Views.NotePreview.DestroyMaterials(/* … */);
         _ = UnityEngine.Component.gameObject;
         CP.GameObjectUtility.Destroy(/* … */);
         goto B12;
@@ -247,7 +248,9 @@ class NotePreviewPool
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B26;
         if (x21 == 0) goto B46;
-        MusicScoreMaker.Ingame.Views.NotePreview.Dispose(/* … */);
+        if (x0 == 0) goto B46;
+        MusicScoreMaker.Ingame.Input.ToolInputHandler.RemoveAllListeners(/* … */);
+        MusicScoreMaker.Ingame.Views.NotePreview.DestroyMaterials(/* … */);
         _ = UnityEngine.Component.gameObject;
         CP.GameObjectUtility.Destroy(/* … */);
         goto B26;
@@ -288,10 +291,10 @@ class NotePreviewPool
         goto B64;
         goto B60;
         goto B60;
-        goto B64;
-        goto B64;
         goto B60;
         goto B60;
+        goto B64;
+        goto B64;
         goto B64;
         goto B64;
         goto B60;
@@ -343,7 +346,7 @@ class NotePreviewPool
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
 
-    B14:
+    B17:
         return;
 
     B4:
@@ -353,14 +356,13 @@ class NotePreviewPool
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if ((w0 & (1UL << 0)) != 0) goto B17;
 
     B6:
         if (x0 == 0) goto B9;
         _ = UnityEngine.RectTransform.rect;
         if (x0 == 0) goto B9;
         _ = UnityEngine.Transform.position;
-        CallConstructor<MusicScoreMaker.Ingame.Views.ParentRectContext>(/* … */);
         return;
 
     B9:
@@ -628,7 +630,6 @@ class NotePreviewPool
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B5;
         if (x20 == 0) goto B30;
-        MusicScoreMaker.Ingame.Views.NotePreview.SetNoteScaleMultiplier(/* … */);
         goto B5;
 
     B16:
@@ -658,8 +659,7 @@ class NotePreviewPool
     B25:
         if (x0 == 0) goto B29;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B29;
-        MusicScoreMaker.Ingame.Views.NotePreview.SetNoteScaleMultiplier(/* … */);
+        if (x8 == 0) goto B29;
         goto B19;
 
     B28:
@@ -670,7 +670,6 @@ class NotePreviewPool
 
     B30:
         UnresolvedCall();
-        goto B35;
         goto B35;
         goto B35;
         goto B35;
@@ -752,10 +751,10 @@ class NotePreviewPool
         goto B13;
 
     B8:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B24:
+    B26:
         MusicScoreMaker.Ingame.Utilities.MusicScoreMakerUtility.GetCurrentMusicScoreScale(/* … */);
         goto B14;
 
@@ -791,7 +790,7 @@ class NotePreviewPool
 
     private void UpdateSiblingIndices()
     {
-        // Generated implementations: 1, 176 bytes total.
+        // Generated implementations: 1, 208 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -846,8 +845,8 @@ class NotePreviewPool
         UnresolvedCall();
         UnresolvedCall();
         if (x20 == 0) goto B76;
-        _ = MusicScoreMaker.Ingame.Views.NotePreview.IsUsing;
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        // cmp w8, w25
+        if (ArmCondition.EQ) goto B10;
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B77;
         _ = UnityEngine.Transform.position;
@@ -895,11 +894,11 @@ class NotePreviewPool
     B35:
         // cmp w20, #1
         if (ArmCondition.GE) goto B38;
-        goto B104;
+        goto B124;
 
     B37:
         // cmp w20, #1
-        if (ArmCondition.LT) goto B104;
+        if (ArmCondition.LT) goto B124;
 
     B38:
 
@@ -911,37 +910,15 @@ class NotePreviewPool
         // cmp w20, w21
         if (ArmCondition.NE) goto B39;
 
-    B104:
-        if (w8 == 0) goto B109;
-        if ((w8 & (1UL << 0)) == 0) goto B110;
-
-    B106:
-        if (w8 == 0) goto B111;
-
-    B107:
-        if (x8 != 0) goto B112;
-        goto B120;
-
-    B109:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B106;
-
-    B110:
-        UnresolvedCall();
-        if (w8 != 0) goto B107;
-
-    B111:
-        UnresolvedCall();
-        if (x8 == 0) goto B120;
-
-    B112:
-        if ((w8 & (1UL << 0)) == 0) goto B117;
+    B124:
+        if (w8 == 0) goto B129;
+        _ = MusicScoreMaker.Ingame.Utilities.MusicScoreMakerSettingsManager.DrawSmallerTickToBack;
         // cmp w20, #1
+        if ((w0 & (1UL << 0)) == 0) goto B130;
+
+    B126:
         if (ArmCondition.LT) goto B75;
         goto B55;
-
-    B114:
-        UnityEngine.Transform.SetSiblingIndex(/* … */);
 
     B54:
         // cmp w20, w22
@@ -960,16 +937,19 @@ class NotePreviewPool
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B120;
         _ = UnityEngine.Component.transform;
-        if (x0 != 0) goto B114;
-        goto B120;
+        if (x0 == 0) goto B120;
+        UnityEngine.Transform.SetSiblingIndex(/* … */);
+        goto B54;
 
-    B117:
+    B129:
+        UnresolvedCall();
+        _ = MusicScoreMaker.Ingame.Utilities.MusicScoreMakerSettingsManager.DrawSmallerTickToBack;
         // cmp w20, #1
+        if ((w0 & (1UL << 0)) != 0) goto B126;
+
+    B130:
         if (ArmCondition.MI) goto B75;
         goto B67;
-
-    B118:
-        UnityEngine.Transform.SetSiblingIndex(/* … */);
 
     B66:
         // cmp w20, #0
@@ -988,13 +968,15 @@ class NotePreviewPool
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B120;
         _ = UnityEngine.Component.transform;
-        if (x0 != 0) goto B118;
-
-    B120:
-        UnresolvedCall();
+        if (x0 == 0) goto B120;
+        UnityEngine.Transform.SetSiblingIndex(/* … */);
+        goto B66;
 
     B75:
         return;
+
+    B120:
+        UnresolvedCall();
 
     B76:
         UnresolvedCall();
@@ -1008,7 +990,6 @@ class NotePreviewPool
         UnresolvedCall();
 
     B79:
-        goto B87;
         goto B87;
         goto B87;
         goto B87;
@@ -1058,19 +1039,19 @@ class NotePreviewPool
         if ((w9 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B31;
+        goto B39;
 
     B9:
-        if ((w9 & (1UL << 0)) != 0) goto B31;
+        if ((w9 & (1UL << 0)) != 0) goto B39;
 
     B10:
         UnresolvedCall();
 
-    B31:
+    B39:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B15;
-        _ = MusicScoreMaker.Ingame.Views.NotePreview.IsUsing;
+        if (x8 == 0) goto B15;
+        // cmp w8, w24
         goto B5;
 
     B13:
@@ -1084,20 +1065,19 @@ class NotePreviewPool
 
     B16:
         UnresolvedCall();
-        goto B34;
-        goto B34;
-        goto B34;
+        goto B41;
+        goto B41;
 
-    B34:
+    B41:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B37;
+        if (ArmCondition.NE) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
 
-    B37:
+    B44:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

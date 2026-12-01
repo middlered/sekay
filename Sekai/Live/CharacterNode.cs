@@ -286,10 +286,10 @@ class CharacterNode
         UnresolvedCall();
 
     B33:
-        if (w8 != 0) goto B230;
+        if (w8 != 0) goto B242;
         UnresolvedCall();
 
-    B230:
+    B242:
         Live.ModelUtility.CreateCharacterModel(/* … */);
         if (x0 == 0) goto B125;
         _ = UnityEngine.Component.gameObject;
@@ -381,6 +381,10 @@ class CharacterNode
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);
         Core.Setup3DUtility.TimelineTrackNames.GetHeelOffsetOffTrackName(/* … */);
+        if (x19 == 0) goto B125;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        CallIndirect(x9);
+        Core.Setup3DUtility.TimelineTrackNames.GetHeightOverrideTrackName(/* … */);
         if (x19 == 0) goto B125;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         CallIndirect(x9);

@@ -2773,6 +2773,29 @@ class ModelUtility
         UnresolvedCall();
     }
 
+    public static void UnloadStreamingLiveMusicItemModel(int musicItemId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        System.Int32.ToString(/* … */);
+        if (w9 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        AssetBundleNames.GetStreamingLiveMusicItemModelNameRaw(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B6;
+        AssetManager.Dispose(/* … */);
+        return;
+
+    B6:
+        UnresolvedCall();
+    }
+
     private static CharacterModel UpdateCharacterModel(int characterId, CharacterModel characterModel, CharacterModelPartsGroup partsGroup, MasterGameCharacterUnit gameCharacterUnit, string accessoryPart, float height, Transform parent, bool combineMesh = true, CharacterLightData lightData)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

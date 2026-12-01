@@ -253,12 +253,13 @@ class MysekaiBlueprint3DPreview
 
     public UniTask<Texture2D> CreateTextureAsync(MasterMysekaiBlueprint masterMysekaiBlueprint, int colorId, bool isNeedRotator, CancellationToken ct)
     {
-        // Async MoveNext: 1924 bytes, 97 blocks, 34 conditional branches.
+        // Async MoveNext: 1796 bytes, 95 blocks, 33 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask x1
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
+        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.<WaitEndOfFrame>d__78..ctor x1
         // Async call: Sekai.Mysekai.Object3DPreview.CreateTextureAsync x1
-        // Generated implementations: 2, 2016 bytes total.
+        // Generated implementations: 2, 1888 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1406,28 +1407,23 @@ class MysekaiBlueprint3DPreview
         return Result();
     }
 
-    public UniTask SetupAsync(MasterMysekaiBlueprint masterMysekaiBlueprint, int colorId, bool isNeedRotator = true)
+    public UniTask SetupAsync(MasterMysekaiBlueprint masterMysekaiBlueprint, int colorId, bool isNeedRotator = true, MasterMysekaiBlueprintTerm term)
     {
-        // Async MoveNext: 3596 bytes, 233 blocks, 96 conditional branches.
-        // Async call: CP.GameObjectUtility.IsNull<object> x2
+        // Async MoveNext: 3784 bytes, 228 blocks, 92 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ApiData.MasterMysekaiBlueprint.get_MysekaiCraftType x1
-        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetFixtureAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetMinLength x1
-        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetShader x1
-        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetToolAsync x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.SetupFixtureColorData x1
         // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.WaitLoading x1
-        // Async call: Sekai.Mysekai.MysekaiBlueprint3DPreview.LoadTarget..ctor x2
-        // Async call: Sekai.UIPartsLoadingCircle.set_Enable x1
+        // Async call: Sekai.Mysekai.Object3DPreview.HidePreviewImage x1
+        // Async call: Sekai.Mysekai.Object3DPreview.ShowLoadingCircle x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.GameObject.SetActive x1
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B4:
+    B6:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1438,7 +1434,7 @@ class MysekaiBlueprint3DPreview
 
     public UniTask SetupAsync(MasterMysekaiFixture fixture, int colorId, bool isNeedRotator = true)
     {
-        // Async MoveNext: 2388 bytes, 150 blocks, 60 conditional branches.
+        // Async MoveNext: 2392 bytes, 150 blocks, 60 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x2
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
@@ -1654,14 +1650,14 @@ class MysekaiBlueprint3DPreview
         return;
     }
 
-    private void SetupFixtureColorData(MasterMysekaiBlueprint selectedBlueprint)
+    private void SetupFixtureColorData(MasterMysekaiBlueprint selectedBlueprint, MasterMysekaiBlueprintTerm term)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B12;
+        if (x21 == 0) goto B12;
         if (w8 == 0) goto B6;
         Mysekai.MysekaiFixtureUtility.IsCustomFixture(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
@@ -1692,7 +1688,7 @@ class MysekaiBlueprint3DPreview
         UnresolvedCall();
     }
 
-    private void SetupFixtureColorData(MasterMysekaiFixture master)
+    private void SetupFixtureColorData(MasterMysekaiFixture master, MasterMysekaiBlueprintTerm term)
     {
         if (x1 == 0) goto B2;
         Mysekai.FixtureColorDataCollectionFactory.CreateByResourceName(/* … */);

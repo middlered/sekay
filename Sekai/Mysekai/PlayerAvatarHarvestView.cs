@@ -17,6 +17,72 @@ class PlayerAvatarHarvestView
         TailCall(Unresolved);
     }
 
+    private GameObject CreateBulkHarvestModel()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        AssetBundleUtility.LoadAsset<object>(/* … */);
+        if (w8 == 0) goto B14;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B15;
+
+    B6:
+        if (x8 == 0) goto B17;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+
+    B8:
+        if (w8 == 0) goto B19;
+
+    B9:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B6;
+
+    B15:
+        if (x8 == 0) goto B20;
+        TailCall(CP.GameObjectUtility.Instantiate);
+
+    B17:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B18:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B19:
+        UnresolvedCall();
+        goto B9;
+
+    B20:
+        UnresolvedCall();
+    }
+
     private GameObject CreateToolModel(ToolDataModel toolDataModel, Transform parent)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -87,6 +153,24 @@ class PlayerAvatarHarvestView
         goto B15;
 
     B24:
+        UnresolvedCall();
+    }
+
+    public void HideBulkHarvestToolModel()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return;
+
+    B4:
+        if (x0 == 0) goto B6;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B6:
         UnresolvedCall();
     }
 
@@ -537,6 +621,32 @@ class PlayerAvatarHarvestView
         UnresolvedCall();
     }
 
+    public void ShowBulkHarvestToolModel()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if (w0 != 0) goto B5;
+
+    B2:
+        if (x0 == 0) goto B6;
+
+    B3:
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B4:
+        UnresolvedCall();
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if (w0 == 0) goto B2;
+
+    B5:
+        Mysekai.PlayerAvatarHarvestView.CreateBulkHarvestModel(/* … */);
+        UnresolvedCall();
+        if (x0 != 0) goto B3;
+
+    B6:
+        UnresolvedCall();
+    }
+
     public void ShowToolModel(ToolDataModel toolDataModel, MysekaiSiteHarvestFixtureType mysekaiSiteHarvestFixtureType)
     {
         if (x1 == 0) goto B8;
@@ -579,6 +689,11 @@ class PlayerAvatarHarvestView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        return Result();
+    }
+
+    public GameObject get_BulkHarvestModelObject()
+    {
         return Result();
     }
 

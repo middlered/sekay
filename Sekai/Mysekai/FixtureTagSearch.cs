@@ -127,7 +127,7 @@ class FixtureTagSearch
         UnresolvedCall();
     }
 
-    private void Refresh()
+    private void Refresh(bool resetScrollPosition = false)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -315,7 +315,7 @@ class FixtureTagSearch
         UnresolvedCall();
     }
 
-    private void RefreshTagListView()
+    private void RefreshTagListView(bool resetScrollPosition)
     {
         if (x0 == 0) goto B3;
         Mysekai.HashTagList.RefreshListView(/* … */);
@@ -326,7 +326,7 @@ class FixtureTagSearch
         UnresolvedCall();
     }
 
-    public void RefreshView()
+    public void RefreshView(bool resetScrollPosition = false)
     {
         Mysekai.FixtureTagSearch.RefreshFilterView(/* … */);
         if (x0 == 0) goto B3;

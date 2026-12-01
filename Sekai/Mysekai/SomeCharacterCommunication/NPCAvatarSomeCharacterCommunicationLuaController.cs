@@ -189,6 +189,7 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     B16:
         Mysekai.SomeCharacterCommunication.NPCAvatarSomeCharacterCommunicationLuaController.FindNPCCharacter(/* … */);
         if (x0 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         Mysekai.NPCAvatarPresenter.ChangeEyePattern(/* … */);
         return;
 
@@ -244,6 +245,7 @@ class NPCAvatarSomeCharacterCommunicationLuaController
     B16:
         Mysekai.SomeCharacterCommunication.NPCAvatarSomeCharacterCommunicationLuaController.FindNPCCharacter(/* … */);
         if (x0 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         Mysekai.NPCAvatarPresenter.ChangeLipSyncPattern(/* … */);
         return;
 
@@ -391,32 +393,78 @@ class NPCAvatarSomeCharacterCommunicationLuaController
 
     public static void DisposeEnv()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        if (w8 == 0) goto B16;
 
-    B2:
-        if (x8 == 0) goto B4;
+    B12:
+        if (x8 != 0) goto B17;
 
-    B3:
-        XLua.LuaEnv.Dispose(/* … */);
+    B13:
+        if (w8 == 0) goto B21;
 
-    B4:
-        if (w8 != 0) goto B10;
-        UnresolvedCall();
-
-    B10:
+    B14:
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
 
-    B7:
+    B15:
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B12;
 
-    B8:
+    B16:
         UnresolvedCall();
-        if (x8 != 0) goto B3;
-        goto B4;
+        if (x8 == 0) goto B13;
+
+    B17:
+        if (w9 != 0) goto B19;
+        UnresolvedCall();
+        if (x8 == 0) goto B22;
+
+    B19:
+        XLua.LuaEnv.Dispose(/* … */);
+        if (w8 != 0) goto B20;
+
+    B5:
+        UnresolvedCall();
+
+    B20:
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B21:
+        UnresolvedCall();
+        goto B14;
+
+    B22:
+        UnresolvedCall();
+        goto B28;
+        goto B23;
+
+    B23:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B29;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B27;
+        UnresolvedCall();
+        if (w8 != 0) goto B20;
+        goto B5;
+
+    B27:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B28:
+        UnresolvedCall();
+
+    B29:
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     private static NPCAvatarPresenter FindNPCCharacter(long characterUnitId)
@@ -831,18 +879,24 @@ class NPCAvatarSomeCharacterCommunicationLuaController
 
     private UniTask Play(int id)
     {
-        // Async MoveNext: 1636 bytes, 80 blocks, 30 conditional branches.
+        // Async MoveNext: 3384 bytes, 184 blocks, 67 conditional branches.
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask x1
-        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
-        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x3
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
+        // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.Preserve x2
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
+        // Async call: System.Threading.CancellationTokenSource.Cancel x1
+        // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x4
         // Async call: XLua.LuaTable.Get<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 3, 1664 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 4, 3544 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -850,9 +904,9 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         return Result();
     }
 
-    public UniTask SetUpAndPlayAsync(int characterUnitId, CancellationToken ct, Action onCompleted)
+    public UniTask SetUpAndPlayAsync(int characterUnitId, Action onCompleted)
     {
-        // Async MoveNext: 2136 bytes, 133 blocks, 52 conditional branches.
+        // Async MoveNext: 2140 bytes, 133 blocks, 52 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiCharacterTalkTogetherCommunication x1
@@ -863,7 +917,7 @@ class NPCAvatarSomeCharacterCommunicationLuaController
         // Async call: System.String.Format x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
-        // Generated implementations: 2, 2148 bytes total.
+        // Generated implementations: 2, 2152 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

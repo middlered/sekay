@@ -272,15 +272,15 @@ class ScreenLayerHome
 
     public void ChangeAreaAndFocusShop(MenuScreenType screenType, int areaId, int shopId = 0, object commonValue, bool open = false)
     {
-        // Generated implementations: 2, 428 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 2, 316 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass174_0>(/* … */);
         if (x20 == 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -309,12 +309,12 @@ class ScreenLayerHome
     private IEnumerator ChangeScreen(MenuScreenType targetScreenType, object commonValue)
     {
         // Generated implementations: 6, 1200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B6:
+    B9:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<ChangeScreen>d__170>(/* … */);
+        CallConstructor<ScreenLayerHome.<ChangeScreen>d__176>(/* … */);
         if (x22 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -752,23 +752,16 @@ class ScreenLayerHome
 
     private UniTask CheckObtainMaterialAutoExchangeMusicVocal()
     {
-        // Async MoveNext: 4288 bytes, 252 blocks, 98 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.DialogUtility.ShowGetResourceDialogAsync x1
+        // Async MoveNext: 2328 bytes, 133 blocks, 52 conditional branches.
         // Async call: Sekai.DialogUtility.ShowGetResourceScrollDialogAsync x2
-        // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x2
-        // Async call: Sekai.MasterDataManager.GetMasterMaterial x1
-        // Async call: Sekai.WordingManager.Get x2
-        // Async call: Sekai.WordingManager.GetFormat x1
-        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x7
+        // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.ScreenLayerHome.CreateAutoExchangeVocalDisplayResources x1
+        // Async call: Sekai.WordingManager.Get x3
+        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType> x1
-        // Async call: System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x2
-        // Async call: System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
-        // Async call: System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
-        // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x2
-        // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x2
-        // Generated implementations: 9, 4808 bytes total.
+        // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
+        // Generated implementations: 4, 2480 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -808,7 +801,7 @@ class ScreenLayerHome
     private void CheckUnreadStory()
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -818,9 +811,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass139_0>(/* … */);
         System.Enum.ToString(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
@@ -838,6 +831,417 @@ class ScreenLayerHome
         return;
 
     B7:
+        UnresolvedCall();
+    }
+
+    private static UserResource[] CreateAutoExchangeVocalDisplayResources(UserObtainedMaterialAutoExchangeMusicVocal[] exchanges, HashSet<int> alreadyOwnedMusicVocalIds, long receivedAt, out HashSet<int> duplicatedMusicVocalIds)
+    {
+        // Generated implementations: 16, 1560 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass106_0>(/* … */);
+        if (w8 == 0) goto B5;
+        if (x24 != 0) goto B9;
+        goto B6;
+
+    B5:
+        UnresolvedCall();
+        if (x24 != 0) goto B9;
+
+    B6:
+        if (w9 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B9:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B12;
+        if (x25 != 0) goto B16;
+        goto B13;
+
+    B12:
+        UnresolvedCall();
+        if (x25 != 0) goto B16;
+
+    B13:
+        if (w9 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B16:
+        System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B19;
+        if (x25 != 0) goto B23;
+        goto B20;
+
+    B19:
+        UnresolvedCall();
+        if (x25 != 0) goto B23;
+
+    B20:
+        if (w9 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B23:
+        System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        if (x25 != 0) goto B29;
+        if (w9 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B29:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B32;
+        if (x25 != 0) goto B36;
+        goto B33;
+
+    B32:
+        UnresolvedCall();
+        if (x25 != 0) goto B36;
+
+    B33:
+        if (w9 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B36:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        if (x26 != 0) goto B42;
+        if (w9 != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B42:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToHashSet<__Il2CppFullySharedGenericType>(/* … */);
+        if (x20 == 0) goto B128;
+        UnresolvedCall();
+        // cmp x8, #0
+        if (ArmCondition.LE) goto B73;
+        if (w8 == 0) goto B76;
+
+    B45:
+        if (x25 != 0) goto B49;
+        if (w9 != 0) goto B48;
+        UnresolvedCall();
+
+    B48:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B49:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.Distinct<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B77;
+        if (x26 == 0) goto B78;
+
+    B51:
+        if (w8 == 0) goto B81;
+
+    B52:
+        if (x27 != 0) goto B56;
+        if (w9 != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B56:
+        System.Linq.Enumerable.ToDictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x23 == 0) goto B128;
+        if (x21 == 0) goto B82;
+        // cmp w8, #1
+        if (x25 == 0) goto B114;
+        if (ArmCondition.LT) goto B83;
+        goto B62;
+
+    B61:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B83;
+
+    B62:
+        if (x8 == 0) goto B128;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x19 == 0) goto B128;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B61;
+        goto B67;
+
+    B66:
+        // cmp w28, w8
+        if (ArmCondition.GE) goto B61;
+
+    B67:
+        if (x23 == 0) goto B128;
+        if (w8 == 0) goto B71;
+        TimeUtility.IsPassedTime(/* … */);
+        if (w0 == 0) goto B66;
+        goto B72;
+
+    B71:
+        UnresolvedCall();
+        TimeUtility.IsPassedTime(/* … */);
+        if (w0 == 0) goto B66;
+
+    B72:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B66;
+
+    B73:
+        if (w8 != 0) goto B75;
+        UnresolvedCall();
+
+    B75:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (w8 != 0) goto B45;
+
+    B76:
+        UnresolvedCall();
+        goto B45;
+
+    B77:
+        UnresolvedCall();
+        if (x26 != 0) goto B51;
+
+    B78:
+        if (w9 != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (w8 != 0) goto B52;
+
+    B81:
+        UnresolvedCall();
+        goto B52;
+
+    B82:
+        // cmp w8, #1
+        if (ArmCondition.GE) goto B127;
+
+    B83:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B86;
+        if (x23 != 0) goto B90;
+        goto B87;
+
+    B86:
+        UnresolvedCall();
+        if (x23 != 0) goto B90;
+
+    B87:
+        if (w9 != 0) goto B89;
+        UnresolvedCall();
+
+    B89:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B90:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToHashSet<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (x1 == 0) goto B93;
+        if (x0 == 0) goto B128;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.UnionWith(/* … */);
+
+    B93:
+        if (x25 == 0) goto B128;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Keys;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B96;
+        UnresolvedCall();
+
+    B96:
+        if (x21 != 0) goto B100;
+        if (w9 != 0) goto B99;
+        UnresolvedCall();
+
+    B99:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B100:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.Concat<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B102;
+        UnresolvedCall();
+
+    B102:
+        if (x20 != 0) goto B106;
+        if (w9 != 0) goto B105;
+        UnresolvedCall();
+
+    B105:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B106:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B109;
+        if (x20 != 0) goto B113;
+        goto B110;
+
+    B109:
+        UnresolvedCall();
+        if (x20 != 0) goto B113;
+
+    B110:
+        if (w9 != 0) goto B112;
+        UnresolvedCall();
+
+    B112:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B113:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+
+    B114:
+        if (ArmCondition.LT) goto B83;
+        goto B117;
+
+    B116:
+        // cmp w19, w8
+        if (ArmCondition.GE) goto B83;
+
+    B117:
+        if (x8 == 0) goto B128;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x22 == 0) goto B128;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B116;
+
+    B121:
+        if (x8 == 0) goto B128;
+        if (w8 != 0) goto B124;
+        UnresolvedCall();
+
+    B124:
+        TimeUtility.IsPassedTime(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B128;
+        // cmp w24, w8
+        if (ArmCondition.LT) goto B121;
+        goto B116;
+
+    B127:
+
+    B128:
         UnresolvedCall();
     }
 
@@ -1462,7 +1866,7 @@ class ScreenLayerHome
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B9;
 
-    B16:
+    B17:
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
         if (w9 != 0) goto B14;
@@ -1479,7 +1883,7 @@ class ScreenLayerHome
     B8:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B16;
+        if (w0 != 0) goto B17;
 
     B9:
         return;
@@ -1548,8 +1952,6 @@ class ScreenLayerHome
         // Async call: Sekai.MaterialExchangeUtility.GetHasUserMaterialFrom x1
         // Async call: Sekai.MaterialExchangeUtility.SaveShowPreTimeLimit x1
         // Async call: Sekai.MaterialExchangeUtility.ShouldShowPreTimeLimit x1
-        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass172_0..ctor x1
-        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass172_1..ctor x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.TimeUtility.GetCurrentTime x1
@@ -1566,7 +1968,7 @@ class ScreenLayerHome
         // Async call: System.DateTime.op_Subtraction x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x2
+        // Async call: System.Object..ctor x4
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Format x1
         // Async call: System.TimeSpan.get_TotalHours x1
@@ -1666,6 +2068,46 @@ class ScreenLayerHome
         return Result();
 
     B14:
+        UnresolvedCall();
+    }
+
+    private static bool IsCautionTargetResource(UserResource resource, HashSet<int> duplicatedMusicVocalIds)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B7;
+        _ = UserResource.ResourceType;
+        // cmp w0, #5
+        if (ArmCondition.NE) goto B6;
+        if (x19 == 0) goto B7;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        return Result();
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+    }
+
+    private static bool IsDuplicatedAutoExchangeVocal(int appearanceCount, int musicVocalId, HashSet<int> obtainedMusicVocalIds)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w21, #1
+        if (ArmCondition.GT) goto B5;
+        if (x19 == 0) goto B6;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        return Result();
+
+    B5:
+        return Result();
+
+    B6:
         UnresolvedCall();
     }
 
@@ -2125,7 +2567,7 @@ class ScreenLayerHome
     private void OnClickPlayStoryButton(int lastOpenedSpecialStoryCellViewDataId, int specialStoryId, UniTaskCompletionSource<MasterSpecialStoryEpisode> uniTaskCompletionSource)
     {
         // Generated implementations: 3, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2138,9 +2580,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B29:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass181_0>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass187_0>(/* … */);
         if (x19 == 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
@@ -2793,12 +3235,12 @@ class ScreenLayerHome
 
     B2:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B8:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<ChangeScreen>d__170>(/* … */);
+        CallConstructor<ScreenLayerHome.<ChangeScreen>d__176>(/* … */);
         if (x22 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
@@ -2840,8 +3282,8 @@ class ScreenLayerHome
 
     private void PlayTopicDialog(List<MasterTopic> topicList, Action<bool> onFinish)
     {
-        // Generated implementations: 10, 500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B102;
+        // Generated implementations: 10, 516 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B131;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2893,9 +3335,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B102:
+    B131:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass112_0>(/* … */);
         if (x22 == 0) goto B101;
         UnresolvedCall();
         UnresolvedCall();
@@ -2981,7 +3423,7 @@ class ScreenLayerHome
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B50;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass112_1>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B101;
         MasterDataManager.GetMasterReleaseCondition(/* … */);
@@ -3004,7 +3446,7 @@ class ScreenLayerHome
         // cmp w0, #0x15
         if (ArmCondition.NE) goto B63;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass112_2>(/* … */);
         if (x28 == 0) goto B101;
         UnresolvedCall();
         UnresolvedCall();
@@ -3244,10 +3686,10 @@ class ScreenLayerHome
         if (x1 != 0) goto B65;
 
     B26:
-        if (w9 != 0) goto B64;
+        if (w9 != 0) goto B73;
         UnresolvedCall();
 
-    B64:
+    B73:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -3265,10 +3707,10 @@ class ScreenLayerHome
         if (x1 != 0) goto B68;
 
     B32:
-        if (w9 != 0) goto B67;
+        if (w9 != 0) goto B74;
         UnresolvedCall();
 
-    B67:
+    B74:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -3324,6 +3766,35 @@ class ScreenLayerHome
     B4:
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private UniTask ReceiveVirtualLiveTotalCheerPointSurplusReward()
+    {
+        // Async MoveNext: 2568 bytes, 123 blocks, 46 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x3
+        // Async call: Sekai.HomeUtility.GetUserHomeRefreshRequestAsync x1
+        // Async call: Sekai.UIUtility.ShowRewardDialog x1
+        // Async call: System.Action..ctor x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType> x1
+        // Async call: System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
+        // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
+        // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Generated implementations: 6, 2732 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3922,8 +4393,8 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHome.GetCompleteBonusMissions x1
         // Async call: Sekai.ScreenLayerHome.ShowBonusMissionSelectableRewardDialog x1
         // Async call: Sekai.ScreenLayerHome.ShowReceivedEventMissionRewardsSubWindowDialog x1
+        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass100_0..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 3, 1816 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
@@ -3991,7 +4462,7 @@ class ScreenLayerHome
     private void ShowEverydayPassAlert(Action<bool> onFinish)
     {
         // Generated implementations: 2, 272 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4000,9 +4471,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B31:
+    B32:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass177_0>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass183_0>(/* … */);
         if (x20 == 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
@@ -4141,7 +4612,7 @@ class ScreenLayerHome
 
     private UniTask ShowHomeContents()
     {
-        // Async MoveNext: 13648 bytes, 832 blocks, 321 conditional branches.
+        // Async MoveNext: 14184 bytes, 869 blocks, 336 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x7
         // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x1
@@ -4163,6 +4634,7 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHome.ExecuteAutoSelectPanelMission x1
         // Async call: Sekai.ScreenLayerHome.HideUICover x1
         // Async call: Sekai.ScreenLayerHome.HomeStartPostProcess x1
+        // Async call: Sekai.ScreenLayerHome.ReceiveVirtualLiveTotalCheerPointSurplusReward x1
         // Async call: Sekai.ScreenLayerHome.SetupMissionNoti x1
         // Async call: Sekai.ScreenLayerHome.ShowBonusMissionUnclaimedRewardDialogs x1
         // Async call: Sekai.ScreenLayerHome.ShowCanEntryOfflineEventDialog x1
@@ -4185,7 +4657,7 @@ class ScreenLayerHome
         // Async call: System.Object..ctor x2
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x2
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
-        // Generated implementations: 17, 14228 bytes total.
+        // Generated implementations: 17, 14764 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -4242,13 +4714,13 @@ class ScreenLayerHome
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.ScreenLayerHome.ShowLoginStory x1
         // Async call: Sekai.ScreenLayerHome.ShowUICover x1
-        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass143_0..ctor x1
         // Async call: Sekai.SoundManager.StopBGM x1
         // Async call: System.Action..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
-        // Generated implementations: 3, 2100 bytes total.
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 3, 2104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -4300,9 +4772,6 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHome.DisableAreaOperation x1
         // Async call: Sekai.ScreenLayerHome.EnableAreaOperation x1
         // Async call: Sekai.ScreenLayerHome.HideUICover x2
-        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass144_0..ctor x1
-        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass144_1..ctor x1
-        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass144_2..ctor x1
         // Async call: Sekai.ScreenLayerScenario.SetupScenario x1
         // Async call: Sekai.ScreenManager.AddScreen x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x2
@@ -4313,6 +4782,7 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenManager.get_Instance x8
         // Async call: System.Action..ctor x4
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x5
+        // Async call: System.Object..ctor x3
         // Async call: UnityEngine.Object.op_Inequality x2
         // Generated implementations: 12, 8432 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -4339,10 +4809,10 @@ class ScreenLayerHome
     {
         // Async MoveNext: 1260 bytes, 70 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass142_0..ctor x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Generated implementations: 4, 1292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -4379,7 +4849,7 @@ class ScreenLayerHome
     private NewsDialog ShowNewsDialog(int lastOpenedSpecialStoryCellViewDataId, UniTaskCompletionSource<MasterSpecialStoryEpisode> uniTaskCompletionSource)
     {
         // Generated implementations: 2, 256 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4388,9 +4858,9 @@ class ScreenLayerHome
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHome.<>c__DisplayClass182_0>(/* … */);
+        CallConstructor<ScreenLayerHome.<>c__DisplayClass188_0>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -4576,11 +5046,11 @@ class ScreenLayerHome
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.FriendInviteRewardDialog.Setup x1
         // Async call: Sekai.FriendUtility.ExecuteForApprovalStatus x1
-        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass100_0..ctor x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 2256 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
@@ -4732,7 +5202,6 @@ class ScreenLayerHome
         // Async call: Sekai.ScreenLayerHeader.ShowScreen x1
         // Async call: Sekai.ScreenLayerHome.DisableAreaOperation x1
         // Async call: Sekai.ScreenLayerHome.EnableAreaOperation x1
-        // Async call: Sekai.ScreenLayerHome.<>c__DisplayClass147_0..ctor x1
         // Async call: Sekai.ScreenLayerSerialCodeStampRally.WaitFinish x1
         // Async call: Sekai.ScreenLayerSerialCodeStampRallyBootData..ctor x1
         // Async call: Sekai.ScreenManager.AddScreen x1
@@ -4742,6 +5211,7 @@ class ScreenLayerHome
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Generated implementations: 7, 3596 bytes total.
@@ -5013,10 +5483,10 @@ class ScreenLayerHome
 
     B93:
         if (x20 != 0) goto B97;
-        if (w10 != 0) goto B96;
+        if (w10 != 0) goto B116;
         UnresolvedCall();
 
-    B96:
+    B116:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -5038,10 +5508,10 @@ class ScreenLayerHome
 
     B100:
         if (x1 != 0) goto B104;
-        if (w10 != 0) goto B103;
+        if (w10 != 0) goto B117;
         UnresolvedCall();
 
-    B103:
+    B117:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -5064,10 +5534,10 @@ class ScreenLayerHome
 
     B109:
         if (x1 != 0) goto B113;
-        if (w10 != 0) goto B112;
+        if (w10 != 0) goto B118;
         UnresolvedCall();
 
-    B112:
+    B118:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -5177,10 +5647,10 @@ class ScreenLayerHome
 
     B74:
         if (x20 != 0) goto B78;
-        if (w10 != 0) goto B77;
+        if (w10 != 0) goto B111;
         UnresolvedCall();
 
-    B77:
+    B111:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -5201,10 +5671,10 @@ class ScreenLayerHome
 
     B83:
         if (x20 != 0) goto B87;
-        if (w10 != 0) goto B86;
+        if (w10 != 0) goto B112;
         UnresolvedCall();
 
-    B86:
+    B112:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -5247,10 +5717,10 @@ class ScreenLayerHome
 
     B30:
         if (x21 != 0) goto B34;
-        if (w9 != 0) goto B33;
+        if (w9 != 0) goto B113;
         UnresolvedCall();
 
-    B33:
+    B113:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -5608,6 +6078,13 @@ class ScreenLayerHome
         UnresolvedCall();
         if (x8 == 0) goto B41;
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B41;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B41;
 
     B36:
         UnresolvedCall();

@@ -259,7 +259,7 @@ class MasterOfCeremonyManager
 
     public void SpawnCharacter(CharacterSpawnEvent spawnEvent, List<string> motionKeyList, List<string> facialKeyList, List<string> footMotionKeyList, float offset = 0)
     {
-        // Generated implementations: 1, 100 bytes total.
+        // Generated implementations: 1, 96 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1002,6 +1002,7 @@ class MasterOfCeremonyManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B64;
@@ -1106,6 +1107,17 @@ class MasterOfCeremonyManager
     B46:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
+    B93:
+        if (x20 == 0) goto B64;
+        UnresolvedCall();
+        if (w0 == 0) goto B97;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B47;
+        System.Array.Clear(/* … */);
+        goto B47;
+
+    B97:
+
     B47:
         if (x0 == 0) goto B64;
         CallIndirect(x9);
@@ -1167,7 +1179,7 @@ class MasterOfCeremonyManager
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B47;
+        if (x20 == 0) goto B93;
         UnresolvedCall();
 
     B91:

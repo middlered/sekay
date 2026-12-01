@@ -340,7 +340,7 @@ class EditContentState
         if (ArmCondition.HS) goto B110;
 
     B167:
-        goto B111;
+        goto B194;
 
     B4:
         if (x19 == 0) goto B127;
@@ -360,7 +360,7 @@ class EditContentState
         if (ArmCondition.HS) goto B112;
 
     B12:
-        goto B186;
+        goto B196;
 
     B168:
         if (x0 == 0) goto B127;
@@ -523,15 +523,18 @@ class EditContentState
     B110:
         // cmp x10, x9
 
-    B111:
+    B194:
         UnresolvedCall();
-        CallConstructor<CustomProfile.TextScaleCommand>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        if (x21 == 0) goto B127;
+        _ = CustomProfile.TextContentView.FontSize;
         goto B182;
 
     B112:
         // cmp x10, x9
 
-    B186:
+    B196:
         UnresolvedCall();
         CallConstructor<CustomProfile.TextScaleAndRotationCommand>(/* … */);
         CustomProfile.ScreenLayerCustomProfileCardEditor.ExecuteControlCommand(/* … */);
@@ -851,12 +854,12 @@ class EditContentState
         if (x0 == 0) goto B108;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B108;
-        if (w8 == 0) goto B115;
+        if (w9 == 0) goto B134;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B15;
         goto B17;
 
-    B115:
+    B134:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B17;
@@ -889,12 +892,8 @@ class EditContentState
         if (x8 == 0) goto B108;
         if (x0 == 0) goto B108;
         _ = CustomProfile.ProfileContentViewBase.IsSelectable;
-        if (x21 == 0) goto B108;
-        if (x0 == 0) goto B108;
-        // cmp w20, #0
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B108;
-        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
+        if (x20 == 0) goto B108;
+        CustomProfile.EditTargetUtilityButtonGroup.SetForceShowStatus(/* … */);
         UnresolvedCall();
         CallConstructor<FSM.StateMachine<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -972,13 +971,13 @@ class EditContentState
         if (ArmCondition.GE) goto B66;
         if (x0 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
-        if (x8 != 0) goto B120;
+        if (x8 != 0) goto B137;
         goto B108;
 
     B63:
         if (x0 == 0) goto B108;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
-        if (x8 != 0) goto B120;
+        if (x8 != 0) goto B137;
         goto B108;
 
     B66:
@@ -986,33 +985,33 @@ class EditContentState
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
         if (x8 == 0) goto B108;
 
-    B120:
-        if (x8 == 0) goto B108;
-        if (x8 == 0) goto B108;
+    B137:
+        if (x0 == 0) goto B108;
+        _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerUp;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B108;
+        if (x21 == 0) goto B108;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x8 == 0) goto B108;
-        if (x8 == 0) goto B108;
-        if (x8 == 0) goto B108;
+        if (x0 == 0) goto B108;
+        _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerDown;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B108;
+        if (x21 == 0) goto B108;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x8 == 0) goto B108;
-        if (x8 == 0) goto B108;
-        if (x8 == 0) goto B108;
+        if (x0 == 0) goto B108;
+        _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerFront;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B108;
+        if (x21 == 0) goto B108;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x8 == 0) goto B108;
-        if (x8 == 0) goto B108;
-        if (x8 == 0) goto B108;
+        if (x0 == 0) goto B108;
+        _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerBack;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B108;
+        if (x21 == 0) goto B108;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x8 == 0) goto B108;
         UnresolvedCall();
@@ -1038,23 +1037,23 @@ class EditContentState
         if (x0 == 0) goto B53;
         UnresolvedCall();
         if (x8 == 0) goto B53;
-        if (x8 == 0) goto B53;
-        if (x8 == 0) goto B53;
+        if (x0 == 0) goto B53;
+        _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerBack;
         if (x0 == 0) goto B53;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         if (x8 == 0) goto B53;
-        if (x8 == 0) goto B53;
-        if (x8 == 0) goto B53;
+        if (x0 == 0) goto B53;
+        _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerFront;
         if (x0 == 0) goto B53;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         if (x8 == 0) goto B53;
-        if (x8 == 0) goto B53;
-        if (x8 == 0) goto B53;
+        if (x0 == 0) goto B53;
+        _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerDown;
         if (x0 == 0) goto B53;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         if (x8 == 0) goto B53;
-        if (x8 == 0) goto B53;
-        if (x8 == 0) goto B53;
+        if (x0 == 0) goto B53;
+        _ = CustomProfile.EditTargetUtilityButtonGroup.OnSelectedLayerUp;
         if (x0 == 0) goto B53;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         if (x8 == 0) goto B53;
@@ -1444,8 +1443,7 @@ class EditContentState
         if (ArmCondition.LO) goto B16;
         // cmp x9, x8
         if (ArmCondition.NE) goto B16;
-        _ = CustomProfile.TextContentView.ActivateTextMesh;
-        if (x0 == 0) goto B16;
+        _ = CustomProfile.TextContentView.FontSize;
         return;
 
     B16:
@@ -2309,8 +2307,7 @@ class EditContentState
         if (ArmCondition.LO) goto B43;
         // cmp x9, x8
         if (ArmCondition.NE) goto B43;
-        _ = CustomProfile.TextContentView.ActivateTextMesh;
-        if (x0 == 0) goto B43;
+        _ = CustomProfile.TextContentView.FontSize;
         if (w8 == 0) goto B93;
         if ((w8 & (1UL << 0)) == 0) goto B94;
 
@@ -2360,17 +2357,10 @@ class EditContentState
     B34:
         if (w8 == 0) goto B68;
 
-    B103:
+    B110:
         // fcmp s8, #0.0
-        if ((w8 & (1UL << 0)) != 0) goto B105;
-        UnresolvedCall();
-
-    B105:
-        _ = CustomProfile.TextContentView.ActivateTextMesh;
-        if (x0 == 0) goto B43;
-        TMPro.TMP_Text.set_fontSize(/* … */);
-        CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
-        goto B107;
+        CustomProfile.TextContentView.set_FontSize(/* … */);
+        goto B111;
 
     B39:
         CallIndirect(x9);
@@ -2410,9 +2400,8 @@ class EditContentState
     B50:
         UnityEngine.Transform.set_localScale(/* … */);
 
-    B107:
-        CustomProfile.EditContentState.UpdateScreenEditParametersIfActive(/* … */);
-        return;
+    B111:
+        TailCall(Sekai.CustomProfile.EditContentState.UpdateScreenEditParametersIfActive);
 
     B53:
         UnresolvedCall();
@@ -2440,11 +2429,11 @@ class EditContentState
 
     B67:
         UnresolvedCall();
-        if (w8 != 0) goto B103;
+        if (w8 != 0) goto B110;
 
     B68:
         UnresolvedCall();
-        goto B103;
+        goto B110;
 
     B93:
         UnresolvedCall();

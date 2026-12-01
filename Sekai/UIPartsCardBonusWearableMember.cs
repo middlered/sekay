@@ -115,7 +115,7 @@ class UIPartsCardBonusWearableMember
     B17:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B30;
-        if (x20 == 0) goto B41;
+        if (x20 == 0) goto B42;
         if (x9 == 0) goto B23;
 
     B21:
@@ -138,9 +138,10 @@ class UIPartsCardBonusWearableMember
 
     B28:
         UnityEngine.Object.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B42;
-        UIPartsCharacterIcon.set_CharacterId(/* … */);
-        UIPartsCharacterIcon.ApplySerializeFieldIconSettings(/* … */);
+        if (x0 == 0) goto B41;
+        UIPartsCharacterIcon.UpdateIcon(/* … */);
+        UIPartsCharacterIcon.UpdateIcon(/* … */);
+        UIPartsCharacterIcon.UpdateSize(/* … */);
         goto B10;
 
     B30:

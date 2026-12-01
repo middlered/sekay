@@ -46,12 +46,12 @@ class CharacterMissionDetailDialog
         if (x8 == 0) goto B44;
         if (x8 == 0) goto B44;
         CP.Extensions.StringExtensions.TryGetEnum<__Il2CppFullySharedGenericStructType>(/* … */);
-        // cmp w8, #0xb
-        if (ArmCondition.GT) goto B51;
-        // cmp w8, #2
-        if (ArmCondition.LO) goto B37;
+        // cmp w8, #0xd
+        if (ArmCondition.LE) goto B76;
+        // cmp w8, #0x13
+        if (ArmCondition.GT) goto B78;
         // cmp w9, #2
-        if (ArmCondition.LO) goto B62;
+        if (ArmCondition.LO) goto B24;
         // cmp w8, #2
         if (ArmCondition.HS) goto B43;
         if (w8 != 0) goto B8;
@@ -64,15 +64,13 @@ class CharacterMissionDetailDialog
         UnresolvedCall();
         goto B41;
 
-    B51:
-        // cmp w8, #0x16
-        if (ArmCondition.HI) goto B70;
-        // tst w9, #0x700000
-        if (ArmCondition.NE) goto B16;
-        // tst w9, #0xc000
-        if (ArmCondition.NE) goto B24;
-        // tst w9, #0x30000
-        if (ArmCondition.EQ) goto B70;
+    B76:
+        // cmp w8, #9
+        if (ArmCondition.GT) goto B81;
+        // cmp w8, #2
+        if (ArmCondition.LO) goto B62;
+        // cmp w8, #2
+        if (ArmCondition.HS) goto B43;
         if (w8 != 0) goto B55;
         UnresolvedCall();
 
@@ -83,7 +81,9 @@ class CharacterMissionDetailDialog
         UnresolvedCall();
         goto B41;
 
-    B16:
+    B78:
+        // cmp w9, #3
+        if (ArmCondition.HS) goto B82;
         if (w8 != 0) goto B56;
         UnresolvedCall();
 
@@ -91,21 +91,15 @@ class CharacterMissionDetailDialog
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B44;
         CallIndirect(x9);
-        if (w8 != 0) goto B59;
-        UnresolvedCall();
-
-    B59:
+        if (w8 == 0) goto B83;
         if (x20 != 0) goto B42;
-        if (w9 != 0) goto B36;
-        UnresolvedCall();
+        goto B34;
 
-    B36:
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        goto B42;
-
-    B37:
+    B81:
+        // cmp w9, #2
+        if (ArmCondition.LO) goto B71;
+        // cmp w8, #0xc
+        if (ArmCondition.NE) goto B43;
         if (w8 != 0) goto B60;
         UnresolvedCall();
 
@@ -140,9 +134,11 @@ class CharacterMissionDetailDialog
         UnresolvedCall();
         goto B41;
 
-    B70:
-        // cmp w8, #0xc
+    B82:
+        // cmp w8, #0x17
         if (ArmCondition.NE) goto B43;
+
+    B71:
         if (w8 != 0) goto B73;
         UnresolvedCall();
 
@@ -160,6 +156,20 @@ class CharacterMissionDetailDialog
 
     B43:
         return;
+
+    B83:
+        UnresolvedCall();
+        if (x20 != 0) goto B42;
+
+    B34:
+        if (w9 != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        goto B42;
 
     B44:
         UnresolvedCall();

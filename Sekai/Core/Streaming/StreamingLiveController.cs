@@ -655,13 +655,13 @@ class StreamingLiveController
 
     B13:
         // cmp w8, #2
-        if (ArmCondition.NE) goto B16;
+        if (ArmCondition.NE) goto B19;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B17;
         TailCall(Sekai.Core.VirtualLive.PaidVirtualLivePlayController.LeaveLive);
 
-    B16:
+    B19:
         TailCall(Sekai.Core.Streaming.StreamingLiveController.TransitionScene);
 
     B17:
@@ -745,6 +745,69 @@ class StreamingLiveController
     }
 
     public Transform GetCharacterRoot()
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(UnityEngine.Component.get_transform);
+
+    B3:
+        return Result();
+    }
+
+    public Transform GetDecorationByAssetName(string assetName)
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Core.Streaming.StageManager.GetDecorationTransformByAssetName);
+
+    B3:
+        return Result();
+    }
+
+    private string GetPendingMovieStopStatusForExit()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x9 == 0) goto B6;
+        if (w8 == 0) goto B7;
+
+    B4:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+
+    B5:
+        return Result();
+
+    B6:
+        if (w8 != 0) goto B4;
+
+    B7:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B8:
+        if (x19 == 0) goto B10;
+        TailCall(Sekai.Core.Streaming.StageManager.GetPendingStopWaitStatusText);
+
+    B10:
+        UnresolvedCall();
+    }
+
+    public Transform GetPlayerViewpointTransform()
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(UnityEngine.Component.get_transform);
+
+    B3:
+        return Result();
+    }
+
+    public Transform GetStageRoot()
     {
         if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
@@ -871,6 +934,38 @@ class StreamingLiveController
         TailJumpIndirect(x2);
 
     B50:
+        UnresolvedCall();
+    }
+
+    private bool IsAllMoviesStoppedForExit()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x9 == 0) goto B6;
+        if (w8 == 0) goto B7;
+
+    B4:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+
+    B5:
+        return Result();
+
+    B6:
+        if (w8 != 0) goto B4;
+
+    B7:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+
+    B8:
+        if (x19 == 0) goto B10;
+        TailCall(Sekai.Core.Streaming.StageManager.get_IsStopWaitCompleted);
+
+    B10:
         UnresolvedCall();
     }
 
@@ -1018,7 +1113,7 @@ class StreamingLiveController
 
     private UniTask LeavePaidLive()
     {
-        // Async MoveNext: 4004 bytes, 219 blocks, 86 conditional branches.
+        // Async MoveNext: 4012 bytes, 219 blocks, 86 conditional branches.
         // Async call: CP.API.APIUtility.ExecuteGetModuleMaintenance x1
         // Async call: CP.Realtime.MultiplayCore<object>.get_InRoom x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
@@ -1038,7 +1133,7 @@ class StreamingLiveController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 9, 4784 bytes total.
+        // Generated implementations: 9, 4796 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1171,9 +1266,9 @@ class StreamingLiveController
 
     B2:
         CallIndirect(x9);
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B13;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B11;
+        if (ArmCondition.NE) goto B13;
         if (w8 == 0) goto B7;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B8;
@@ -1192,7 +1287,7 @@ class StreamingLiveController
     B10:
         Core.Streaming.StreamingLiveController.DisconnectMultiplayer(/* … */);
 
-    B11:
+    B13:
         TailCall(Sekai.Core.Streaming.StreamingLiveController.TransitionScene);
 
     B12:
@@ -1204,10 +1299,10 @@ class StreamingLiveController
         CallIndirect(x9);
         if (x8 == 0) goto B4;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B5;
         Core.Streaming.StreamingLiveController.DisconnectMultiplayer(/* … */);
 
-    B3:
+    B5:
         TailCall(Sekai.Core.Streaming.StreamingLiveController.TransitionScene);
 
     B4:
@@ -2321,22 +2416,25 @@ class StreamingLiveController
 
     protected override void PreExit()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B73;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B89;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
+    B89:
+        Core.Streaming.StreamingLiveController.StopMovieDriversForExit(/* … */);
+        if (x8 == 0) goto B1;
+        if (x0 == 0) goto B1;
+        Core.Streaming.StageManager.StopAllMovies(/* … */);
+
+    B1:
+        if (w8 == 0) goto B5;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B61;
         goto B74;
-
-    B73:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
 
     B5:
         UnresolvedCall();
@@ -2398,12 +2496,8 @@ class StreamingLiveController
         Core.Streaming.CharacterManager.Release(/* … */);
 
     B57:
-        if (x0 == 0) goto B63;
-        Core.Streaming.MobAvatarManager.Release(/* … */);
-
-    B63:
         if (x0 == 0) goto B59;
-        Core.Streaming.PlayerActionManager.Release(/* … */);
+        Core.Streaming.MobAvatarManager.Release(/* … */);
 
     B59:
         if (x0 == 0) goto B15;
@@ -2893,7 +2987,7 @@ class StreamingLiveController
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B85;
+        if (x22 == 0) goto B85;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B99;
         goto B100;
@@ -3052,7 +3146,7 @@ class StreamingLiveController
 
     private UniTask SetupAsync()
     {
-        // Async MoveNext: 2712 bytes, 161 blocks, 55 conditional branches.
+        // Async MoveNext: 2728 bytes, 161 blocks, 55 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: CP.SystemUtility.GCCollect x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
@@ -3074,7 +3168,7 @@ class StreamingLiveController
         // Async call: UnityEngine.Object.op_Inequality x3
         // Async call: UnityEngine.SystemInfo.get_deviceModel x1
         // Async call: UnityEngine.SystemInfo.get_operatingSystem x1
-        // Generated implementations: 4, 3484 bytes total.
+        // Generated implementations: 4, 3500 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -3119,7 +3213,7 @@ class StreamingLiveController
 
     private UniTask<bool> SetupPlayer()
     {
-        // Async MoveNext: 9328 bytes, 535 blocks, 167 conditional branches.
+        // Async MoveNext: 9336 bytes, 535 blocks, 167 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x3
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
@@ -3169,7 +3263,7 @@ class StreamingLiveController
         // Async call: UnityEngine.Resources.Load<object> x3
         // Async call: UnityEngine.Transform.get_position x3
         // Async call: UnityEngine.Transform.set_position x3
-        // Generated implementations: 6, 9940 bytes total.
+        // Generated implementations: 6, 9948 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3450,6 +3544,57 @@ class StreamingLiveController
         UnresolvedCall();
     }
 
+    private void StopAllMoviesForExit()
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Core.Streaming.StageManager.StopAllMovies);
+
+    B3:
+        return;
+    }
+
+    private void StopMovieDriversForExit()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if (w8 == 0) goto B6;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B7;
+
+    B3:
+        if (x8 != 0) goto B9;
+        goto B13;
+
+    B5:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B3;
+
+    B7:
+        if (x0 == 0) goto B14;
+        Core.Streaming.StreamingManager.SetMuteAcceptors(/* … */);
+        if (x8 == 0) goto B13;
+
+    B9:
+        if (x19 == 0) goto B13;
+        if (x0 == 0) goto B13;
+        Core.Streaming.StreamingLivePerformanceController.StopShortTimeline(/* … */);
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.Core.Streaming.StreamingLivePerformanceController.UnbindShortTimeline);
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
+    }
+
     private void TakeOverPenlightTalkProgress()
     {
         // cmp w8, #1
@@ -3483,48 +3628,179 @@ class StreamingLiveController
 
     private void TransitionScene(MenuScreenType outgameBootScreen, SceneManager.Scene nextScene)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B22;
-        if (w8 == 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+        Core.Streaming.StreamingLiveController.StopMovieDriversForExit(/* … */);
+        if (x8 == 0) goto B33;
+        if (x0 == 0) goto B33;
+        Core.Streaming.StageManager.StopAllMovies(/* … */);
 
-    B20:
+    B33:
+        if ((w8 & (1UL << 0)) != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        if (x9 == 0) goto B37;
+        if (w8 != 0) goto B39;
+        goto B38;
+
+    B37:
+        if (w8 != 0) goto B39;
+
+    B38:
+        UnresolvedCall();
+
+    B39:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B42;
+        if (x22 == 0) goto B46;
+        _ = Core.Streaming.StageManager.IsStopWaitCompleted;
+        if ((w0 & (1UL << 0)) == 0) goto B44;
+
+    B42:
+        Core.Streaming.StreamingLiveController.TransitionSceneCoreSafely(/* … */);
+
+    B43:
+        return;
+
+    B44:
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+        UnresolvedCall();
+
+    B45:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        goto B43;
+
+    B46:
+        UnresolvedCall();
+        goto B57;
+        goto B51;
+        goto B51;
+        goto B51;
+        goto B51;
+
+    B51:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B59;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B56;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B58;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        UnresolvedCall();
+        CP.LogUtility.LogError(/* … */);
+        Core.Streaming.StreamingLiveController.TransitionSceneCoreSafely(/* … */);
+        return;
+
+    B56:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B57:
+
+    B58:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B59:
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private void TransitionSceneCore(MenuScreenType outgameBootScreen, SceneManager.Scene nextScene)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
         Live.ScreenConfig.ResetResolution(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B24;
-        goto B10;
+        if (x0 != 0) goto B6;
+        goto B15;
 
-    B22:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B2;
 
-    B23:
+    B5:
         UnresolvedCall();
         Live.ScreenConfig.ResetResolution(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B15;
 
-    B24:
+    B6:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B28;
+        if (ArmCondition.NE) goto B10;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B15;
         MasterDataManager.LoadCachedMasterData(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B15;
         MasterDataManager.ResetResourceBoxDeletedForStreamingLive(/* … */);
 
-    B28:
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+    B10:
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B17:
-        if (x8 == 0) goto B10;
+    B12:
+        if (x8 == 0) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B10;
+        if (x0 == 0) goto B15;
         TailCall(Sekai.SceneManager.RequestScene);
 
-    B10:
+    B15:
+        UnresolvedCall();
+    }
+
+    private void TransitionSceneCoreSafely(MenuScreenType outgameBootScreen, SceneManager.Scene nextScene)
+    {
+        Core.Streaming.StreamingLiveController.TransitionSceneCore(/* … */);
+        return;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w0 == 0) goto B7;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        TailCall(CP.LogUtility.LogError);
+
+    B7:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -3590,6 +3866,28 @@ class StreamingLiveController
 
     B6:
         UnresolvedCall();
+    }
+
+    private UniTask WaitMoviesStoppedAndTransitionAsync(MenuScreenType outgameBootScreen, SceneManager.Scene nextScene)
+    {
+        // Async MoveNext: 1836 bytes, 109 blocks, 43 conditional branches.
+        // Async call: CP.LogUtility.LogError x2
+        // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
+        // Async call: Sekai.Core.Streaming.StreamingLiveController.IsAllMoviesStoppedForExit x1
+        // Async call: Sekai.Core.Streaming.StreamingLiveController.TransitionSceneCoreSafely x2
+        // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x3
+        // Generated implementations: 2, 1848 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     public void add_OnCompleteSetupHandler(Action value)

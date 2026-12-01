@@ -97,6 +97,7 @@ class PutUserHomeRefreshAPI
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x19 == 0) goto B12;
@@ -106,6 +107,22 @@ class PutUserHomeRefreshAPI
         UnresolvedCall();
         UnresolvedCall();
         if (x8 == 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B12;
+        HomeUtility.CollectOwnedAutoExchangeMusicVocalIds(/* … */);
+        if (x21 == 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        if (x21 == 0) goto B12;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         UnresolvedCall();
@@ -114,10 +131,10 @@ class PutUserHomeRefreshAPI
         UserDataManager.UpdateAll(/* … */);
 
     B9:
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B22;
         TailJumpIndirect(x3);
 
-    B11:
+    B22:
         return;
 
     B12:

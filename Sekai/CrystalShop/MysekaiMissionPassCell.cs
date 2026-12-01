@@ -235,7 +235,7 @@ class MysekaiMissionPassCell
 
     public UniTask Setup(LiveMissionPassItemDataSettings data, Action<ShopBaseItemData.Setting, bool, WebviewPageType> onClickPurchaseButton, Action onClickDetailButton)
     {
-        // Async MoveNext: 2840 bytes, 166 blocks, 56 conditional branches.
+        // Async MoveNext: 2844 bytes, 166 blocks, 56 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -259,7 +259,7 @@ class MysekaiMissionPassCell
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x2
         // Async call: UnityEngine.UI.Image.set_sprite x1
-        // Generated implementations: 3, 2928 bytes total.
+        // Generated implementations: 3, 2932 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

@@ -10,11 +10,12 @@ class CharacterRankExpLayout
 
     public UniTask CheckAnimation()
     {
-        // Async MoveNext: 1296 bytes, 82 blocks, 35 conditional branches.
+        // Async MoveNext: 1164 bytes, 77 blocks, 32 conditional branches.
+        // Async call: Sekai.RankExpIcon.CheckAnimation x1
+        // Async call: Sekai.RankExpIcon.IsPlay x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.GameObject.get_activeSelf x2
-        // Async call: UnityEngine.GameObject.get_gameObject x1
-        // Generated implementations: 2, 1308 bytes total.
+        // Async call: UnityEngine.GameObject.get_activeSelf x1
+        // Generated implementations: 2, 1176 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -63,7 +64,7 @@ class CharacterRankExpLayout
 
     private IEnumerator PlayExpOnce(int totalExp)
     {
-        // Generated implementations: 6, 1472 bytes total.
+        // Generated implementations: 6, 1388 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -126,9 +127,6 @@ class CharacterRankExpLayout
         if (ArmCondition.LT) goto B10;
         goto B6;
 
-    B12:
-        UnityEngine.GameObject.SetActive(/* … */);
-
     B5:
         // cmp w21, w8
         if (ArmCondition.GE) goto B10;
@@ -139,19 +137,14 @@ class CharacterRankExpLayout
         if (x0 == 0) goto B11;
         _ = UnityEngine.GameObject.activeSelf;
         if (w0 == 0) goto B5;
-        if (x0 == 0) goto B15;
-        System.Threading.CancellationTokenSource.Cancel(/* … */);
-
-    B15:
-        if (x0 == 0) goto B11;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B12;
-
-    B11:
-        UnresolvedCall();
+        RankExpIcon.Stop(/* … */);
+        goto B5;
 
     B10:
         return;
+
+    B11:
+        UnresolvedCall();
     }
 
     private void UpdateExp(int currectExp, int maxExp)
@@ -209,9 +202,8 @@ class CharacterRankExpLayout
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp x22, x23
         if (ArmCondition.GE) goto B16;
-        if (x0 == 0) goto B23;
         // cmp x22, x21
-        UnityEngine.GameObject.SetActive(/* … */);
+        RankExpIcon.set_Enable(/* … */);
         goto B16;
 
     B22:

@@ -380,29 +380,26 @@ class AreaShopDetailDialog
 
     public void OnClickInfoButton()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B9:
+        if (x0 == 0) goto B6;
+        _ = AreaShopCell.ViewData.IsUnlockableAreaItem;
+        if (w8 != 0) goto B2;
+        UnresolvedCall();
 
     B2:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B6;
-
-    B3:
+        // cmp w19, #0
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
-
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
-        UnresolvedCall();
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B3;
 
     B6:
         UnresolvedCall();
@@ -516,6 +513,7 @@ class AreaShopDetailDialog
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -525,6 +523,9 @@ class AreaShopDetailDialog
         if (ArmCondition.EQ) goto B8;
         if (w20 != 0) goto B12;
         if (x0 == 0) goto B15;
+        _ = AreaShopCell.ViewData.IsUnlockableAreaItem;
+        if (x20 == 0) goto B15;
+        // cmp w0, #0
         UI.CustomTextMesh.SetWordingText(/* … */);
         if (x0 == 0) goto B15;
         goto B11;
@@ -558,6 +559,7 @@ class AreaShopDetailDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B38;
@@ -565,13 +567,21 @@ class AreaShopDetailDialog
         UITextUtility.ChangeNonBreakingSpace(/* … */);
         if (x20 == 0) goto B38;
         CallIndirect(x9);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x9 == 0) goto B38;
         if (x8 == 0) goto B38;
-        if (x8 == 0) goto B38;
+        if (x9 == 0) goto B38;
+        if (x0 == 0) goto B38;
+        MasterDataManager.GetMasterAreaItemLevels(/* … */);
+        AreaItemUtility.CombineAreaItemSentence(/* … */);
         UITextUtility.ChangeNonBreakingSpace(/* … */);
         if (x0 == 0) goto B38;
         System.String.Replace(/* … */);
         if (x20 == 0) goto B38;
         CallIndirect(x9);
+        if (x0 == 0) goto B38;
+        _ = AreaShopCell.ViewData.IsUnlockableAreaItem;
+        if ((w0 & (1UL << 0)) != 0) goto B49;
         if (x8 == 0) goto B38;
         if (x8 == 0) goto B38;
         System.Enum.ToString(/* … */);
@@ -585,8 +595,12 @@ class AreaShopDetailDialog
         _ = UnityEngine.RectTransform.sizeDelta;
         if (x20 == 0) goto B38;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
+
+    B49:
         if (x0 == 0) goto B38;
-        goto B24;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x8 != 0) goto B25;
+        goto B38;
 
     B18:
         if (x0 == 0) goto B38;
@@ -598,14 +612,14 @@ class AreaShopDetailDialog
         if (x20 == 0) goto B38;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
         if (x0 == 0) goto B38;
-
-    B24:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B38;
+
+    B25:
         if (x8 == 0) goto B38;
         // cmp w8, #1
         if (ArmCondition.EQ) goto B32;
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B55;
         if (w8 != 0) goto B30;
         UnresolvedCall();
 
@@ -632,7 +646,7 @@ class AreaShopDetailDialog
     B36:
         CallIndirect(x9);
 
-    B37:
+    B55:
         return;
 
     B38:

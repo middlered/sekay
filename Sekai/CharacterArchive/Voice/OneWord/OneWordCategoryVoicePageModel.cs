@@ -100,7 +100,7 @@ class OneWordCategoryVoicePageModel
 
     B15:
         UnresolvedCall();
-        goto B33;
+        goto B34;
 
     B16:
         UnresolvedCall();
@@ -140,7 +140,7 @@ class OneWordCategoryVoicePageModel
 
     B28:
 
-    B33:
+    B34:
         CallIndirect(x8);
         UnresolvedCall();
         CallConstructor<MasterSystemLive2DModel>(/* … */);
@@ -309,8 +309,8 @@ class OneWordCategoryVoicePageModel
 
     private IReadOnlyList<VoicePageOneWordCellViewData> CreateOneWordCategoryViewDataList(IReadOnlyList<MasterCharacterArchiveVoiceModel> voiceModels, IDictionary<int, MasterSystemLive2D> allSystemLive2Ds)
     {
-        // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 72 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -321,9 +321,9 @@ class OneWordCategoryVoicePageModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.<>c__DisplayClass52_0>(/* … */);
         if (x20 == 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();

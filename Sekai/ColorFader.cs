@@ -396,12 +396,13 @@ class ColorFader
         goto B21;
 
     B29:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B18:
+    B30:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ColorFader.<PlaySimpleFade>d__62>(/* … */);
+        if (x21 == 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -483,12 +484,13 @@ class ColorFader
         goto B34;
 
     B41:
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B45;
         UnresolvedCall();
 
-    B24:
+    B45:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ColorFader.<PlaySimpleAlphaFade>d__63>(/* … */);
+        if (x21 == 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -523,17 +525,21 @@ class ColorFader
 
     private IEnumerator PlayChainFade(Color[] targetColors, float delay, float oneFadeDuration, Action onFinish)
     {
-        // Generated implementations: 6, 1500 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 1504 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ColorFader.<PlayChainFade>d__64>(/* … */);
+        if (x22 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void PlayColorTable(Action onFinish)
@@ -554,15 +560,7 @@ class ColorFader
         UnityEngine.GameObject.SetActive(/* … */);
         if (x21 == 0) goto B8;
         if (x8 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        ColorFader.PlayChainFade(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
@@ -575,30 +573,38 @@ class ColorFader
 
     private IEnumerator PlaySimpleAlphaFade(float targetAlpha, float delay, float duration, Action onFinish)
     {
-        // Generated implementations: 6, 1508 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 1240 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ColorFader.<PlaySimpleAlphaFade>d__63>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private IEnumerator PlaySimpleFade(Color targetColor, float delay, float duration, Action onFinish)
     {
-        // Generated implementations: 6, 1184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 1188 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ColorFader.<PlaySimpleFade>d__62>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void Rebuild(bool isForce = false)

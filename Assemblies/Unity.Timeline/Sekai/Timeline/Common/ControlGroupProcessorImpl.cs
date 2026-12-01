@@ -3,7 +3,7 @@ namespace Sekai.Timeline.Common;
 
 class ControlGroupProcessorImpl
 {
-    double Sekai_Timeline_Common_ControlGroupProcessorImpl__GetLoopedTime___Il2CppFullySharedGenericType_ (Sekai_Timeline_Common_IControlGroupSingleLayerSequence_TValue__o* sequence, double timeFromClipStart, const MethodInfo_45B0014* method) // Native signature
+    double Sekai_Timeline_Common_ControlGroupProcessorImpl__GetLoopedTime___Il2CppFullySharedGenericType_ (Sekai_Timeline_Common_IControlGroupSingleLayerSequence_TValue__o* sequence, double timeFromClipStart, const MethodInfo_4655660* method) // Native signature
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -31,7 +31,7 @@ class ControlGroupProcessorImpl
         UnresolvedCall();
     }
 
-    double Sekai_Timeline_Common_ControlGroupProcessorImpl__GetLoopedTime___Il2CppFullySharedGenericType_ (System_Collections_Generic_IReadOnlyList_IControlGroupSingleLayerSequence_TValue___o* sequences, double timeFromClipStart, const MethodInfo_45B00CC* method) // Native signature
+    double Sekai_Timeline_Common_ControlGroupProcessorImpl__GetLoopedTime___Il2CppFullySharedGenericType_ (System_Collections_Generic_IReadOnlyList_IControlGroupSingleLayerSequence_TValue___o* sequences, double timeFromClipStart, const MethodInfo_4655718* method) // Native signature
     {
         if (x8 == 0) goto B6;
         if ((w8 & (1UL << 0)) == 0) goto B7;

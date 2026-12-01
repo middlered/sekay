@@ -588,8 +588,15 @@ class VoiceState
         if (x0 == 0) goto B11;
         CharacterArchive.MissionNotice.Setup(/* … */);
         if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
-        CharacterArchive.MissionNotice.ShowRoutine(/* … */);
+        if (x20 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         CharacterArchive.Voice.VoiceState.SetupCategoryTab(/* … */);
         CharacterArchive.Voice.VoiceState.UpdatePageDisplay(/* … */);

@@ -172,6 +172,14 @@ class UIPartsHonorImageViewModel
         return Result();
     }
 
+    public bool IsMedalDisplayed()
+    {
+        if (x8 == 0) goto B2;
+
+    B2:
+        return Result();
+    }
+
     public void KillIfLoading()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

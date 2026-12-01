@@ -37,14 +37,7 @@ class VirtualLiveIMessageCell
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B19;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x0 == 0) goto B19;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B19;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B19;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B19;
-        UnityEngine.GameObject.SetActive(/* … */);
+        VirtualLiveItemCell.SetCostIconActive(/* … */);
         if (x0 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B19;
@@ -60,14 +53,15 @@ class VirtualLiveIMessageCell
 
     public override void UpdateCell(VirtualLiveCurrencyType currencyType)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B66;
         if (w8 == 0) goto B5;
 
     B2:
         if (x21 != 0) goto B6;
         goto B62;
 
-    B4:
+    B66:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -88,14 +82,7 @@ class VirtualLiveIMessageCell
         if (ArmCondition.NE) goto B25;
         if (x0 == 0) goto B62;
         CallIndirect(x9);
-        if (x0 == 0) goto B62;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B62;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B62;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B62;
-        UnityEngine.GameObject.SetActive(/* … */);
+        VirtualLiveItemCell.SetCostIconActive(/* … */);
         if (x0 == 0) goto B62;
         UnityEngine.GameObject.SetActive(/* … */);
         if (w8 != 0) goto B17;
@@ -123,12 +110,22 @@ class VirtualLiveIMessageCell
     B25:
         if (x0 == 0) goto B62;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w20 == 0) goto B39;
         if (x8 == 0) goto B62;
-        if (x8 == 0) goto B62;
-        if (x9 == 0) goto B62;
-        if (x0 != 0) goto B43;
-        goto B62;
+        if (w8 != 0) goto B71;
+        UnresolvedCall();
+
+    B71:
+        VirtualLiveUtility.GetVirtualItemQuantity(/* … */);
+        if (x0 == 0) goto B62;
+        Core.VirtualLive.VirtualLiveController.GetCurrencyCache(/* … */);
+        if (x0 == 0) goto B62;
+        // cmp w21, w23
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        // cmp w21, w23
+        if (ArmCondition.GT) goto B37;
+        if (x0 == 0) goto B62;
+        UI.CustomButton.HideCover(/* … */);
+        goto B48;
 
     B32:
         if (x0 == 0) goto B62;
@@ -137,30 +134,11 @@ class VirtualLiveIMessageCell
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B62;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if ((w20 & (1UL << 0)) == 0) goto B37;
+        if ((w20 & (1UL << 0)) == 0) goto B76;
         if (x0 == 0) goto B62;
         TailCall(Sekai.UI.CustomButton.ShowCover);
 
     B37:
-        if (x0 == 0) goto B62;
-        TailCall(Sekai.UI.CustomButton.HideCover);
-
-    B39:
-        if (x8 == 0) goto B62;
-        if (x8 == 0) goto B62;
-        if (x9 == 0) goto B62;
-        if (x0 == 0) goto B62;
-
-    B43:
-        // cmp w23, w22
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        // cmp w23, w22
-        if (ArmCondition.GT) goto B46;
-        if (x0 == 0) goto B62;
-        UI.CustomButton.HideCover(/* … */);
-        goto B48;
-
-    B46:
         if (x0 == 0) goto B62;
         UI.CustomButton.ShowCover(/* … */);
 
@@ -171,12 +149,16 @@ class VirtualLiveIMessageCell
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x0 == 0) goto B62;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        // cmp w23, w22
+        // cmp w21, w23
         if (ArmCondition.GT) goto B54;
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
-        goto B55;
+        goto B77;
+
+    B76:
+        if (x0 == 0) goto B62;
+        TailCall(Sekai.UI.CustomButton.HideCover);
 
     B54:
         PaletteUtility.GetColorCode(/* … */);
@@ -184,19 +166,10 @@ class VirtualLiveIMessageCell
         UnresolvedCall();
         System.String.Format(/* … */);
 
-    B55:
-        if (x21 == 0) goto B62;
+    B77:
+        if (x22 == 0) goto B62;
         CallIndirect(x9);
-        if (x0 == 0) goto B62;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B62;
-        // cmp w20, #0
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B62;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B62;
-        // cmp w20, #0
-        UnityEngine.GameObject.SetActive(/* … */);
+        VirtualLiveItemCell.SetCostIconActive(/* … */);
         if (x0 == 0) goto B62;
         UnityEngine.GameObject.SetActive(/* … */);
         return;

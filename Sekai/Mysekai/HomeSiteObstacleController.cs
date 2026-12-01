@@ -52,12 +52,12 @@ class HomeSiteObstacleController
         if (x0 == 0) goto B39;
         _ = MasterDataManager.MasterMysekaiRanks;
         if (w8 == 0) goto B44;
-        if (x21 != 0) goto B40;
+        if (x21 != 0) goto B47;
         goto B45;
 
     B44:
         UnresolvedCall();
-        if (x21 != 0) goto B40;
+        if (x21 != 0) goto B47;
 
     B45:
         if (w9 != 0) goto B46;
@@ -68,12 +68,13 @@ class HomeSiteObstacleController
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B40:
+    B47:
         System.Linq.Enumerable.Max<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B39;
         if (x0 == 0) goto B39;
-        _ = Mysekai.MysekaiSiteModel.SiteId;
-        if (x22 == 0) goto B39;
         MasterDataManager.GetMasterMysekaiSiteLevel(/* … */);
         if (x0 == 0) goto B39;
         // cmp w24, #1
@@ -195,16 +196,17 @@ class HomeSiteObstacleController
 
     private void LoadObstacle()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B7;
-        _ = Mysekai.MysekaiSiteModel.AssetBundleName;
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B7;
         System.String.Concat(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -380,15 +382,13 @@ class HomeSiteObstacleController
 
     public UniTask Setup()
     {
-        // Async MoveNext: 1168 bytes, 73 blocks, 28 conditional branches.
+        // Async MoveNext: 1156 bytes, 73 blocks, 29 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.Mysekai.HomeSiteObstacleController.LoadObstacle x1
         // Async call: Sekai.Mysekai.HomeSiteObstacleController.UpdateView x1
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x1
-        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteType x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetMysekaiSiteUnlockedLevel x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1188 bytes total.
+        // Generated implementations: 3, 1176 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

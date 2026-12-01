@@ -270,6 +270,40 @@ class SekaiRenderPipelineInstance
         if (x8 == 0) goto B53;
         UnityEngine.Shader.SetGlobalFloat(/* … */);
         if (x8 == 0) goto B53;
+        // cmp w8, #0
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (x8 == 0) goto B53;
+        if (w8 != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        UnresolvedCall();
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (x8 == 0) goto B53;
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (x8 == 0) goto B53;
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (x8 == 0) goto B53;
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (x8 == 0) goto B53;
+        // cmp w8, #0
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (x8 == 0) goto B53;
+        if (w8 != 0) goto B71;
+        UnresolvedCall();
+
+    B71:
+        UnresolvedCall();
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (x8 == 0) goto B53;
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (x8 == 0) goto B53;
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (x8 == 0) goto B53;
+        UnityEngine.Shader.SetGlobalFloat(/* … */);
+        if (x8 == 0) goto B53;
         if (w8 == 0) goto B37;
         UnityEngine.Object.op_Implicit(/* … */);
         if (w0 != 0) goto B38;

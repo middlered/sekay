@@ -198,14 +198,14 @@ class HomeSiteController
 
     public UniTask ExecuteNPCRandomFixtureAction()
     {
-        // Async MoveNext: 1104 bytes, 71 blocks, 28 conditional branches.
-        // Async call: Sekai.Mysekai.HomeSiteController.CalculateTargetActionCount x1
-        // Async call: Sekai.Mysekai.HomeSiteController.CanExecuteNPCRandomFixtureAction x1
-        // Async call: Sekai.Mysekai.HomeSiteController.ExecuteFixtureActionsWithRetry x1
+        // Async MoveNext: 1408 bytes, 86 blocks, 37 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.Mysekai.HomeSiteController.ExecuteFixtureActionsForCharacters x2
         // Async call: Sekai.Mysekai.HomeSiteController.GetVisibleHomeSiteCharacterIds x1
         // Async call: Sekai.Mysekai.HomeSiteController.ShuffleCharacterIds x1
-        // Async call: Sekai.Mysekai.HomeSiteController.WaitForNPCInitialization x1
-        // Generated implementations: 2, 1116 bytes total.
+        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
+        // Async call: Sekai.Mysekai.MysekaiMultiplayPlayerController.get_IsSoloPlayer x1
+        // Generated implementations: 2, 1420 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -304,19 +304,17 @@ class HomeSiteController
 
     public UniTask Initialize(MysekaiSiteType mysekaiSiteType)
     {
-        // Async MoveNext: 1368 bytes, 85 blocks, 31 conditional branches.
+        // Async MoveNext: 1592 bytes, 89 blocks, 33 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSite x1
         // Async call: Sekai.Mysekai.FootSEController..ctor x1
-        // Async call: Sekai.Mysekai.HomeSiteController.ExecuteNPCRandomFixtureAction x1
-        // Async call: Sekai.Mysekai.HomeSiteController.SetupField x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel..ctor x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.Initialize x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.UpdateWalkableGridPositionList x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetGridDataAll x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 1380 bytes total.
+        // Generated implementations: 2, 1604 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -335,14 +333,13 @@ class HomeSiteController
 
     public UniTask OnEnterSite()
     {
-        // Async MoveNext: 1940 bytes, 123 blocks, 45 conditional branches.
+        // Async MoveNext: 2040 bytes, 125 blocks, 46 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x1
         // Async call: Sekai.Mysekai.GameStateManager.ChangeState x1
         // Async call: Sekai.Mysekai.HomeSiteController.RegisterEvent x1
-        // Async call: Sekai.Mysekai.HomeSiteController.SetupBGM x1
         // Async call: Sekai.Mysekai.HomeSiteController.SetupFixtureCollisionEvent x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x1
         // Async call: Sekai.Mysekai.MysekaiMultiplayPlayerController.ShowOtherPlayers x1
@@ -351,7 +348,7 @@ class HomeSiteController
         // Async call: Sekai.Mysekai.ShowTweetsEvent..ctor x1
         // Async call: Sekai.Mysekai.Site.SiteManager.HideOtherSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
-        // Generated implementations: 2, 1952 bytes total.
+        // Generated implementations: 2, 2052 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1475,18 +1472,18 @@ class HomeSiteController
 
     private UniTask SetupField()
     {
-        // Async MoveNext: 3184 bytes, 190 blocks, 66 conditional branches.
+        // Async MoveNext: 3184 bytes, 191 blocks, 67 conditional branches.
         // Async call: CP.GameObjectUtility.DestroyInTransform x1
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: Sekai.AssetBundleUtility.LoadOrDownloadAsset_Old<object> x1
-        // Async call: Sekai.Mysekai.HomeSiteController.HideSite x1
         // Async call: Sekai.Mysekai.HomeSiteController.RefreshSite x1
         // Async call: Sekai.Mysekai.HomeSiteController.SetupNavMeshField x1
-        // Async call: Sekai.Mysekai.HomeSiteController.SetupSiteLayoutEditor x1
         // Async call: Sekai.Mysekai.HomeSiteObstacleController..ctor x1
+        // Async call: Sekai.Mysekai.HomeSiteObstacleController.Setup x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_AssetBundleName x2
         // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SitePosition x1
+        // Async call: Sekai.Mysekai.MysekaiSiteView.HideSite x1
         // Async call: Sekai.Mysekai.MysekaiSiteView.Initialize x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.String.Concat x1
@@ -1729,7 +1726,7 @@ class HomeSiteController
     private bool TryExecuteFixtureActionForCharacter(NPCAvatarPresenter character, HashSet<int> excludedCharacterIds)
     {
         // Generated implementations: 2, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B78;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1750,9 +1747,9 @@ class HomeSiteController
         UnresolvedCall();
         UnresolvedCall();
 
-    B78:
+    B82:
         UnresolvedCall();
-        CallConstructor<Mysekai.HomeSiteController.<>c__DisplayClass39_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B64;
         UnresolvedCall();
         if (x0 == 0) goto B64;
@@ -1963,7 +1960,7 @@ class HomeSiteController
 
     public UniTask UpdateGateModelAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1660 bytes, 92 blocks, 31 conditional branches.
+        // Async MoveNext: 1656 bytes, 92 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.FixtureController.get_ColorId x1
@@ -1978,7 +1975,7 @@ class HomeSiteController
         // Async call: Sekai.Mysekai.ObjectCollisionManager.ForceUpdate x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1808 bytes total.
+        // Generated implementations: 3, 1804 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2002,7 +1999,7 @@ class HomeSiteController
 
     public UniTask UpdateSite()
     {
-        // Async MoveNext: 5952 bytes, 431 blocks, 166 conditional branches.
+        // Async MoveNext: 6052 bytes, 435 blocks, 168 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x11
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.MasterDataManager.GetMasterMysekaiSiteLevel x1
@@ -2015,8 +2012,7 @@ class HomeSiteController
         // Async call: Sekai.Mysekai.HomeSiteController.RemoveUnusedShowActionButtonStack x1
         // Async call: Sekai.Mysekai.HomeSiteController.SetupFixtureCollisionEvent x1
         // Async call: Sekai.Mysekai.HomeSiteController.SetupLockAtCameraBounds x1
-        // Async call: Sekai.Mysekai.HomeSiteController.SetupSiteLayoutEditor x1
-        // Async call: Sekai.Mysekai.HomeSiteController.UpdateObstacle x1
+        // Async call: Sekai.Mysekai.HomeSiteObstacleController.UpdateView x1
         // Async call: Sekai.Mysekai.HouseView.ResetAnimation x1
         // Async call: Sekai.Mysekai.MysekaiRankUtility.GetUnlockedMasterMysekaiRankRelease x1
         // Async call: Sekai.Mysekai.MysekaiSiteModel.ClearAllTileData x1
@@ -2036,7 +2032,7 @@ class HomeSiteController
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: UnityEngine.Component.get_transform x1
-        // Generated implementations: 2, 5964 bytes total.
+        // Generated implementations: 2, 6064 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

@@ -5,15 +5,18 @@ class CharacterEyeMaterialController
 {
     static CharacterEyeMaterialController()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        TailCall(Unresolved);
+        UnresolvedCall();
+        UnityEngine.Shader.PropertyToID(/* … */);
+        return Result();
     }
 
     public CharacterEyeMaterialController()
@@ -318,6 +321,29 @@ class CharacterEyeMaterialController
         goto B14;
 
     B20:
+        UnresolvedCall();
+    }
+
+    private void ApplyEyeTintColor(int materialIndex, Color color)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        Scripts.Live.Character.CharacterEyeMaterialController.GetPropertyBlock(/* … */);
+        if (x0 == 0) goto B7;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        UnityEngine.MaterialPropertyBlock.SetColor(/* … */);
+        if (x0 == 0) goto B8;
+        TailCall(UnityEngine.Renderer.SetPropertyBlock);
+
+    B7:
+        return;
+
+    B8:
         UnresolvedCall();
     }
 
@@ -631,12 +657,12 @@ class CharacterEyeMaterialController
 
     private void CreateMaterialIndexTable()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -644,14 +670,14 @@ class CharacterEyeMaterialController
         _ = UnityEngine.Renderer.sharedMaterials;
         if (x0 == 0) goto B16;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B15;
+        if (ArmCondition.LT) goto B23;
         goto B7;
 
     B17:
 
-    B6:
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B15;
+    B22:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B23;
 
     B7:
         if (x0 == 0) goto B16;
@@ -663,11 +689,18 @@ class CharacterEyeMaterialController
 
     B12:
         System.String.Contains(/* … */);
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B22;
         if (x8 != 0) goto B17;
 
     B16:
         UnresolvedCall();
+
+    B23:
+        if (x9 == 0) goto B16;
+        if ((w9 & (1UL << 31)) != 0) goto B15;
+        // cmp w9, w8
+        if (ArmCondition.GE) goto B15;
+        TailCall(Unresolved);
 
     B15:
         return;
@@ -879,6 +912,48 @@ class CharacterEyeMaterialController
         UnresolvedCall();
     }
 
+    private Color GetCurrentBaseTint()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B6;
+        goto B14;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B14;
+
+    B6:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        if (x20 == 0) goto B15;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B14;
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        if (x19 == 0) goto B15;
+        TailCall(UnityEngine.Material.GetColor);
+
+    B14:
+        return Result();
+
+    B15:
+        UnresolvedCall();
+    }
+
     private MaterialPropertyBlock GetPropertyBlock(int materialIndex)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -937,6 +1012,42 @@ class CharacterEyeMaterialController
         UnresolvedCall();
 
     B26:
+        UnresolvedCall();
+    }
+
+    public void ResetEyeTintColor()
+    {
+        if (x8 == 0) goto B2;
+        Scripts.Live.Character.CharacterEyeMaterialController.GetCurrentBaseTint(/* … */);
+        TailCall(Sekai.Scripts.Live.Character.CharacterEyeMaterialController.ApplyEyeTintColor);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void SetEyeTintColorBlended(Color weightedClipColor, float totalWeight)
+    {
+        // fcmp s4, #0.0
+        if (ArmCondition.LS) goto B3;
+        // fcmp s4, s8
+        if (ArmCondition.GE) goto B5;
+        Scripts.Live.Character.CharacterEyeMaterialController.GetCurrentBaseTint(/* … */);
+        goto B6;
+
+    B3:
+        if (x8 == 0) goto B9;
+        Scripts.Live.Character.CharacterEyeMaterialController.GetCurrentBaseTint(/* … */);
+        goto B8;
+
+    B5:
+
+    B6:
+        if (x8 == 0) goto B9;
+
+    B8:
+        TailCall(Sekai.Scripts.Live.Character.CharacterEyeMaterialController.ApplyEyeTintColor);
+
+    B9:
         UnresolvedCall();
     }
 

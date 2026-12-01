@@ -792,16 +792,16 @@ class BeginnerMissionV2View
     public BeginnerMissionCell.ViewData SetContentFirstIndex(int id)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<UI.BeginnerMissionV2View.<>c__DisplayClass11_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B10;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);

@@ -8,6 +8,12 @@ class MysekaiGateSendInvitationSubWindowDialog
         TailCall(Sekai.SubWindowDialog..ctor);
     }
 
+    private string GetPostImageName()
+    {
+        CharacterUtility.GetCharacterUnitType(/* … */);
+        TailCall(Sekai.Mysekai.MysekaiGateUtility.GetPostImageName);
+    }
+
     protected override void OnFinishOpenAnimation()
     {
         DialogBase.OnFinishOpenAnimation(/* … */);
@@ -79,7 +85,7 @@ class MysekaiGateSendInvitationSubWindowDialog
         UnresolvedCall();
     }
 
-    public void Setup(int gameCharacterUnitId, GameObject animationPrefab)
+    public void Setup(int gameCharacterUnitId, GameObject animationPrefab, MysekaiGateViewType viewType)
     {
         Mysekai.MysekaiGateSendInvitationSubWindowDialog.SetupAnimation(/* … */);
         TailCall(Sekai.Mysekai.MysekaiGateSendInvitationSubWindowDialog.SetupGestureListener);
@@ -87,7 +93,7 @@ class MysekaiGateSendInvitationSubWindowDialog
 
     private void SetupAnimation(GameObject animationPrefab)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B22;
         if (w8 == 0) goto B5;
 
     B2:
@@ -95,9 +101,7 @@ class MysekaiGateSendInvitationSubWindowDialog
         if (x0 != 0) goto B6;
         goto B18;
 
-    B4:
-        UnresolvedCall();
-        UnresolvedCall();
+    B22:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -124,7 +128,7 @@ class MysekaiGateSendInvitationSubWindowDialog
 
     B8:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B19;
+        if ((w0 & (1UL << 0)) == 0) goto B23;
 
     B9:
         return;
@@ -137,14 +141,9 @@ class MysekaiGateSendInvitationSubWindowDialog
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
 
-    B19:
+    B23:
         CharacterUtility.GetCharacterUnitType(/* … */);
-        if (w9 != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        UnitUtility.GetImageRuleName(/* … */);
-        System.String.Format(/* … */);
+        Mysekai.MysekaiGateUtility.GetPostImageName(/* … */);
         if (w8 != 0) goto B16;
         UnresolvedCall();
 

@@ -10,8 +10,8 @@ class FinalConfirmationView
 
     public void Hide()
     {
-        if (x8 == 0) goto B3;
-        Multiplay.MultiLiveUtility.RemoveStampScreen(/* … */);
+        if (x0 == 0) goto B3;
+        RankLive.Matching.StampOrganizer.Teardown(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B3;
         TailCall(UnityEngine.GameObject.SetActive);
@@ -84,7 +84,7 @@ class FinalConfirmationView
 
     public UniTask ShowAsync(MasterMusicDifficulty masterMusicDifficulty, MasterMusicAll masterMusicAll, MasterMusicVocal masterMusicVocal, RankLivePlayerInfoPayload myInfo, RankLivePlayerInfoPayload opponentInfo, CancellationToken ctx)
     {
-        // Async MoveNext: 1988 bytes, 114 blocks, 35 conditional branches.
+        // Async MoveNext: 1992 bytes, 114 blocks, 35 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x1
         // Async call: Sekai.ApplicationLocalSettings.get_DefaultMusicType x1
@@ -94,8 +94,8 @@ class FinalConfirmationView
         // Async call: Sekai.OriginalMemberButton.RemoveIcon x1
         // Async call: Sekai.OriginalMemberButton.SetIcon x1
         // Async call: Sekai.RankLive.Matching.FinalConfirmationView.UpdatePlayerStatus x2
+        // Async call: Sekai.RankLive.Matching.StampOrganizer.SetLiveMode x1
         // Async call: Sekai.RankLive.Matching.StampOrganizer.SetStampPointData x1
-        // Async call: Sekai.RankLive.Matching.StampOrganizer.SetupStampScreen x1
         // Async call: Sekai.RankMatchUtility.GetAssetFileName x2
         // Async call: Sekai.RankMatchUtility.GetCardCutOutAssetBundleName x2
         // Async call: Sekai.UI.CustomTextMesh.SetText x2
@@ -104,7 +104,7 @@ class FinalConfirmationView
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x3
-        // Generated implementations: 2, 2000 bytes total.
+        // Generated implementations: 2, 2004 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -250,12 +250,8 @@ class FinalConfirmationView
 
     public bool get_InteractableOpenStampButton()
     {
-        if (x8 == 0) goto B6;
-        if (x0 == 0) goto B9;
-        TailCall(Sekai.ScreenLayerStamp.get_InteractableOpenButton);
-
-    B9:
-        return Result();
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.RankLive.Matching.StampOrganizer.get_InteractableOpenButton);
 
     B6:
         UnresolvedCall();
@@ -295,31 +291,10 @@ class FinalConfirmationView
 
     public void set_InteractableOpenStampButton(bool value)
     {
-        if (x21 == 0) goto B20;
-        if ((w8 & (1UL << 0)) == 0) goto B17;
-        if (w8 == 0) goto B18;
+        if (x0 == 0) goto B22;
+        TailCall(Sekai.RankLive.Matching.StampOrganizer.set_InteractableOpenButton);
 
-    B15:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
-
-    B16:
-        return;
-
-    B17:
-        UnresolvedCall();
-        if (w8 != 0) goto B15;
-
-    B18:
-        UnresolvedCall();
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B16;
-
-    B7:
-        if (x0 == 0) goto B20;
-        TailCall(Sekai.ScreenLayerStamp.set_InteractableOpenButton);
-
-    B20:
+    B22:
         UnresolvedCall();
     }
 

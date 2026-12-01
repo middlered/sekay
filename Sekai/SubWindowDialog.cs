@@ -65,10 +65,9 @@ class SubWindowDialog
 
     public virtual UniTask HideAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1056 bytes, 65 blocks, 27 conditional branches.
-        // Async call: Sekai.SubWindowDialog.SetDisplayed x1
+        // Async MoveNext: 1068 bytes, 65 blocks, 27 conditional branches.
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1068 bytes total.
+        // Generated implementations: 2, 1080 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -297,10 +296,9 @@ class SubWindowDialog
 
     public virtual UniTask ShowAsync()
     {
-        // Async MoveNext: 1056 bytes, 65 blocks, 27 conditional branches.
-        // Async call: Sekai.SubWindowDialog.SetDisplayed x1
+        // Async MoveNext: 1072 bytes, 65 blocks, 27 conditional branches.
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1068 bytes total.
+        // Generated implementations: 2, 1084 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

@@ -81,7 +81,9 @@ class CardListCell
 
     B3:
         if (x0 == 0) goto B9;
-        TailCall(Sekai.UI.CustomImage.SetActive);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B6:
         UnresolvedCall();
@@ -255,7 +257,9 @@ class CardListCell
 
     B10:
         if (x0 == 0) goto B15;
-        TailCall(Sekai.UI.CustomImage.SetActive);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B15;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B13:
         UnresolvedCall();
@@ -342,7 +346,9 @@ class CardListCell
 
     B16:
         if (x0 == 0) goto B21;
-        TailCall(Sekai.UI.CustomImage.SetActive);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B21;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B31:
         UnresolvedCall();
@@ -381,7 +387,9 @@ class CardListCell
 
     B10:
         if (x0 == 0) goto B15;
-        TailCall(Sekai.UI.CustomImage.SetActive);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B15;
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B13:
         UnresolvedCall();

@@ -15,10 +15,10 @@ class LiveMultiplayController
 
     public override void Destroy(bool deleteStorageCache = true)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
         TailCall(Sekai.SuperVirtualLive.MultiplayControllerBase.Destroy);
     }

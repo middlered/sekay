@@ -119,7 +119,7 @@ class HonorRewardSubWindowDialog
         UnresolvedCall();
 
     B2:
-        if (x21 == 0) goto B7;
+        if (x21 == 0) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B9;
         UI.UIPartsCommonBalloon.Initialize(/* … */);
@@ -127,17 +127,17 @@ class HonorRewardSubWindowDialog
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         HonorRewardSubWindowDialog.GetLiveMasterHonorMissionProgress(/* … */);
-        if (w8 != 0) goto B10;
+        if (w8 != 0) goto B12;
         UnresolvedCall();
 
-    B10:
-        HonorUtility.CreateHonorImage(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B8;
+    B12:
+        HonorUtility.Instantiate(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B14;
 
-    B7:
+    B13:
         return;
 
-    B8:
+    B14:
         TailCall(Sekai.DialogBase.Open);
 
     B9:

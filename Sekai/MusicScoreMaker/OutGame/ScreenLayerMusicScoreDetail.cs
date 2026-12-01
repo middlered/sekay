@@ -96,11 +96,8 @@ class ScreenLayerMusicScoreDetail
     protected override void OnExited()
     {
         if (x8 == 0) goto B5;
-        if (x19 == 0) goto B5;
         if (x0 == 0) goto B5;
-        MusicScoreMaker.OutGame.MusicScoreDetailInfoView.Dispose(/* … */);
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.Dispose);
+        TailCall(Sekai.MusicScoreMaker.OutGame.ScreenLayerMusicScoreDetailView.Dispose);
 
     B5:
         UnresolvedCall();

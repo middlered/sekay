@@ -80,7 +80,7 @@ class LiveEventData
         CallConstructor<System.Object>(/* … */);
         if (x25 == 0) goto B8;
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B5;
+        if (x22 == 0) goto B5;
         LiveEventData.SortCutInData(/* … */);
 
     B5:

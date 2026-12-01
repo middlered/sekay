@@ -5,7 +5,8 @@ class ResourceLoader
 {
     public ResourceLoader()
     {
-        CallConstructor<AssetLoader>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         TailCall(Unresolved);
     }
 

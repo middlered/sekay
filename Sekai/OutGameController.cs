@@ -180,7 +180,7 @@ class OutGameController
 
     private UniTask CreateScreenCore()
     {
-        // Async MoveNext: 9248 bytes, 622 blocks, 249 conditional branches.
+        // Async MoveNext: 9372 bytes, 632 blocks, 255 conditional branches.
         // Async call: CP.API.APIUtility.ExecuteGetModuleMaintenance x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x8
@@ -201,10 +201,7 @@ class OutGameController
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreMakerUtility.TryNavigateToMusicScoreInfo x1
         // Async call: Sekai.MusicUtility.ExcuteMusicVideoAPI x1
         // Async call: Sekai.OutGameController.PlayBgm x2
-        // Async call: Sekai.OutGameController.StackForMusicScoreMakerCreate x1
-        // Async call: Sekai.OutGameController.StackForMusicScoreMakerCreated x1
-        // Async call: Sekai.OutGameController.StackForMusicScoreMakerTop x1
-        // Async call: Sekai.OutGameController.SuperVirtualLiveComeBackForceComplete x1
+        // Async call: Sekai.OutGameController.StackForMusicScoreMakerTop x3
         // Async call: Sekai.OutGameController.SuperVirtualLiveComeBackProcess x1
         // Async call: Sekai.ScreenLayerEventStorySelect.BootData..ctor x1
         // Async call: Sekai.ScreenLayerInventory.BootArg..ctor x1
@@ -214,9 +211,10 @@ class OutGameController
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.FadeOut x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
-        // Async call: Sekai.ScreenManager.PushScreenStack x7
+        // Async call: Sekai.ScreenManager.PushScreenStack x9
         // Async call: Sekai.ScreenManager.ReleaseLoadingScreen x1
-        // Async call: Sekai.ScreenManager.get_Instance x21
+        // Async call: Sekai.ScreenManager.get_Instance x23
+        // Async call: Sekai.SuperVirtualLive.ConnectionStorageCache.Delete x1
         // Async call: Sekai.SuperVirtualLive.ConnectionStorageCache.get_Exists x1
         // Async call: Sekai.TutorialManager.CreateBootScreen x1
         // Async call: Sekai.TutorialManager.get_IsTutorial x1
@@ -227,7 +225,7 @@ class OutGameController
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x2
         // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 5, 9504 bytes total.
+        // Generated implementations: 5, 9628 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -274,7 +272,7 @@ class OutGameController
 
     private UniTask DownloadStartApp()
     {
-        // Async MoveNext: 4520 bytes, 274 blocks, 96 conditional branches.
+        // Async MoveNext: 4604 bytes, 281 blocks, 100 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AdditionalDownloadConfirmDialog.Setup x1
@@ -286,7 +284,6 @@ class OutGameController
         // Async call: Sekai.LimitedTitleLocalCacheData.DeleteCache x1
         // Async call: Sekai.LimitedTitleLocalCacheData.LoadFromStorage x1
         // Async call: Sekai.LimitedTitleLocalCacheData.SaveToStorage x1
-        // Async call: Sekai.OutGameController.IsTutorialDL x2
         // Async call: Sekai.OutGameController.ProcessAfterDownload x1
         // Async call: Sekai.PersistentDataUtility.Delete<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ScreenLayerLoading.SetupCategoryDownload x1
@@ -298,7 +295,7 @@ class OutGameController
         // Async call: Sekai.TitleUtility.GetDownloadRequireLimitedTitles x1
         // Async call: Sekai.TutorialManager.ShowDownloadDialog x1
         // Async call: Sekai.TutorialManager.get_IsRequireDownloadSelect x1
-        // Async call: Sekai.TutorialManager.get_IsTutorial x2
+        // Async call: Sekai.TutorialManager.get_IsTutorial x4
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
@@ -310,7 +307,7 @@ class OutGameController
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Math.Round x1
         // Async call: System.Object..ctor x2
-        // Generated implementations: 7, 5152 bytes total.
+        // Generated implementations: 7, 5236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -446,15 +443,15 @@ class OutGameController
     private void OnErrorDownload(AssetBundleManager.DownloadInfo info)
     {
         // Generated implementations: 1, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<OutGameController.<>c__DisplayClass44_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -743,7 +740,7 @@ class OutGameController
     public void PlayBgm(OutGameController.OutGameBgmType type)
     {
         // Generated implementations: 2, 224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B128;
+        if ((w8 & (1UL << 0)) != 0) goto B148;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -781,9 +778,9 @@ class OutGameController
         UnresolvedCall();
         UnresolvedCall();
 
-    B128:
+    B148:
         UnresolvedCall();
-        CallConstructor<OutGameController.<>c__DisplayClass64_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B86;
         SoundManager.GetCurrentBGMName(/* … */);

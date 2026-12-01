@@ -226,18 +226,20 @@ class UIPartsDialogTabGroup
 
     private void SetupTab()
     {
-        // Generated implementations: 1, 24 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B5;
+        // Generated implementations: 2, 68 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B49;
         if (w8 == 0) goto B6;
 
     B2:
         if (x21 == 0) goto B7;
 
     B3:
-        if (x20 != 0) goto B10;
+        if (x20 != 0) goto B50;
         goto B25;
 
-    B5:
+    B49:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -260,10 +262,33 @@ class UIPartsDialogTabGroup
         UnresolvedCall();
         if (x20 == 0) goto B25;
 
-    B10:
+    B50:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
+        if (w8 == 0) goto B54;
+        if (x21 == 0) goto B55;
+
+    B52:
+        if (x20 != 0) goto B58;
+        goto B25;
+
+    B54:
+        UnresolvedCall();
+        if (x21 != 0) goto B52;
+
+    B55:
+        if (w9 != 0) goto B57;
+        UnresolvedCall();
+
+    B57:
+        UnresolvedCall();
+        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B25;
+
+    B58:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindLastIndex(/* … */);
         if (x0 == 0) goto B25;
-        goto B26;
+        goto B60;
 
     B29:
 
@@ -273,17 +298,17 @@ class UIPartsDialogTabGroup
     B31:
         if (x0 == 0) goto B25;
 
-    B26:
-        // cmp w20, w8
+    B60:
+        // cmp w21, w8
         if (ArmCondition.GE) goto B48;
-        if (w9 == 0) goto B37;
-        // cmn w9, #1
-        if (ArmCondition.EQ) goto B37;
-        // cmp w20, w8
-        if (ArmCondition.EQ) goto B37;
+        // cmp w20, w21
+        if (ArmCondition.EQ) goto B65;
+        if (w8 == 0) goto B65;
+        // cmn w8, #1
+        if (ArmCondition.EQ) goto B65;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x28 == 0) goto B25;
-        if ((w8 & (1UL << 0)) == 0) goto B45;
+        if (x27 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B66;
         if (w8 == 0) goto B46;
 
     B35:
@@ -291,10 +316,10 @@ class UIPartsDialogTabGroup
         if (w0 == 0) goto B31;
         goto B21;
 
-    B37:
+    B65:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B25;
-        if ((w8 & (1UL << 0)) == 0) goto B42;
+        if (x23 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B67;
         if (w9 == 0) goto B43;
 
     B40:
@@ -302,20 +327,7 @@ class UIPartsDialogTabGroup
         if (w0 == 0) goto B31;
         goto B18;
 
-    B42:
-        UnresolvedCall();
-        if (w9 != 0) goto B40;
-
-    B43:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B31;
-
-    B18:
-        if (x0 != 0) goto B29;
-        goto B25;
-
-    B45:
+    B66:
         UnresolvedCall();
         if (w8 != 0) goto B35;
 
@@ -328,11 +340,23 @@ class UIPartsDialogTabGroup
         if (x0 == 0) goto B25;
         goto B30;
 
-    B48:
-        return;
+    B67:
+        UnresolvedCall();
+        if (w9 != 0) goto B40;
+
+    B43:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B31;
+
+    B18:
+        if (x0 != 0) goto B29;
 
     B25:
         UnresolvedCall();
+
+    B48:
+        return;
     }
 
     public void ShowBadge(int index, bool isShow)

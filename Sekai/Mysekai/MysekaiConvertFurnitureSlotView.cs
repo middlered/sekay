@@ -110,12 +110,13 @@ class MysekaiConvertFurnitureSlotView
 
     public UniTask PlayConvertStartAsync(int slotId)
     {
-        // Async MoveNext: 1328 bytes, 73 blocks, 29 conditional branches.
+        // Async MoveNext: 1220 bytes, 71 blocks, 28 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotCellView.PlayConvertStartAsync x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 1388 bytes total.
+        // Generated implementations: 3, 1292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -129,12 +130,13 @@ class MysekaiConvertFurnitureSlotView
 
     public UniTask PlayShortenAsync(int slotId, float currentProgress)
     {
-        // Async MoveNext: 1328 bytes, 73 blocks, 29 conditional branches.
+        // Async MoveNext: 1224 bytes, 71 blocks, 28 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotCellView.PlayShortenAsync x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 1388 bytes total.
+        // Generated implementations: 3, 1296 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -148,12 +150,13 @@ class MysekaiConvertFurnitureSlotView
 
     public UniTask PlaySlotReceiveAsync(int slotId, float fromProgress, float toProgress)
     {
-        // Async MoveNext: 1328 bytes, 73 blocks, 29 conditional branches.
+        // Async MoveNext: 1224 bytes, 71 blocks, 28 conditional branches.
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.Mysekai.MysekaiConvertFurnitureSlotCellView.PlayReceiveAsync x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 1388 bytes total.
+        // Generated implementations: 3, 1296 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -363,7 +366,7 @@ class MysekaiConvertFurnitureSlotView
 
     public void ShowUnlockSlotBalloon(Action onTransition)
     {
-        // Generated implementations: 2, 140 bytes total.
+        // Generated implementations: 2, 136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -454,17 +457,17 @@ class MysekaiConvertFurnitureSlotView
 
     public void UpdateSlotView(int slotId)
     {
-        // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiConvertFurnitureSlotView.<>c__DisplayClass14_0>(/* … */);
         if (x21 == 0) goto B12;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);

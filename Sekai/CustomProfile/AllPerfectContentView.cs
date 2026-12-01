@@ -5,10 +5,10 @@ class AllPerfectContentView
 {
     public AllPerfectContentView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         TailCall(Sekai.CustomProfile.ProfileContentViewBase..ctor);
     }

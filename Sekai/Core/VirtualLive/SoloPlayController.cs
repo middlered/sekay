@@ -5,6 +5,15 @@ class SoloPlayController
 {
     public SoloPlayController()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = Core.VirtualLive.VirtualLiveConfig.ItemCommitIntervalSec;
         TailCall(System.Object..ctor);
     }
 

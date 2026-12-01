@@ -61,10 +61,10 @@ class LightIntensityOverridePreset
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B36;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
 
-    B36:
+    B42:
         UnresolvedCall();
         CallConstructor<UnityEngine.AnimationCurve>(/* … */);
         UnresolvedCall();

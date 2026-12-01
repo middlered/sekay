@@ -5,7 +5,7 @@ class AreaExpUnitExpElement
 {
     public AreaExpUnitExpElement()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.AreaExpElementBase..ctor);
     }
 
     private IEnumerator AddExpAnimation(Vector2 targetPosition, Action onFinished)
@@ -44,13 +44,13 @@ class AreaExpUnitExpElement
         if (x0 == 0) goto B12;
         UIPartsCharacterIcon.Setup(/* … */);
         // cmp w20, #1
-        if (ArmCondition.LT) goto B14;
+        if (ArmCondition.LT) goto B20;
         AreaExpElementBase.SetupExp(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 != 0) goto B18;
         goto B12;
 
-    B14:
+    B20:
         AreaExpElementBase.CloseExpForce(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
@@ -75,7 +75,7 @@ class AreaExpUnitExpElement
 
     public void Show()
     {
-        // Generated implementations: 1, 8 bytes total.
+        // Generated implementations: 1, 12 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -609,15 +609,15 @@ class ScreenLayerSiteEditMode
     private void InitializeSelectContent()
     {
         // Generated implementations: 1, 440 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerSiteEditMode.<>c__DisplayClass61_0>(/* … */);
         if (x20 == 0) goto B11;
         UnresolvedCall();
         if (x0 == 0) goto B12;
@@ -2122,16 +2122,15 @@ class ScreenLayerSiteEditMode
 
     private UniTask SelectFixtureProcessAsync(FixtureSelectorEventData eventData)
     {
-        // Async MoveNext: 1624 bytes, 105 blocks, 45 conditional branches.
+        // Async MoveNext: 1592 bytes, 103 blocks, 43 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
-        // Async call: Sekai.Mysekai.ContentList.SiteEditFixtureLayoutCountInfo.Refresh x1
-        // Async call: Sekai.Mysekai.ExpansionContentListSelector.get_ContentListType x1
+        // Async call: Sekai.Mysekai.ScreenLayerSiteEditMode.RefreshLayoutedCountView x1
         // Async call: Sekai.Mysekai.SiteLayoutEditor.OnClickFixtureSelectCell x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 1636 bytes total.
+        // Generated implementations: 2, 1604 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2204,14 +2203,14 @@ class ScreenLayerSiteEditMode
     private void SetupGroundEditTargetIcon(UIPartsFixtureThumbnail.FixtureThumbnailData thumbnailData)
     {
         // Generated implementations: 1, 188 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerSiteEditMode.<>c__DisplayClass58_0>(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
         if (x8 == 0) goto B13;

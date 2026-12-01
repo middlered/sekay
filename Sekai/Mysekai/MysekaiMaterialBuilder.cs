@@ -116,82 +116,141 @@ class MysekaiMaterialBuilder
     B18:
         if (w8 == 0) goto B80;
 
-    B82:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
+    B103:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B106;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B106;
+        UnityEngine.Material.SetInt(/* … */);
+
+    B106:
         Mysekai.MysekaiMaterialKeywordBuilder.UpdateShaderKeyword(/* … */);
         Mysekai.MysekaiMaterialBuilder.SetRenderQueue(/* … */);
-        if (x22 == 0) goto B81;
+        if (x23 == 0) goto B81;
         // cmp w8, #1
         if (ArmCondition.LT) goto B75;
         goto B26;
 
-    B84:
-        if (w8 == 0) goto B94;
-
-    B85:
-        // cmp w21, #0
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        // cmp w23, w8
+    B108:
+        Mysekai.MysekaiMaterialBuilder.Set_ShowRenderPriority(/* … */);
+        // cmp w24, w8
         if (ArmCondition.GE) goto B75;
 
     B26:
         if (x27 == 0) goto B81;
-        if (w8 != 0) goto B86;
+        if (w8 != 0) goto B109;
         UnresolvedCall();
 
-    B86:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
+    B109:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B112;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w20
+        if (ArmCondition.EQ) goto B112;
+        UnityEngine.Material.SetInt(/* … */);
+
+    B112:
         if (x21 == 0) goto B81;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B34;
+        if (ArmCondition.NE) goto B122;
+        if (w8 != 0) goto B114;
+        UnresolvedCall();
+
+    B114:
+        UnityEngine.Material.HasProperty(/* … */);
+        if ((w22 & (1UL << 0)) == 0) goto B118;
+        if (w0 == 0) goto B122;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B122;
+        goto B121;
+
+    B118:
+        if (w0 == 0) goto B122;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w0 == 0) goto B122;
+
+    B121:
+        UnityEngine.Material.SetInt(/* … */);
+
+    B122:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B45;
-
-    B97:
-        if (w8 == 0) goto B102;
-
-    B98:
-        if (x28 != 0) goto B91;
-        goto B81;
-
-    B34:
-        if (w8 != 0) goto B100;
+        if (ArmCondition.NE) goto B126;
+        if (w8 != 0) goto B123;
         UnresolvedCall();
 
-    B100:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B97;
+    B123:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B126;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w21
+        if (ArmCondition.EQ) goto B126;
+        UnityEngine.Material.SetInt(/* … */);
 
-    B45:
-        if (w8 != 0) goto B101;
+    B126:
+        if (w8 != 0) goto B128;
         UnresolvedCall();
 
-    B101:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        if (w8 != 0) goto B98;
+    B128:
+        if (x20 == 0) goto B81;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B132;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w22
+        if (ArmCondition.EQ) goto B132;
+        UnityEngine.Material.SetInt(/* … */);
 
-    B102:
-        UnresolvedCall();
-        if (x28 == 0) goto B81;
+    B132:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B135;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w22
+        if (ArmCondition.EQ) goto B135;
+        UnityEngine.Material.SetInt(/* … */);
 
-    B91:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
+    B135:
         if (x27 == 0) goto B81;
         Mysekai.Data.StencilDefineData.GetStencilId(/* … */);
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B84;
-        UnresolvedCall();
-        goto B84;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B139;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w22
+        if (ArmCondition.EQ) goto B139;
+        UnityEngine.Material.SetInt(/* … */);
 
-    B94:
-        UnresolvedCall();
-        goto B85;
+    B139:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B142;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w22
+        if (ArmCondition.EQ) goto B142;
+        UnityEngine.Material.SetInt(/* … */);
+
+    B142:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B145;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w22
+        if (ArmCondition.EQ) goto B145;
+        UnityEngine.Material.SetInt(/* … */);
+
+    B145:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B148;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w22
+        if (ArmCondition.EQ) goto B148;
+        UnityEngine.Material.SetInt(/* … */);
+
+    B148:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B108;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w22
+        if (ArmCondition.EQ) goto B108;
+        UnityEngine.Material.SetInt(/* … */);
+        goto B108;
 
     B75:
         return;
@@ -214,11 +273,11 @@ class MysekaiMaterialBuilder
         Mysekai.MysekaiMaterialBuilder.Set_MainTextureUV(/* … */);
         Mysekai.MysekaiMaterialBuilder.Set_Culling(/* … */);
         Mysekai.MysekaiMaterialBuilder.Set_AlphaClip(/* … */);
-        if (w8 != 0) goto B82;
+        if (w8 != 0) goto B103;
 
     B80:
         UnresolvedCall();
-        goto B82;
+        goto B103;
 
     B81:
         UnresolvedCall();
@@ -272,11 +331,16 @@ class MysekaiMaterialBuilder
         if (x0 == 0) goto B20;
         System.String.Equals(/* … */);
         if (w0 == 0) goto B19;
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B21:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
+    B25:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B19;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w21
+        if (ArmCondition.EQ) goto B19;
+        UnityEngine.Material.SetInt(/* … */);
 
     B19:
         Mysekai.MysekaiMaterialBuilder.GetAttribute(/* … */);
@@ -586,41 +650,61 @@ class MysekaiMaterialBuilder
 
     private static ShaderAttribute GetBasicFixtureShaderAttribute(Material material)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
+        if (w8 == 0) goto B48;
+
+    B43:
+        if (x19 == 0) goto B49;
+
+    B44:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B50;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w8 != 0) goto B51;
+        goto B10;
+
+    B47:
         UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B43;
+
+    B48:
+        UnresolvedCall();
+        if (x19 != 0) goto B44;
+
+    B49:
         UnresolvedCall();
 
-    B28:
-        if (w8 != 0) goto B29;
+    B50:
+        if (w8 != 0) goto B51;
+
+    B10:
         UnresolvedCall();
 
-    B29:
-        Mysekai.MysekaiMaterialExtension.TryGetInt(/* … */);
-        // cmp w0, #0
-        if (w8 != 0) goto B31;
-        UnresolvedCall();
+    B51:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B53;
+        UnityEngine.Material.GetInt(/* … */);
 
-    B31:
-        Mysekai.MysekaiMaterialExtension.TryGetInt(/* … */);
-        // cmp w0, #0
-        // cmp w21, #1
-        if (ArmCondition.EQ) goto B36;
-        if (w21 != 0) goto B23;
-        if (w8 == 0) goto B40;
-        // cmp w8, #1
+    B53:
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B58;
+        if (w20 != 0) goto B23;
+        if (w0 == 0) goto B62;
+        // cmp w0, #1
         if (ArmCondition.NE) goto B24;
         return Result();
 
-    B36:
-        if (w8 == 0) goto B39;
-        // cmp w8, #1
+    B58:
+        if (w0 == 0) goto B61;
+        // cmp w0, #1
         if (ArmCondition.NE) goto B24;
         return Result();
 
-    B39:
+    B61:
         return Result();
 
-    B40:
+    B62:
         return Result();
 
     B23:
@@ -754,15 +838,37 @@ class MysekaiMaterialBuilder
 
     private static void SetModuleActive(Material material, ObjectShaderModule module, bool active)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
         System.String.Format(/* … */);
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
+        if ((w21 & (1UL << 0)) == 0) goto B20;
+        if (x19 == 0) goto B26;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B25;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B25;
+        goto B24;
+
+    B20:
+        if (x19 == 0) goto B26;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B25;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w0 == 0) goto B25;
+
+    B24:
+        UnityEngine.Material.SetInt(/* … */);
+
+    B25:
         return;
+
+    B26:
+        UnresolvedCall();
     }
 
     private static void SetRenderQueue(Material material, MaterialRenderingSettings settings)
@@ -833,10 +939,10 @@ class MysekaiMaterialBuilder
     B3:
         UnityEngine.Material.HasProperty(/* … */);
         if (w0 == 0) goto B26;
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B27:
+    B34:
         Mysekai.MysekaiMaterialExtension.TrySetFloat(/* … */);
         // cmp w20, #4
         if (ArmCondition.LE) goto B17;
@@ -846,11 +952,16 @@ class MysekaiMaterialBuilder
         if (ArmCondition.EQ) goto B18;
 
     B9:
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B31:
-        goto B33;
+    B35:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B26;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B26;
+        TailCall(UnityEngine.Material.SetInt);
 
     B14:
         UnresolvedCall();
@@ -863,22 +974,30 @@ class MysekaiMaterialBuilder
     B16:
         UnresolvedCall();
 
-    B26:
-        return;
-
     B17:
         // cmp w8, #4
         if (ArmCondition.EQ) goto B9;
 
     B18:
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B32:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
+    B38:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B41;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w0 == 0) goto B41;
+        UnityEngine.Material.SetInt(/* … */);
 
-    B33:
-        TailCall(Sekai.Mysekai.MysekaiMaterialExtension.TrySetInt);
+    B41:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B26;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w0 == 0) goto B26;
+        TailCall(UnityEngine.Material.SetInt);
+
+    B26:
+        return;
     }
 
     private void Set_BaseOpacity(Material material, ObjectShaderUsage usage)
@@ -891,19 +1010,40 @@ class MysekaiMaterialBuilder
         if (ArmCondition.HI) goto B19;
         // tst w8, w9
         if (ArmCondition.EQ) goto B11;
-        if (w8 != 0) goto B20;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B20:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
+    B22:
+        if (x19 == 0) goto B32;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B26;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w0 == 0) goto B26;
+        UnityEngine.Material.SetInt(/* … */);
+
+    B26:
         TailCall(Sekai.Mysekai.MysekaiMaterialExtension.TrySetFloat);
 
     B11:
-        if (w8 != 0) goto B21;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B21:
-        TailCall(Sekai.Mysekai.MysekaiMaterialExtension.TrySetInt);
+    B27:
+        if (x19 == 0) goto B32;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B30;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B31;
+
+    B30:
+        return;
+
+    B31:
+        TailCall(UnityEngine.Material.SetInt);
+
+    B32:
+        UnresolvedCall();
 
     B19:
         UnresolvedCall();
@@ -925,19 +1065,36 @@ class MysekaiMaterialBuilder
     B2:
         // cmp w20, #0xe
         if (ArmCondition.NE) goto B13;
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B24;
         UnresolvedCall();
 
-    B18:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        if (w8 != 0) goto B19;
+    B24:
+        if (x19 == 0) goto B32;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B28;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w0 == 0) goto B28;
+        UnityEngine.Material.SetInt(/* … */);
+
+    B28:
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B19:
-        TailCall(Sekai.Mysekai.MysekaiMaterialExtension.TrySetInt);
+    B29:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B13;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #2
+        if (ArmCondition.NE) goto B31;
 
     B13:
         return;
+
+    B31:
+        TailCall(UnityEngine.Material.SetInt);
+
+    B32:
+        UnresolvedCall();
     }
 
     private void Set_HeightFade(Material material)
@@ -976,13 +1133,34 @@ class MysekaiMaterialBuilder
         // cmp w20, #0xe
         // cmp w20, #0xb
         // cmp w20, #2
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B13:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
+    B14:
+        if (x19 == 0) goto B22;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B18;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w20
+        if (ArmCondition.EQ) goto B18;
+        UnityEngine.Material.SetInt(/* … */);
+
+    B18:
         Mysekai.MysekaiMaterialBuilder.<Set_MainTextureUV>g__GetMainTextureUV|19_1(/* … */);
-        TailCall(Sekai.Mysekai.MysekaiMaterialExtension.TrySetInt);
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B20;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, w20
+        if (ArmCondition.NE) goto B21;
+
+    B20:
+        return;
+
+    B21:
+        TailCall(UnityEngine.Material.SetInt);
+
+    B22:
+        UnresolvedCall();
     }
 
     private void Set_ObjectShaderModule(Material material, ObjectShaderUsage usage)
@@ -1004,7 +1182,7 @@ class MysekaiMaterialBuilder
         _ = UnityEngine.Object.name;
         if (x0 == 0) goto B55;
         System.String.Equals(/* … */);
-        if (w0 == 0) goto B81;
+        if (w0 == 0) goto B103;
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -1023,8 +1201,8 @@ class MysekaiMaterialBuilder
         if (x0 == 0) goto B55;
         System.Array.GetEnumerator(/* … */);
 
-    B67:
-        if (x23 == 0) goto B50;
+    B93:
+        if (x21 == 0) goto B50;
         if (x9 == 0) goto B19;
 
     B17:
@@ -1041,7 +1219,7 @@ class MysekaiMaterialBuilder
     B21:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B32;
-        if (x23 == 0) goto B51;
+        if (x21 == 0) goto B51;
         if (x9 == 0) goto B27;
 
     B25:
@@ -1061,21 +1239,14 @@ class MysekaiMaterialBuilder
         // cmp x8, x9
         if (ArmCondition.NE) goto B53;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B71;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B71:
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        goto B67;
+        Mysekai.MysekaiMaterialBuilder.SetModuleActive(/* … */);
+        goto B93;
 
     B32:
 
     B33:
         UnresolvedCall();
-        if (x0 == 0) goto B72;
+        if (x0 == 0) goto B96;
         if (x9 == 0) goto B86;
 
     B36:
@@ -1092,33 +1263,24 @@ class MysekaiMaterialBuilder
     B87:
         CallIndirect(x9);
 
-    B72:
-        if (x23 != 0) goto B56;
-        // cmp w26, #5
-        if (ArmCondition.EQ) goto B75;
-        if (w26 != 0) goto B81;
+    B96:
+        if (x21 != 0) goto B56;
+        // cmp w23, #5
+        if (ArmCondition.EQ) goto B99;
+        if (w23 != 0) goto B103;
 
-    B75:
-        if (x21 == 0) goto B55;
-        if (x21 == 0) goto B55;
+    B99:
+        if (x20 == 0) goto B55;
+        if (x20 == 0) goto B55;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B81;
-        goto B79;
+        if (ArmCondition.LT) goto B103;
 
-    B78:
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        // cmp x23, x8
-        if (ArmCondition.GE) goto B81;
+    B102:
+        Mysekai.MysekaiMaterialBuilder.SetModuleActive(/* … */);
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B102;
 
-    B79:
-        if ((w8 & (1UL << 0)) != 0) goto B78;
-        UnresolvedCall();
-        UnresolvedCall();
-        goto B78;
-
-    B81:
+    B103:
         return;
 
     B50:
@@ -1175,24 +1337,32 @@ class MysekaiMaterialBuilder
         if (ArmCondition.NE) goto B4;
         // tst w8, w9
         if (ArmCondition.EQ) goto B46;
-        if (w8 != 0) goto B45;
+        if (w8 != 0) goto B52;
         UnresolvedCall();
 
-    B45:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
+    B52:
         if (x19 == 0) goto B33;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B24;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w0 == 0) goto B24;
 
-    B17:
-        goto B25;
+    B56:
+        UnityEngine.Material.SetInt(/* … */);
+        goto B69;
 
     B4:
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B57;
         UnresolvedCall();
 
-    B34:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        if (x19 != 0) goto B25;
-        goto B33;
+    B57:
+        if (x19 == 0) goto B33;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B17;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B17;
+        goto B65;
 
     B46:
         // cmp w20, #0x10
@@ -1205,29 +1375,47 @@ class MysekaiMaterialBuilder
         if (ArmCondition.NE) goto B26;
 
     B27:
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B61;
         UnresolvedCall();
 
-    B39:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
+    B61:
         if (x19 == 0) goto B33;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B17;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w0 == 0) goto B17;
 
-    B25:
-        TailCall(UnityEngine.Material.SetShaderPassEnabled);
+    B65:
+        UnityEngine.Material.SetInt(/* … */);
+
+    B17:
+        goto B69;
 
     B49:
-        if (w8 != 0) goto B51;
+        if (w8 != 0) goto B66;
         UnresolvedCall();
 
-    B51:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
-        if (x19 != 0) goto B17;
+    B66:
+        if (x19 == 0) goto B33;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B24;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B70;
 
-    B33:
-        UnresolvedCall();
+    B24:
+
+    B69:
+        TailCall(UnityEngine.Material.SetShaderPassEnabled);
 
     B26:
         return;
+
+    B70:
+        goto B56;
+
+    B33:
+        UnresolvedCall();
     }
 
     private static void Set_ShowRenderPriority(Material material, PassBlendSettings blendSettings)
@@ -1237,12 +1425,33 @@ class MysekaiMaterialBuilder
 
     B2:
         if (x20 == 0) goto B17;
-        if (w8 != 0) goto B19;
+        if (w9 == 0) goto B26;
+        if (w8 != 0) goto B22;
         UnresolvedCall();
 
-    B19:
-        // cmp w20, #0
-        TailCall(Sekai.Mysekai.MysekaiMaterialExtension.TrySetInt);
+    B22:
+        if (x19 == 0) goto B17;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B32;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B32;
+        TailCall(UnityEngine.Material.SetInt);
+
+    B26:
+        if (w8 != 0) goto B28;
+        UnresolvedCall();
+
+    B28:
+        if (x19 == 0) goto B17;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B32;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w0 == 0) goto B32;
+        TailCall(UnityEngine.Material.SetInt);
+
+    B32:
+        return;
 
     B17:
         UnresolvedCall();
@@ -1294,29 +1503,53 @@ class MysekaiMaterialBuilder
         UnresolvedCall();
 
     B2:
-        if (w20 == 0) goto B26;
+        if (w20 == 0) goto B34;
         // cmp w20, #0xd
-        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.EQ) goto B34;
         // cmp w20, #9
-        if (ArmCondition.NE) goto B28;
-        if (w8 != 0) goto B25;
+        if (ArmCondition.NE) goto B39;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B25:
-        Mysekai.MysekaiMaterialExtension.TrySetInt(/* … */);
+    B30:
+        if (x19 == 0) goto B46;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B34;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B34;
+        UnityEngine.Material.SetInt(/* … */);
 
-    B26:
-        if (w8 != 0) goto B27;
-
-    B12:
+    B34:
+        if (w8 != 0) goto B35;
         UnresolvedCall();
 
-    B27:
-        TailCall(Sekai.Mysekai.MysekaiMaterialExtension.TrySetInt);
+    B35:
+        if (x19 == 0) goto B46;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B45;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.EQ) goto B45;
+        TailCall(UnityEngine.Material.SetInt);
 
-    B28:
-        if (w8 != 0) goto B27;
-        goto B12;
+    B39:
+        if (w8 != 0) goto B41;
+        UnresolvedCall();
+
+    B41:
+        if (x19 == 0) goto B46;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B45;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w0 == 0) goto B45;
+        TailCall(UnityEngine.Material.SetInt);
+
+    B45:
+        return;
+
+    B46:
+        UnresolvedCall();
     }
 
     private void Set_UseVertexColorBlend(Material material, ObjectShaderUsage usage)
@@ -1328,39 +1561,68 @@ class MysekaiMaterialBuilder
         // cmp w20, #8
         if (ArmCondition.LE) goto B30;
         // cmp w8, #2
-        if (ArmCondition.LO) goto B21;
+        if (ArmCondition.LO) goto B42;
         // cmp w20, #0xe
-        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.EQ) goto B44;
         // cmp w20, #0xc
-        if (ArmCondition.EQ) goto B21;
-        goto B23;
+        if (ArmCondition.EQ) goto B42;
+        goto B36;
 
     B30:
-        if (w20 == 0) goto B21;
+        if (w20 == 0) goto B42;
         // cmp w20, #2
-        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.EQ) goto B36;
         // cmp w20, #8
-        if (ArmCondition.NE) goto B23;
-        return;
+        if (ArmCondition.EQ) goto B16;
 
-    B21:
-        if (w8 != 0) goto B34;
-
-    B33:
+    B36:
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B34:
-        TailCall(Sekai.Mysekai.MysekaiMaterialExtension.TrySetInt);
+    B38:
+        if (x19 == 0) goto B50;
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B16;
+        UnityEngine.Material.GetInt(/* … */);
+        if (w0 == 0) goto B16;
+        TailCall(UnityEngine.Material.SetInt);
 
-    B23:
-        if (w8 != 0) goto B34;
-        goto B33;
+    B42:
+        if (w8 != 0) goto B45;
+        UnresolvedCall();
+        goto B45;
+
+    B44:
+        if (w8 == 0) goto B49;
+
+    B45:
+        if (x19 == 0) goto B50;
+
+    B46:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B16;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B48;
+
+    B16:
+        return;
+
+    B48:
+        TailCall(UnityEngine.Material.SetInt);
+
+    B49:
+        UnresolvedCall();
+        if (x19 != 0) goto B46;
+
+    B50:
+        UnresolvedCall();
     }
 
     public static MysekaiMaterialBuilder get_Instance()
     {
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B6;
 
     B2:
         return Result();
@@ -1369,7 +1631,7 @@ class MysekaiMaterialBuilder
         UnresolvedCall();
         if (x8 != 0) goto B2;
 
-    B5:
+    B6:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         Mysekai.MysekaiGraphicsConfigLoader.LoadFromResource(/* … */);

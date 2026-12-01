@@ -58,7 +58,7 @@ class ThumbnailTextureLoader
 
     private UniTask<Texture2D> DownloadThumbnailTextureAsync(CancellationToken token)
     {
-        // Async MoveNext: 2136 bytes, 125 blocks, 49 conditional branches.
+        // Async MoveNext: 2140 bytes, 125 blocks, 49 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: CP.UnityWebRequestClient..ctor x1
@@ -73,7 +73,7 @@ class ThumbnailTextureLoader
         // Async call: System.String.Format x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.Networking.DownloadHandlerTexture..ctor x1
-        // Generated implementations: 2, 2228 bytes total.
+        // Generated implementations: 2, 2232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -95,9 +95,9 @@ class ThumbnailTextureLoader
 
     public UniTask<Texture2D> ExecuteAsync(CancellationToken token)
     {
-        // Async MoveNext: 692 bytes, 25 blocks, 8 conditional branches.
+        // Async MoveNext: 696 bytes, 25 blocks, 8 conditional branches.
         // Async call: Sekai.ThumbnailTextureLoader.DownloadThumbnailTextureAsync x1
-        // Generated implementations: 2, 784 bytes total.
+        // Generated implementations: 2, 788 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

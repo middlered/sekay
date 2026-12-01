@@ -5,7 +5,8 @@ class ShaderPropertyId.ObjectShader
 {
     static ObjectShader()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -71,7 +72,8 @@ class ShaderPropertyId.ObjectShader
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
+        Mysekai.Rendering.MysekaiShaderProperty.CreateProperty(/* … */);
         Mysekai.Rendering.MysekaiShaderProperty.CreateProperty(/* … */);
         Mysekai.Rendering.MysekaiShaderProperty.CreateProperty(/* … */);
         Mysekai.Rendering.MysekaiShaderProperty.CreateProperty(/* … */);

@@ -5,11 +5,11 @@ class MemberContentList
 {
     public MemberContentList()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
-        TailCall(Sekai.Mysekai.ContentList.ContentListBase..ctor);
+    B6:
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private bool CheckFilter(CardList.CellData sort)
@@ -194,7 +194,7 @@ class MemberContentList
     private void CreateTab()
     {
         if ((w8 & (1UL << 0)) == 0) goto B6;
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B18;
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -214,7 +214,7 @@ class MemberContentList
         UnresolvedCall();
         if (x8 != 0) goto B2;
 
-    B7:
+    B18:
         Mysekai.ContentList.ContentListBase.GenerateTabCellDataList(/* … */);
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
@@ -516,11 +516,11 @@ class MemberContentList
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B8:
         Mysekai.ContentList.ContentListBase.Initialize(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -892,7 +892,7 @@ class MemberContentList
     protected override void OnCreateCell(ListViewItem item, int listIndex)
     {
         // Generated implementations: 1, 152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -900,12 +900,12 @@ class MemberContentList
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B43:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x23 == 0) goto B35;
+        if (x22 == 0) goto B35;
         UnresolvedCall();
-        if (x19 == 0) goto B10;
+        if (x23 == 0) goto B46;
         // cmp w10, w8
         if (ArmCondition.LO) goto B36;
         // cmp x9, x1
@@ -915,12 +915,12 @@ class MemberContentList
         // cmp x8, x1
         if (ArmCondition.NE) goto B36;
         UnresolvedCall();
-        if (x24 != 0) goto B11;
+        if (x23 != 0) goto B11;
         goto B35;
 
-    B10:
+    B46:
         UnresolvedCall();
-        if (x24 == 0) goto B35;
+        if (x23 == 0) goto B35;
 
     B11:
         if (x0 == 0) goto B35;
@@ -928,14 +928,14 @@ class MemberContentList
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         CallIndirect(x9);
-        if (x23 == 0) goto B35;
+        if (x22 == 0) goto B35;
         if (x0 == 0) goto B35;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B35;
         UI.CardListCell.SetActiveCanvasBonusIcon(/* … */);
         if (x0 == 0) goto B35;
         UI.CardListCell.SetEnableLongPress(/* … */);
-        if (x23 == 0) goto B35;
+        if (x22 == 0) goto B35;
         if (x0 == 0) goto B35;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B35;
@@ -962,7 +962,10 @@ class MemberContentList
         if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
         UIPartsCardInfoView.SetActiveMasterLv(/* … */);
-        Mysekai.ContentList.ContentListBase.OnCreateCell(/* … */);
+        if (x8 == 0) goto B51;
+        CallIndirect(x9);
+
+    B51:
         return;
 
     B35:
@@ -1119,7 +1122,7 @@ class MemberContentList
         UnresolvedCall();
 
     B7:
-        if (x20 == 0) goto B15;
+        if (x20 == 0) goto B30;
         // cmp w10, w8
         if (ArmCondition.LO) goto B21;
         // cmp x9, x1
@@ -1129,17 +1132,16 @@ class MemberContentList
         // cmp x8, x1
         if (ArmCondition.NE) goto B21;
         UnresolvedCall();
-        if (x0 != 0) goto B16;
+        if (x8 != 0) goto B31;
         goto B20;
 
-    B15:
+    B30:
         UnresolvedCall();
-        if (x0 == 0) goto B20;
+        if (x8 == 0) goto B20;
 
-    B16:
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortType;
-        if (x0 == 0) goto B20;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortOrderBy;
+    B31:
+        if (x8 == 0) goto B20;
+        if (x8 == 0) goto B20;
         CallIndirect(x9);
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
@@ -1398,10 +1400,9 @@ class MemberContentList
 
     public override void UpdateCellDataList()
     {
-        if (x0 == 0) goto B3;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortType;
-        if (x0 == 0) goto B3;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortOrderBy;
+        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B3;
         TailJumpIndirect(x4);
 
     B3:
@@ -1420,20 +1421,18 @@ class MemberContentList
 
     public override void UpdateView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
-        Mysekai.ContentList.ContentListBase.UpdateView(/* … */);
+    B6:
         Mysekai.ContentList.MemberContentList.InitListView(/* … */);
         Mysekai.ContentList.ContentListBase.GenerateTabCellDataList(/* … */);
         UnresolvedCall();
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        if (x0 == 0) goto B5;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortType;
-        if (x0 == 0) goto B5;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortOrderBy;
+        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B5;
         CallIndirect(x9);
         Mysekai.ContentList.MemberContentList.InitListTab(/* … */);
         return;

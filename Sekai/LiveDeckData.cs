@@ -393,12 +393,12 @@ class LiveDeckData
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B64;
         if (x8 == 0) goto B59;
-        if (x26 != 0) goto B173;
+        if (x26 != 0) goto B175;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B173:
+    B175:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<CardViewDataBase>(/* … */);
@@ -642,9 +642,9 @@ class LiveDeckData
         UnresolvedCall();
     }
 
-    public LiveDeckData(int[] deckCardIds)
+    public LiveDeckData(int[] deckCardIds, CardUtility.MultiUnitBonusEvaluation multiUnitEval = (CardUtility.MultiUnitBonusEvaluation)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B122;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -659,9 +659,9 @@ class LiveDeckData
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B122:
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B53;
+        if (x22 == 0) goto B53;
         UnresolvedCall();
         if (x0 == 0) goto B54;
         // cmp w9, #1
@@ -692,18 +692,18 @@ class LiveDeckData
         CallConstructor<UserDeck>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B58;
+        if (x23 == 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 == 0) goto B19;
-        if (x23 != 0) goto B23;
+        if (w8 == 0) goto B125;
+        if (x24 != 0) goto B23;
         goto B20;
 
-    B19:
+    B125:
         UnresolvedCall();
-        if (x23 != 0) goto B23;
+        if (x24 != 0) goto B23;
 
     B20:
         if (w9 != 0) goto B22;
@@ -721,38 +721,38 @@ class LiveDeckData
         if (ArmCondition.LT) goto B39;
         goto B26;
 
-    B117:
-        // cmp x26, #0
-        // cmp x26, #1
+    B126:
+        // cmp x27, #0
+        // cmp x27, #1
 
-    B25:
-        // cmp x26, w8, sxtw
+    B127:
+        // cmp x27, w8, sxtw
         if (ArmCondition.GE) goto B39;
 
     B26:
-        if (w9 == 0) goto B25;
+        if (w9 == 0) goto B127;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp x26, x8
+        // cmp x27, x8
         if (ArmCondition.HS) goto B102;
         if (x0 == 0) goto B46;
         UserDataManager.GetCard(/* … */);
         UnresolvedCall();
         CallConstructor<CardViewDataBase>(/* … */);
-        if (x27 == 0) goto B49;
+        if (x28 == 0) goto B49;
         UnresolvedCall();
         if (x0 == 0) goto B50;
-        // cmp x26, x8
+        // cmp x27, x8
         if (ArmCondition.HS) goto B47;
         UnresolvedCall();
         if (x8 == 0) goto B52;
-        // cmp x26, x9
+        // cmp x27, x9
         if (ArmCondition.HS) goto B45;
         if (x0 == 0) goto B44;
         CardViewDataBase.SetupUserCardData(/* … */);
         if (x8 == 0) goto B48;
-        // cmp x26, x9
+        // cmp x27, x9
         if (ArmCondition.HS) goto B51;
-        if (x8 != 0) goto B117;
+        if (x8 != 0) goto B126;
         UnresolvedCall();
         goto B109;
 
@@ -881,10 +881,10 @@ class LiveDeckData
         if (w0 == 0) goto B93;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B92;
+        if (w8 != 0) goto B134;
         UnresolvedCall();
 
-    B92:
+    B134:
         TailCall(CP.LogUtility.LogException);
 
     B108:

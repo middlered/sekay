@@ -263,8 +263,9 @@ class MasterOfCeremonyTimelineManager
         if (ArmCondition.NE) goto B69;
         if (w1 == 0) goto B66;
         if (x9 == 0) goto B69;
+        if (x9 == 0) goto B69;
         if (x0 == 0) goto B69;
-        Core.VirtualLive.AvatarManager.ChangeOtherPenlightRandomColor(/* … */);
+        Core.VirtualLive.FarAvatarGroup.ChangePenlightRandomColor(/* … */);
 
     B51:
         if (x8 == 0) goto B69;
@@ -276,8 +277,9 @@ class MasterOfCeremonyTimelineManager
         if (ArmCondition.NE) goto B69;
         if (w1 == 0) goto B62;
         if (x9 == 0) goto B69;
+        if (x9 == 0) goto B69;
         if (x0 == 0) goto B69;
-        Core.VirtualLive.AvatarManager.ChangeOtherPenlightRandomColor(/* … */);
+        Core.VirtualLive.FarAvatarGroup.ChangePenlightRandomColor(/* … */);
 
     B59:
         Core.VirtualLive.MasterOfCeremonyTimelineManager.SetOffset(/* … */);
@@ -2129,7 +2131,13 @@ class MasterOfCeremonyTimelineManager
 
     public void UnLoad()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B94;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2139,7 +2147,7 @@ class MasterOfCeremonyTimelineManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B94:
         if (x0 == 0) goto B65;
         CallIndirect(x9);
         if (x0 == 0) goto B65;
@@ -2153,39 +2161,81 @@ class MasterOfCeremonyTimelineManager
     B77:
         UnresolvedCall();
         CallIndirect(x9);
-        if (x0 != 0) goto B11;
+        if (x0 != 0) goto B95;
         goto B65;
 
     B78:
         CallIndirect(x9);
         if (x0 == 0) goto B65;
 
-    B11:
+    B95:
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        if (x0 == 0) goto B65;
+        System.Collections.Generic.Dictionary.ValueCollection<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B98;
+
+    B97:
+        UnityEngine.Object.Destroy(/* … */);
+
+    B98:
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B110;
+        if ((w9 & (1UL << 0)) != 0) goto B102;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B103;
+        goto B104;
+
+    B102:
+        if ((w9 & (1UL << 0)) != 0) goto B104;
+
+    B103:
+        UnresolvedCall();
+
+    B104:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B106;
+        UnresolvedCall();
+
+    B106:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B98;
+        if (x20 == 0) goto B127;
+        _ = UnityEngine.Component.gameObject;
+        if (w8 != 0) goto B97;
+        UnresolvedCall();
+        goto B97;
+
+    B110:
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B111:
+        if (x0 == 0) goto B65;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B113;
 
     B12:
         UnresolvedCall();
 
-    B13:
-        // cmp x21, x8
+    B113:
+        // cmp x22, x8
         if (ArmCondition.GE) goto B32;
         if (x8 == 0) goto B65;
-        // cmp x21, x9
+        // cmp x22, x9
         if (ArmCondition.HS) goto B66;
-        if (w8 == 0) goto B19;
+        if (w9 == 0) goto B117;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B20;
         goto B26;
 
-    B19:
+    B117:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B26;
 
     B20:
         if (x8 == 0) goto B65;
-        // cmp x21, x9
+        // cmp x22, x9
         if (ArmCondition.HS) goto B66;
         if (x0 == 0) goto B65;
         _ = UnityEngine.Component.gameObject;
@@ -2197,13 +2247,13 @@ class MasterOfCeremonyTimelineManager
 
     B26:
         if (x8 == 0) goto B65;
-        // cmp x21, x9
+        // cmp x22, x9
         if (ArmCondition.HS) goto B66;
         if (x8 == 0) goto B65;
-        // cmp x21, x9
+        // cmp x22, x9
         if (ArmCondition.HS) goto B66;
         UnresolvedCall();
-        if (w8 != 0) goto B13;
+        if (w8 != 0) goto B113;
         goto B12;
 
     B32:
@@ -2237,7 +2287,7 @@ class MasterOfCeremonyTimelineManager
     B43:
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B35;
-        if (x20 == 0) goto B67;
+        if (x20 == 0) goto B128;
         _ = UnityEngine.Component.gameObject;
         if (w8 != 0) goto B34;
         UnresolvedCall();
@@ -2245,6 +2295,17 @@ class MasterOfCeremonyTimelineManager
 
     B47:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B122:
+        if (x20 == 0) goto B65;
+        UnresolvedCall();
+        if (w0 == 0) goto B126;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B48;
+        System.Array.Clear(/* … */);
+        goto B48;
+
+    B126:
 
     B48:
         if (x0 == 0) goto B65;
@@ -2293,25 +2354,53 @@ class MasterOfCeremonyTimelineManager
     B66:
         UnresolvedCall();
 
-    B67:
+    B127:
         UnresolvedCall();
+        goto B129;
+
+    B128:
+        UnresolvedCall();
+
+    B129:
         goto B89;
+        goto B137;
         goto B89;
+        goto B137;
         goto B89;
+        goto B137;
         goto B89;
+        goto B137;
         goto B89;
+        goto B137;
 
     B89:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B92;
+        if (ArmCondition.NE) goto B136;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B48;
+        if (x20 == 0) goto B122;
+        goto B91;
+
+    B136:
+        UnresolvedCall();
+        goto B140;
+
+    B137:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B139;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B111;
+
+    B91:
         UnresolvedCall();
 
-    B92:
+    B139:
         UnresolvedCall();
+
+    B140:
         UnresolvedCall();
         UnresolvedCall();
     }

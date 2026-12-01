@@ -843,6 +843,42 @@ class AreaUtility
         UnresolvedCall();
     }
 
+    public static bool IsShopReleased(MasterShop shop)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B11;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B14;
+        MasterDataManager.GetMasterReleaseCondition(/* … */);
+        if (x0 == 0) goto B12;
+        _ = MasterReleaseCondition.ReleaseConditionType;
+        if (w0 == 0) goto B12;
+        // cmp w0, #1
+        if (ArmCondition.NE) goto B13;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B14;
+        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B14;
+        // cmp w8, w9
+        return Result();
+
+    B11:
+        return Result();
+
+    B12:
+        return Result();
+
+    B13:
+        TailCall(Sekai.ReleaseConditionUtility.IsClearOrReleasedByDate);
+
+    B14:
+        UnresolvedCall();
+    }
+
     public static bool IsValidPeriod(MasterArea masterArea)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

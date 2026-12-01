@@ -8,6 +8,59 @@ class LightIntensityBehaviour
         TailCall(UnityEngine.Playables.PlayableBehaviour..ctor);
     }
 
+    private void CacheRemapParameters()
+    {
+        // fcmp s0, s1
+        // fcmp s12, s13
+        // fcmp s12, #0.0
+        // fcmp s10, s13
+        // fcmp s10, #0.0
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // fcmp s12, s13
+        // fcmp s12, #0.0
+        // fcmp s2, s0
+        // fcmp s2, s1
+        if (ArmCondition.PL) goto B5;
+        // fcmp s10, s2
+        // fcmp s10, #0.0
+        // fcmp s1, s0
+        // fcmp s2, s1
+        if (ArmCondition.PL) goto B6;
+        goto B15;
+
+    B5:
+
+    B6:
+        if (x9 == 0) goto B16;
+        // fcmp s2, s1
+        if (ArmCondition.MI) goto B15;
+        // fcmp s2, s3
+        if (ArmCondition.MI) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        // fcmp s1, s0
+        // fcmp s2, s1
+        if (ArmCondition.PL) goto B13;
+        // fcmp s2, s0
+        // fcmp s1, s0
+        goto B14;
+
+    B13:
+
+    B14:
+
+    B15:
+        return;
+
+    B16:
+        UnresolvedCall();
+    }
+
     private float GetAnimationDuration()
     {
         if (x8 == 0) goto B8;
@@ -155,8 +208,8 @@ class LightIntensityBehaviour
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B26;
 
-    B21:
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+    B32:
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         // cmp x8, #0
         UnresolvedCall();
         UnresolvedCall();
@@ -167,30 +220,43 @@ class LightIntensityBehaviour
         UnresolvedCall();
         System.String.Format(/* … */);
         System.String.Concat(/* … */);
-        if (w9 != 0) goto B24;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B24:
+    B33:
         UnityEngine.Debug.LogError(/* … */);
-        goto B30;
+        goto B31;
 
     B25:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B21;
+        if (w0 != 0) goto B32;
 
     B26:
         if (x8 == 0) goto B11;
-        if (x8 == 0) goto B30;
+        if (x8 == 0) goto B31;
         // cmp w9, w21
-        if (ArmCondition.LE) goto B30;
+        if (ArmCondition.LE) goto B31;
         if (ArmCondition.LS) goto B12;
         if (x8 == 0) goto B11;
         Core.Streaming.LightIntensityBehaviour.GetEvaluateTimeForCurve(/* … */);
-        if (x20 == 0) goto B11;
-        TailCall(UnityEngine.AnimationCurve.Evaluate);
+        if ((w8 & (1UL << 0)) != 0) goto B37;
+        Core.Streaming.LightIntensityBehaviour.CacheRemapParameters(/* … */);
 
-    B30:
+    B37:
+        if (x20 == 0) goto B11;
+        UnityEngine.AnimationCurve.Evaluate(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B40;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+        goto B31;
+
+    B40:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B31;
+        if (x8 == 0) goto B11;
+        // fcmp s0, s2
+        // fcmp s0, s1
 
     B31:
         return Result();
@@ -317,17 +383,17 @@ class LightIntensityBehaviour
 
     B2:
         Core.Streaming.LightIntensityBehaviour.GetOverrideIndex(/* … */);
-        if ((w0 & (1UL << 31)) != 0) goto B8;
+        if ((w0 & (1UL << 31)) != 0) goto B64;
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x22 == 0) goto B20;
         // cmp w8, #1
         if (ArmCondition.NE) goto B22;
-        return Result();
+        goto B71;
 
-    B8:
-        return Result();
+    B64:
+        goto B71;
 
     B22:
         // cmp w8, #2
@@ -386,7 +452,7 @@ class LightIntensityBehaviour
         if (ArmCondition.EQ) goto B60;
         // cmp w9, #4
         if (ArmCondition.NE) goto B12;
-        if (x0 != 0) goto B59;
+        if (x0 != 0) goto B65;
         goto B20;
 
     B56:
@@ -404,16 +470,43 @@ class LightIntensityBehaviour
     B58:
         if (x0 == 0) goto B20;
 
-    B59:
+    B65:
         // cmp w8, #4
         // cmp w9, #0
         UnityEngine.AnimationCurve.Evaluate(/* … */);
+        // fcmp s0, s1
+        // fcmp s14, s13
+        // fcmp s14, #0.0
+        // fcmp s12, s13
+        // fcmp s12, #0.0
+        if ((w8 & (1UL << 0)) != 0) goto B67;
+        UnresolvedCall();
+
+    B67:
+        // fcmp s14, s13
+        // fcmp s14, #0.0
+        // fcmp s2, s0
+        // fcmp s2, s1
+        if (ArmCondition.PL) goto B69;
+        // fcmp s12, s2
+        // fcmp s12, #0.0
+        // fcmp s1, s0
+        // fcmp s1, s0
+        if (ArmCondition.MI) goto B70;
+
+    B69:
+        // fcmp s8, s0
+        // fcmp s8, #0.0
+
+    B70:
+
+    B71:
         return Result();
 
     B60:
         Core.Streaming.LightIntensityBehaviour.GetGroupCurveDuration(/* … */);
         if (x8 == 0) goto B20;
-        if (x0 != 0) goto B59;
+        if (x0 != 0) goto B65;
 
     B20:
         UnresolvedCall();
@@ -472,6 +565,32 @@ class LightIntensityBehaviour
 
     B9:
         UnresolvedCall();
+    }
+
+    private static bool NormalizeDesiredRange(float min, float max, out float normalizedMin, out float normalizedMax)
+    {
+        // fcmp s0, s1
+        // fcmp s2, s1
+        // fcmp s2, #0.0
+        // fcmp s0, s1
+        // fcmp s0, #0.0
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // fcmp s2, s0
+        // fcmp s2, s1
+        if (ArmCondition.PL) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        // fcmp s1, s0
+        // fcmp s1, s0
+        return Result();
+
+    B6:
+        return Result();
     }
 
     public override void OnGraphStart(Playable playable)

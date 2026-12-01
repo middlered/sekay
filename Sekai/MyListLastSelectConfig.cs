@@ -6,25 +6,14 @@ class MyListLastSelectConfig
     public MyListLastSelectConfig()
     {
         CallConstructor<System.Object>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B3:
+    B8:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        ApplicationLocalSettings.LoadFromStorage(/* … */);
-        if (x0 == 0) goto B7;
-        UnresolvedCall();
-        if (x8 == 0) goto B6;
-        return Result();
-
-    B6:
-        ApplicationLocalSettings.SetupMyListMusicSelectLastSettingData(/* … */);
-        TailCall(Unresolved);
-
-    B7:
-        UnresolvedCall();
+        TailCall(Sekai.MyListLastSelectConfig.Load);
     }
 
     public void Load()
@@ -32,11 +21,17 @@ class MyListLastSelectConfig
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B7;
         UnresolvedCall();
-        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B13;
         return;
 
-    B10:
-        ApplicationLocalSettings.SetupMyListMusicSelectLastSettingData(/* … */);
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B7;
         TailCall(Unresolved);
 
     B7:
@@ -46,11 +41,22 @@ class MyListLastSelectConfig
     public void Save()
     {
         ApplicationLocalSettings.LoadFromStorage(/* … */);
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B13;
         UnresolvedCall();
-        TailCall(Sekai.ApplicationLocalSettings.SaveToStorage);
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B4:
+    B11:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
+        TailCall(Unresolved);
+
+    B13:
         UnresolvedCall();
     }
 

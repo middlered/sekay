@@ -101,8 +101,8 @@ class FloorTileGridController
 
     B2:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B6;
-        goto B10;
+        if (w0 != 0) goto B13;
+        goto B17;
 
     B4:
         UnresolvedCall();
@@ -111,16 +111,19 @@ class FloorTileGridController
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B17;
 
-    B6:
+    B13:
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
         if (x0 == 0) goto B11;
         if (x8 == 0) goto B11;
         if (x23 == 0) goto B11;
-        Mysekai.HUD.Grid2DFaceUber.Setup(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        Mysekai.HUD.Grid2DFaceUber.SetupRenderer(/* … */);
 
-    B10:
+    B17:
         TailCall(Sekai.Mysekai.HUD.FloorTileGridController.RefreshFloatingGrid);
 
     B11:
@@ -129,31 +132,35 @@ class FloorTileGridController
 
     private void RefreshFloatingGrid(Grid2DModel model, TileGridViewModel viewModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B32;
+    B57:
+        if (x27 == 0) goto B32;
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
-        if ((w22 & (1UL << 0)) == 0) goto B21;
+        if ((w19 & (1UL << 0)) == 0) goto B21;
         if (x0 == 0) goto B32;
         if (x8 == 0) goto B32;
         if (x9 == 0) goto B24;
 
-    B7:
-        // cmp w22, #1
+    B59:
+        // cmp w21, #1
         if (ArmCondition.LT) goto B25;
-        if (x21 == 0) goto B42;
 
     B49:
         if (x0 == 0) goto B32;
         // cmp x23, x8
         if (ArmCondition.LT) goto B51;
         _ = UnityEngine.Component.transform;
-        Mysekai.HUD.GridFactory.CreateFloatingGridFace(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B63;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B63:
+        Mysekai.HUD.GridFactory.Create<object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B32;
 
@@ -162,6 +169,7 @@ class FloorTileGridController
         if (x8 == 0) goto B32;
         // cmp x23, x9
         if (ArmCondition.HS) goto B47;
+        if (x22 == 0) goto B32;
         if (x0 == 0) goto B32;
         Mysekai.HUD.FloatingGridFace.Refresh(/* … */);
         if (x0 == 0) goto B32;
@@ -170,31 +178,31 @@ class FloorTileGridController
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B32;
         UnityEngine.GameObject.SetActive(/* … */);
-        // cmp x26, x23
+        // cmp x25, x23
         if (ArmCondition.NE) goto B49;
         goto B25;
 
     B21:
         if (x0 == 0) goto B32;
         if (x8 == 0) goto B32;
-        if (x9 != 0) goto B7;
+        if (x9 != 0) goto B59;
 
     B24:
 
     B25:
         if (x0 == 0) goto B32;
-        // cmp w8, w22
+        // cmp w8, w21
         if (ArmCondition.LE) goto B54;
 
-    B28:
-        // cmp w22, w8
+    B68:
+        // cmp w21, w8
         if (ArmCondition.GE) goto B54;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B32;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B32;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 != 0) goto B28;
+        if (x0 != 0) goto B68;
 
     B32:
         UnresolvedCall();
@@ -202,7 +210,7 @@ class FloorTileGridController
     B54:
         if (w9 == 0) goto B56;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B37;
+        if (w0 != 0) goto B69;
         goto B41;
 
     B56:
@@ -210,29 +218,17 @@ class FloorTileGridController
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B41;
 
-    B37:
+    B69:
         _ = Mysekai.HUD.MysekaiGridManager.Settings;
         if (x0 == 0) goto B32;
         if (x8 == 0) goto B32;
         if (x21 == 0) goto B32;
-        Mysekai.HUD.Grid2DFaceUber.Setup(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B32;
+        Mysekai.HUD.Grid2DFaceUber.SetupRenderer(/* … */);
 
     B41:
         return;
-
-    B42:
-        if (x21 == 0) goto B32;
-        // cmp w8, #0
-        if (ArmCondition.GT) goto B45;
-        _ = UnityEngine.Component.transform;
-        Mysekai.HUD.GridFactory.CreateFloatingGridFace(/* … */);
-        UnresolvedCall();
-        if (x21 == 0) goto B32;
-
-    B45:
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B32;
-        if (w8 != 0) goto B32;
 
     B47:
         UnresolvedCall();
@@ -249,16 +245,15 @@ class FloorTileGridController
 
     public void RefreshView(Grid2DModel model, float fixtureStackHeight)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B21:
         UnresolvedCall();
-        if (x8 == 0) goto B5;
-        if (x0 == 0) goto B17;
-        Mysekai.HUD.TileGridViewModel.RefreshViewModel(/* … */);
+        if (x1 == 0) goto B5;
+        if (x2 == 0) goto B17;
         TailCall(Sekai.Mysekai.HUD.FloorTileGridController.RebuildMesh);
 
     B5:
@@ -329,22 +324,27 @@ class FloorTileGridController
     B2:
         if (x8 != 0) goto B4;
         _ = UnityEngine.Component.transform;
-        Mysekai.HUD.GridFactory.CreateGrid2DFaceUber(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B25:
+        Mysekai.HUD.GridFactory.Create<object>(/* … */);
         UnresolvedCall();
 
     B4:
         UnresolvedCall();
         if (x8 == 0) goto B9;
         UnresolvedCall();
-        CallConstructor<Mysekai.HUD.TileGridViewModel>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B8;
+        if (x8 != 0) goto B27;
         Mysekai.MysekaiGraphicsConfigLoader.LoadFromResource(/* … */);
         if (x0 == 0) goto B21;
         Mysekai.Data.MysekaiGraphicsConfig.GetMaterialRenderingSettings(/* … */);
         UnresolvedCall();
 
-    B8:
+    B27:
         TailCall(Sekai.Mysekai.HUD.FloorTileGridController.RebuildMesh);
 
     B9:
@@ -361,10 +361,10 @@ class FloorTileGridController
         UnresolvedCall();
 
     B14:
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B16:
+    B28:
         TailCall(CP.LogUtility.LogError);
 
     B17:

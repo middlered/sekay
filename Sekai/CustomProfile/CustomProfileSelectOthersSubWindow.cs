@@ -142,10 +142,10 @@ class CustomProfileSelectOthersSubWindow
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B60;
+        if (w8 != 0) goto B61;
         UnresolvedCall();
 
-    B60:
+    B61:
         CustomProfile.CustomProfileUtility.GetAllOtherMasterData(/* … */);
         UnresolvedCall();
         UnresolvedCall();

@@ -228,6 +228,83 @@ class HomeUtility
         UnresolvedCall();
     }
 
+    public static HashSet<int> CollectOwnedAutoExchangeMusicVocalIds(UserObtainedMaterialAutoExchangeMusicVocal[] exchanges)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B27;
+        if (x23 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B27;
+        goto B7;
+
+    B6:
+        // cmp w27, w8
+        if (ArmCondition.GE) goto B27;
+
+    B7:
+        if (x22 == 0) goto B26;
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if (x28 == 0) goto B26;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B6;
+        goto B14;
+
+    B12:
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+
+    B13:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B6;
+
+    B14:
+        if (x24 == 0) goto B26;
+        _ = UserResource.ResourceType;
+        // cmp w0, #5
+        if (ArmCondition.NE) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B18:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B26;
+        MasterDataManager.GetMasterMusicVocal(/* … */);
+        if (x0 == 0) goto B13;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B26;
+        UserDataManager.GetUserMusicVocals(/* … */);
+        if (w9 == 0) goto B24;
+        MusicUtility.IsOwnedMusicVocal(/* … */);
+        if (w0 == 0) goto B13;
+        goto B25;
+
+    B24:
+        UnresolvedCall();
+        MusicUtility.IsOwnedMusicVocal(/* … */);
+        if (w0 == 0) goto B13;
+
+    B25:
+        if (x0 != 0) goto B12;
+
+    B26:
+        UnresolvedCall();
+
+    B27:
+        return Result();
+    }
+
     public static List<RefreshableType> GetHomeAPIRefreshableTypes()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -322,6 +399,35 @@ class HomeUtility
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    private static bool IsOwnedMusicVocal(int musicVocalId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        MasterDataManager.GetMasterMusicVocal(/* … */);
+        if (x0 == 0) goto B7;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        UserDataManager.GetUserMusicVocals(/* … */);
+        if (w9 == 0) goto B8;
+        TailCall(Sekai.MusicUtility.IsOwnedMusicVocal);
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+        TailCall(Sekai.MusicUtility.IsOwnedMusicVocal);
+
+    B9:
+        UnresolvedCall();
     }
 
 }

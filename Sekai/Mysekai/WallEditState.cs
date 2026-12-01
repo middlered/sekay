@@ -11,11 +11,13 @@ class WallEditState
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
-        CallConstructor<Mysekai.LayoutEditorStateBase>(/* … */);
+    B5:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         CallConstructor<Mysekai.MysekaiEventAction>(/* … */);
@@ -64,7 +66,7 @@ class WallEditState
 
     private UniTask<FixtureController> CreateFixtureController(FixtureSelectorEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 3440 bytes, 232 blocks, 69 conditional branches.
+        // Async MoveNext: 3488 bytes, 238 blocks, 71 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterDataManager.GetMasterCustomFixtures x1
@@ -79,7 +81,7 @@ class WallEditState
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateFixture x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 3592 bytes total.
+        // Generated implementations: 3, 3640 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -117,7 +119,7 @@ class WallEditState
     private GridPosition GetPlaceableTile(GridPosition gridPosition, FixtureController fixtureController)
     {
         // Generated implementations: 1, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -130,9 +132,9 @@ class WallEditState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B87:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.WallEditState.<>c__DisplayClass19_0>(/* … */);
         if (x22 == 0) goto B63;
         if (x8 == 0) goto B63;
         if (x0 == 0) goto B63;
@@ -831,14 +833,10 @@ class WallEditState
 
     public override void Initialize()
     {
-        Mysekai.WallEditState.Reset(/* … */);
-        Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
-        UnresolvedCall();
-        if (x8 == 0) goto B3;
-        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
-        Mysekai.WallEditState.HideActionSelector(/* … */);
-        if (x8 == 0) goto B3;
-        TailCall(Sekai.Mysekai.LayoutEditorStateBase.SetFocus);
+        Mysekai.WallEditState.ResetSelectFixture(/* … */);
+        if (x1 == 0) goto B3;
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetFocus);
 
     B3:
         UnresolvedCall();
@@ -846,28 +844,23 @@ class WallEditState
 
     private void OnChangeTargetWall(MysekaiEventDataBase dataBase)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B5;
+    B21:
+        if (x19 == 0) goto B5;
         // cmp w11, w10
         if (ArmCondition.LO) goto B5;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B6;
+        if (ArmCondition.EQ) goto B22;
 
     B5:
         return;
 
-    B6:
-        Mysekai.WallEditState.Reset(/* … */);
-        Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
-        UnresolvedCall();
-        if (x8 == 0) goto B20;
-        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
-        Mysekai.WallEditState.HideActionSelector(/* … */);
+    B22:
+        Mysekai.WallEditState.ResetSelectFixture(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B20;
         Mysekai.WallEditState.SetActiveAllFixture(/* … */);
@@ -890,7 +883,7 @@ class WallEditState
         if (x8 == 0) goto B20;
         UnresolvedCall();
         CallConstructor<Mysekai.ChangeEditLayoutEventData>(/* … */);
-        if (x19 == 0) goto B20;
+        if (x20 == 0) goto B20;
         Mysekai.EventDispatcher.Publish(/* … */);
         TailCall(Sekai.Mysekai.WallEditState.HideActionSelector);
 
@@ -900,16 +893,8 @@ class WallEditState
 
     public override void OnClickCancelButton()
     {
-        Mysekai.WallEditState.Reset(/* … */);
-        Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
-        UnresolvedCall();
-        if (x8 == 0) goto B2;
-        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
-        Mysekai.WallEditState.HideActionSelector(/* … */);
+        Mysekai.WallEditState.ResetSelectFixture(/* … */);
         TailCall(Sekai.Mysekai.WallEditState.HideActionSelector);
-
-    B2:
-        UnresolvedCall();
     }
 
     public override void OnClickDecideButton()
@@ -948,8 +933,9 @@ class WallEditState
         SoundManager.PlaySEOneShot(/* … */);
         Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
         Mysekai.WallEditState.HideActionSelector(/* … */);
-        if (x8 == 0) goto B19;
-        TailCall(Sekai.Mysekai.LayoutEditorStateBase.SetFocus);
+        if (x1 == 0) goto B19;
+        if (x0 == 0) goto B19;
+        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetFocus);
 
     B18:
         return;
@@ -960,14 +946,12 @@ class WallEditState
 
     public override UniTask OnClickFixtureSelectCell(FixtureSelectorEventData eventData, CancellationToken ct)
     {
-        // Async MoveNext: 1736 bytes, 104 blocks, 45 conditional branches.
+        // Async MoveNext: 1548 bytes, 101 blocks, 43 conditional branches.
         // Async call: Sekai.Mysekai.FixtureSelectorEventData.get_FixtureId x1
-        // Async call: Sekai.Mysekai.LayoutEditorStateBase.SetFocus x1
-        // Async call: Sekai.Mysekai.LayoutEditorStateBase.UnSelectFixture x1
-        // Async call: Sekai.Mysekai.WallEditState.HideActionSelector x1
+        // Async call: Sekai.Mysekai.WallEditState.ChangeWallAppearance x1
         // Async call: Sekai.Mysekai.WallEditState.PutFixture x1
-        // Async call: Sekai.Mysekai.WallEditState.Reset x1
-        // Generated implementations: 2, 1748 bytes total.
+        // Async call: Sekai.Mysekai.WallEditState.ResetSelectFixture x1
+        // Generated implementations: 2, 1560 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1077,14 +1061,15 @@ class WallEditState
         Mysekai.FixtureController.SetGridPosition(/* … */);
         if (x20 == 0) goto B48;
         if (x8 == 0) goto B48;
-        if (w8 != 0) goto B43;
+        if (w8 != 0) goto B55;
         UnresolvedCall();
 
-    B43:
+    B55:
         Mysekai.SiteLayoutUtility.CanPutWall(/* … */);
+        if (x1 == 0) goto B48;
         if (x8 == 0) goto B48;
-        if (x9 == 0) goto B48;
-        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
+        if (x0 == 0) goto B48;
+        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.LayoutEditEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1100,14 +1085,20 @@ class WallEditState
 
     protected override void OnDragEnd(Ray ray)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         Mysekai.WallEditState.UpdateActionSelector(/* … */);
-        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B15;
+        if (x8 == 0) goto B15;
         if (x8 == 0) goto B6;
         if (x8 == 0) goto B6;
         if (w8 == 0) goto B7;
@@ -1155,19 +1146,19 @@ class WallEditState
     B4:
         Mysekai.SiteLayoutUtility.HideLongTouchGauge(/* … */);
         Mysekai.WallEditState.HideActionSelector(/* … */);
-        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B26;
         if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
 
     B22:
         CallIndirect(x9);
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B26;
         if (x8 == 0) goto B21;
         // cmp x8, x21
         if (ArmCondition.EQ) goto B11;
 
-    B10:
+    B26:
         return;
 
     B11:
@@ -1177,18 +1168,24 @@ class WallEditState
 
     B13:
         Mysekai.GridPosition.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B10;
-        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
-        if (x8 == 0) goto B21;
-        if (x0 == 0) goto B21;
-        _ = Mysekai.FixtureController.Center;
-        if (x8 == 0) goto B21;
-        if (x0 == 0) goto B21;
-        _ = Mysekai.FixtureController.Center;
-        if (w9 != 0) goto B20;
+        if ((w0 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B20:
+    B29:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B21;
+        if (x8 == 0) goto B21;
+        if (x8 == 0) goto B21;
+        if (x0 == 0) goto B21;
+        _ = Mysekai.FixtureController.Center;
+        if (x8 == 0) goto B21;
+        if (x0 == 0) goto B21;
+        _ = Mysekai.FixtureController.Center;
+        if (w9 != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
         Mysekai.GridPosition.op_Subtraction(/* … */);
         return;
 
@@ -1212,7 +1209,9 @@ class WallEditState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         Mysekai.EventDispatcher.Register(/* … */);
-        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
+        if (x1 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
         if (x8 == 0) goto B9;
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
@@ -1224,23 +1223,18 @@ class WallEditState
 
     public void OnExit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B18:
+        if (w8 != 0) goto B19;
         UnresolvedCall();
 
-    B4:
+    B19:
         Mysekai.SiteLayoutUtility.HideLongTouchGauge(/* … */);
-        Mysekai.WallEditState.Reset(/* … */);
-        Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
-        UnresolvedCall();
-        if (x8 == 0) goto B17;
-        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
-        Mysekai.WallEditState.HideActionSelector(/* … */);
+        Mysekai.WallEditState.ResetSelectFixture(/* … */);
         Mysekai.WallEditState.HideActionSelector(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
@@ -1272,20 +1266,19 @@ class WallEditState
 
     B2:
         if (x21 == 0) goto B9;
-        if (w8 == 0) goto B5;
+        if (w8 != 0) goto B4;
+        if (x8 == 0) goto B12;
 
     B4:
         return;
 
-    B5:
-        if (x8 != 0) goto B4;
+    B12:
         Mysekai.LayoutEditorStateBase.SelectFixtureIfNeeded(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
-        Mysekai.SiteLayoutUtility.HideLongTouchGauge(/* … */);
-        return;
+    B13:
+        TailCall(Sekai.Mysekai.SiteLayoutUtility.HideLongTouchGauge);
 
     B9:
         UnresolvedCall();
@@ -1293,15 +1286,7 @@ class WallEditState
 
     public override void OnPushLayoutCheckButton()
     {
-        Mysekai.WallEditState.Reset(/* … */);
-        Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
-        UnresolvedCall();
-        if (x8 == 0) goto B2;
-        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
-        TailCall(Sekai.Mysekai.WallEditState.HideActionSelector);
-
-    B2:
-        UnresolvedCall();
+        TailCall(Sekai.Mysekai.WallEditState.ResetSelectFixture);
     }
 
     protected override void OnReceiveDuoTapEventData(GestureEventData eventData)
@@ -1430,7 +1415,7 @@ class WallEditState
 
     private UniTask PutFixture(FixtureSelectorEventData eventData, CancellationToken ct)
     {
-        // Async MoveNext: 2944 bytes, 189 blocks, 57 conditional branches.
+        // Async MoveNext: 2952 bytes, 189 blocks, 57 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Sekai.Mysekai.ActionSelectorVisibility.FromFixture x1
@@ -1474,7 +1459,7 @@ class WallEditState
         // Async call: Sekai.Mysekai.WallEditState.GetPlaceableTile x1
         // Async call: UnityEngine.Component.get_transform x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 2, 2956 bytes total.
+        // Generated implementations: 2, 2964 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1532,8 +1517,9 @@ class WallEditState
         if (x0 == 0) goto B4;
         Mysekai.MysekaiSiteModel.GetGridData(/* … */);
         Mysekai.WallEditState.RemoveFixtureList(/* … */);
-        if (x8 == 0) goto B4;
-        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
+        if (x1 == 0) goto B4;
+        if (x0 == 0) goto B4;
+        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
         Mysekai.WallEditState.HideActionSelector(/* … */);
         TailCall(Sekai.Mysekai.LayoutEditorStateBase.RegisterLayoutCheckCallback);
 
@@ -1629,8 +1615,9 @@ class WallEditState
         _ = Mysekai.FixtureController.UId;
         if (x19 == 0) goto B11;
         Mysekai.MysekaiSiteView.RemoveFixture(/* … */);
-        if (x8 == 0) goto B11;
-        TailCall(Sekai.Mysekai.LayoutEditorStateBase.SetFocus);
+        if (x1 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetFocus);
 
     B8:
         return;
@@ -1649,8 +1636,9 @@ class WallEditState
         Mysekai.WallEditState.Reset(/* … */);
         Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B2;
-        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
+        if (x1 == 0) goto B2;
+        if (x0 == 0) goto B2;
+        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
         TailCall(Sekai.Mysekai.WallEditState.HideActionSelector);
 
     B2:
@@ -1692,8 +1680,9 @@ class WallEditState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         Mysekai.EventDispatcher.Publish(/* … */);
-        if (x8 == 0) goto B16;
-        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
+        if (x1 == 0) goto B16;
+        if (x0 == 0) goto B16;
+        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         Mysekai.FixtureController.PlayScaleAnimation(/* … */);

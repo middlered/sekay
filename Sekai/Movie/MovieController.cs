@@ -5,17 +5,17 @@ class MovieController
 {
     public MovieController(string key, GameObject gameObject, MovieData movieData, Shader shader, bool ownsAssetBundleRef = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<Movie.Player.MoviePlayer>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<Movie.Player.MoviePlayerState>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(Unresolved);
     }

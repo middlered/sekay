@@ -11,17 +11,17 @@ class CustomProfileCollectionGachaExecuteAPI
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Int32.ToString(/* … */);
         UnresolvedCall();
         System.Int32.ToString(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CustomProfileCollectionGachaExecuteRequest>(/* … */);
         UnresolvedCall();
         return Result();
     }

@@ -197,6 +197,8 @@ class SekaiManaTrack
         if (x8 == 0) goto B137;
         if (x0 == 0) goto B137;
         UnresolvedCall();
+        if (x8 == 0) goto B137;
+        if (x9 == 0) goto B137;
 
     B62:
         if (x21 == 0) goto B137;

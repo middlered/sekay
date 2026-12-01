@@ -309,7 +309,7 @@ class TutorialGuideController
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B36;
         UnresolvedCall();
-        CallConstructor<Mysekai.TutorialGuideController.<>c__DisplayClass33_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B78;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
@@ -446,7 +446,7 @@ class TutorialGuideController
 
     private UniTask CreateFixtureCore(TutorialHousingGuideData.GuideData guideData, int fixtureId, int textureId, TutorialHousingGuideData.Position position, Direction rotation)
     {
-        // Async MoveNext: 3148 bytes, 198 blocks, 70 conditional branches.
+        // Async MoveNext: 3132 bytes, 198 blocks, 70 conditional branches.
         // Async call: Sekai.Mysekai.FenceView.SetupTutorialPreview x1
         // Async call: Sekai.Mysekai.FixtureController.DisableGuideCollider x1
         // Async call: Sekai.Mysekai.FixtureController.ForceSetRotate x1
@@ -472,7 +472,7 @@ class TutorialGuideController
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 3160 bytes total.
+        // Generated implementations: 2, 3144 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -539,7 +539,7 @@ class TutorialGuideController
 
     private UniTask CreateGuideFixture(int fixtureId)
     {
-        // Async MoveNext: 1844 bytes, 118 blocks, 48 conditional branches.
+        // Async MoveNext: 1840 bytes, 118 blocks, 48 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
@@ -550,7 +550,7 @@ class TutorialGuideController
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 1856 bytes total.
+        // Generated implementations: 2, 1852 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1213,17 +1213,17 @@ class TutorialGuideController
 
     public void PublishNavigation(Vector3 fieldPositionOrigin, FixtureController target)
     {
-        // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<Mysekai.TutorialGuideController.<>c__DisplayClass20_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -1726,7 +1726,7 @@ class TutorialGuideController
     private void ShowNavigation(FixtureController target)
     {
         // Generated implementations: 1, 76 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1737,9 +1737,9 @@ class TutorialGuideController
         UnresolvedCall();
         UnresolvedCall();
 
-    B34:
+    B37:
         UnresolvedCall();
-        CallConstructor<Mysekai.TutorialGuideController.<>c__DisplayClass21_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B27;
         UnresolvedCall();
         if (x8 == 0) goto B23;
@@ -1988,10 +1988,10 @@ class TutorialGuideController
         if (x0 == 0) goto B30;
         MasterDataManager.GetMasterMysekaiSite(/* … */);
         if (x0 == 0) goto B26;
-        if (w8 != 0) goto B37;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B37:
+    B43:
         _ = Mysekai.MysekaiConstants.HALF_TILE_SIZE;
         _ = Mysekai.MysekaiConstants.HALF_TILE_SIZE;
         Mysekai.ValueObjectConvertExtensions.ToFieldPosition(/* … */);
@@ -2033,13 +2033,12 @@ class TutorialGuideController
 
     public UniTask ShowTutorialGuideFixture(int fixtureId)
     {
-        // Async MoveNext: 1524 bytes, 101 blocks, 44 conditional branches.
+        // Async MoveNext: 1644 bytes, 103 blocks, 45 conditional branches.
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCancel x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
-        // Async call: Sekai.Mysekai.TutorialGuideController.CreateGuideFixture x1
         // Async call: System.Array.Clear x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1536 bytes total.
+        // Generated implementations: 2, 1656 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2054,7 +2053,7 @@ class TutorialGuideController
     public void ShowUITapNavigate(GameObject targetObj, CustomButton targetButton)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2063,9 +2062,9 @@ class TutorialGuideController
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B18:
         UnresolvedCall();
-        CallConstructor<Mysekai.TutorialGuideController.<>c__DisplayClass42_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnityEngine.Resources.Load(/* … */);
         if (x0 == 0) goto B12;
         // cmp x9, x8

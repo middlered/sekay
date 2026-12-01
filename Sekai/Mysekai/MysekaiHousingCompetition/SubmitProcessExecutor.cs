@@ -41,17 +41,16 @@ class SubmitProcessExecutor
 
     public UniTask<SubmitProcessResultType> ExecuteAsync(Func<MysekaiSiteType, CancellationToken, UniTask<CaptureResult>> onCaptureProcess, CancellationToken ct)
     {
-        // Async MoveNext: 3276 bytes, 168 blocks, 60 conditional branches.
+        // Async MoveNext: 3372 bytes, 170 blocks, 61 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.MysekaiHousingCompetitionUtility.HasSubmitted x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.ExecuteConfirmResubmitAsync x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.ExecuteConfirmSubmitAsync x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.ExecuteSiteSelectionAsync x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.ExecuteSubmitAsync x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.ShowSubmitCompletedAsync x1
         // Async call: Sekai.Mysekai.Site.SiteActionExecutor.IsNeedSiteExpansionAction x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 3368 bytes total.
+        // Generated implementations: 2, 3464 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

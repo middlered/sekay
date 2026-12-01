@@ -14,13 +14,13 @@ class ScreenLayerMysekaiDelivery
         UnresolvedCall();
 
     B2:
-        if (x0 != 0) goto B4;
+        if (x0 != 0) goto B7;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiDeliveryPresenter>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B5;
 
-    B4:
+    B7:
         Mysekai.ScreenLayerMysekaiDeliveryPresenter.Setup(/* … */);
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
@@ -69,12 +69,10 @@ class ScreenLayerMysekaiDelivery
 
     public void RegisterDeliveryEndAction(Action action)
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
-        if (x0 == 0) goto B4;
-        TailCall(Sekai.Mysekai.DeliveryActionButton.RegisterDeliveryEndAction);
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiDeliveryPresenter.RegisterDeliveryEndAction);
 
-    B4:
+    B6:
         UnresolvedCall();
     }
 
@@ -89,12 +87,10 @@ class ScreenLayerMysekaiDelivery
 
     public void RemoveAllAndAddInformationListener(Action action)
     {
-        if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
-        if (x0 == 0) goto B4;
-        TailJumpIndirect(x3);
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiDeliveryPresenter.RemoveAllAndAddInformationListener);
 
-    B4:
+    B6:
         UnresolvedCall();
     }
 

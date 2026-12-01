@@ -77,28 +77,28 @@ class ApplicationLocalSettings
         UnresolvedCall();
         ApplicationLocalSettings.SetupMysekaiFixtureShopFilterSettingData(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
 
-    B54:
+    B63:
         UnresolvedCall();
-        CallConstructor<MusicSelectLastSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B39;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
 
-    B55:
+    B64:
         UnresolvedCall();
-        CallConstructor<VolumeSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B39;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B56;
+        if ((w8 & (1UL << 0)) != 0) goto B65;
         UnresolvedCall();
 
-    B56:
+    B65:
         UnresolvedCall();
-        CallConstructor<VolumeSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B39;
         UnresolvedCall();
         ApplicationLocalSettings.SetupMusicSelectSortFilterSettingData(/* … */);
@@ -107,12 +107,12 @@ class ApplicationLocalSettings
         UnresolvedCall();
         ApplicationLocalSettings.SetupMusicSelectSortFilterSettingData(/* … */);
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B57;
+        if ((w8 & (1UL << 0)) != 0) goto B66;
         UnresolvedCall();
 
-    B57:
+    B66:
         UnresolvedCall();
-        CallConstructor<MyListMusicSelectLastSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B39;
         UnresolvedCall();
         ApplicationLocalSettings.SetupMusicSelectSortFilterSettingData(/* … */);
@@ -124,9 +124,9 @@ class ApplicationLocalSettings
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B36;
-        if ((w8 & (1UL << 0)) == 0) goto B62;
+        if ((w8 & (1UL << 0)) == 0) goto B74;
 
-    B58:
+    B67:
         if (w8 == 0) goto B38;
 
     B26:
@@ -141,12 +141,12 @@ class ApplicationLocalSettings
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B59;
+        if (x8 != 0) goto B68;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B59:
+    B68:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -159,7 +159,15 @@ class ApplicationLocalSettings
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<LastCharacterMissionDisplayStatus>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B70;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B70:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<MusicShop.MusicShopSortFilterData>(/* … */);
@@ -179,7 +187,15 @@ class ApplicationLocalSettings
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MysekaiOptionSettingData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B73;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B73:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -188,13 +204,16 @@ class ApplicationLocalSettings
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MysekaiMusicRecordSelectLastSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiPlayerRankUpData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -215,9 +234,9 @@ class ApplicationLocalSettings
 
     B36:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B58;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
 
-    B62:
+    B74:
         UnresolvedCall();
         if (w8 != 0) goto B26;
 
@@ -231,7 +250,7 @@ class ApplicationLocalSettings
 
     private SortFilterSettingData CreateCardSortFilterSettingData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -239,9 +258,9 @@ class ApplicationLocalSettings
         UnresolvedCall();
         UnresolvedCall();
 
-    B32:
+    B33:
         UnresolvedCall();
-        CallConstructor<SortFilterSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B31;
         if (x8 == 0) goto B21;
         if ((w8 & (1UL << 0)) == 0) goto B22;
@@ -465,7 +484,7 @@ class ApplicationLocalSettings
 
     private void SetDefaultValueIfNeeded()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B135;
+        if ((w8 & (1UL << 0)) == 0) goto B150;
         if (x8 == 0) goto B30;
 
     B2:
@@ -550,7 +569,9 @@ class ApplicationLocalSettings
         if (x8 != 0) goto B78;
         goto B77;
 
-    B135:
+    B150:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -634,34 +655,34 @@ class ApplicationLocalSettings
         if (x8 != 0) goto B11;
 
     B43:
-        if ((w8 & (1UL << 0)) != 0) goto B136;
+        if ((w8 & (1UL << 0)) != 0) goto B151;
         UnresolvedCall();
 
-    B136:
+    B151:
         UnresolvedCall();
-        CallConstructor<MusicSelectLastSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B110;
         UnresolvedCall();
         if (x8 != 0) goto B12;
 
     B47:
-        if ((w8 & (1UL << 0)) != 0) goto B137;
+        if ((w8 & (1UL << 0)) != 0) goto B152;
         UnresolvedCall();
 
-    B137:
+    B152:
         UnresolvedCall();
-        CallConstructor<VolumeSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B110;
         UnresolvedCall();
         if (x8 != 0) goto B13;
 
     B51:
-        if ((w8 & (1UL << 0)) != 0) goto B138;
+        if ((w8 & (1UL << 0)) != 0) goto B153;
         UnresolvedCall();
 
-    B138:
+    B153:
         UnresolvedCall();
-        CallConstructor<VolumeSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B110;
         UnresolvedCall();
         if (x8 != 0) goto B14;
@@ -682,12 +703,12 @@ class ApplicationLocalSettings
         if (x8 != 0) goto B17;
 
     B58:
-        if ((w8 & (1UL << 0)) != 0) goto B139;
+        if ((w8 & (1UL << 0)) != 0) goto B154;
         UnresolvedCall();
 
-    B139:
+    B154:
         UnresolvedCall();
-        CallConstructor<MyListMusicSelectLastSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B110;
         UnresolvedCall();
         if (x8 != 0) goto B18;
@@ -767,46 +788,23 @@ class ApplicationLocalSettings
         if (x20 == 0) goto B126;
 
     B78:
-        if (x8 == 0) goto B142;
+        if (x8 == 0) goto B158;
 
     B79:
-        if (x8 == 0) goto B128;
+        if (x8 == 0) goto B161;
 
     B80:
-        if (x8 == 0) goto B129;
+        if (x8 == 0) goto B162;
 
     B81:
         if (x8 == 0) goto B143;
 
     B82:
-        if (x8 == 0) goto B130;
+        if (x8 == 0) goto B164;
 
-    B83:
-        if (x8 == 0) goto B131;
-
-    B84:
-        if (x8 == 0) goto B146;
-
-    B85:
-        if (x8 == 0) goto B104;
-
-    B86:
-        if (x8 == 0) goto B133;
-
-    B87:
-        if (x8 == 0) goto B106;
-
-    B88:
-        if (x8 == 0) goto B147;
-
-    B89:
-        if (x8 == 0) goto B108;
-
-    B140:
-        if (x8 == 0) goto B148;
-
-    B141:
-        return;
+    B155:
+        if (x20 != 0) goto B83;
+        goto B165;
 
     B91:
         UnresolvedCall();
@@ -827,19 +825,27 @@ class ApplicationLocalSettings
         UnresolvedCall();
         if (x8 != 0) goto B79;
 
-    B142:
+    B158:
         UnresolvedCall();
-        CallConstructor<LastCharacterMissionDisplayStatus>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B160;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B160:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B80;
 
-    B128:
+    B161:
         UnresolvedCall();
         CallConstructor<MusicShop.MusicShopSortFilterData>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B81;
 
-    B129:
+    B162:
         UnresolvedCall();
         CallConstructor<MusicShop.MusicShopSortFilterData>(/* … */);
         UnresolvedCall();
@@ -854,17 +860,59 @@ class ApplicationLocalSettings
         if (x20 == 0) goto B110;
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B83;
+        if (x8 != 0) goto B155;
+
+    B164:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x20 != 0) goto B83;
+
+    B165:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B167;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B167:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B110;
+
+    B83:
+        if (x8 == 0) goto B130;
+        if (x8 == 0) goto B146;
+
+    B85:
+        if (x8 == 0) goto B104;
+
+    B86:
+        if (x8 == 0) goto B133;
+
+    B87:
+        if (x8 == 0) goto B106;
+
+    B88:
+        if (x8 == 0) goto B170;
+
+    B89:
+        if (x8 == 0) goto B108;
+
+    B140:
+        if (x8 == 0) goto B171;
+
+    B168:
+        if (x8 == 0) goto B172;
+
+    B169:
+        return;
 
     B130:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        if (x8 != 0) goto B84;
-
-    B131:
-        UnresolvedCall();
-        CallConstructor<MysekaiOptionSettingData>(/* … */);
         UnresolvedCall();
         if (x8 != 0) goto B85;
 
@@ -892,7 +940,7 @@ class ApplicationLocalSettings
         UnresolvedCall();
         if (x8 != 0) goto B89;
 
-    B147:
+    B170:
         UnresolvedCall();
         CallConstructor<CollectionGachaSortFilterSettingData>(/* … */);
         UnresolvedCall();
@@ -902,9 +950,15 @@ class ApplicationLocalSettings
         UnresolvedCall();
         CallConstructor<Mysekai.MysekaiHousingCompetition.CurrentLotterySubmitList.CacheData>(/* … */);
         UnresolvedCall();
-        if (x8 != 0) goto B141;
+        if (x8 != 0) goto B168;
 
-    B148:
+    B171:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x8 != 0) goto B169;
+
+    B172:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
@@ -983,13 +1037,13 @@ class ApplicationLocalSettings
 
     private CharacterCostumeFilterSettingData SetupCharacterCostumeFilterSettingData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<CharacterCostumeFilterSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B13;
         if (x8 == 0) goto B9;
         if ((w8 & (1UL << 0)) == 0) goto B10;
@@ -1026,12 +1080,12 @@ class ApplicationLocalSettings
 
     public VolumeSettingData SetupLiveVolume()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<VolumeSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
         return Result();
 
@@ -1041,16 +1095,16 @@ class ApplicationLocalSettings
 
     public MVCacheSettingData SetupMVCacheSettingData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B9:
         UnresolvedCall();
-        CallConstructor<MVCacheSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1072,12 +1126,12 @@ class ApplicationLocalSettings
 
     public MusicSelectLastSettingData SetupMusicSelectLastSettingData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<MusicSelectLastSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
         return Result();
 
@@ -1087,13 +1141,13 @@ class ApplicationLocalSettings
 
     public MusicSelectSortFilterSettingData SetupMusicSelectSortFilterSettingData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<MusicSelectSortFilterSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B13;
         if (x8 == 0) goto B9;
         if ((w8 & (1UL << 0)) == 0) goto B10;
@@ -1130,12 +1184,12 @@ class ApplicationLocalSettings
 
     public MyListMusicSelectLastSettingData SetupMyListMusicSelectLastSettingData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<MyListMusicSelectLastSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
         return Result();
 
@@ -1145,13 +1199,13 @@ class ApplicationLocalSettings
 
     private MysekaiFixtureShopFilterSettingData SetupMysekaiFixtureShopFilterSettingData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<MysekaiFixtureShopFilterSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B13;
         if (x8 == 0) goto B9;
         if ((w8 & (1UL << 0)) == 0) goto B10;
@@ -1188,15 +1242,15 @@ class ApplicationLocalSettings
 
     private SortFilterSettingData SetupSupportDeckEditSortFilterSettingData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<SortFilterSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B29;
         if (x8 == 0) goto B19;
         if ((w8 & (1UL << 0)) == 0) goto B20;
@@ -1281,12 +1335,12 @@ class ApplicationLocalSettings
 
     public VolumeSettingData SetupSystemVolume()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<VolumeSettingData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B4;
         return Result();
 
@@ -1435,6 +1489,11 @@ class ApplicationLocalSettings
     }
 
     public List<int> get_HasCheckedCanEntryOfflineEventList()
+    {
+        return Result();
+    }
+
+    public List<int> get_HasCheckedMysekaiBlueprintTermCraftList()
     {
         return Result();
     }
@@ -2384,6 +2443,11 @@ class ApplicationLocalSettings
     }
 
     public void set_HasCheckedCanEntryOfflineEventList(List<int> value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_HasCheckedMysekaiBlueprintTermCraftList(List<int> value)
     {
         TailCall(Unresolved);
     }

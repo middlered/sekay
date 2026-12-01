@@ -509,7 +509,7 @@ class ScreenLayerPracticeCardSelect
 
     private void OnClickCell(CardThumbnailViewDataBase data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -523,8 +523,7 @@ class ScreenLayerPracticeCardSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B39;
+    B3:
         if (x8 == 0) goto B39;
         // cmp w8, #1
         if (ArmCondition.GT) goto B48;
@@ -541,6 +540,7 @@ class ScreenLayerPracticeCardSelect
         if (x22 == 0) goto B39;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         UnresolvedCall();
+        if (x20 == 0) goto B39;
         if (x0 == 0) goto B39;
         SpecialTrainingConfirmDialog.Setup(/* … */);
         goto B37;
@@ -550,18 +550,16 @@ class ScreenLayerPracticeCardSelect
         if (ArmCondition.EQ) goto B31;
         // cmp w8, #3
         if (ArmCondition.NE) goto B12;
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B53;
         UnresolvedCall();
 
-    B8:
+    B53:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B39;
-        ScreenManager.PushUIScreen(/* … */);
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B39;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 != 0) goto B36;
-        goto B39;
+        if (x20 == 0) goto B39;
+        UnresolvedCall();
+        CallConstructor<ScreenLayerSkillPracticeItemSelect.BootArgs>(/* … */);
+        if (x21 == 0) goto B39;
+        goto B62;
 
     B12:
         UnresolvedCall();
@@ -584,33 +582,30 @@ class ScreenLayerPracticeCardSelect
         goto B37;
 
     B25:
-        if (w8 != 0) goto B27;
+        if (w8 != 0) goto B56;
         UnresolvedCall();
 
-    B27:
+    B56:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B39;
-        ScreenManager.PushUIScreen(/* … */);
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B39;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 != 0) goto B36;
-        goto B39;
+        if (x20 == 0) goto B39;
+        UnresolvedCall();
+        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
+        if (x21 == 0) goto B39;
+        goto B62;
 
     B31:
-        if (w8 != 0) goto B33;
+        if (w8 != 0) goto B59;
         UnresolvedCall();
 
-    B33:
+    B59:
         _ = ScreenManager.Instance;
-        if (x0 == 0) goto B39;
-        ScreenManager.PushUIScreen(/* … */);
-        _ = ScreenManager.Instance;
-        if (x0 == 0) goto B39;
-        ScreenManager.GetLayerComponent<object>(/* … */);
-        if (x0 == 0) goto B39;
+        if (x20 == 0) goto B39;
+        UnresolvedCall();
+        CallConstructor<ScreenLayerMasterLesson.BootArgs>(/* … */);
+        if (x21 == 0) goto B39;
 
-    B36:
+    B62:
+        ScreenManager.PushUIScreen(/* … */);
 
     B37:
         if (x0 == 0) goto B39;

@@ -8,7 +8,7 @@ class UIPartsUnitEffectCell
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    public void Setup(UnitType type, double effect)
+    private void SetEffectText(double effect)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -17,32 +17,45 @@ class UIPartsUnitEffectCell
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B9;
-        UIPartsLogoThumbnail.Setup(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B9;
-        if (x0 == 0) goto B6;
+        if (x20 == 0) goto B8;
+        if (x0 == 0) goto B5;
         UnresolvedCall();
-        if (x0 == 0) goto B11;
+        if (x0 == 0) goto B10;
 
-    B6:
-        if (w8 == 0) goto B10;
+    B5:
+        if (w8 == 0) goto B9;
         UnresolvedCall();
-        if (x19 == 0) goto B9;
+        if (x19 == 0) goto B8;
         // fcmp d8, #0.0
         UI.CustomTextMesh.SetWordingText(/* … */);
         return;
+
+    B8:
+        UnresolvedCall();
 
     B9:
         UnresolvedCall();
 
     B10:
         UnresolvedCall();
+        UnresolvedCall();
+    }
 
-    B11:
+    public void Setup(UnitType type, double effect)
+    {
+        if (x0 == 0) goto B9;
+        UIPartsLogoThumbnail.Setup(/* … */);
+        TailCall(Sekai.UIPartsUnitEffectCell.SetEffectText);
+
+    B9:
         UnresolvedCall();
-        UnresolvedCall();
+    }
+
+    public void Setup(double effect)
+    {
+        TailCall(Sekai.UIPartsUnitEffectCell.SetEffectText);
     }
 
 }

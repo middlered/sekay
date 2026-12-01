@@ -121,4 +121,64 @@ class HonorReleaseInfoSubWindowDialog
         UnresolvedCall();
     }
 
+    public void Setup(MasterHonorBackground master)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        HonorUtility.Instantiate(/* … */);
+        if (x20 != 0) goto B6;
+        goto B10;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        HonorUtility.Instantiate(/* … */);
+        if (x20 == 0) goto B10;
+
+    B6:
+        CP.Extensions.StringExtensions.ChangeNonBreakingSpace(/* … */);
+        if (x21 == 0) goto B10;
+        UI.CustomTextMesh.SetText(/* … */);
+        CP.Extensions.StringExtensions.ChangeNonBreakingSpace(/* … */);
+        if (x21 == 0) goto B10;
+        UI.CustomTextMesh.SetText(/* … */);
+        if (x0 == 0) goto B10;
+        TailCall(Sekai.UI.CustomTextMesh.SetWordingText);
+
+    B10:
+        UnresolvedCall();
+    }
+
+    public void Setup(MasterHonorWord master, int rarity)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        HonorUtility.Instantiate(/* … */);
+        if (x20 == 0) goto B9;
+        CP.Extensions.StringExtensions.ChangeNonBreakingSpace(/* … */);
+        if (x21 == 0) goto B9;
+        UI.CustomTextMesh.SetText(/* … */);
+        CP.Extensions.StringExtensions.ChangeNonBreakingSpace(/* … */);
+        if (x21 == 0) goto B9;
+        UI.CustomTextMesh.SetText(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.UI.CustomTextMesh.SetWordingText);
+
+    B9:
+        UnresolvedCall();
+    }
+
 }

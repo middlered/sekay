@@ -112,7 +112,7 @@ class SubscribeReplayPlayer
 
     public IEnumerator LoadFromLocalAsync(string targetName, Action<bool> onFinished)
     {
-        // Generated implementations: 6, 644 bytes total.
+        // Generated implementations: 6, 708 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -127,7 +127,7 @@ class SubscribeReplayPlayer
 
     public IEnumerator LoadFromRemoteAsync(string subKey, string remoteAddress, bool enableCache, Action<bool> onFinished)
     {
-        // Generated implementations: 6, 820 bytes total.
+        // Generated implementations: 6, 912 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 

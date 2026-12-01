@@ -709,12 +709,7 @@ class DeckUtility
 
     public static List<MasterAreaItemLevel> GetAreaItemBuffList()
     {
-        // Generated implementations: 1, 48 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -723,54 +718,90 @@ class DeckUtility
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B33;
+        if (x0 == 0) goto B22;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B21;
         if (x8 == 0) goto B21;
         // cmp w8, #1
         if (ArmCondition.LT) goto B21;
+        if (x19 == 0) goto B47;
         goto B27;
 
     B7:
 
-    B8:
-        // cmp w24, w8
+    B37:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B21;
 
     B27:
-        if (x9 == 0) goto B33;
-        if (x26 == 0) goto B8;
+        if (x9 == 0) goto B22;
+        if (x26 == 0) goto B37;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B8;
-        goto B31;
+        if (ArmCondition.LT) goto B37;
+        goto B39;
 
-    B29:
-        UnresolvedCall();
-
-    B30:
-        // cmp x27, x8
+    B38:
+        // cmp w27, w8
         if (ArmCondition.GE) goto B7;
 
-    B31:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        // cmp x27, x8
-        if (ArmCondition.HS) goto B22;
-        if (x20 == 0) goto B33;
-        UnresolvedCall();
+    B39:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B33;
-        if (x0 == 0) goto B33;
+        if (x21 == 0) goto B22;
+        if (x0 == 0) goto B22;
         MasterDataManager.GetMasterAreaItemLevel(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x1 == 0) goto B30;
-        if (x19 != 0) goto B29;
+        if (x0 == 0) goto B38;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B38;
+        goto B44;
 
-    B33:
+    B43:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B38;
+
+    B44:
+        if (x1 == 0) goto B22;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B43;
         UnresolvedCall();
+        goto B43;
+
+    B47:
+        goto B50;
+
+    B48:
+
+    B49:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B21;
+
+    B50:
+        if (x9 == 0) goto B22;
+        if (x24 == 0) goto B49;
+        // cmp w9, #1
+        if (ArmCondition.LT) goto B49;
+        goto B55;
+
+    B54:
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B48;
+
+    B55:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x26 == 0) goto B22;
+        if (x0 == 0) goto B22;
+        MasterDataManager.GetMasterAreaItemLevel(/* … */);
+        if (x0 == 0) goto B54;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B54;
+
+    B60:
+        if (x11 == 0) goto B22;
+        // cmp w11, w12
+        if (ArmCondition.EQ) goto B22;
+        // cmp w9, w8
+        if (ArmCondition.LT) goto B60;
+        goto B54;
 
     B21:
         return Result();
@@ -1680,6 +1711,252 @@ class DeckUtility
         UnresolvedCall();
 
     B13:
+        UnresolvedCall();
+    }
+
+    public static bool IsMultiUnitDeck(MasterCard[] deckMembers)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B14;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B31;
+        if (x19 == 0) goto B15;
+        if (x21 == 0) goto B23;
+        goto B9;
+
+    B7:
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+
+    B8:
+        // cmp x24, x8
+        if (ArmCondition.GE) goto B31;
+
+    B9:
+        if (x27 == 0) goto B8;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B92;
+        MasterDataManager.GetMasterGameCharacter(/* … */);
+        if (x0 == 0) goto B8;
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B7;
+        UnresolvedCall();
+        goto B8;
+
+    B14:
+        goto B91;
+
+    B15:
+        goto B17;
+
+    B16:
+        // cmp x22, x8
+        if (ArmCondition.GE) goto B31;
+
+    B17:
+        if (x27 == 0) goto B16;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B92;
+        MasterDataManager.GetMasterGameCharacter(/* … */);
+        if (x0 == 0) goto B16;
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B92;
+        if (x21 == 0) goto B92;
+        UnresolvedCall();
+        goto B16;
+
+    B23:
+        goto B26;
+
+    B24:
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+
+    B25:
+        // cmp x24, x8
+        if (ArmCondition.GE) goto B31;
+
+    B26:
+        if (x22 == 0) goto B25;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B92;
+        MasterDataManager.GetMasterGameCharacter(/* … */);
+        if (x0 == 0) goto B25;
+        System.String.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B24;
+        goto B92;
+
+    B31:
+        if (x21 == 0) goto B92;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        if (x19 == 0) goto B47;
+
+    B34:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B66;
+        if ((w9 & (1UL << 0)) != 0) goto B38;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B39;
+        goto B40;
+
+    B38:
+        if ((w9 & (1UL << 0)) != 0) goto B40;
+
+    B39:
+        UnresolvedCall();
+
+    B40:
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B44;
+        System.String.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B45;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B46;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B34;
+
+    B44:
+        goto B34;
+
+    B45:
+        goto B34;
+
+    B46:
+        goto B34;
+
+    B47:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B69;
+        if ((w9 & (1UL << 0)) != 0) goto B51;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B52;
+        goto B53;
+
+    B51:
+        if ((w9 & (1UL << 0)) != 0) goto B53;
+
+    B52:
+        UnresolvedCall();
+
+    B53:
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B55;
+        System.String.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B70;
+
+    B55:
+
+    B56:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if (w0 == 0) goto B66;
+        if ((w9 & (1UL << 0)) != 0) goto B60;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B61;
+        goto B62;
+
+    B60:
+        if ((w9 & (1UL << 0)) != 0) goto B62;
+
+    B61:
+        UnresolvedCall();
+
+    B62:
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B56;
+        System.String.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B56;
+
+    B65:
+        UnresolvedCall();
+
+    B66:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if ((w20 & (1UL << 0)) == 0) goto B89;
+
+    B67:
+        if (x19 == 0) goto B92;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B90;
+
+    B69:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        UnresolvedCall();
+
+    B70:
+        goto B65;
+        goto B74;
+        goto B74;
+        goto B74;
+
+    B74:
+        goto B86;
+        goto B84;
+        goto B85;
+        goto B84;
+        goto B84;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+        goto B85;
+
+    B84:
+        goto B86;
+
+    B85:
+
+    B86:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B94;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x21 != 0) goto B93;
+        if ((w20 & (1UL << 0)) != 0) goto B67;
+
+    B89:
+        if (x19 == 0) goto B92;
+
+    B90:
+        // cmp w8, #1
+
+    B91:
+        return Result();
+
+    B92:
+        UnresolvedCall();
+
+    B93:
+        UnresolvedCall();
+
+    B94:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 

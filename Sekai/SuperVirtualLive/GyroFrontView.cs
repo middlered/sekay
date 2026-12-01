@@ -43,15 +43,15 @@ class GyroFrontView
     public void FadeCore(Color color, float duration, float offset = 0, Action onFinished)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SuperVirtualLive.GyroFrontView.<>c__DisplayClass51_0>(/* … */);
         if (x20 == 0) goto B11;
         UnresolvedCall();
         if (x0 == 0) goto B5;

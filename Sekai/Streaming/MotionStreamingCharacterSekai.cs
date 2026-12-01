@@ -55,15 +55,15 @@ class MotionStreamingCharacterSekai
 
     public MotionStreamingCharacterSekai()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.Streaming.MotionStreamingCharacterBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public override int GetBlendShapeCount()
@@ -119,10 +119,10 @@ class MotionStreamingCharacterSekai
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         Streaming.MotionStreamingCharacterBase.ApplyMaterialProperty(/* … */);
         Streaming.MotionStreamingCharacterBase.ApplyMaterialProperty(/* … */);
         TailCall(Sekai.Streaming.MotionStreamingCharacterBase.ApplyMaterialProperty);
@@ -136,7 +136,17 @@ class MotionStreamingCharacterSekai
 
     private void OnDisable()
     {
-        TailCall(Sekai.Streaming.MotionStreamingCharacterBase.ResetTween);
+        Streaming.MotionStreamingCharacterBase.SetVisible(/* … */);
+        if (x0 == 0) goto B14;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B14:
+        UnresolvedCall();
+        if (x0 == 0) goto B16;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B16:
+        TailCall(Unresolved);
     }
 
     private void OnEnable()
@@ -406,7 +416,7 @@ class MotionStreamingCharacterSekai
     public override void Setup(bool combined, int id = 0, UnitType unitType = (UnitType)0, StreamingLiveData.CharacterHairSpringBoneGravityData characterHairSpringBoneGravityData)
     {
         // Generated implementations: 9, 824 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B255;
+        if ((w8 & (1UL << 0)) != 0) goto B262;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -450,7 +460,7 @@ class MotionStreamingCharacterSekai
         UnresolvedCall();
         UnresolvedCall();
 
-    B255:
+    B262:
         Streaming.MotionStreamingCharacterBase.Setup(/* … */);
         if (w9 == 0) goto B195;
         System.Type.GetTypeFromHandle(/* … */);
@@ -458,7 +468,7 @@ class MotionStreamingCharacterSekai
 
     B193:
         System.Enum.GetValues(/* … */);
-        if (x0 != 0) goto B256;
+        if (x0 != 0) goto B263;
         goto B140;
 
     B195:
@@ -471,7 +481,7 @@ class MotionStreamingCharacterSekai
         System.Enum.GetValues(/* … */);
         if (x0 == 0) goto B140;
 
-    B256:
+    B263:
         System.Array.GetEnumerator(/* … */);
         if (x0 == 0) goto B27;
 
@@ -814,7 +824,7 @@ class MotionStreamingCharacterSekai
 
     B135:
         // cmp x21, x8
-        if (ArmCondition.GE) goto B259;
+        if (ArmCondition.GE) goto B265;
         if (x8 == 0) goto B140;
         // cmp x21, x9
         if (ArmCondition.HS) goto B130;
@@ -826,8 +836,8 @@ class MotionStreamingCharacterSekai
     B140:
         UnresolvedCall();
 
-    B259:
-        if ((w8 & (1UL << 0)) == 0) goto B156;
+    B265:
+        if ((w20 & (1UL << 0)) == 0) goto B156;
         if (x0 == 0) goto B140;
         _ = UnityEngine.SkinnedMeshRenderer.bones;
         if (w8 != 0) goto B145;
@@ -984,14 +994,15 @@ class MotionStreamingCharacterSekai
     B6:
         if (x0 == 0) goto B11;
         UnityEngine.AnimationCurve.Evaluate(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         if (x0 == 0) goto B11;
         _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Count;
         // cmp w0, #1
 
-    B15:
+    B16:
         // fcmp s8, s0
-        Streaming.MotionStreamingCharacterBase.BlendShapeValidation(/* … */);
+        // fcmp s0, s1
+        // cmp w8, w9
         TailJumpIndirect(x3);
 
     B11:

@@ -519,7 +519,7 @@ class MultiLiveController
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B115;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Live.MultiLiveController.<>c__DisplayClass25_0>(/* … */);
         if (x21 == 0) goto B82;
         if (x9 == 0) goto B55;
 
@@ -864,16 +864,16 @@ class MultiLiveController
 
     protected override void PreExit(float delay = 0, float waitTime = 4)
     {
-        // Generated implementations: 1, 152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        // Generated implementations: 1, 64 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B27:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Live.MultiLiveController.<>c__DisplayClass23_0>(/* … */);
         if (x20 == 0) goto B11;
         UnresolvedCall();
         // cmp w8, #6
@@ -902,15 +902,19 @@ class MultiLiveController
 
     private IEnumerator ResultAnim(float waitTime = 4)
     {
-        // Generated implementations: 6, 636 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 652 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Live.MultiLiveController.<ResultAnim>d__24>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void SendPlayerScore()

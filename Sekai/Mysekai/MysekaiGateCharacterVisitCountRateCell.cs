@@ -45,6 +45,21 @@ class MysekaiGateCharacterVisitCountRateCell
         UnresolvedCall();
     }
 
+    public void SetupEmpty()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B5;
+        Mysekai.UIPartsMysekaiGateCharacterVisitCountIcon.Setup(/* … */);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.UI.CustomTextMesh.SetText);
+
+    B5:
+        UnresolvedCall();
+    }
+
     public int get_CharacterVisitCount()
     {
         return Result();

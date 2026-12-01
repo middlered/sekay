@@ -273,13 +273,49 @@ class ResourceBoxUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x19 == 0) goto B12;
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B21;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        MasterDataManager.GetMasterHonorBackground(/* … */);
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        WordingManager.Get(/* … */);
+        if (x19 != 0) goto B26;
+        goto B12;
+
+    B21:
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B27;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        MasterDataManager.GetMasterHonorWord(/* … */);
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        WordingManager.Get(/* … */);
+        if (x19 == 0) goto B12;
+
+    B26:
+        TailCall(System.String.Format);
+
+    B27:
         _ = UserResource.ResourceType;
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B28;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -287,17 +323,17 @@ class ResourceBoxUtility
         HonorUtility.GetHonorLevelStr(/* … */);
         System.String.Concat(/* … */);
 
-    B7:
+    B28:
         System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B11;
-        if (w8 != 0) goto B10;
+        if (w0 == 0) goto B30;
+        if (w8 != 0) goto B29;
         UnresolvedCall();
 
-    B10:
+    B29:
         HonorUtility.GetBondsHonorLevelStr(/* … */);
         TailCall(System.String.Concat);
 
-    B11:
+    B30:
         return Result();
 
     B12:
@@ -343,7 +379,7 @@ class ResourceBoxUtility
         if (x20 == 0) goto B153;
         // cmp w23, #0x3e4
         if (ArmCondition.GT) goto B9;
-        // cmp w23, #0x2c
+        // cmp w23, #0x32
         if (ArmCondition.HI) goto B152;
         TailJumpIndirect(x10);
         if (w8 != 0) goto B8;
@@ -361,7 +397,7 @@ class ResourceBoxUtility
         // cmp w23, #0x3e9
         if (ArmCondition.NE) goto B152;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B188;
+        if (x0 == 0) goto B187;
         MasterDataManager.GetAnother3DMVCutIn(/* … */);
         if (x0 == 0) goto B152;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -392,7 +428,7 @@ class ResourceBoxUtility
 
     B25:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B154;
+        if (x0 == 0) goto B423;
         MasterDataManager.GetMasterMaterial(/* … */);
         if (x0 == 0) goto B152;
         _ = MasterMaterial.MaterialType;
@@ -404,25 +440,66 @@ class ResourceBoxUtility
         System.String.Replace(/* … */);
         goto B151;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B154;
+        MasterDataManager.GetMysekaiTool(/* … */);
+        if (x0 == 0) goto B185;
+        goto B152;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B155;
-        MasterDataManager.GetMasterMysekaiMaterial(/* … */);
-        if (x0 != 0) goto B131;
+        _ = MasterDataManager.CustomProfileResourcesTable;
+        if (x0 == 0) goto B186;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        goto B357;
-        if (w8 != 0) goto B36;
-        UnresolvedCall();
-
-    B36:
-        WordingManager.Get(/* … */);
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        goto B151;
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 != 0) goto B377;
+        goto B144;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B156;
-        MasterDataManager.GetStreamingLiveTicket(/* … */);
-        goto B81;
+        MasterDataManager.GetMasterEventItem(/* … */);
+        goto B372;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B157;
+        MasterDataManager.GetMasterFixture(/* … */);
+        if (x0 == 0) goto B152;
+        goto B152;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B158;
+        MasterDataManager.GetStreamingLiveTicket(/* … */);
+
+    B372:
+        if (x0 != 0) goto B408;
+        goto B144;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B159;
+        MasterDataManager.GetMasterAvatarMotion(/* … */);
+        goto B407;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B160;
+        MasterDataManager.GetMasterMusicAll(/* … */);
+        if (x0 == 0) goto B152;
+        if (x8 == 0) goto B188;
+
+    B377:
+        goto B152;
+        if (w8 != 0) goto B378;
+        UnresolvedCall();
+
+    B378:
+        WordingManager.Get(/* … */);
+        goto B151;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B161;
+        MasterDataManager.GetMasterAreaItem(/* … */);
+        goto B420;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B162;
+        MasterDataManager.GetMasterStamp(/* … */);
+        if (x0 == 0) goto B116;
+        if (x19 != 0) goto B152;
+        goto B116;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B163;
         MasterDataManager.GetMasterHonor(/* … */);
         if (x0 == 0) goto B152;
         if (w8 != 0) goto B43;
@@ -433,20 +510,58 @@ class ResourceBoxUtility
         System.String.Format(/* … */);
         goto B151;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B158;
-        MasterDataManager.GetMasterAvatarCostume(/* … */);
-        goto B143;
+        if (x0 == 0) goto B164;
+        MasterDataManager.GetMasterBoostItem(/* … */);
+        goto B384;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B159;
+        if (x0 == 0) goto B165;
         MasterDataManager.GetMasterGachaCeilItem(/* … */);
-        goto B114;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B160;
-        MasterDataManager.GetMysekaiTool(/* … */);
-        if (x0 == 0) goto B185;
+
+    B384:
+        if (x0 == 0) goto B116;
+        if (x19 != 0) goto B152;
+
+    B116:
         goto B152;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B161;
+        if (x0 == 0) goto B166;
+        MasterDataManager.GetMasterPenlight(/* … */);
+        goto B407;
+        Mysekai.MysekaiResourceUtility.GetMysekaiBlueprintName(/* … */);
+        goto B151;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B167;
+        MasterDataManager.GetMasterPracticeTicket(/* … */);
+        goto B420;
+        if (w8 != 0) goto B389;
+        UnresolvedCall();
+
+    B389:
+        WordingManager.Get(/* … */);
+        goto B151;
+        if ((w22 & (1UL << 0)) == 0) goto B148;
+        if (w8 != 0) goto B59;
+        UnresolvedCall();
+
+    B59:
+        WordingManager.Get(/* … */);
+        goto B151;
+        if (w8 != 0) goto B390;
+        UnresolvedCall();
+
+    B390:
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        goto B151;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B168;
+        MasterDataManager.GetMysekaiItem(/* … */);
+        if (x0 != 0) goto B108;
+        UnresolvedCall();
+        goto B357;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B169;
         MasterDataManager.GetMasterCard(/* … */);
         if (x0 == 0) goto B152;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -456,13 +571,10 @@ class ResourceBoxUtility
         _ = MasterGameCharacter.FullName;
         System.String.Concat(/* … */);
         goto B151;
-        if ((w22 & (1UL << 0)) == 0) goto B148;
-        if (w8 != 0) goto B59;
-        UnresolvedCall();
-
-    B59:
-        WordingManager.Get(/* … */);
-        goto B151;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B170;
+        MasterDataManager.GetMasterVirtualLivePamphlet(/* … */);
+        goto B114;
         if (w8 != 0) goto B62;
         UnresolvedCall();
 
@@ -470,11 +582,73 @@ class ResourceBoxUtility
         WordingManager.Get(/* … */);
         goto B151;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B162;
-        MasterDataManager.GetMasterAvatarMotion(/* … */);
+        if (x0 == 0) goto B171;
+        MasterDataManager.GetMasterBondsHonorWord(/* … */);
+        if (x0 == 0) goto B152;
+        if (w8 != 0) goto B402;
+        UnresolvedCall();
+
+    B402:
+        WordingManager.Get(/* … */);
+        System.String.Format(/* … */);
+        goto B151;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B172;
+        MasterDataManager.GetMasterVirtualLiveTransitionItem(/* … */);
+        goto B420;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B173;
+        MasterDataManager.GetMasterAvatarAccessory(/* … */);
+
+    B407:
+        if (x0 == 0) goto B152;
+
+    B408:
+        goto B152;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B174;
+        MasterDataManager.GetMasterCostume3D(/* … */);
         goto B107;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B163;
+        if (x0 == 0) goto B175;
+        MasterDataManager.GetMasterSkillPracticeTicket(/* … */);
+        goto B420;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B176;
+        MasterDataManager.GetMasterMysekaiMaterial(/* … */);
+        if (x0 != 0) goto B108;
+        UnresolvedCall();
+        goto B357;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B177;
+        MasterDataManager.GetMasterPlayerFrame(/* … */);
+        if (x0 == 0) goto B152;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B190;
+        MasterDataManager.GetMasterPlayerFrameGroup(/* … */);
+        goto B420;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B178;
+        MasterDataManager.GetGachaTicket(/* … */);
+        goto B420;
+        UnresolvedCall();
+        CallConstructor<Mysekai.MysekaiMusicRecordModel>(/* … */);
+        if (x20 == 0) goto B184;
+        _ = Mysekai.MysekaiMusicRecordModel.RecordTitle;
+        goto B151;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B179;
+        MasterDataManager.GetMasterAvatarCoordinate(/* … */);
+        goto B420;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B180;
+        MasterDataManager.GetMasterAvatarCostume(/* … */);
+
+    B420:
+        if (x0 != 0) goto B127;
+        goto B152;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B181;
         MasterDataManager.GetMasterBondsHonor(/* … */);
         if (x0 == 0) goto B152;
         if (w8 != 0) goto B69;
@@ -485,75 +659,8 @@ class ResourceBoxUtility
         System.String.Format(/* … */);
         goto B151;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B164;
-        MasterDataManager.GetMasterBondsHonorWord(/* … */);
-        if (x0 == 0) goto B152;
-        if (w8 != 0) goto B74;
-        UnresolvedCall();
-
-    B74:
-        WordingManager.Get(/* … */);
-        System.String.Format(/* … */);
-        goto B151;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B165;
-        MasterDataManager.GetMasterPracticeTicket(/* … */);
-        goto B143;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B166;
-        MasterDataManager.GetMasterAvatarAccessory(/* … */);
-        goto B107;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B167;
-        MasterDataManager.GetMasterEventItem(/* … */);
-
-    B81:
-        if (x0 != 0) goto B108;
-        goto B128;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B168;
-        MasterDataManager.GetMasterAvatarCoordinate(/* … */);
-        goto B143;
-        if (w8 != 0) goto B87;
-        UnresolvedCall();
-
-    B87:
-        WordingManager.Get(/* … */);
-        goto B151;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B169;
-        MasterDataManager.GetMasterStamp(/* … */);
-        if (x0 == 0) goto B116;
-        if (x19 != 0) goto B152;
-        goto B116;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B170;
-        MasterDataManager.GetMasterMusicAll(/* … */);
-        if (x0 == 0) goto B152;
-        if (x8 != 0) goto B127;
-        UnresolvedCall();
-        goto B357;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B171;
-        MasterDataManager.GetMasterAreaItem(/* … */);
-        goto B143;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B172;
-        MasterDataManager.GetMasterSkillPracticeTicket(/* … */);
-        goto B143;
-        Mysekai.MysekaiResourceUtility.GetMysekaiBlueprintName(/* … */);
-        goto B151;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B173;
-        MasterDataManager.GetMasterVirtualLivePamphlet(/* … */);
-        goto B119;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B174;
-        MasterDataManager.GetGachaTicket(/* … */);
-        goto B143;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B175;
-        MasterDataManager.GetMasterPenlight(/* … */);
+        if (x0 == 0) goto B182;
+        MasterDataManager.GetMasterVirtualItem(/* … */);
 
     B107:
         if (x0 == 0) goto B152;
@@ -561,79 +668,14 @@ class ResourceBoxUtility
     B108:
         goto B152;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B176;
-        MasterDataManager.GetMasterCostume3D(/* … */);
-        if (x0 != 0) goto B131;
-        goto B152;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B177;
-        MasterDataManager.GetMasterBoostItem(/* … */);
-
-    B114:
-        if (x0 == 0) goto B116;
-        if (x19 != 0) goto B152;
-
-    B116:
-        goto B152;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B178;
+        if (x0 == 0) goto B183;
         MasterDataManager.GetSerialCodeItem(/* … */);
 
-    B119:
-        if (x0 != 0) goto B144;
-        goto B128;
-        if (w8 != 0) goto B123;
-        UnresolvedCall();
-
-    B123:
-        WordingManager.Get(/* … */);
-        goto B151;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B179;
-        _ = MasterDataManager.CustomProfileResourcesTable;
-        if (x0 == 0) goto B186;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x8 == 0) goto B128;
+    B114:
+        if (x0 == 0) goto B144;
 
     B127:
         goto B152;
-
-    B128:
-        goto B152;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B180;
-        MasterDataManager.GetMysekaiItem(/* … */);
-        if (x0 == 0) goto B187;
-
-    B131:
-        goto B152;
-        UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiMusicRecordModel>(/* … */);
-        if (x20 == 0) goto B184;
-        _ = Mysekai.MysekaiMusicRecordModel.RecordTitle;
-        goto B151;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B181;
-        MasterDataManager.GetMasterFixture(/* … */);
-        if (x0 == 0) goto B152;
-        goto B152;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B182;
-        MasterDataManager.GetMasterPlayerFrame(/* … */);
-        if (x0 == 0) goto B152;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B190;
-        MasterDataManager.GetMasterPlayerFrameGroup(/* … */);
-        goto B143;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B183;
-        MasterDataManager.GetMasterVirtualLiveTransitionItem(/* … */);
-
-    B143:
-        if (x0 == 0) goto B152;
 
     B144:
         goto B152;
@@ -662,6 +704,10 @@ class ResourceBoxUtility
 
     B153:
         UnresolvedCall();
+
+    B423:
+        UnresolvedCall();
+        goto B357;
 
     B154:
         UnresolvedCall();
@@ -980,6 +1026,9 @@ class ResourceBoxUtility
         goto B350;
         goto B350;
         goto B350;
+        goto B350;
+        goto B350;
+        goto B350;
 
     B340:
         // cmp w20, #1
@@ -1138,6 +1187,62 @@ class ResourceBoxUtility
         TailCall(Sekai.Utility.ResourceBoxUtility.GetResources);
 
     B4:
+        UnresolvedCall();
+    }
+
+    public static List<UserResource> GetResourcesByViewType(int resourceBoxId, string purpose)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B16;
+        MasterDataManager.GetMasterResourceBox(/* … */);
+        if (x0 == 0) goto B15;
+        MasterResourceBox.IsExistDetails(/* … */);
+        if (w0 == 0) goto B15;
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B12;
+        if (x23 == 0) goto B16;
+        // cmp w8, #1
+        if (x19 == 0) goto B14;
+        if (ArmCondition.LT) goto B15;
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<UserResource>(/* … */);
+        UnresolvedCall();
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B10;
+        goto B15;
+
+    B12:
+        UnresolvedCall();
+        CallConstructor<UserResource>(/* … */);
+        if (x19 == 0) goto B16;
+        UnresolvedCall();
+        goto B15;
+
+    B14:
+        if (ArmCondition.GE) goto B17;
+
+    B15:
+        return Result();
+
+    B16:
+        UnresolvedCall();
+
+    B17:
+        UnresolvedCall();
+        CallConstructor<UserResource>(/* … */);
         UnresolvedCall();
     }
 

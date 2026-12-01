@@ -5,20 +5,20 @@ class CharaTicketExchangeTabPage
 {
     public CharaTicketExchangeTabPage()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.ExchangeTabPageBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private void CreateCardTicketItemList()
@@ -380,7 +380,7 @@ class CharaTicketExchangeTabPage
         if (x0 == 0) goto B33;
         MasterDataManager.GetMasterResourceBox(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B33;
+        if (x21 == 0) goto B33;
         if (x8 == 0) goto B33;
         if (w9 == 0) goto B34;
         if (x8 == 0) goto B33;
@@ -390,7 +390,7 @@ class CharaTicketExchangeTabPage
         if (w9 == 0) goto B34;
         if (x8 == 0) goto B33;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B33;
+        if (x22 == 0) goto B33;
         if (x0 == 0) goto B33;
         MasterDataManager.GetMasterCardCostume3DList(/* … */);
         if (x0 == 0) goto B17;
@@ -406,19 +406,19 @@ class CharaTicketExchangeTabPage
         if ((w0 & (1UL << 0)) != 0) goto B42;
 
     B18:
-        if (w8 == 0) goto B44;
-        if (x27 != 0) goto B25;
-        goto B45;
+        if (w8 == 0) goto B52;
+        if (x26 != 0) goto B25;
+        goto B53;
 
-    B44:
+    B52:
         UnresolvedCall();
-        if (x27 != 0) goto B25;
+        if (x26 != 0) goto B25;
 
-    B45:
-        if (w9 != 0) goto B46;
+    B53:
+        if (w9 != 0) goto B54;
         UnresolvedCall();
 
-    B46:
+    B54:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -435,12 +435,12 @@ class CharaTicketExchangeTabPage
         if (x8 == 0) goto B33;
         if (w9 == 0) goto B34;
         ExchangeTabPageBase.GetDisplayName(/* … */);
-        goto B38;
+        goto B56;
 
     B31:
 
-    B38:
-        // cmp x26, #0
+    B56:
+        // cmp x25, #0
         CharaTicketExchangeTabPage.CreateFreebies(/* … */);
         UnresolvedCall();
         CallConstructor<TicketExchangeCell.ViewData>(/* … */);
@@ -595,7 +595,7 @@ class CharaTicketExchangeTabPage
     private void OnClickConfirmDialogOk()
     {
         // Generated implementations: 1, 172 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -605,14 +605,13 @@ class CharaTicketExchangeTabPage
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
-        if (x0 == 0) goto B17;
-        _ = TicketExchangeCell.ViewData.HasFreebie;
-        if (w0 == 0) goto B10;
-        if (w8 != 0) goto B22;
+    B27:
+        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B10;
+        if (w8 != 0) goto B30;
         UnresolvedCall();
 
-    B22:
+    B30:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -622,14 +621,14 @@ class CharaTicketExchangeTabPage
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B14;
 
-    B23:
+    B31:
         return;
 
     B10:
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B24:
+    B32:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -640,7 +639,7 @@ class CharaTicketExchangeTabPage
     B13:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B31;
 
     B14:
         if (x8 == 0) goto B17;
@@ -764,7 +763,14 @@ class CharaTicketExchangeTabPage
         if (x0 == 0) goto B24;
         UnresolvedCall();
         ApplicationLocalSettings.SaveToStorage(/* … */);
-        ExchangeTabPageBase.UpdateListView(/* … */);
+        CallIndirect(x9);
+        CallIndirect(x9);
+        CallIndirect(x9);
+        if ((w0 & (1UL << 0)) != 0) goto B28;
+        ExchangeTabPageBase.ShowErrorDialog(/* … */);
+
+    B28:
+        CP.SystemUtility.SafeCallback(/* … */);
         return;
 
     B12:
@@ -826,7 +832,14 @@ class CharaTicketExchangeTabPage
         if (x0 == 0) goto B24;
         UnresolvedCall();
         ApplicationLocalSettings.SaveToStorage(/* … */);
-        ExchangeTabPageBase.UpdateListView(/* … */);
+        CallIndirect(x9);
+        CallIndirect(x9);
+        CallIndirect(x9);
+        if ((w0 & (1UL << 0)) != 0) goto B28;
+        ExchangeTabPageBase.ShowErrorDialog(/* … */);
+
+    B28:
+        CP.SystemUtility.SafeCallback(/* … */);
         return;
 
     B12:
@@ -869,13 +882,12 @@ class CharaTicketExchangeTabPage
 
     private UniTask OnConfirmExchangeOK()
     {
-        // Async MoveNext: 1184 bytes, 82 blocks, 32 conditional branches.
-        // Async call: Sekai.CharaTicketExchangeTabPage.ExecuteExchange x1
+        // Async MoveNext: 1308 bytes, 84 blocks, 33 conditional branches.
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 2, 1196 bytes total.
+        // Generated implementations: 2, 1320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -891,7 +903,6 @@ class CharaTicketExchangeTabPage
     {
         // Async MoveNext: 1476 bytes, 94 blocks, 34 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.CharaTicketExchangeTabPage.<>c__DisplayClass34_0..ctor x1
         // Async call: Sekai.GachaUtility.TransitionSpinAnimationAsync x1
         // Async call: Sekai.MasterDataManager.GetMasterCardCostume3DList x1
         // Async call: Sekai.ScreenLayerHeader.ShowScreen x1
@@ -899,6 +910,7 @@ class CharaTicketExchangeTabPage
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.UIUtility.ShowRewardDialog x1
         // Async call: System.Action..ctor x1
+        // Async call: System.Object..ctor x1
         // Generated implementations: 3, 1568 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
@@ -918,7 +930,6 @@ class CharaTicketExchangeTabPage
         // Async call: CP.SystemUtility.SafeCallback x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ActionSetReleaseSubWindowDialog.Show x1
-        // Async call: Sekai.CharaTicketExchangeTabPage.<>c__DisplayClass35_0..ctor x1
         // Async call: Sekai.CostumeUtility.SortCostumeReward x1
         // Async call: Sekai.DialogUtility.ShowGetCostumeDialog x1
         // Async call: Sekai.ExchangeTabPageBase.ShowErrorDialog x1
@@ -937,6 +948,7 @@ class CharaTicketExchangeTabPage
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x3
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
+        // Async call: System.Object..ctor x1
         // Generated implementations: 4, 3796 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -993,7 +1005,7 @@ class CharaTicketExchangeTabPage
 
     public void OnInitializedExchangeHeader(HeaderExtensionBase extension)
     {
-        // Generated implementations: 1, 276 bytes total.
+        // Generated implementations: 1, 272 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -119,6 +119,19 @@ class InputManager
         return;
     }
 
+    internal bool IsControllingSelectable(Selectable selectable)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        TailCall(UnityEngine.Object.op_Equality);
+    }
+
     public bool IsPassedLongPressTime()
     {
         // cmp w8, #1

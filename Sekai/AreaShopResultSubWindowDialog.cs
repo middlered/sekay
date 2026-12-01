@@ -36,6 +36,7 @@ class AreaShopResultSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -51,11 +52,16 @@ class AreaShopResultSubWindowDialog
         if (w21 != 0) goto B24;
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w8 != 0) goto B9;
+        if (x20 == 0) goto B23;
+        _ = AreaShopCell.ViewData.IsUnlockableAreaItem;
+        // cmp w0, #0
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B9:
-        goto B18;
+    B29:
+        WordingManager.Get(/* … */);
+        if (x21 == 0) goto B23;
+        goto B33;
 
     B10:
         if (x0 == 0) goto B23;
@@ -74,10 +80,10 @@ class AreaShopResultSubWindowDialog
         System.Int32.ToString(/* … */);
         if (x20 == 0) goto B23;
         CallIndirect(x9);
-
-    B18:
         WordingManager.Get(/* … */);
         if (x20 == 0) goto B23;
+
+    B33:
         CallIndirect(x9);
 
     B24:

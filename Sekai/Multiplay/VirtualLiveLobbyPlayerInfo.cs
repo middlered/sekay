@@ -5,7 +5,7 @@ class VirtualLiveLobbyPlayerInfo
 {
     public VirtualLiveLobbyPlayerInfo()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.Multiplay.VirtualLiveLobbyHUD..ctor);
     }
 
     private void Awake()
@@ -198,8 +198,7 @@ class VirtualLiveLobbyPlayerInfo
         if (x0 == 0) goto B14;
         UnityEngine.GameObject.SetActive(/* … */);
         Multiplay.VirtualLiveLobbyPlayerInfo.Setup(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        Multiplay.VirtualLiveLobbyHUD.Setup(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
         if (x8 == 0) goto B16;
@@ -382,7 +381,7 @@ class VirtualLiveLobbyPlayerInfo
         if (x8 == 0) goto B82;
         CP.TextUtility.StringToLong(/* … */);
         Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B148;
+        if ((w0 & (1UL << 0)) == 0) goto B150;
         if (w8 != 0) goto B38;
         UnresolvedCall();
 
@@ -390,9 +389,23 @@ class VirtualLiveLobbyPlayerInfo
         WordingManager.Get(/* … */);
         goto B41;
 
-    B148:
-        if (x0 == 0) goto B94;
-        _ = Avatar.AvatarInfoBase.NickName;
+    B150:
+        if (x25 == 0) goto B94;
+        if ((w8 & (1UL << 0)) != 0) goto B153;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B153:
+        Utility.UserDataUtility.IsOwnBlockedUser(/* … */);
+        if (w0 == 0) goto B157;
+        if (w8 != 0) goto B156;
+        UnresolvedCall();
+
+    B156:
+        WordingManager.Get(/* … */);
+        goto B41;
+
+    B157:
 
     B41:
         if (x24 == 0) goto B80;
@@ -781,10 +794,7 @@ class VirtualLiveLobbyPlayerInfo
         _ = UnityEngine.Transform.position;
         if (x0 == 0) goto B20;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B20;
-        UnityEngine.Camera.WorldToScreenPoint(/* … */);
-        if (x0 == 0) goto B20;
-        UnityEngine.Camera.ScreenToWorldPoint(/* … */);
+        Multiplay.VirtualLiveLobbyHUD.LobbyToUIPosition(/* … */);
         if (x20 == 0) goto B20;
         UnityEngine.Transform.set_position(/* … */);
         if (x0 == 0) goto B20;

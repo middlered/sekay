@@ -802,7 +802,7 @@ class DeckEditCardSelectDialog
         if (x20 == 0) goto B35;
         if (x8 == 0) goto B35;
 
-    B40:
+    B46:
         UnresolvedCall();
         CallConstructor<CardDeckCutOutViewDataBase>(/* … */);
         UnresolvedCall();
@@ -864,7 +864,7 @@ class DeckEditCardSelectDialog
         if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
         CardList.UpdateListView(/* … */);
-        if (x8 != 0) goto B40;
+        if (x8 != 0) goto B46;
 
     B35:
         UnresolvedCall();

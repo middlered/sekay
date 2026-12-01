@@ -17,19 +17,22 @@ class Live2DModelLoader
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B6;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B22;
-        if (x0 == 0) goto B22;
-        AssetManager.DisposeImmediate(/* … */);
-        UnresolvedCall();
-        goto B21;
+        if (x8 == 0) goto B27;
+        if (w8 == 0) goto B30;
+        Live2D.Live2DManager.IsBundleInUse(/* … */);
+        if (w0 != 0) goto B31;
+        goto B3;
 
-    B6:
+    B27:
         Live2D.Live2DLoaderBase.Unload<object>(/* … */);
-        if (x22 == 0) goto B11;
+        UnresolvedCall();
+        if (x22 == 0) goto B28;
         // cmp w8, #1
         if (ArmCondition.LT) goto B10;
 
@@ -41,13 +44,51 @@ class Live2DModelLoader
     B10:
         UnresolvedCall();
 
-    B11:
+    B28:
         Live2D.Live2DLoaderBase.Unload<object>(/* … */);
+        UnresolvedCall();
         Live2D.Live2DLoaderBase.Unload<object>(/* … */);
+        UnresolvedCall();
         if (w8 == 0) goto B14;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B15;
-        goto B21;
+        if (w0 == 0) goto B21;
+        goto B15;
+
+    B30:
+        UnresolvedCall();
+        Live2D.Live2DManager.IsBundleInUse(/* … */);
+        if (w0 == 0) goto B3;
+
+    B31:
+        UnresolvedCall();
+        if (x8 == 0) goto B22;
+        if (x0 == 0) goto B22;
+        if (x23 == 0) goto B35;
+        UnresolvedCall();
+        if (x0 == 0) goto B42;
+
+    B35:
+        if (w8 == 0) goto B41;
+        UnresolvedCall();
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        CP.LogUtility.WriteLog(/* … */);
+
+    B3:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B22;
+        if (x0 == 0) goto B22;
+        AssetManager.DisposeImmediate(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B21:
+        TailCall(Unresolved);
 
     B14:
         UnresolvedCall();
@@ -65,11 +106,16 @@ class Live2DModelLoader
         Live2D.Live2DLoaderBase.Unload<object>(/* … */);
         // cmp w21, w8
         if (ArmCondition.LT) goto B19;
-
-    B21:
-        TailCall(Unresolved);
+        goto B21;
 
     B22:
+        UnresolvedCall();
+
+    B41:
+        UnresolvedCall();
+
+    B42:
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -275,23 +321,46 @@ class Live2DModelLoader
 
     public void LoadAssetBundle(string assetBundleName)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B28;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        if (w8 == 0) goto B36;
 
-    B28:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
+    B31:
+        if ((w8 & (1UL << 0)) == 0) goto B37;
 
-    B4:
+    B32:
+        if (w8 == 0) goto B38;
+
+    B33:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B5;
+        goto B25;
+
+    B35:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B31;
+
+    B36:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+
+    B37:
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+
+    B38:
+        UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
+
+    B5:
         AssetManager.LoadAssetBundle(/* … */);
         UnresolvedCall();
         if (x21 == 0) goto B15;
@@ -357,7 +426,7 @@ class Live2DModelLoader
 
     public IEnumerator LoadAssetBundleAsync(string assetBundleName)
     {
-        // Generated implementations: 9, 3640 bytes total.
+        // Generated implementations: 9, 3716 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 

@@ -528,6 +528,57 @@ class AreaDataController
         UnresolvedCall();
     }
 
+    public static bool ExistsAreaItemSpawnObject(GameObject areaPrefab, string spawnPointName)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B7;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+
+    B6:
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+
+    B7:
+        return Result();
+
+    B8:
+        if (x20 == 0) goto B15;
+        _ = UnityEngine.GameObject.transform;
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        Cysharp.Text.ZString.Concat<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x20 == 0) goto B15;
+        UnityEngine.Transform.Find(/* … */);
+        if (w9 == 0) goto B14;
+        TailCall(UnityEngine.Object.op_Inequality);
+
+    B14:
+        UnresolvedCall();
+        TailCall(UnityEngine.Object.op_Inequality);
+
+    B15:
+        UnresolvedCall();
+    }
+
     public AreaObjectAreaItem FindAreaItem(int areaItemId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1111,6 +1162,55 @@ class AreaDataController
         return;
     }
 
+    private static bool IsShopIconReleased(AreaIconShop shop)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
+        if (w0 == 0) goto B14;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B15;
+        MasterDataManager.GetMasterShopMap(/* … */);
+        if (x0 == 0) goto B14;
+        if (x19 == 0) goto B15;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (x19 == 0) goto B14;
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        AreaUtility.IsShopReleased(/* … */);
+        return Result();
+
+    B14:
+        return Result();
+
+    B15:
+        UnresolvedCall();
+    }
+
     private void OnAreaChangeClick(IAreaObject areaObject)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1288,6 +1388,76 @@ class AreaDataController
     B21:
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private void RefreshShopIconRelease()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w9 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B23;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w9 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B23;
+
+    B6:
+        if (x0 == 0) goto B24;
+        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B23;
+        goto B11;
+
+    B10:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B20;
+
+    B11:
+        if (w8 == 0) goto B14;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B10;
+        goto B15;
+
+    B14:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B10;
+
+    B15:
+        if (x21 == 0) goto B24;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        AreaDataController.IsShopIconReleased(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+        AreaIconShop.ShowWithRelatedObjects(/* … */);
+        // cmp x23, x8
+        if (ArmCondition.LT) goto B11;
+        goto B21;
+
+    B20:
+        if ((w25 & (1UL << 0)) == 0) goto B23;
+
+    B21:
+        if (x0 == 0) goto B24;
+        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        TailCall(Unresolved);
+
+    B23:
+        return;
+
+    B24:
         UnresolvedCall();
     }
 
@@ -1726,22 +1896,23 @@ class AreaDataController
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B22;
-        goto B6;
+        if (x0 == 0) goto B41;
+        goto B28;
 
-    B24:
-        AreaIconShop.Setup(/* … */);
+    B26:
+        if (x22 == 0) goto B41;
+        AreaIconShop.HideWithRelatedObjects(/* … */);
 
     B5:
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B41;
 
-    B6:
+    B28:
         _ = UnityEngine.Transform.childCount;
-        // cmp w21, w0
-        if (ArmCondition.GE) goto B23;
-        if (x0 == 0) goto B22;
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B39;
+        if (x0 == 0) goto B41;
         UnityEngine.Transform.GetChild(/* … */);
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B41;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B12;
         UnityEngine.Object.op_Inequality(/* … */);
@@ -1754,15 +1925,15 @@ class AreaDataController
         if (w0 == 0) goto B5;
 
     B13:
-        if (x22 == 0) goto B22;
+        if (x22 == 0) goto B41;
         CallIndirect(x9);
         // cmp w0, #1
         if (ArmCondition.NE) goto B19;
-        if (x20 == 0) goto B22;
+        if (x20 == 0) goto B41;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B22;
+        if (ArmCondition.LO) goto B41;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B41;
         AreaIconAreaChange.Setup(/* … */);
         goto B5;
 
@@ -1771,17 +1942,34 @@ class AreaDataController
         // cmp w0, #2
         if (ArmCondition.NE) goto B5;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B22;
+        if (ArmCondition.HS) goto B34;
+        if (w8 != 0) goto B35;
+        goto B22;
+
+    B34:
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B24;
+        if (w8 != 0) goto B35;
 
     B22:
         UnresolvedCall();
 
-    B23:
+    B35:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        AreaDataController.IsShopIconReleased(/* … */);
+        if (w0 == 0) goto B26;
+        if (x22 == 0) goto B41;
+        AreaIconShop.Setup(/* … */);
+        goto B5;
+
+    B39:
+        if (x0 == 0) goto B41;
         UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         return;
+
+    B41:
+        UnresolvedCall();
     }
 
     private void SetupMultiScrolls(AreaCamera areaCamera)
@@ -1987,32 +2175,24 @@ class AreaDataController
 
     public void UpdateIconShops()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B2:
+    B19:
+        AreaDataController.RefreshShopIconRelease(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
-        if (x21 == 0) goto B9;
+        if ((w0 & (1UL << 0)) != 0) goto B24;
+        if (x19 == 0) goto B9;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B17;
-        goto B14;
+        if (ArmCondition.LT) goto B24;
 
-    B13:
-        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B17;
+    B22:
+        if (x0 == 0) goto B9;
+        AreaIconShop.UpdateReadHistory(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B22;
 
-    B14:
-        if (x20 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
-        goto B13;
-
-    B17:
+    B24:
         return;
 
     B9:

@@ -5,17 +5,18 @@ class MusicScoreDetailViewData
 {
     public MusicScoreDetailViewData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         MusicScoreMaker.OutGame.MusicScoreDetailInfoViewData.ApplyEmpty(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.ApplyEmpty(/* … */);
         UnresolvedCall();
         TailCall(System.Object..ctor);
     }

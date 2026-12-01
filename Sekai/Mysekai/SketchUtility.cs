@@ -743,14 +743,14 @@ class SketchUtility
 
     public static UniTask ShowSketchResultDialog(int mysekaiBlueprintId, Action onClose)
     {
-        // Async MoveNext: 1292 bytes, 72 blocks, 29 conditional branches.
+        // Async MoveNext: 1296 bytes, 72 blocks, 29 conditional branches.
         // Async call: Sekai.Mysekai.MysekaiGetResourceSubWindowDialog.Setup x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.UserResource..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Delegate.Combine x1
-        // Generated implementations: 2, 1304 bytes total.
+        // Generated implementations: 2, 1308 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

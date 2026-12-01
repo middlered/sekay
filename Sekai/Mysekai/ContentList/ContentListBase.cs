@@ -331,27 +331,13 @@ class ContentListBase
     protected List<ContentTabViewData> GenerateTabCellDataList(ContentListType contentListType)
     {
         // cmp w1, #7
-        if (ArmCondition.GT) goto B0;
-        // cmp w1, #5
-        if (ArmCondition.LO) goto B2;
-        // cmp w1, #6
-        if (ArmCondition.EQ) goto B2;
-        // cmp w1, #7
-        if (ArmCondition.NE) goto B3;
-        TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateMaterialTabCellDataList);
-
-    B0:
-        // cmp w1, #0x15
+        if (ArmCondition.LE) goto B21;
+        // cmp w1, #0x16
         if (ArmCondition.HI) goto B15;
+        // tst w8, w9
+        if (ArmCondition.NE) goto B2;
         // tst w8, #0x3c00
         if (ArmCondition.NE) goto B2;
-        // tst w8, w9
-        if (ArmCondition.EQ) goto B14;
-
-    B2:
-        TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateFixtureTabCellDataList);
-
-    B14:
         // cmp w1, #0xf
         if (ArmCondition.EQ) goto B2;
 
@@ -361,6 +347,20 @@ class ContentListBase
         // cmp w1, #9
         if (ArmCondition.NE) goto B3;
         TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateToolTabCellDataList);
+
+    B21:
+        // cmp w1, #5
+        if (ArmCondition.HS) goto B10;
+
+    B2:
+        TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateFixtureTabCellDataList);
+
+    B10:
+        // cmp w1, #6
+        if (ArmCondition.EQ) goto B2;
+        // cmp w1, #7
+        if (ArmCondition.NE) goto B3;
+        TailCall(Sekai.Mysekai.ContentList.ContentListBase.GenerateMaterialTabCellDataList);
 
     B3:
         return Result();

@@ -5,20 +5,27 @@ class HarvestObjectDataManager
 {
     private HarvestObjectDataManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B6;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AsReadOnly(/* … */);
         TailCall(Unresolved);
+
+    B6:
+        UnresolvedCall();
     }
 
     public void AddHarvestObjectPresenter(HarvestObjectPresenter harvestObjectPresenter)
@@ -283,6 +290,11 @@ class HarvestObjectDataManager
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    public IReadOnlyList<HarvestObjectPresenter> GetHarvestObjectPresenters()
+    {
+        return Result();
     }
 
     public MysekaiDropItemModel GetMysekaiDropItemModel(MysekaiUniqueID uid)

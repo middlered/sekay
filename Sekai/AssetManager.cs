@@ -1194,7 +1194,7 @@ class AssetManager
 
     private IEnumerator DownloadMain()
     {
-        // Generated implementations: 6, 1708 bytes total.
+        // Generated implementations: 6, 1604 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1293,10 +1293,10 @@ class AssetManager
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B81;
+        if (w8 != 0) goto B82;
         UnresolvedCall();
 
-    B81:
+    B82:
         LruAssetCache.InitializeAll(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1551,10 +1551,10 @@ class AssetManager
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B58;
+        if (w8 != 0) goto B59;
         UnresolvedCall();
 
-    B58:
+    B59:
         LruAssetCache.InitializeAll(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1876,7 +1876,7 @@ class AssetManager
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_AssetManager__LoadAssetBundle_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_45A384C* method) // Native signature
+    Il2CppObject* Sekai_AssetManager__LoadAssetBundle_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, const MethodInfo_4648E98* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -2085,13 +2085,12 @@ class AssetManager
         if (x8 != 0) goto B34;
 
     B31:
-        if ((w8 & (1UL << 0)) != 0) goto B39;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
 
-    B39:
+    B41:
         UnresolvedCall();
-        CallConstructor<AssetManager.<LoadMain>d__76>(/* … */);
-        if (x24 == 0) goto B36;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2237,7 +2236,7 @@ class AssetManager
         UnresolvedCall();
     }
 
-    System_Collections_IEnumerator_o* Sekai_AssetManager__LoadAssetBundleAsync_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, System_Action_T__o* onFinish, const MethodInfo_45A3B94* method) // Native signature
+    System_Collections_IEnumerator_o* Sekai_AssetManager__LoadAssetBundleAsync_object_ (Sekai_AssetManager_o* __this, System_String_o* bundleName, System_String_o* fileName, System_Action_T__o* onFinish, const MethodInfo_46491E0* method) // Native signature
     {
         if (x8 == 0) goto B5;
         if ((w8 & (1UL << 0)) != 0) goto B8;
@@ -2287,20 +2286,16 @@ class AssetManager
 
     private IEnumerator LoadMain(AssetManager.BundleElementLoadDevice device)
     {
-        // Generated implementations: 6, 1656 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 1924 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<AssetManager.<LoadMain>d__76>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public T LoadResource<T>(string resourceName)
@@ -2781,13 +2776,12 @@ class AssetManager
         return;
 
     B12:
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
 
-    B19:
+    B21:
         UnresolvedCall();
-        CallConstructor<AssetManager.<OnDownloadRetry>d__81>(/* … */);
-        if (x21 == 0) goto B18;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
@@ -2857,19 +2851,15 @@ class AssetManager
     private IEnumerator OnDownloadRetry(AssetBundleManager.DownloadInfo downloadInfo)
     {
         // Generated implementations: 6, 312 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<AssetManager.<OnDownloadRetry>d__81>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     protected override void OnInitialize()
@@ -3134,19 +3124,15 @@ class AssetManager
 
     public IEnumerator WaitForAllLoadBundleElementFinished()
     {
-        // Generated implementations: 6, 388 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 384 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<AssetManager.<WaitForAllLoadBundleElementFinished>d__93>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public int get_BundleElementAllLoadingCount()

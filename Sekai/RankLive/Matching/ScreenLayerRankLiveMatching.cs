@@ -167,8 +167,12 @@ class ScreenLayerRankLiveMatching
         if (x0 == 0) goto B57;
         ScreenManager.AddScreen(/* … */);
         if (x8 == 0) goto B57;
+        if (x19 == 0) goto B57;
         if (x0 == 0) goto B57;
-        RankLive.Matching.FinalConfirmationView.Hide(/* … */);
+        RankLive.Matching.StampOrganizer.Teardown(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B57;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B57;
         RankLive.Matching.MatchingView.HideSearchView(/* … */);
         if (x8 == 0) goto B57;
@@ -203,7 +207,7 @@ class ScreenLayerRankLiveMatching
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 2368 bytes, 135 blocks, 47 conditional branches.
+        // Async MoveNext: 2364 bytes, 135 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.DeckUtility.GetMainUserDeck x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>..ctor x1
@@ -232,7 +236,7 @@ class ScreenLayerRankLiveMatching
         // Async call: UnityEngine.Events.UnityEvent.AddListener x1
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 2460 bytes total.
+        // Generated implementations: 3, 2456 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

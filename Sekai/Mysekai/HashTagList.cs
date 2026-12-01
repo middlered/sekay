@@ -170,7 +170,7 @@ class HashTagList
         UnresolvedCall();
     }
 
-    public void RefreshListView()
+    public void RefreshListView(bool resetScrollPosition = false)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -184,7 +184,15 @@ class HashTagList
         if (x0 == 0) goto B14;
         FixedSizeReuseScroller.Refresh(/* … */);
         if (x0 == 0) goto B14;
-        TailCall(Sekai.UI.CustomTextMesh.Show);
+        UI.CustomTextMesh.Show(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        if (w9 == 0) goto B24;
+
+    B19:
+        TailCall(Sekai.UIUtility.UpdateEnalbeScroll);
 
     B6:
         if (x0 == 0) goto B14;
@@ -193,13 +201,22 @@ class HashTagList
         if (x8 == 0) goto B14;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B14;
+        if (x21 == 0) goto B14;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.AddListener(/* … */);
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         FixedSizeReuseScroller.Refresh(/* … */);
         if (x0 == 0) goto B14;
-        TailCall(Sekai.UI.CustomTextMesh.Hide);
+        UI.CustomTextMesh.Hide(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        if (w9 != 0) goto B19;
+
+    B24:
+        UnresolvedCall();
+        TailCall(Sekai.UIUtility.UpdateEnalbeScroll);
 
     B14:
         UnresolvedCall();
@@ -237,6 +254,23 @@ class HashTagList
 
     B7:
         UnresolvedCall();
+    }
+
+    private void UpdateEnabledScroll()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        TailCall(Sekai.UIUtility.UpdateEnalbeScroll);
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        TailCall(Sekai.UIUtility.UpdateEnalbeScroll);
     }
 
 }

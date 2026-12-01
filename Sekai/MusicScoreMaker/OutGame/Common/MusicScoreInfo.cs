@@ -49,15 +49,16 @@ class MusicScoreInfo
 
     private UniTask ApplyDetailInfoModeAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1280 bytes, 80 blocks, 28 conditional branches.
+        // Async MoveNext: 1272 bytes, 79 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.SetOnBackUIScreenForDetailInfo x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoView.ApplyDetailInfoMode x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.ApplyViewType x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1292 bytes total.
+        // Generated implementations: 2, 1284 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -105,18 +106,19 @@ class MusicScoreInfo
 
     private UniTask ClearDetailInfoModeAsync(CancellationToken ct, bool playPreview = true)
     {
-        // Async MoveNext: 1604 bytes, 115 blocks, 53 conditional branches.
+        // Async MoveNext: 1596 bytes, 114 blocks, 52 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x2
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.PublishMusicScoreChangeEvents x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoModel.ClearBaseMusicScoreData x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoView.RefreshExcludingPreview x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.ApplyViewType x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreDetailInfoView.Hide x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.Refresh x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.RefreshContent x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.SetCurrentMusicTime x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 1616 bytes total.
+        // Generated implementations: 2, 1608 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -131,22 +133,22 @@ class MusicScoreInfo
 
     private void ClearMusicScoreChangeEvents()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B10:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.OutGame.Common.PreviewBackgroundVisibilityChangeEvent>(/* … */);
         if (x20 == 0) goto B5;
         OutGameEventDispatcher.Publish<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.OutGame.Common.DifficultyBackgroundChangeEvent>(/* … */);
         if (x20 == 0) goto B5;
         TailCall(Sekai.OutGameEventDispatcher.Publish<__Il2CppFullySharedGenericType>);
 
@@ -184,8 +186,14 @@ class MusicScoreInfo
         if (x0 == 0) goto B4;
         MusicScoreMaker.OutGame.Common.MusicScoreInfoView.Dispose(/* … */);
         if (x8 == 0) goto B4;
-        if (x0 == 0) goto B4;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Common.LiveMusicInfo.Clear);
+        if (x19 == 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        UnresolvedCall();
+        UnresolvedCall();
+        return;
 
     B4:
         UnresolvedCall();
@@ -254,6 +262,7 @@ class MusicScoreInfo
     {
         // Async MoveNext: 1808 bytes, 104 blocks, 45 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.get_IsDetailInfoMode x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreMakerUtility.ShowMusicScoreDeletedError x1
         // Generated implementations: 2, 1820 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -303,14 +312,14 @@ class MusicScoreInfo
 
     private UniTask OnConfirmedLiveMusicDownload(string assetBundleName)
     {
-        // Async MoveNext: 1772 bytes, 99 blocks, 43 conditional branches.
+        // Async MoveNext: 1768 bytes, 99 blocks, 43 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.AssetManager.DownloadAssetBundleAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.LiveMusicInfo.ApplyFromMusicScoreData x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1784 bytes total.
+        // Generated implementations: 2, 1780 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -625,17 +634,17 @@ class MusicScoreInfo
 
     private void PublishMusicScoreChangeEvents()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B15:
+    B20:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.OutGame.Common.PreviewBackgroundVisibilityChangeEvent>(/* … */);
         if (x21 == 0) goto B10;
         OutGameEventDispatcher.Publish<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -645,14 +654,14 @@ class MusicScoreInfo
 
     B6:
 
-    B19:
+    B21:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MusicScoreMaker.OutGame.Common.DifficultyBackgroundChangeEvent>(/* … */);
         if (x20 == 0) goto B10;
         TailCall(Sekai.OutGameEventDispatcher.Publish<__Il2CppFullySharedGenericType>);
 
     B9:
-        goto B19;
+        goto B21;
 
     B10:
         UnresolvedCall();
@@ -745,25 +754,26 @@ class MusicScoreInfo
     B27:
         MusicScoreMaker.OutGame.Common.MusicScoreInfoModel.ApplyMusicScoreData(/* … */);
         if (x8 == 0) goto B15;
-        if (x22 == 0) goto B15;
-        if (x9 == 0) goto B15;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
         if (x0 == 0) goto B15;
+        MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.ApplyViewType(/* … */);
+        if (x8 == 0) goto B15;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B15;
         MusicScoreMaker.OutGame.Common.MusicScoreInfoView.Setup(/* … */);
         MusicScoreMaker.OutGame.Common.MusicScoreInfo.PublishMusicScoreChangeEvents(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B14;
@@ -852,23 +862,24 @@ class MusicScoreInfo
     B23:
         MusicScoreMaker.OutGame.Common.MusicScoreInfoModel.ApplyMusicScoreData(/* … */);
         if (x8 == 0) goto B13;
+        if (x0 == 0) goto B13;
+        MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.ApplyViewType(/* … */);
+        if (x8 == 0) goto B13;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
         if (x23 == 0) goto B13;
-        if (x9 == 0) goto B13;
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x24 == 0) goto B13;
         MusicScoreMaker.OutGame.Common.MusicScoreInfoView.Setup(/* … */);
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
         if (x20 == 0) goto B13;
@@ -912,18 +923,19 @@ class MusicScoreInfo
 
     private UniTask ShowBaseMusicScoreAsync(CancellationToken ct)
     {
-        // Async MoveNext: 4120 bytes, 253 blocks, 103 conditional branches.
+        // Async MoveNext: 4124 bytes, 254 blocks, 103 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.PublishMusicScoreChangeEvents x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoView.RefreshExcludingPreview x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.get_IsDetailInfoMode x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreMakerUtility.ShowMusicScoreDeletedError x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.Refresh x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x2
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 4132 bytes total.
+        // Generated implementations: 2, 4136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1175,9 +1187,8 @@ class MusicScoreInfo
     public bool get_IsDetailInfoMode()
     {
         if (x8 == 0) goto B3;
-        if (x8 == 0) goto B4;
-        // cmp w8, #2
-        return Result();
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.get_IsDetailInfoMode);
 
     B3:
         return Result();

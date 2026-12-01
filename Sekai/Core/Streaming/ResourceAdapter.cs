@@ -89,25 +89,71 @@ class ResourceAdapter
 
     private Vector3 CalcItemTargetPosition(Vector3 startPosition, float minAngle, float maxAngle)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B16:
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B22;
+        if ((w9 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B25;
+        goto B26;
+
+    B22:
+        if ((w8 & (1UL << 0)) == 0) goto B1;
+        goto B11;
+
+    B24:
+        if ((w9 & (1UL << 0)) != 0) goto B26;
+
+    B25:
+        UnresolvedCall();
+
+    B26:
+        UnresolvedCall();
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B11;
+
+    B1:
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B4:
+    B27:
         // fcmp s0, s1
         if (ArmCondition.LE) goto B12;
-        goto B14;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        goto B32;
 
     B12:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
 
-    B13:
+    B30:
+        if ((w8 & (1UL << 0)) != 0) goto B32;
 
-    B14:
+    B31:
+        UnresolvedCall();
+
+    B32:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        goto B35;
+
+    B34:
+
+    B35:
         UnityEngine.Random.Range(/* … */);
         UnityEngine.Random.Range(/* … */);
         UnityEngine.Random.Range(/* … */);
@@ -119,7 +165,58 @@ class ResourceAdapter
 
     public Nullable<Vector3> CalcItemTargetPosition(Vector3 stageCenterPosition, Vector3 startPosition, Vector3 forward)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B35;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B58:
+        if ((w8 & (1UL << 0)) != 0) goto B60;
+        UnresolvedCall();
+
+    B60:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B67;
+        if ((w9 & (1UL << 0)) != 0) goto B64;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B65;
+        goto B66;
+
+    B64:
+        if ((w9 & (1UL << 0)) != 0) goto B66;
+
+    B65:
+        UnresolvedCall();
+
+    B66:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B67:
+        if ((w8 & (1UL << 0)) != 0) goto B69;
+        UnresolvedCall();
+
+    B69:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B35;
+        if ((w9 & (1UL << 0)) != 0) goto B73;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B74;
+        goto B75;
+
+    B73:
+        if ((w9 & (1UL << 0)) != 0) goto B75;
+
+    B74:
+        UnresolvedCall();
+
+    B75:
+        UnresolvedCall();
         UnresolvedCall();
 
     B35:
@@ -139,11 +236,11 @@ class ResourceAdapter
         UnresolvedCall();
         // fcmp s0, s1
         if (ArmCondition.LE) goto B39;
-        goto B22;
+        goto B84;
 
     B39:
         // fcmp s0, s1
-        if (ArmCondition.GT) goto B42;
+        if (ArmCondition.GT) goto B76;
         if ((w8 & (1UL << 0)) == 0) goto B55;
 
     B41:
@@ -152,10 +249,10 @@ class ResourceAdapter
     B13:
         // fcmp s0, s1
         if (ArmCondition.LE) goto B44;
-        goto B45;
+        goto B77;
 
-    B42:
-        // fcmp s8, #0.0
+    B76:
+        // fcmp s9, #0.0
         if (ArmCondition.NE) goto B52;
         if ((w8 & (1UL << 0)) != 0) goto B41;
         goto B55;
@@ -166,10 +263,22 @@ class ResourceAdapter
 
     B20:
 
-    B45:
+    B77:
         UnityEngine.Random.Range(/* … */);
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         UnityEngine.Quaternion.op_Multiply(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B79;
+        UnresolvedCall();
+
+    B79:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B81;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        goto B82;
+
+    B81:
+
+    B82:
         UnityEngine.Random.Range(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B47;
         UnresolvedCall();
@@ -179,7 +288,7 @@ class ResourceAdapter
         // fcmp s2, s1
         if (ArmCondition.HI) goto B51;
         UnresolvedCall();
-        // fcmp s9, #0.0
+        // fcmp s8, #0.0
         if (ArmCondition.LE) goto B50;
 
     B50:
@@ -188,7 +297,7 @@ class ResourceAdapter
         UnresolvedCall();
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
 
-    B22:
+    B84:
         return Result();
 
     B52:
@@ -202,7 +311,7 @@ class ResourceAdapter
     B27:
         // fcmp s0, s1
         if (ArmCondition.LE) goto B53;
-        goto B54;
+        goto B85;
 
     B53:
         if ((w8 & (1UL << 0)) != 0) goto B31;
@@ -210,8 +319,8 @@ class ResourceAdapter
 
     B31:
 
-    B54:
-        // fcmp s8, #0.0
+    B85:
+        // fcmp s9, #0.0
         UnityEngine.Quaternion.Internal_FromEulerRad(/* … */);
         UnityEngine.Quaternion.op_Multiply(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B41;
@@ -1504,9 +1613,29 @@ class ResourceAdapter
         return Result();
     }
 
+    public Nullable<Vector3> get_ItemTargetOverride()
+    {
+        return Result();
+    }
+
+    public Nullable<float> get_ItemTargetRadius()
+    {
+        return Result();
+    }
+
     public Nullable<int> get_LastMusicIndex()
     {
         return Result();
+    }
+
+    public void set_ItemTargetOverride(Nullable<Vector3> value)
+    {
+        return;
+    }
+
+    public void set_ItemTargetRadius(Nullable<float> value)
+    {
+        return;
     }
 
 }

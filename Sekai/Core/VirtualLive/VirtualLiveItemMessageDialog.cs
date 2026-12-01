@@ -185,11 +185,11 @@ class VirtualLiveItemMessageDialog
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B94;
         _ = UnityEngine.UI.Slider.normalizedValue;
         // fcmp s0, s1
         if (ArmCondition.PL) goto B6;
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B94;
         _ = UnityEngine.UI.Slider.normalizedValue;
         // fcmp s0, #0.0
         goto B7;
@@ -197,9 +197,10 @@ class VirtualLiveItemMessageDialog
     B6:
 
     B7:
-        if (x8 == 0) goto B88;
-        if (x8 == 0) goto B88;
+        if (x8 == 0) goto B94;
+        if (x8 == 0) goto B94;
         if ((w8 & (1UL << 0)) == 0) goto B13;
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
         // fcmp s0, s1
         Core.VirtualLive.VirtualLiveItemMessageDialog.GetMasterFromQuantity(/* … */);
         if (x0 == 0) goto B14;
@@ -216,26 +217,14 @@ class VirtualLiveItemMessageDialog
         TailCall(Sekai.Core.VirtualLive.VirtualLiveItemMessageDialog.SetQuantity);
 
     B14:
-        if (w8 == 0) goto B17;
-        if (x23 != 0) goto B21;
-        goto B18;
+        if (w8 == 0) goto B92;
+        if (x1 == 0) goto B18;
 
-    B17:
-        UnresolvedCall();
-        if (x23 != 0) goto B21;
-
-    B18:
-        if (w9 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B21:
+    B91:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B94;
+
+    B81:
         if (x9 == 0) goto B82;
 
     B24:
@@ -246,6 +235,24 @@ class VirtualLiveItemMessageDialog
     B82:
         UnresolvedCall();
         goto B83;
+
+    B92:
+        UnresolvedCall();
+        if (x1 != 0) goto B91;
+
+    B18:
+        if (w9 != 0) goto B93;
+        UnresolvedCall();
+
+    B93:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B81;
+
+    B94:
+        UnresolvedCall();
 
     B27:
 
@@ -280,16 +287,17 @@ class VirtualLiveItemMessageDialog
 
     B42:
         UnresolvedCall();
-        goto B84;
+        goto B95;
 
     B43:
 
-    B84:
+    B95:
         CallIndirect(x8);
         ColorfulPassUtility.GetVirtualLiveCheerMessageCost(/* … */);
-        if (x22 == 0) goto B64;
-        // cmp w8, w9
-        // ccmp w21, w0, #0, eq
+        if (x23 == 0) goto B64;
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
+        // cmp w23, w0
+        // ccmp w21, w22, #0, eq
         if (ArmCondition.GT) goto B29;
         if (x0 == 0) goto B66;
         // fcmp s1, s2
@@ -327,9 +335,6 @@ class VirtualLiveItemMessageDialog
         if (w23 == 0) goto B11;
         goto B12;
 
-    B88:
-        UnresolvedCall();
-
     B61:
         UnresolvedCall();
         goto B67;
@@ -349,6 +354,7 @@ class VirtualLiveItemMessageDialog
         UnresolvedCall();
 
     B67:
+        goto B75;
         goto B75;
         goto B75;
         goto B75;
@@ -408,8 +414,8 @@ class VirtualLiveItemMessageDialog
 
     private void OnSendInputMessage(bool isAnonymous)
     {
-        // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -421,9 +427,9 @@ class VirtualLiveItemMessageDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.VirtualLiveItemMessageDialog.<>c__DisplayClass53_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B10;
         UnresolvedCall();
         if (x8 == 0) goto B10;
@@ -509,6 +515,7 @@ class VirtualLiveItemMessageDialog
         System.String.Format(/* … */);
         if (x24 == 0) goto B43;
         CallIndirect(x9);
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
         if (x0 == 0) goto B43;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B43;
@@ -521,7 +528,7 @@ class VirtualLiveItemMessageDialog
         UnresolvedCall();
         UnresolvedCall();
         Core.VirtualLive.VirtualLiveItemMessageDialog.ResetValues(/* … */);
-        // cmp w21, #1
+        // cmp w20, #1
         if (ArmCondition.LT) goto B36;
         if (x8 == 0) goto B43;
         // cmp w9, #1
@@ -533,9 +540,9 @@ class VirtualLiveItemMessageDialog
 
     B26:
         if (x0 == 0) goto B43;
-        // cmp w10, w20
+        // cmp w10, w23
         if (ArmCondition.NE) goto B25;
-        // cmp w10, w21
+        // cmp w10, w20
         if (ArmCondition.NE) goto B25;
         if (x8 == 0) goto B43;
         if (x8 == 0) goto B43;
@@ -559,7 +566,7 @@ class VirtualLiveItemMessageDialog
     B36:
         if (x0 == 0) goto B43;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x21 == 0) goto B43;
+        if (x20 == 0) goto B43;
         goto B49;
 
     B39:
@@ -611,7 +618,7 @@ class VirtualLiveItemMessageDialog
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B31;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w24 & (1UL << 0)) != 0) goto B11;
+        if ((w24 & (1UL << 0)) != 0) goto B32;
         if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
@@ -620,7 +627,8 @@ class VirtualLiveItemMessageDialog
         TMPro.TMP_InputField.set_text(/* … */);
         UnresolvedCall();
 
-    B11:
+    B32:
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
         Core.VirtualLive.VirtualLiveItemMessageDialog.GetMasterFromQuantity(/* … */);
         if (x8 == 0) goto B14;
         if (x0 != 0) goto B15;
@@ -658,13 +666,15 @@ class VirtualLiveItemMessageDialog
         if (x0 == 0) goto B31;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B31;
-        // cmp w19, #0
+        // cmp w20, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B31;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B31;
-        // cmp w19, #1
+        // cmp w20, #1
         UnityEngine.GameObject.SetActive(/* … */);
+        // cmp w20, #3
+        Core.VirtualLive.VirtualLiveItemMessageDialog.SetupOverrideCostLabel(/* … */);
         return;
 
     B31:
@@ -673,17 +683,17 @@ class VirtualLiveItemMessageDialog
 
     private void SendInputMessage(bool isAnonymous)
     {
-        // Generated implementations: 2, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B29;
+        // Generated implementations: 2, 168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B29:
+    B30:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.VirtualLiveItemMessageDialog.<>c__DisplayClass54_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B27;
         UnresolvedCall();
         if (x8 == 0) goto B27;
@@ -693,6 +703,7 @@ class VirtualLiveItemMessageDialog
         if (x0 == 0) goto B18;
         if (x0 == 0) goto B27;
         UnityEngine.CanvasGroup.set_interactable(/* … */);
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
         Core.VirtualLive.VirtualLiveItemMessageDialog.GetMasterFromQuantity(/* … */);
         if (x0 == 0) goto B27;
         if (x0 == 0) goto B27;
@@ -800,6 +811,7 @@ class VirtualLiveItemMessageDialog
         if (x8 == 0) goto B22;
         // cmp w8, #1
         if (ArmCondition.NE) goto B21;
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
         Core.VirtualLive.VirtualLiveItemMessageDialog.GetMasterFromQuantity(/* … */);
         if (x0 == 0) goto B21;
         if (x0 == 0) goto B22;
@@ -815,8 +827,10 @@ class VirtualLiveItemMessageDialog
 
     public void Setup(VirtualLiveController controller)
     {
-        // Generated implementations: 8, 300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B150;
+        // Generated implementations: 7, 248 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B153;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -858,52 +872,52 @@ class VirtualLiveItemMessageDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B150:
+    B153:
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.VirtualLiveItemMessageDialog.<>c__DisplayClass36_0>(/* … */);
-        if (x22 == 0) goto B88;
+        CallConstructor<System.Object>(/* … */);
+        if (x24 == 0) goto B215;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B215;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B215;
         UnityEngine.CanvasGroup.set_interactable(/* … */);
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B215;
         UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B215;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
-        if (x8 == 0) goto B88;
+        if (x8 == 0) goto B215;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B88;
+        if (x20 == 0) goto B215;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (x8 == 0) goto B88;
+        if (x8 == 0) goto B215;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B88;
+        if (x20 == 0) goto B215;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (x8 == 0) goto B88;
+        if (x8 == 0) goto B215;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B88;
+        if (x20 == 0) goto B215;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (x8 == 0) goto B88;
+        if (x8 == 0) goto B215;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B88;
+        if (x20 == 0) goto B215;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B88;
-        if (x8 == 0) goto B88;
+        if (x8 == 0) goto B215;
+        if (x8 == 0) goto B215;
         if (x8 == 0) goto B123;
-        if (x0 != 0) goto B124;
-        goto B88;
+        if (x0 != 0) goto B154;
+        goto B215;
 
     B123:
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B215;
 
-    B124:
+    B154:
         MasterDataManager.GetMasterVirtualLiveCheerMessageFromType(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -915,16 +929,16 @@ class VirtualLiveItemMessageDialog
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B128;
+        if (w9 == 0) goto B156;
         System.Type.GetTypeFromHandle(/* … */);
         if (w9 == 0) goto B129;
 
     B126:
         System.Enum.GetValues(/* … */);
-        if (x0 != 0) goto B26;
-        goto B88;
+        if (x0 != 0) goto B157;
+        goto B215;
 
-    B128:
+    B156:
         UnresolvedCall();
         System.Type.GetTypeFromHandle(/* … */);
         if (w9 != 0) goto B126;
@@ -932,9 +946,9 @@ class VirtualLiveItemMessageDialog
     B129:
         UnresolvedCall();
         System.Enum.GetValues(/* … */);
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B215;
 
-    B26:
+    B157:
         System.Array.GetEnumerator(/* … */);
         if (x0 == 0) goto B58;
 
@@ -956,8 +970,8 @@ class VirtualLiveItemMessageDialog
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B59;
         UnresolvedCall();
-        CallConstructor<Core.VirtualLive.VirtualLiveItemMessageDialog.<>c__DisplayClass36_1>(/* … */);
-        if (x27 == 0) goto B81;
+        CallConstructor<System.Object>(/* … */);
+        if (x27 == 0) goto B211;
         if (x9 == 0) goto B40;
 
     B38:
@@ -973,31 +987,33 @@ class VirtualLiveItemMessageDialog
 
     B132:
         CallIndirect(x8);
-        if (x26 == 0) goto B82;
-        if (x0 == 0) goto B82;
+        if (x26 == 0) goto B213;
+        if (x0 == 0) goto B213;
         // cmp x8, x9
-        if (ArmCondition.NE) goto B83;
+        if (ArmCondition.NE) goto B212;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x20 != 0) goto B135;
+        System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B164;
+        if (x20 != 0) goto B163;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B135:
+    B163:
         System.Linq.Enumerable.Min<__Il2CppFullySharedGenericType>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B137;
-        if (x20 != 0) goto B138;
+        if (x20 != 0) goto B165;
         goto B51;
+
+    B164:
+        goto B166;
 
     B137:
         UnresolvedCall();
-        if (x20 != 0) goto B138;
+        if (x20 != 0) goto B165;
 
     B51:
         if (w9 != 0) goto B53;
@@ -1008,15 +1024,13 @@ class VirtualLiveItemMessageDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B138:
+    B165:
         System.Linq.Enumerable.Max<__Il2CppFullySharedGenericType>(/* … */);
+
+    B166:
         UnresolvedCall();
         CallConstructor<System.Tuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B84;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x0 == 0) goto B86;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
-        if (x0 == 0) goto B85;
+        if (x20 == 0) goto B214;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         if (x26 != 0) goto B28;
 
@@ -1028,7 +1042,7 @@ class VirtualLiveItemMessageDialog
 
     B60:
         UnresolvedCall();
-        if (x0 == 0) goto B68;
+        if (x0 == 0) goto B168;
         if (x9 == 0) goto B142;
 
     B63:
@@ -1045,36 +1059,167 @@ class VirtualLiveItemMessageDialog
     B143:
         CallIndirect(x9);
 
+    B168:
+        if (x24 != 0) goto B218;
+        // cmp w20, #9
+        if (ArmCondition.EQ) goto B171;
+        if (w20 != 0) goto B210;
+
+    B171:
+        if (w9 != 0) goto B173;
+        UnresolvedCall();
+
+    B173:
+        System.Type.GetTypeFromHandle(/* … */);
+        if (w9 != 0) goto B175;
+        UnresolvedCall();
+
+    B175:
+        System.Enum.GetValues(/* … */);
+        if (x0 == 0) goto B215;
+        System.Array.GetEnumerator(/* … */);
+        if (x0 == 0) goto B216;
+        goto B178;
+
+    B177:
+        if (x24 == 0) goto B216;
+
+    B178:
+        if (x9 == 0) goto B182;
+
+    B180:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B183;
+        if (ArmCondition.NE) goto B180;
+
+    B182:
+        UnresolvedCall();
+        goto B184;
+
+    B183:
+
+    B184:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B199;
+        if (x24 == 0) goto B82;
+        if (x9 == 0) goto B190;
+
+    B188:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B191;
+        if (ArmCondition.NE) goto B188;
+
+    B190:
+        UnresolvedCall();
+        goto B192;
+
+    B191:
+
+    B192:
+        CallIndirect(x8);
+        if (x0 == 0) goto B81;
+        // cmp x8, x9
+        if (ArmCondition.NE) goto B217;
+        UnresolvedCall();
+        // cmp w24, #2
+        if (ArmCondition.EQ) goto B177;
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
+        if (x20 == 0) goto B85;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B83;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x25 == 0) goto B86;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        if (x0 == 0) goto B84;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B177;
+
+    B199:
+        UnresolvedCall();
+        if (x0 == 0) goto B68;
+
+    B200:
+        if (x9 == 0) goto B204;
+
+    B202:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B205;
+        if (ArmCondition.NE) goto B202;
+
+    B204:
+        UnresolvedCall();
+        goto B206;
+
+    B205:
+
+    B206:
+        CallIndirect(x9);
+
     B68:
         if (x22 != 0) goto B89;
-        if (x0 == 0) goto B88;
+        // cmp w20, #0xc
+        if (ArmCondition.EQ) goto B69;
+        if (w20 != 0) goto B210;
+
+    B69:
+        if (x0 == 0) goto B215;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B215;
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B215;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B88;
+        if (x0 == 0) goto B215;
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B88;
+        if (x8 == 0) goto B215;
         Core.VirtualLive.VirtualLiveItemMessageDialog.ResetValues(/* … */);
-        if (x8 == 0) goto B88;
+        if (x8 == 0) goto B215;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B88;
+        if (x20 == 0) goto B215;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
-        if (x8 == 0) goto B88;
+        if (x8 == 0) goto B215;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B88;
+        if (x20 == 0) goto B215;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
-        if (x8 == 0) goto B88;
+        if (x8 == 0) goto B215;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B88;
+        if (x20 == 0) goto B215;
         UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.AddListener(/* … */);
+
+    B210:
         return;
+
+    B211:
+        UnresolvedCall();
+        goto B87;
+
+    B212:
+        UnresolvedCall();
+        goto B87;
+
+    B213:
+        UnresolvedCall();
+        goto B87;
+
+    B214:
+        UnresolvedCall();
+        goto B87;
+
+    B215:
+        UnresolvedCall();
+
+    B216:
+        UnresolvedCall();
+        goto B87;
+
+    B217:
+        UnresolvedCall();
+        goto B87;
 
     B81:
         UnresolvedCall();
@@ -1101,45 +1246,106 @@ class VirtualLiveItemMessageDialog
 
     B87:
 
-    B88:
+    B218:
         UnresolvedCall();
 
     B89:
         UnresolvedCall();
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
-        goto B147;
+        goto B231;
+        goto B231;
+        goto B231;
+        goto B231;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B231;
+        goto B231;
+        goto B231;
+        goto B231;
+        goto B223;
+        goto B223;
+        goto B223;
+        goto B231;
+        goto B231;
+        goto B231;
+        goto B231;
+        goto B231;
+        goto B223;
+        goto B223;
+        goto B231;
 
-    B147:
+    B223:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B149;
+        if (ArmCondition.NE) goto B226;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 != 0) goto B200;
+        goto B68;
+
+    B226:
+        UnresolvedCall();
+        goto B234;
+        goto B231;
+        goto B231;
+        goto B231;
+        goto B231;
+
+    B231:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B233;
         UnresolvedCall();
         UnresolvedCall();
         goto B60;
 
-    B149:
+    B233:
+        UnresolvedCall();
+
+    B234:
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    private void SetupOverrideCostLabel(bool isActive)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
         UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (w20 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        _ = Core.VirtualLive.VirtualLiveOverrideCostData.IconAssetbundleName;
+        if (x19 != 0) goto B12;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        if (x0 == 0) goto B10;
+
+    B12:
+        TailCall(Sekai.UIPartsVirtualLiveOverrideCostIcon.Setup);
     }
 
     private void Update()
@@ -1260,12 +1466,14 @@ class VirtualLiveItemMessageDialog
 
     B25:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B22;
+        if (ArmCondition.NE) goto B37;
         if (x0 == 0) goto B24;
         CallIndirect(x9);
-        // fcmp s0, s1
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
+        // fcmp s8, s0
         Core.VirtualLive.VirtualLiveItemMessageDialog.GetMasterFromQuantity(/* … */);
         if (x0 == 0) goto B24;
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
         if (x0 == 0) goto B24;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B24;
@@ -1288,9 +1496,9 @@ class VirtualLiveItemMessageDialog
 
     B13:
         if (x0 == 0) goto B24;
-        // cmp w10, w20
+        // cmp w10, w22
         if (ArmCondition.NE) goto B12;
-        // cmp w10, w24
+        // cmp w10, w25
         if (ArmCondition.NE) goto B12;
         if (x8 == 0) goto B24;
         if (x8 == 0) goto B24;
@@ -1305,7 +1513,7 @@ class VirtualLiveItemMessageDialog
         if (x0 == 0) goto B24;
         CallIndirect(x9);
 
-    B22:
+    B37:
         return;
 
     B24:
@@ -1314,7 +1522,7 @@ class VirtualLiveItemMessageDialog
 
     private bool ValidateInputField(int quantity)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B52;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1329,9 +1537,10 @@ class VirtualLiveItemMessageDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B52:
+    B60:
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
         Core.VirtualLive.VirtualLiveItemMessageDialog.GetMasterFromQuantity(/* … */);
-        if (x0 == 0) goto B57;
+        if (x0 == 0) goto B63;
         if (w8 != 0) goto B5;
         UnresolvedCall();
 
@@ -1396,7 +1605,8 @@ class VirtualLiveItemMessageDialog
         AssetManager.LoadResource<object>(/* … */);
         if (x0 == 0) goto B49;
         CallIndirect(x9);
-        // fcmp s0, s1
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
+        // fcmp s8, s0
         Core.VirtualLive.VirtualLiveItemMessageDialog.GetMasterFromQuantity(/* … */);
         if (x0 == 0) goto B49;
         UnresolvedCall();
@@ -1429,7 +1639,7 @@ class VirtualLiveItemMessageDialog
         if (x0 == 0) goto B49;
         UnityEngine.Behaviour.set_enabled(/* … */);
 
-    B57:
+    B63:
         // cmp x20, #0
         return Result();
 

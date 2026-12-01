@@ -5,12 +5,12 @@ class MultiLiveRoom
 {
     public MultiLiveRoom()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<MultiLive.MultiLiveInGameAdapter>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(Sekai.MultiLive.MultiLiveRoomBase..ctor);
     }
@@ -98,8 +98,10 @@ class MultiLiveRoom
     public override void ClearEvents()
     {
         MultiLive.MultiLiveRoomBase.ClearEvents(/* … */);
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.MultiLive.MultiLiveInGameAdapter.ClearEventAll);
+        if (x19 == 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        TailCall(Unresolved);
 
     B2:
         UnresolvedCall();

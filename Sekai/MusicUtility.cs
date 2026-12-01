@@ -5581,7 +5581,7 @@ class MusicUtility
         UnresolvedCall();
     }
 
-    private static bool IsOwnedMusicVocal(IReadOnlyList<UserMusicVocal> userMusicVocals, int musicVocalId)
+    public static bool IsOwnedMusicVocal(IReadOnlyList<UserMusicVocal> userMusicVocals, int musicVocalId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

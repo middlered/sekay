@@ -11,13 +11,13 @@ class GetUserFriendInvitationCampaignVerifyApi
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B7;
+        if (w8 != 0) goto B8;
         UnresolvedCall();
 
-    B7:
+    B8:
         CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UserFriendInvitationCampaignRequest>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         TailCall(Unresolved);

@@ -199,13 +199,13 @@ class NPCAvatarChangeSiteController
 
     private static UniTask ChangeSiteAsync(List<NPCAvatarChangeSiteData> moveCharacterDataList, CancellationToken ct)
     {
-        // Async MoveNext: 2200 bytes, 124 blocks, 48 conditional branches.
+        // Async MoveNext: 2216 bytes, 124 blocks, 48 conditional branches.
         // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.MoveNPC x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x2
-        // Generated implementations: 2, 2212 bytes total.
+        // Generated implementations: 2, 2228 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -285,14 +285,33 @@ class NPCAvatarChangeSiteController
 
     private static bool HasCharactersMovedAsExpected(NPCAvatarChangeSiteData notArrivedCharacterData)
     {
-        if (x1 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B15:
+        if (x19 == 0) goto B6;
         if (x8 == 0) goto B6;
-        if (x8 == 0) goto B6;
-        if (x8 == 0) goto B12;
-        // cmp w8, #5
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+        if (x8 == 0) goto B23;
+        if (x10 == 0) goto B20;
+        // cmp w12, w11
+        if (ArmCondition.LO) goto B20;
+        // cmp x10, x9
+        if (ArmCondition.EQ) goto B24;
+
+    B20:
+        if (x9 == 0) goto B23;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B23;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B24;
+
+    B23:
         return Result();
 
-    B12:
+    B24:
         return Result();
 
     B6:
@@ -876,14 +895,16 @@ class NPCAvatarChangeSiteController
 
     private static UniTask MonitorCharacterObjectiveAsync(NPCAvatarChangeSiteData moveCharacterData, CancellationToken token)
     {
-        // Async MoveNext: 1148 bytes, 77 blocks, 35 conditional branches.
+        // Async MoveNext: 1172 bytes, 75 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
+        // Async call: Sekai.Mysekai.NPCAvatarChangeSiteController.HasCharactersMovedAsExpected x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 1160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Async call: UnityEngine.Time.get_unscaledDeltaTime x1
+        // Generated implementations: 2, 1184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -894,26 +915,19 @@ class NPCAvatarChangeSiteController
 
     private static void MoveNPC(NPCAvatarChangeSiteData moveCharacterDataList)
     {
-        // cmp w19, #1
-        if (ArmCondition.NE) goto B35;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B41;
         if (x1 == 0) goto B11;
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B35;
+        if (w0 == 0) goto B41;
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         Mysekai.NPCAvatarAIModel.SetSiteChangeObjective(/* … */);
         if (x8 == 0) goto B11;
-        if (x19 == 0) goto B11;
-        if ((w8 & (1UL << 0)) != 0) goto B34;
-        UnresolvedCall();
+        if (x0 == 0) goto B11;
+        TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetCanInterruptTalkData);
 
-    B34:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-
-    B35:
+    B41:
         return;
 
     B11:

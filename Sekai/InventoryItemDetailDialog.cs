@@ -147,8 +147,11 @@ class InventoryItemDetailDialog
 
     public void SetupAreaItem(int id)
     {
-        // Generated implementations: 2, 72 bytes total.
+        // Generated implementations: 1, 36 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -177,22 +180,19 @@ class InventoryItemDetailDialog
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x23 == 0) goto B25;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
-        if (x8 == 0) goto B25;
-        if (w9 != 0) goto B30;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindAll(/* … */);
+        if (x0 == 0) goto B25;
+        if (w8 == 0) goto B42;
+        AreaItemUtility.CombineAreaItemSentence(/* … */);
+        if (w8 != 0) goto B37;
         UnresolvedCall();
 
-    B30:
-        if (x0 == 0) goto B25;
+    B37:
+        if (x24 == 0) goto B25;
         UIPartsIcon.Setup(/* … */);
         if (x0 == 0) goto B25;
         UI.CustomTextMesh.SetText(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B25;
-        UnresolvedCall();
-        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B25;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Find(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B25;
         if (x0 == 0) goto B25;
         _ = UnityEngine.Component.gameObject;
@@ -215,6 +215,27 @@ class InventoryItemDetailDialog
         if (x20 == 0) goto B25;
         UI.CustomTextMesh.SetWordingText(/* … */);
         InventoryItemDetailDialog.SetupPositiveButton(/* … */);
+        goto B49;
+
+    B42:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B25;
+        if (x0 == 0) goto B45;
+        UnresolvedCall();
+        if (x0 == 0) goto B27;
+
+    B45:
+        if (w8 == 0) goto B26;
+        UnresolvedCall();
+        if (w8 != 0) goto B48;
+        UnresolvedCall();
+
+    B48:
+        CP.LogUtility.LogError(/* … */);
+        CallIndirect(x9);
+
+    B49:
         return;
 
     B25:

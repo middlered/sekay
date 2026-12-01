@@ -184,11 +184,9 @@ class InventoryPreview
 
     public UniTask OpenDisassembleDialog()
     {
-        // Async MoveNext: 1744 bytes, 105 blocks, 47 conditional branches.
+        // Async MoveNext: 1968 bytes, 109 blocks, 49 conditional branches.
         // Async call: CP.LogUtility.LogException x1
-        // Async call: Sekai.Mysekai.Inventory.InventoryPreview.OpenFixtureDisassembleDialog x1
-        // Async call: Sekai.Mysekai.Inventory.InventoryPreview.OpenOtherDisassembleDialog x1
-        // Generated implementations: 2, 1756 bytes total.
+        // Generated implementations: 2, 1980 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -226,7 +224,7 @@ class InventoryPreview
 
     private UniTask OpenOtherDisassembleDialog()
     {
-        // Async MoveNext: 1936 bytes, 100 blocks, 37 conditional branches.
+        // Async MoveNext: 1924 bytes, 100 blocks, 37 conditional branches.
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.GetResourceBoxDetail x1
         // Async call: Sekai.Mysekai.MysekaiInventoryUtility.GetViewData x1
         // Async call: Sekai.MysekaiInventoryScrapFixtureDialog.Setup x1
@@ -238,7 +236,7 @@ class InventoryPreview
         // Async call: Sekai.WordingManager.Get x6
         // Async call: System.Action..ctor x2
         // Async call: UnityEngine.UI.Selectable.set_interactable x1
-        // Generated implementations: 2, 1948 bytes total.
+        // Generated implementations: 2, 1936 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -272,10 +270,8 @@ class InventoryPreview
         if (x0 == 0) goto B11;
         MasterDataManager.GetMasterFixture(/* … */);
         Mysekai.Inventory.InventoryPreview.GenerateTagViewModels(/* … */);
-        if (x19 == 0) goto B11;
-        Mysekai.Inventory.DescriptionView.SetSlideData(/* … */);
         if (x0 == 0) goto B11;
-        TailCall(Sekai.UI.PageChanger.Refresh);
+        TailCall(Sekai.Mysekai.Inventory.DescriptionView.Refresh);
 
     B11:
         UnresolvedCall();
@@ -331,7 +327,7 @@ class InventoryPreview
 
     private UniTask SetFixture()
     {
-        // Async MoveNext: 3584 bytes, 253 blocks, 96 conditional branches.
+        // Async MoveNext: 3576 bytes, 253 blocks, 96 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
@@ -352,7 +348,7 @@ class InventoryPreview
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x6
         // Async call: UnityEngine.Transform.get_parent x1
-        // Generated implementations: 2, 3596 bytes total.
+        // Generated implementations: 2, 3588 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -563,9 +559,8 @@ class InventoryPreview
         if (x21 == 0) goto B33;
         UnityEngine.GameObject.SetActive(/* … */);
         Mysekai.Inventory.InventoryPreview.GenerateTagViewModels(/* … */);
-        if (x21 == 0) goto B33;
-        Mysekai.Inventory.DescriptionView.SetSlideData(/* … */);
-        Mysekai.Inventory.DescriptionView.Init(/* … */);
+        if (x0 == 0) goto B33;
+        Mysekai.Inventory.DescriptionView.Setup(/* … */);
         if (x20 == 0) goto B33;
         UnresolvedCall();
         System.String.Format(/* … */);
@@ -748,14 +743,12 @@ class InventoryPreview
 
     private UniTask SetupPreviewAsync()
     {
-        // Async MoveNext: 1576 bytes, 104 blocks, 45 conditional branches.
+        // Async MoveNext: 1788 bytes, 108 blocks, 47 conditional branches.
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose x1
-        // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetFixture x1
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetItem x1
         // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetMaterial x1
-        // Async call: Sekai.Mysekai.Inventory.InventoryPreview.SetTool x1
-        // Generated implementations: 2, 1588 bytes total.
+        // Generated implementations: 2, 1800 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

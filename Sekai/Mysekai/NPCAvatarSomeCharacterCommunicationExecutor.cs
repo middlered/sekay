@@ -86,7 +86,6 @@ class NPCAvatarSomeCharacterCommunicationExecutor
         if (ArmCondition.NE) goto B11;
         Mysekai.NPCAvatarPresenter.EndSomeCharacterCommunication(/* … */);
         Mysekai.NPCAvatarPresenter.ForceUpdateRandomWalkBackObjective(/* … */);
-        Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective(/* … */);
         Mysekai.NPCAvatarPresenter.SetCanInterruptTalkData(/* … */);
         goto B11;
 
@@ -140,7 +139,6 @@ class NPCAvatarSomeCharacterCommunicationExecutor
         goto B78;
         goto B78;
         goto B78;
-        goto B78;
 
     B78:
         // cmp w1, #1
@@ -158,14 +156,13 @@ class NPCAvatarSomeCharacterCommunicationExecutor
 
     private static UniTask<bool> DoSomeCommunicationAsync(NPCAvatarPresenter mainCharacter, List<NPCAvatarPresenter> subCharacters, CancellationToken ct)
     {
-        // Async MoveNext: 4716 bytes, 255 blocks, 94 conditional branches.
+        // Async MoveNext: 4684 bytes, 254 blocks, 94 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAny x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeState x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetCanInterruptTalkData x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective x1
         // Async call: Sekai.Mysekai.NPCAvatarSomeCharacterCommunicationExecutor.DissolveCharacters x1
         // Async call: Sekai.Mysekai.NPCAvatarSomeCharacterCommunicationGroup..ctor x1
@@ -177,7 +174,7 @@ class NPCAvatarSomeCharacterCommunicationExecutor
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 7, 5900 bytes total.
+        // Generated implementations: 7, 5572 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

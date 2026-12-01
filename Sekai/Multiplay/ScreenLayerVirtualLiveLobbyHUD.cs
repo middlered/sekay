@@ -30,9 +30,19 @@ class ScreenLayerVirtualLiveLobbyHUD
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B12;
 
-    B4:
+    B22:
+        if (x19 == 0) goto B13;
+        if (x0 == 0) goto B24;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B24:
+        if (x0 == 0) goto B26;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
+
+    B26:
+        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B13;
-        TailCall(Sekai.Multiplay.VirtualLiveLobbyPlayerInfo.Close);
+        TailCall(UnityEngine.GameObject.SetActive);
 
     B10:
         UnresolvedCall();
@@ -41,7 +51,7 @@ class ScreenLayerVirtualLiveLobbyHUD
     B11:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B4;
+        if (w0 != 0) goto B22;
 
     B12:
         return;
@@ -320,7 +330,7 @@ class ScreenLayerVirtualLiveLobbyHUD
 
     public VirtualLiveLobbyPlayerInfo ShowPlayerInfo(PlayerView player)
     {
-        // Generated implementations: 1, 108 bytes total.
+        // Generated implementations: 1, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
         UnresolvedCall();
@@ -397,7 +407,7 @@ class ScreenLayerVirtualLiveLobbyHUD
     B28:
         if (x22 == 0) goto B34;
 
-    B50:
+    B51:
         Multiplay.VirtualLiveLobbyPlayerInfo.Open(/* … */);
 
     B30:
@@ -413,7 +423,7 @@ class ScreenLayerVirtualLiveLobbyHUD
 
     B33:
         UnresolvedCall();
-        if (x22 != 0) goto B50;
+        if (x22 != 0) goto B51;
 
     B34:
         UnresolvedCall();

@@ -59,19 +59,20 @@ class AreaShopCell
 
     B14:
         if (x8 == 0) goto B26;
-        if (x8 == 0) goto B26;
-        // cmp w8, #2
-        if (ArmCondition.LT) goto B18;
+        if (x9 == 0) goto B26;
+        // cmp w9, #2
+        if (ArmCondition.LT) goto B30;
 
-    B18:
-        if (w8 != 0) goto B27;
+    B30:
+        // cmp x8, #0
+        if (w8 != 0) goto B31;
         UnresolvedCall();
 
-    B27:
+    B31:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B26;
+        if (x22 == 0) goto B26;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
@@ -175,6 +176,8 @@ class AreaShopCell
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B129;
         UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B129;
+        UI.AreaItemEffectSwitchGroup.SetActive(/* … */);
         if (x8 == 0) goto B129;
         if (x8 == 0) goto B129;
         if (x0 == 0) goto B129;
@@ -217,7 +220,7 @@ class AreaShopCell
         if (x8 == 0) goto B129;
         if (x8 == 0) goto B129;
         System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B83;
+        if (w0 == 0) goto B142;
         if (x0 == 0) goto B129;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B129;
@@ -232,6 +235,23 @@ class AreaShopCell
         if ((w0 & (1UL << 0)) == 0) goto B63;
         if (x0 == 0) goto B129;
         goto B82;
+
+    B142:
+        if (x8 == 0) goto B129;
+        if (x8 == 0) goto B151;
+        if (x0 == 0) goto B129;
+        UI.AreaItemEffectSwitchGroup.SetActive(/* … */);
+        if (x8 == 0) goto B129;
+        if (w9 != 0) goto B148;
+        UnresolvedCall();
+
+    B148:
+        CardUtility.GetAreaItemRate(/* … */);
+        if (x8 == 0) goto B129;
+        CardUtility.GetAreaItemRate(/* … */);
+        if (x21 == 0) goto B129;
+        UI.AreaItemEffectSwitchGroup.Setup(/* … */);
+        goto B83;
 
     B54:
         System.String.op_Equality(/* … */);
@@ -250,6 +270,13 @@ class AreaShopCell
         if ((w0 & (1UL << 0)) == 0) goto B69;
         if (x0 == 0) goto B129;
         goto B82;
+
+    B151:
+        if (x0 == 0) goto B129;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B129;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B83;
 
     B66:
         System.String.op_Equality(/* … */);

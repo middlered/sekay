@@ -106,11 +106,11 @@ class MysekaiActionButtonBase
         UnresolvedCall();
 
     B19:
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B23;
         return Result();
 
-    B4:
-        // cmp w8, #0x1a
+    B23:
+        // cmp w8, #0x1b
         if (ArmCondition.HS) goto B6;
         if ((w9 & (1UL << 0)) == 0) goto B6;
         return Result();

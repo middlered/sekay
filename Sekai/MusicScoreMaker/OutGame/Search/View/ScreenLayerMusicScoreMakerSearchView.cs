@@ -154,7 +154,9 @@ class ScreenLayerMusicScoreMakerSearchView
 
     B2:
         if (x0 == 0) goto B7;
-        MusicScoreMaker.OutGame.MusicScoreMakerLoading.Initialize(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B7;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B7;
         MusicScoreMaker.OutGame.Common.ScreenBackground.Initialize(/* … */);
         if (x8 != 0) goto B6;

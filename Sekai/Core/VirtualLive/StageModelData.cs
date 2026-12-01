@@ -14,6 +14,7 @@ class StageModelData
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         CallConstructor<System.Object>(/* … */);
@@ -29,7 +30,11 @@ class StageModelData
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x21 == 0) goto B21;
         MasterDataManager.GetMasterMusicVocal(/* … */);
-        if (x0 == 0) goto B21;
+        if (w8 != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        VirtualLiveUtility.GetMusicVideoDataId(/* … */);
         if (w9 != 0) goto B27;
         UnresolvedCall();
 

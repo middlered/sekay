@@ -5,18 +5,26 @@ class HarvestPlayerModel
 {
     public HarvestPlayerModel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.UserStaminaLocalData>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.HarvestPlayerLocalData>(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AsReadOnly(/* … */);
         TailCall(Unresolved);
+
+    B7:
+        UnresolvedCall();
     }
 
     public void AddActiveStamina(StaminaData staminaData)
@@ -874,6 +882,11 @@ class HarvestPlayerModel
     }
 
     public UserStaminaLocalData get_UserMysekaiStaminaLocal()
+    {
+        return Result();
+    }
+
+    public IReadOnlyList<ToolDataModel> get_UserToolList()
     {
         return Result();
     }

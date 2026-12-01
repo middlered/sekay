@@ -136,7 +136,7 @@ class ChallengeLiveFinalConfirmDeckView
 
     public void Setup(ChallengeLiveFinalConfirmDeckView.DeckData deckData, TotalPowerDataModel totalPowerData)
     {
-        // Generated implementations: 8, 648 bytes total.
+        // Generated implementations: 8, 652 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B380;
         UnresolvedCall();
         UnresolvedCall();
@@ -533,10 +533,10 @@ class ChallengeLiveFinalConfirmDeckView
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B191;
         UserDataManager.GetCard(/* … */);
-        if (w8 != 0) goto B448;
+        if (w8 != 0) goto B515;
         UnresolvedCall();
 
-    B448:
+    B515:
         CardUtility.GetTotalPowerIncludeBuff(/* … */);
         goto B61;
 

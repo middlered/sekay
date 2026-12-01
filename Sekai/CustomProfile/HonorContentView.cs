@@ -50,19 +50,19 @@ class HonorContentView
         UnresolvedCall();
     }
 
-    public void Refresh(MasterHonor masterData, int level, int missionProgress, bool fullSize)
+    public void Refresh(MasterHonor masterData, int level, int missionProgress, bool fullSize, HonorCustomize customize)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         // cmp w19, #0
         _ = UnityEngine.Component.transform;
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B15;
         UnresolvedCall();
 
-    B4:
+    B15:
         HonorUtility.Instantiate(/* … */);
         UnresolvedCall();
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
@@ -79,12 +79,12 @@ class HonorContentView
         CallIndirect(x8);
         if (x19 == 0) goto B12;
 
-    B10:
+    B16:
         TailCall(UnityEngine.RectTransform.set_sizeDelta);
 
     B11:
         CallIndirect(x8);
-        if (x19 != 0) goto B10;
+        if (x19 != 0) goto B16;
 
     B12:
         UnresolvedCall();
@@ -97,6 +97,11 @@ class HonorContentView
 
     B5:
         UnresolvedCall();
+    }
+
+    public HonorCustomize get_Customize()
+    {
+        return Result();
     }
 
     public int get_DataId()
@@ -190,6 +195,11 @@ class HonorContentView
 
     B5:
         UnresolvedCall();
+    }
+
+    private void set_Customize(HonorCustomize value)
+    {
+        return;
     }
 
     public override void set_Editable(bool value)

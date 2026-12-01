@@ -5,10 +5,11 @@ class RoomSitePerformExecutor
 {
     public static UniTask PlayRoomSiteExpansionPerformAsync(CancellationToken token)
     {
-        // Async MoveNext: 3292 bytes, 201 blocks, 87 conditional branches.
+        // Async MoveNext: 3152 bytes, 195 blocks, 82 conditional branches.
+        // Async call: Sekai.Mysekai.MyRoomSiteController.AddCollisionSensorEvent x1
         // Async call: Sekai.Mysekai.MyRoomSiteController.PlayOtherSiteExpansionAnimationIfNeed x1
-        // Async call: Sekai.Mysekai.RoomController.AddCollisionSensorEvent x1
-        // Async call: Sekai.Mysekai.RoomController.RemoveCollisionSensorEvent x1
+        // Async call: Sekai.Mysekai.MyRoomSiteController.PlaySiteExpansionAnimationIfNeed x1
+        // Async call: Sekai.Mysekai.MyRoomSiteController.RemoveCollisionSensorEvent x1
         // Async call: Sekai.Mysekai.Site.SiteActionExecutor.FadeInMyRoomAsync x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetCurrentSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
@@ -17,7 +18,7 @@ class RoomSitePerformExecutor
         // Async call: Sekai.ScreenManager.SetLayerCanvasGroup x2
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 3304 bytes total.
+        // Generated implementations: 2, 3164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

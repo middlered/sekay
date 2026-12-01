@@ -17,13 +17,11 @@ class MasterCustomProfileCharacterIconResource
 
     public void OnAfterDeserialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
+    B5:
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         return;
@@ -34,11 +32,6 @@ class MasterCustomProfileCharacterIconResource
         return;
     }
 
-    public ResourceCollectionType get_ResourceCollectionType()
-    {
-        return Result();
-    }
-
     public ResourceLoadType get_ResourceLoadType()
     {
         return Result();
@@ -47,11 +40,6 @@ class MasterCustomProfileCharacterIconResource
     public ResourceType get_ResourceType()
     {
         return Result();
-    }
-
-    private void set_ResourceCollectionType(ResourceCollectionType value)
-    {
-        return;
     }
 
     private void set_ResourceLoadType(ResourceLoadType value)

@@ -36,6 +36,10 @@ class StreamingLiveData.CharacterCostumeData
         if (w0 == 0) goto B17;
         // cmp w8, w9
         if (ArmCondition.NE) goto B17;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B17;
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B17;
         System.Single.Equals(/* … */);
         if (w0 == 0) goto B17;
         // cmp w8, w9

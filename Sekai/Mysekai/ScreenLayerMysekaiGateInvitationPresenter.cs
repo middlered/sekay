@@ -134,7 +134,7 @@ class ScreenLayerMysekaiGateInvitationPresenter
 
     private UniTask OnEndCutScene(UserMysekaiGateCharacterVisitResponse response)
     {
-        // Async MoveNext: 3240 bytes, 214 blocks, 77 conditional branches.
+        // Async MoveNext: 3232 bytes, 215 blocks, 77 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x6
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
@@ -158,7 +158,7 @@ class ScreenLayerMysekaiGateInvitationPresenter
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Quaternion.Internal_FromEulerRad x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 5, 3532 bytes total.
+        // Generated implementations: 5, 3520 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -175,12 +175,13 @@ class ScreenLayerMysekaiGateInvitationPresenter
     {
         if (x20 == 0) goto B5;
         Mysekai.MysekaiGateUtility.GetReserveWaitingTime(/* … */);
-        if (x0 == 0) goto B3;
+        if (x0 == 0) goto B6;
         ScreenLayerMysekaiGateInvitationViewModel.SetReserveWaitingTime(/* … */);
 
-    B3:
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.ScreenLayerMysekaiGateInvitationView.RefreshReserveWaitingTime);
+    B6:
+        if (x19 == 0) goto B5;
+        Mysekai.ScreenLayerMysekaiGateInvitationView.RefreshReserveWaitingTimeBalloon(/* … */);
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiGateInvitationView.RefreshUnitTabListVisible);
 
     B5:
         UnresolvedCall();
@@ -237,6 +238,39 @@ class ScreenLayerMysekaiGateInvitationPresenter
         UnresolvedCall();
     }
 
+    private void OnSwitchUnit(int index)
+    {
+        if (x21 == 0) goto B15;
+        if (x0 == 0) goto B3;
+        ScreenLayerMysekaiGateInvitationViewModel.SetSelectedGameCharacterUnitId(/* … */);
+        if (x21 == 0) goto B15;
+
+    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if ((w20 & (1UL << 31)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) == 0) goto B12;
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (x8 == 0) goto B15;
+        // cmp w8, w20
+        if (ArmCondition.LE) goto B12;
+        Mysekai.ScreenLayerMysekaiGateInvitationModel.ApplyCurrentUnit(/* … */);
+
+    B12:
+        if (x0 == 0) goto B15;
+        Mysekai.ScreenLayerMysekaiGateInvitationView.Refresh(/* … */);
+        if (x0 == 0) goto B15;
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiGateInvitationView.PlayViewInAnimationWithSE);
+
+    B15:
+        UnresolvedCall();
+    }
+
     private UniTask PlayInviteCutSceneAsync(int selectedGameCharacterUnitId, Func<UniTask> onEndCutScene)
     {
         // Async MoveNext: 1528 bytes, 96 blocks, 38 conditional branches.
@@ -259,6 +293,15 @@ class ScreenLayerMysekaiGateInvitationPresenter
         return Result();
     }
 
+    public void PlayViewInAnimationWithSE()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiGateInvitationView.PlayViewInAnimationWithSE);
+
+    B2:
+        UnresolvedCall();
+    }
+
     private void Refresh()
     {
         if (x0 == 0) goto B3;
@@ -272,7 +315,7 @@ class ScreenLayerMysekaiGateInvitationPresenter
 
     private UniTask ReserveProcessAsync(CancellationToken ct)
     {
-        // Async MoveNext: 6508 bytes, 394 blocks, 159 conditional branches.
+        // Async MoveNext: 6512 bytes, 394 blocks, 159 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
@@ -298,7 +341,7 @@ class ScreenLayerMysekaiGateInvitationPresenter
         // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw x1
         // Async call: System.TimeSpan.FromSeconds x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Generated implementations: 3, 6716 bytes total.
+        // Generated implementations: 3, 6720 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -313,7 +356,8 @@ class ScreenLayerMysekaiGateInvitationPresenter
 
     public void Setup(ScreenLayerMysekaiGateInvitationView view, CancellationToken ct)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -323,9 +367,17 @@ class ScreenLayerMysekaiGateInvitationPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B14:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
@@ -341,14 +393,10 @@ class ScreenLayerMysekaiGateInvitationPresenter
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
-        UnresolvedCall();
-        CallConstructor<ScreenLayerMysekaiGateInvitationViewModel>(/* … */);
-        UnresolvedCall();
+        Mysekai.ScreenLayerMysekaiGateInvitationModel.CreateViewModel(/* … */);
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiGateInvitationView.Setup);

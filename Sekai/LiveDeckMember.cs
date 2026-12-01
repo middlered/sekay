@@ -3,7 +3,7 @@ namespace Sekai;
 
 class LiveDeckMember
 {
-    public LiveDeckMember(UserCard userCard, MasterCard[] deckInfo)
+    public LiveDeckMember(UserCard userCard, MasterCard[] deckInfo, CardUtility.MultiUnitBonusEvaluation multiUnitEval = (CardUtility.MultiUnitBonusEvaluation)0)
     {
         CallConstructor<CardViewDataBase>(/* … */);
         return Result();

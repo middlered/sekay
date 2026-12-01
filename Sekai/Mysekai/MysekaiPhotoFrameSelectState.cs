@@ -37,10 +37,13 @@ class MysekaiPhotoFrameSelectState
 
     public void Dispose()
     {
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.Mysekai.MysekaiSelectFrameView.Dispose);
+        if (x19 == 0) goto B12;
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
+        if (x0 == 0) goto B12;
+        Mysekai.MysekaiPhotoShotAnimation.Dispose(/* … */);
+        TailCall(Unresolved);
 
-    B8:
+    B12:
         UnresolvedCall();
     }
 
@@ -58,13 +61,26 @@ class MysekaiPhotoFrameSelectState
         Mysekai.MysekaiUtility.EnableGestureLayer(/* … */);
         if (x0 == 0) goto B14;
         Mysekai.MysekaiSelectFrameView.Refresh(/* … */);
+        if (x20 == 0) goto B14;
         if (x0 == 0) goto B14;
-        Mysekai.MysekaiSelectFrameView.Show(/* … */);
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (x0 == 0) goto B14;
-        Mysekai.MysekaiSelectFrameView.InitToken(/* … */);
+        UnityEngine.CanvasGroup.set_interactable(/* … */);
         if (x0 == 0) goto B14;
-        Mysekai.MysekaiSelectFrameView.PlayPhotoShotAnimation(/* … */);
-        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
+        if (x8 == 0) goto B14;
+        Extensions.CancellationTokenSourceExtensions.SafeCreate(/* … */);
+        if (x19 == 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
 
     B14:
         UnresolvedCall();
@@ -72,10 +88,15 @@ class MysekaiPhotoFrameSelectState
 
     public void OnExit()
     {
-        if (x0 == 0) goto B10;
-        TailCall(Sekai.Mysekai.MysekaiSelectFrameView.Hide);
+        if (x19 == 0) goto B15;
+        if (x0 == 0) goto B15;
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (x0 == 0) goto B15;
+        UnityEngine.CanvasGroup.set_interactable(/* … */);
+        if (x0 == 0) goto B15;
+        TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
 
-    B10:
+    B15:
         UnresolvedCall();
     }
 

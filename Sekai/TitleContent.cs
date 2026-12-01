@@ -242,6 +242,7 @@ class TitleContent
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B36;
@@ -262,18 +263,26 @@ class TitleContent
         if ((w9 & (1UL << 0)) != 0) goto B83;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B84;
+        goto B95;
 
     B83:
-        if ((w9 & (1UL << 0)) != 0) goto B84;
+        if ((w9 & (1UL << 0)) != 0) goto B95;
 
     B11:
         UnresolvedCall();
 
-    B84:
+    B95:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B86;
+        if (w8 != 0) goto B97;
+        UnresolvedCall();
+
+    B97:
+        if ((w8 & (1UL << 0)) != 0) goto B98;
+        UnresolvedCall();
+
+    B98:
+        if (w8 != 0) goto B86;
         UnresolvedCall();
 
     B86:
@@ -282,20 +291,28 @@ class TitleContent
         Live2D.Live2DManager.GetModelLoader(/* … */);
         if (w8 == 0) goto B20;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B87;
+        if (ArmCondition.NE) goto B101;
         if (x23 == 0) goto B50;
         Live2D.Live2DModelLoader.LoadAssetBundle(/* … */);
-        goto B87;
+        goto B101;
 
     B20:
         if (x23 == 0) goto B49;
         Live2D.Live2DModelLoader.LoadResource(/* … */);
 
-    B87:
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+    B101:
+        if (w8 != 0) goto B87;
         UnresolvedCall();
 
-    B24:
+    B87:
+        if ((w8 & (1UL << 0)) != 0) goto B103;
+        UnresolvedCall();
+
+    B103:
+        if (w8 != 0) goto B105;
+        UnresolvedCall();
+
+    B105:
         if (x0 == 0) goto B40;
         Live2D.Live2DManager.InstantiateModel<object>(/* … */);
         if (x1 == 0) goto B43;
@@ -304,13 +321,13 @@ class TitleContent
         if (x8 == 0) goto B38;
         if (x0 == 0) goto B37;
         Live2D.Live2DModel.set_IsRender(/* … */);
-        if (x8 == 0) goto B44;
-        if (x8 == 0) goto B48;
-        if (x0 == 0) goto B45;
-        Live2D.Live2DRenderStudio.SetStandPosition(/* … */);
-        if (x0 == 0) goto B46;
-        UnresolvedCall();
+        if (x8 == 0) goto B46;
+        if (x8 == 0) goto B45;
         if (x0 == 0) goto B47;
+        Live2D.Live2DRenderStudio.SetStandPosition(/* … */);
+        if (x0 == 0) goto B48;
+        UnresolvedCall();
+        if (x0 == 0) goto B44;
         UnresolvedCall();
         goto B6;
 
@@ -379,6 +396,7 @@ class TitleContent
 
     B52:
         UnresolvedCall();
+        goto B90;
         goto B90;
         goto B90;
         goto B90;

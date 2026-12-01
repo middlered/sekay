@@ -289,11 +289,11 @@ class LobbyBallView
         UnresolvedCall();
 
     B64:
-        if (w8 != 0) goto B79;
+        if (w8 != 0) goto B84;
         UnresolvedCall();
 
-    B79:
-        // fcmp s0, s1
+    B84:
+        // fcmp s2, s0
         if (ArmCondition.LE) goto B67;
         goto B70;
 
@@ -305,12 +305,7 @@ class LobbyBallView
 
     B70:
         if (x20 == 0) goto B33;
-        if ((w8 & (1UL << 0)) != 0) goto B82;
-        UnresolvedCall();
-
-    B82:
-        if (x2 == 0) goto B33;
-        CP.Realtime.Room.SendMessage<__Il2CppFullySharedGenericType>(/* … */);
+        SuperVirtualLive.LobbyRoomBase.SendBallCollision(/* … */);
 
     B72:
         if ((w8 & (1UL << 0)) != 0) goto B74;

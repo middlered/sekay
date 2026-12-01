@@ -5,15 +5,16 @@ class RankLiveScorePanel
 {
     public RankLiveScorePanel()
     {
-        TailCall(Sekai.Result.ResultScreenBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public UniTask PlayEndAnimation()
     {
-        // Async MoveNext: 992 bytes, 60 blocks, 25 conditional branches.
+        // Async MoveNext: 1004 bytes, 61 blocks, 26 conditional branches.
         // Async call: Sekai.Extensions.AnimatorExtensions.PlayAsync x1
-        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
-        // Generated implementations: 2, 1004 bytes total.
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 1016 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -91,11 +92,12 @@ class RankLiveScorePanel
 
     public UniTask Show(CancellationToken token)
     {
-        // Async MoveNext: 560 bytes, 24 blocks, 9 conditional branches.
+        // Async MoveNext: 572 bytes, 25 blocks, 10 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Result.RankLiveScorePanel.UpdateLateFastResult x1
-        // Async call: Sekai.Result.ResultScreenBase.SetActive x1
-        // Generated implementations: 2, 572 bytes total.
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Generated implementations: 2, 584 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

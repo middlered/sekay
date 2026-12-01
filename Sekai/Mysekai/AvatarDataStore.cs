@@ -37,7 +37,11 @@ class AvatarDataStore
 
     public void ClearAvatars()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -45,12 +49,40 @@ class AvatarDataStore
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B36:
         if (x0 == 0) goto B4;
         Mysekai.PlayerAvatarPresenter.Dispose(/* … */);
 
     B4:
         UnresolvedCall();
+        if (x0 == 0) goto B27;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B38:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B46;
+        if ((w9 & (1UL << 0)) != 0) goto B42;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B43;
+        goto B44;
+
+    B42:
+        if ((w9 & (1UL << 0)) != 0) goto B44;
+
+    B43:
+        UnresolvedCall();
+
+    B44:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+        Mysekai.PlayerAvatarPresenter.Dispose(/* … */);
+        goto B38;
+
+    B46:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B47:
         if (x0 == 0) goto B27;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
@@ -94,13 +126,13 @@ class AvatarDataStore
         UnresolvedCall();
         if (w0 == 0) goto B24;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B25;
+        if (ArmCondition.LT) goto B50;
         System.Array.Clear(/* … */);
-        goto B25;
+        goto B50;
 
     B24:
 
-    B25:
+    B50:
         return;
 
     B26:
@@ -108,20 +140,39 @@ class AvatarDataStore
 
     B27:
         UnresolvedCall();
+        goto B53;
         goto B29;
         goto B29;
+        goto B53;
+
+    B53:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B57;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B47;
+        goto B31;
+
+    B57:
+        UnresolvedCall();
+        goto B59;
 
     B29:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B15;
+
+    B31:
         UnresolvedCall();
 
-    B32:
+    B58:
         UnresolvedCall();
+
+    B59:
         UnresolvedCall();
         UnresolvedCall();
     }
@@ -228,7 +279,7 @@ class AvatarDataStore
         UnresolvedCall();
 
     B4:
-        if (x0 == 0) goto B17;
+        if (x0 == 0) goto B35;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B6:
@@ -237,35 +288,40 @@ class AvatarDataStore
         if ((w9 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B11;
-        goto B12;
+        goto B28;
 
     B26:
-        if ((w9 & (1UL << 0)) != 0) goto B12;
+        if ((w9 & (1UL << 0)) != 0) goto B28;
 
     B11:
         UnresolvedCall();
 
-    B12:
+    B28:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B6;
-        if (x0 == 0) goto B18;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
+        if (x0 == 0) goto B6;
         Mysekai.PlayerAvatarPresenter.Dispose(/* … */);
+        goto B6;
 
     B15:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
+    B30:
+        if (x19 == 0) goto B35;
+        UnresolvedCall();
+        if (w0 == 0) goto B34;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B16;
+        System.Array.Clear(/* … */);
+
     B16:
         return;
 
-    B17:
-        UnresolvedCall();
+    B34:
+        return;
 
-    B18:
+    B35:
         UnresolvedCall();
-        goto B22;
-        goto B22;
         goto B22;
         goto B22;
 
@@ -275,7 +331,7 @@ class AvatarDataStore
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B16;
+        if (x20 == 0) goto B30;
         UnresolvedCall();
 
     B25:

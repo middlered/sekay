@@ -5,12 +5,12 @@ class PenlightColorData
 {
     static PenlightColorData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         MasterPenlightColorModel.CreateDummyModel(/* … */);
         UnresolvedCall();
         MasterSubGameCharacterPenlightColorModel.CreateDummyModel(/* … */);

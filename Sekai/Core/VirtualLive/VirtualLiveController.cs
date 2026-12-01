@@ -31,6 +31,62 @@ class VirtualLiveController
         UnresolvedCall();
     }
 
+    public int GetCurrencyCache(VirtualLiveCurrencyType currencyType)
+    {
+        // cmp w1, #1
+        if (ArmCondition.GT) goto B4;
+        if (w1 == 0) goto B8;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B10;
+        return Result();
+
+    B4:
+        // cmp w1, #2
+        if (ArmCondition.EQ) goto B9;
+        // cmp w1, #3
+        if (ArmCondition.NE) goto B10;
+        if (x8 == 0) goto B11;
+        return Result();
+
+    B8:
+        return Result();
+
+    B9:
+        return Result();
+
+    B10:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+    }
+
+    private MasterVirtualLiveVirtualItemOverrideCost GetOverrideCostMaster()
+    {
+        if (x8 == 0) goto B5;
+        // cmp w9, #2
+        if (ArmCondition.EQ) goto B4;
+        if (x8 == 0) goto B4;
+        return Result();
+
+    B4:
+        return Result();
+
+    B5:
+        UnresolvedCall();
+    }
+
     protected override void OnApplicationFocus(bool hasFocus)
     {
         return;
@@ -39,6 +95,7 @@ class VirtualLiveController
     protected override void OnAwake()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
 
     B2:
@@ -55,6 +112,18 @@ class VirtualLiveController
         if (x8 == 0) goto B9;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
+        if (x9 == 0) goto B9;
+        // cmp w10, #2
+        if (ArmCondition.EQ) goto B15;
+        if (x9 == 0) goto B15;
+        goto B16;
+
+    B15:
+
+    B16:
+        UnresolvedCall();
+        CallConstructor<Core.VirtualLive.VirtualLiveOverrideCostData>(/* … */);
+        UnresolvedCall();
         UnityEngine.Screen.set_sleepTimeout(/* … */);
         TailJumpIndirect(x2);
 
@@ -165,6 +234,21 @@ class VirtualLiveController
         UnresolvedCall();
     }
 
+    public bool TryGetConsumedResourceType(VirtualLiveCurrencyType currencyType, out ResourceType resourceType)
+    {
+        // cmp w1, #3
+        if (ArmCondition.NE) goto B3;
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.Core.VirtualLive.VirtualLiveOverrideCostData.TryGetConsumedResourceType);
+
+    B3:
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToResourceType(/* … */);
+        return Result();
+
+    B4:
+        UnresolvedCall();
+    }
+
     public VirtualLiveAPIManager get_API()
     {
         return Result();
@@ -211,6 +295,11 @@ class VirtualLiveController
     }
 
     public virtual IMultiplayLive get_MultiplayController()
+    {
+        return Result();
+    }
+
+    public VirtualLiveOverrideCostData get_OverrideCost()
     {
         return Result();
     }
@@ -301,6 +390,11 @@ class VirtualLiveController
     }
 
     protected virtual void set_MultiplayController(IMultiplayLive value)
+    {
+        TailCall(Unresolved);
+    }
+
+    private void set_OverrideCost(VirtualLiveOverrideCostData value)
     {
         TailCall(Unresolved);
     }

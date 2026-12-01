@@ -104,11 +104,8 @@ class TitleModel
         if (x0 == 0) goto B39;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B39;
-        // cmp w9, #3
-        if (ArmCondition.NE) goto B50;
-
-    B50:
+        if (x0 == 0) goto B39;
+        Live2D.Live2DEyeBlinkController.WakeUp(/* … */);
         if (x0 == 0) goto B39;
         _ = Live2D.Cubism.Core.CubismModel.Parameters;
         Live2D.Cubism.Core.ArrayExtensionMethods.FindById(/* … */);
@@ -117,8 +114,9 @@ class TitleModel
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B36;
 
-    B40:
+    B53:
         UnityEngine.Random.Range(/* … */);
+        Live2D.Live2DModel.SetBreathCycle(/* … */);
 
     B36:
         UnresolvedCall();
@@ -127,7 +125,7 @@ class TitleModel
     B37:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B40;
+        if (w0 != 0) goto B53;
         goto B36;
 
     B39:
@@ -207,23 +205,17 @@ class TitleModel
         UnresolvedCall();
         if (w8 == 0) goto B8;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B23;
+        if (w0 == 0) goto B27;
 
     B4:
         if (x20 == 0) goto B10;
         Live2D.Live2DRenderStudio.ResizeTexture(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
 
-    B13:
-        if (x0 == 0) goto B10;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B10;
-        UnityEngine.Transform.set_localScale(/* … */);
-        if (x0 == 0) goto B10;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B10;
-        UnityEngine.Transform.set_localPosition(/* … */);
+    B26:
+        Live2D.Live2DRenderStudio.SetStandScale(/* … */);
+        Live2D.Live2DRenderStudio.SetStandPosition(/* … */);
         TailCall(Unresolved);
 
     B8:
@@ -231,7 +223,7 @@ class TitleModel
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B4;
 
-    B23:
+    B27:
         return;
 
     B10:
@@ -252,14 +244,8 @@ class TitleModel
     B4:
         if (x20 == 0) goto B8;
         Live2D.Live2DRenderStudio.ResizeTexture(/* … */);
-        if (x0 == 0) goto B8;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B8;
-        UnityEngine.Transform.set_localScale(/* … */);
-        if (x0 == 0) goto B8;
-        _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B8;
-        UnityEngine.Transform.set_localPosition(/* … */);
+        Live2D.Live2DRenderStudio.SetStandScale(/* … */);
+        Live2D.Live2DRenderStudio.SetStandPosition(/* … */);
         TailCall(Unresolved);
 
     B6:

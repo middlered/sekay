@@ -14,15 +14,17 @@ class BookMarkMusicScoreListSelectForCreateContent
 
     private UniTask ApplyFilterAsync(int index, CancellationToken ct)
     {
-        // Async MoveNext: 2892 bytes, 187 blocks, 75 conditional branches.
+        // Async MoveNext: 2580 bytes, 180 blocks, 71 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x2
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.ApplyMusicScoreData x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.FadeInAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.FadeOutAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.ApplyFilter x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.GetSelectedMusicScoreData x1
-        // Async call: Sekai.UI.GenericTabList<object, object>.Refresh x1
-        // Generated implementations: 2, 2904 bytes total.
+        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateView.FadeInListAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateView.FadeOutListAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateView.RefreshFilterTab x1
+        // Generated implementations: 2, 2592 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -51,7 +53,7 @@ class BookMarkMusicScoreListSelectForCreateContent
 
     private UniTask ExecuteCreateMusicScoreAsync()
     {
-        // Async MoveNext: 3264 bytes, 185 blocks, 72 conditional branches.
+        // Async MoveNext: 3268 bytes, 185 blocks, 72 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.HandleMusicScoreDeletedAsync x1
@@ -65,7 +67,7 @@ class BookMarkMusicScoreListSelectForCreateContent
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x1
-        // Generated implementations: 3, 3460 bytes total.
+        // Generated implementations: 3, 3464 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -96,8 +98,7 @@ class BookMarkMusicScoreListSelectForCreateContent
     private void OnClickSortOrderButton(SortOrderBy sortOrderBy)
     {
         if (x0 == 0) goto B4;
-        if (x8 == 0) goto B4;
-        MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.ApplySortOrderToCellDataArray(/* … */);
+        MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.ApplySortOrder(/* … */);
         if (x0 == 0) goto B4;
         CallIndirect(x9);
         TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
@@ -122,13 +123,8 @@ class BookMarkMusicScoreListSelectForCreateContent
 
     private void OnFiltered(MusicScoreFilterData filterData)
     {
-        if (x20 == 0) goto B7;
-        UnresolvedCall();
         if (x0 == 0) goto B7;
-        MusicScoreMaker.OutGame.MusicScoreFilterData.IsDefault(/* … */);
-        if (x21 == 0) goto B7;
-        MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.ApplyMusicScoreCellDataArray(/* … */);
-        MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.ApplySelectedMusicScore(/* … */);
+        MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.ApplyFilter(/* … */);
         if (x0 == 0) goto B7;
         CallIndirect(x9);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
@@ -173,26 +169,23 @@ class BookMarkMusicScoreListSelectForCreateContent
 
     protected override UniTask OnPostBootAsync(CancellationToken ct)
     {
-        // Async MoveNext: 4000 bytes, 228 blocks, 89 conditional branches.
+        // Async MoveNext: 3768 bytes, 222 blocks, 86 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.FadeInAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.Setup x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.ApplyMusicScoreCellDataArray x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.ApplySelectedMusicScore x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.CreateFilterTabs x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.CreateMusicScoreDataArray x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.GetSelectedMusicScoreData x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateModel.Setup x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateView.FadeInListContentAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateView.PlayCellStaggerFadeInAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateView.SetupAsync x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreDataFactory.CreateDefaultFilterData x1
-        // Async call: Sekai.MusicScoreMaker.Outgame.MusicScoreListView<object, object, object, object>.PlayCellStaggerFadeInAsync x1
         // Async call: System.Action..ctor x3
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x4
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 4012 bytes total.
+        // Generated implementations: 2, 3780 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -207,9 +200,10 @@ class BookMarkMusicScoreListSelectForCreateContent
 
     protected override UniTask OnPostExitAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1064 bytes, 67 blocks, 28 conditional branches.
+        // Async MoveNext: 968 bytes, 60 blocks, 25 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.Dispose x1
-        // Generated implementations: 2, 1076 bytes total.
+        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateContent.<>n__1 x1
+        // Generated implementations: 2, 980 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -244,11 +238,11 @@ class BookMarkMusicScoreListSelectForCreateContent
 
     protected override UniTask OnPreBootAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1956 bytes, 123 blocks, 50 conditional branches.
+        // Async MoveNext: 1996 bytes, 118 blocks, 48 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Content.ContentViewBase<object>.InitializeLoading x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.FadeOutAsync x1
-        // Generated implementations: 2, 1968 bytes total.
+        // Async call: Sekai.MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateContent.<>n__0 x1
+        // Generated implementations: 2, 2008 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -283,19 +277,14 @@ class BookMarkMusicScoreListSelectForCreateContent
 
     protected override void OnResume()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         MusicScoreMaker.OutGame.Common.Content.ContentPresenterBase<__Il2CppFullySharedGenericType, object, object, object>.OnResume(/* … */);
         Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy(/* … */);
-        if (x21 == 0) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        if (x0 == 0) goto B8;
-        MusicScoreMaker.Outgame.MusicScoreListView<object, object, object, object>.PlayCellStaggerFadeInAsync(/* … */);
+        if (x20 == 0) goto B8;
+        MusicScoreMaker.OutGame.Create.Content.BookMarkMusicScoreListSelectForCreateView.PlayCellStaggerFadeInAsync(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfo.OnResume);

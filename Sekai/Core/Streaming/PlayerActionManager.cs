@@ -77,7 +77,7 @@ class PlayerActionManager
 
     private UniTask DestroyEffectOnDead(string itemBundleName, GameObject effectObject)
     {
-        // Async MoveNext: 1400 bytes, 88 blocks, 32 conditional branches.
+        // Async MoveNext: 1388 bytes, 88 blocks, 32 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Core.Streaming.PlayerActionManager.DisposeEffect x3
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -88,7 +88,7 @@ class PlayerActionManager
         // Async call: UnityEngine.ParticleSystem.IsAlive x1
         // Async call: UnityEngine.ParticleSystem.get_main x1
         // Async call: UnityEngine.ParticleSystem.MainModule.set_loop x1
-        // Generated implementations: 3, 1528 bytes total.
+        // Generated implementations: 3, 1516 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -251,7 +251,7 @@ class PlayerActionManager
     B2:
         if ((w21 & (1UL << 0)) != 0) goto B4;
         // cmp w8, #5
-        if (ArmCondition.GE) goto B63;
+        if (ArmCondition.GE) goto B64;
 
     B4:
         if (x19 == 0) goto B46;
@@ -288,9 +288,9 @@ class PlayerActionManager
         if (ArmCondition.LE) goto B52;
         goto B24;
 
-    B63:
+    B64:
         _ = UnityEngine.Time.realtimeSinceStartup;
-        CallConstructor<Core.Streaming.PlayerActionManager.StackItem>(/* … */);
+        UnresolvedCall();
         if (x20 == 0) goto B46;
         System.Collections.Generic.Stack<__Il2CppFullySharedGenericType>.Push(/* … */);
         goto B61;

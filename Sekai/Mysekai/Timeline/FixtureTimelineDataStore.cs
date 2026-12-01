@@ -69,78 +69,47 @@ class FixtureTimelineDataStore
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B19;
-        if (x0 == 0) goto B21;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B39;
+        if (x0 == 0) goto B10;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
+        if (x0 == 0) goto B10;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B15;
+        goto B35;
 
-    B5:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
-        if ((w9 & (1UL << 0)) != 0) goto B28;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B11;
+    B34:
+        // cmp x21, w8, sxtw
+        if (ArmCondition.GE) goto B15;
 
-    B28:
-        if ((w9 & (1UL << 0)) != 0) goto B11;
-
-    B10:
-        UnresolvedCall();
-
-    B11:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x8 == 0) goto B5;
-        if (x0 == 0) goto B5;
+    B35:
+        if (x9 == 0) goto B34;
+        if (x0 == 0) goto B34;
         Mysekai.Timeline.NPCFixtureTimelineController.Dispose(/* … */);
-        goto B5;
-
-    B14:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        goto B34;
 
     B15:
-        if (x19 == 0) goto B21;
+        if (x19 == 0) goto B10;
         UnresolvedCall();
-        if (w0 == 0) goto B20;
+        if (w0 == 0) goto B38;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B19;
-        System.Array.Clear(/* … */);
+        if (ArmCondition.LT) goto B39;
+        TailCall(System.Array.Clear);
 
-    B19:
+    B38:
+
+    B39:
         return;
 
-    B20:
-        return;
-
-    B21:
-        UnresolvedCall();
-        goto B23;
-        goto B23;
-
-    B23:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B26;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B15;
-        UnresolvedCall();
-
-    B26:
-        UnresolvedCall();
-        UnresolvedCall();
+    B10:
         UnresolvedCall();
     }
 
     public void Remove(NPCFixtureTimelineController controller)
     {
-        // Generated implementations: 1, 172 bytes total.
+        // Generated implementations: 1, 156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

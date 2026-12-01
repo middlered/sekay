@@ -51,4 +51,11 @@ class VirtualLiveConfig
         TailCall(System.Object..ctor);
     }
 
+    public static float get_ItemCommitIntervalSec()
+    {
+        _ = ClientConfig.VirtualLive.VirtualLiveItemCommitIntervalTime;
+        // fcmp s0, #0.0
+        return Result();
+    }
+
 }

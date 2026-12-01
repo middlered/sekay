@@ -55,6 +55,34 @@ class ChromaticAberrationPass
 
     public override void Execute(ScriptableRenderContext context, Camera camera, RenderPassData renderPassData)
     {
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+        if (w8 == 0) goto B38;
+
+    B35:
+        if (x8 == 0) goto B33;
+
+    B36:
+        if (w9 == 0) goto B34;
+        Core.Rendering.ChromaticAberrationPass.ExecuteCore(/* … */);
+        return;
+
+    B8:
+        UnresolvedCall();
+        if (w8 != 0) goto B35;
+
+    B38:
+        UnresolvedCall();
+        if (x8 != 0) goto B36;
+
+    B33:
+        UnresolvedCall();
+
+    B34:
+        UnresolvedCall();
+    }
+
+    private void ExecuteCore(ScriptableRenderContext context, RenderPassData renderPassData, RenderTargetIdentifier source, RenderTargetIdentifier destination, int pass = 0)
+    {
         if ((w8 & (1UL << 0)) == 0) goto B6;
         if (w8 == 0) goto B7;
 
@@ -66,9 +94,7 @@ class ChromaticAberrationPass
 
     B4:
         if (x8 != 0) goto B10;
-
-    B5:
-        return;
+        goto B29;
 
     B6:
         UnresolvedCall();
@@ -92,17 +118,17 @@ class ChromaticAberrationPass
 
     B9:
         UnresolvedCall();
-        if (x8 == 0) goto B5;
+        if (x8 == 0) goto B29;
 
     B10:
         // cmp w12, w11
-        if (ArmCondition.LO) goto B5;
+        if (ArmCondition.LO) goto B29;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B5;
-        if (x23 == 0) goto B33;
+        if (ArmCondition.NE) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if (x26 == 0) goto B30;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B5;
+        if (ArmCondition.NE) goto B29;
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
@@ -125,32 +151,56 @@ class ChromaticAberrationPass
         UnresolvedCall();
 
     B25:
-        if (x21 == 0) goto B33;
+        if (x24 == 0) goto B30;
         UnityEngine.Rendering.CommandBuffer.SetGlobalInt(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalVector(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalVector(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalVector(/* … */);
         UnityEngine.Rendering.CommandBuffer.SetGlobalVector(/* … */);
         UnityEngine.Rendering.CommandBuffer.GetTemporaryRT(/* … */);
-        if (x9 == 0) goto B33;
-        if (w10 == 0) goto B34;
         UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
-        if (x8 == 0) goto B33;
-        if (w10 == 0) goto B34;
         UnityEngine.Rendering.CommandBuffer.Blit(/* … */);
         UnityEngine.Rendering.CommandBuffer.ReleaseTemporaryRT(/* … */);
-        if (w8 != 0) goto B32;
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B32:
+    B28:
         UnityEngine.Rendering.ScriptableRenderContext.ExecuteCommandBuffer(/* … */);
         UnityEngine.Rendering.CommandBufferPool.Release(/* … */);
+
+    B29:
         return;
 
-    B33:
+    B30:
+        UnresolvedCall();
+    }
+
+    internal void ExecuteOnComposite(ScriptableRenderContext context, RenderPassData renderPassData)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if (w8 == 0) goto B6;
+
+    B2:
+        if (x8 == 0) goto B7;
+
+    B3:
+        // cmp w9, #0xb
+        if (ArmCondition.LS) goto B8;
+        Core.Rendering.ChromaticAberrationPass.ExecuteCore(/* … */);
+        return;
+
+    B5:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+        if (x8 != 0) goto B3;
+
+    B7:
         UnresolvedCall();
 
-    B34:
+    B8:
         UnresolvedCall();
     }
 

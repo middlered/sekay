@@ -210,7 +210,7 @@ class MusicVideoLiveBootData
     B92:
         goto B95;
 
-    B93:
+    B125:
         UnresolvedCall();
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
         UnresolvedCall();
@@ -250,7 +250,7 @@ class MusicVideoLiveBootData
         if (x19 == 0) goto B106;
         UnresolvedCall();
         CallConstructor<LiveCharacterModelData>(/* … */);
-        if (x26 != 0) goto B93;
+        if (x26 != 0) goto B125;
 
     B106:
         UnresolvedCall();

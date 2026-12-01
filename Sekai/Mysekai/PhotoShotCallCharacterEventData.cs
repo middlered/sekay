@@ -5,7 +5,7 @@ class PhotoShotCallCharacterEventData
 {
     public PhotoShotCallCharacterEventData(MysekaiEventType type, int characterUnitId)
     {
-        CallConstructor<Mysekai.MysekaiEventDataBase>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         return Result();
     }
 

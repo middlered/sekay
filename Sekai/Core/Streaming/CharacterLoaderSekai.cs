@@ -511,6 +511,29 @@ class CharacterLoaderSekai
         UnresolvedCall();
     }
 
+    private static ModelPrefabType GetBodyPrefabType(StreamingLiveData.CharacterCostumeData costumeData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B8;
+        // cmp w0, #3
+        if (ArmCondition.HS) goto B5;
+        return Result();
+
+    B5:
+        if (w8 == 0) goto B7;
+        TailCall(Sekai.Live.ModelUtility.GetModelPrefabTypeFromMusicItemId);
+
+    B7:
+        UnresolvedCall();
+        TailCall(Sekai.Live.ModelUtility.GetModelPrefabTypeFromMusicItemId);
+
+    B8:
+        UnresolvedCall();
+    }
+
     private void LoadAccessoryAsset(CharacterModelPartsGroup partsGroup, StreamingLiveData.CharacterCostumeData costumeData)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -601,22 +624,41 @@ class CharacterLoaderSekai
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         UnresolvedCall();
         CallConstructor<Live.CharacterModelParts>(/* … */);
         if (x22 == 0) goto B27;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B5:
+    B34:
         AssetBundleNames.GetLiveCharacterBodyModelName(/* … */);
-        if (w8 != 0) goto B7;
+        if (w8 == 0) goto B38;
+        if ((w8 & (1UL << 0)) == 0) goto B39;
+
+    B36:
+        // cmp w0, #3
+        if (ArmCondition.HS) goto B40;
+        goto B42;
+
+    B38:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+
+    B39:
+        UnresolvedCall();
+        // cmp w0, #3
+        if (ArmCondition.LO) goto B42;
+
+    B40:
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B7:
+    B41:
         Live.ModelUtility.GetModelPrefabTypeFromMusicItemId(/* … */);
+
+    B42:
         System.Enum.ToString(/* … */);
         if (x0 == 0) goto B27;
         System.String.ToLower(/* … */);
@@ -634,10 +676,10 @@ class CharacterLoaderSekai
         UnresolvedCall();
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B24;
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B30:
+    B43:
         AssetBundleNames.GetLiveCharacterColorTextureName(/* … */);
         if (w8 == 0) goto B25;
         if (w8 == 0) goto B32;
@@ -744,14 +786,22 @@ class CharacterLoaderSekai
 
     public override GameObject[] LoadPropModels(StreamingLiveData.CharacterCostumeData costumeData, Transform transform, int formationId, CharacterModel characterModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B15;
+    B17:
+        if (x22 == 0) goto B15;
         if (w21 == 0) goto B14;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B4;
+        TailCall(Sekai.Core.Streaming.CharacterLoaderSekai.LoadStreamingLiveExclusivePropModels);
+
+    B14:
+        return Result();
+
+    B4:
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
@@ -775,13 +825,168 @@ class CharacterLoaderSekai
         UnresolvedCall();
         return Result();
 
-    B14:
-        return Result();
-
     B15:
         UnresolvedCall();
 
     B16:
+        UnresolvedCall();
+    }
+
+    private GameObject[] LoadStreamingLiveExclusivePropModels(StreamingLiveData.CharacterCostumeData costumeData, Transform transform, int formationId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x21 == 0) goto B48;
+        System.Int32.ToString(/* … */);
+        if (w9 == 0) goto B12;
+        AssetBundleNames.GetStreamingLiveMusicItemModelName(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if (w0 == 0) goto B13;
+
+    B5:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B48;
+        if (x0 == 0) goto B8;
+        UnresolvedCall();
+        if (x0 == 0) goto B50;
+
+    B8:
+        if (w8 == 0) goto B49;
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        goto B34;
+
+    B12:
+        UnresolvedCall();
+        AssetBundleNames.GetStreamingLiveMusicItemModelName(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if (w0 != 0) goto B5;
+
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        AssetBundleUtility.LoadGameObject(/* … */);
+        AssetBundleUtility.LoadAsset<object>(/* … */);
+        if (w8 == 0) goto B24;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B25;
+
+    B17:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B48;
+        if (x0 == 0) goto B20;
+        UnresolvedCall();
+        if (x0 == 0) goto B50;
+
+    B20:
+        if (w8 == 0) goto B49;
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        goto B34;
+
+    B24:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B17;
+
+    B25:
+        if (w8 == 0) goto B35;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B36;
+
+    B27:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B48;
+        if (x0 == 0) goto B30;
+        UnresolvedCall();
+        if (x0 == 0) goto B50;
+
+    B30:
+        if (w8 == 0) goto B49;
+        UnresolvedCall();
+        if (w8 != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+
+    B34:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B35:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B27;
+
+    B36:
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+        UnityEngine.Object.Instantiate<object>(/* … */);
+        if (x0 == 0) goto B48;
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x22 != 0) goto B41;
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+
+    B41:
+        UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        if (x23 != 0) goto B43;
+        UnityEngine.GameObject.AddComponent<object>(/* … */);
+        if (x0 == 0) goto B48;
+
+    B43:
+        Streaming.MotionStreamingMusicItemProp.Setup(/* … */);
+        if (x22 == 0) goto B48;
+        Core.MusicItemModel.set_FormationId(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B48;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B48;
+        if (w8 == 0) goto B49;
+        UnresolvedCall();
+        return Result();
+
+    B48:
+        UnresolvedCall();
+
+    B49:
+        UnresolvedCall();
+
+    B50:
+        UnresolvedCall();
         UnresolvedCall();
     }
 

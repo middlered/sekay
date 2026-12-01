@@ -973,7 +973,7 @@ class CommandAnimator
         if ((w0 & (1UL << 0)) != 0) goto B12;
         if (x19 == 0) goto B15;
         ColorFader.Set(/* … */);
-        CP.SystemUtility.StopCoroutine(/* … */);
+        ColorFader.Stop(/* … */);
 
     B12:
         return;
@@ -1133,7 +1133,7 @@ class CommandAnimator
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B12;
         if (x19 == 0) goto B15;
-        CP.SystemUtility.StopCoroutine(/* … */);
+        ColorFader.Stop(/* … */);
 
     B12:
         return;

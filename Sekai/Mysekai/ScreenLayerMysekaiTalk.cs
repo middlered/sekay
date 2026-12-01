@@ -121,14 +121,14 @@ class ScreenLayerMysekaiTalk
 
     B29:
         UnresolvedCall();
-        goto B190;
+        goto B199;
 
     B30:
 
-    B190:
+    B199:
         CallIndirect(x8);
         UnresolvedCall();
-        CallConstructor<Mysekai.ScreenLayerMysekaiTalk.<>c__DisplayClass47_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B135;
         MasterDataManager.GetMasterGameCharacterUnit(/* … */);
@@ -901,14 +901,12 @@ class ScreenLayerMysekaiTalk
 
     public static UniTask PlayAsyncInOutGame(MasterMysekaiCharacterTalk masterMysekaiTalk)
     {
-        // Async MoveNext: 5588 bytes, 354 blocks, 145 conditional branches.
+        // Async MoveNext: 5800 bytes, 360 blocks, 149 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x3
+        // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x1
         // Async call: Sekai.Mysekai.MysekaiUtility.GetCharacterUnitIdsFromCharacterGroupId x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.CreateAllCharacter2DModelList x1
-        // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.ResetTexts x1
-        // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.SetClickAreaInOutGame x1
-        // Async call: Sekai.Mysekai.ScreenLayerMysekaiTalk.SetupOutGameCharacterList x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine..ctor x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.InitializeInOutGameAsync x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
@@ -918,12 +916,13 @@ class ScreenLayerMysekaiTalk
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.RemoveScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x5
+        // Async call: Sekai.UI.CustomTextMesh.SetText x2
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x3
         // Async call: System.Object..ctor x1
         // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture x1
         // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw x1
-        // Generated implementations: 5, 5900 bytes total.
+        // Generated implementations: 5, 6112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1151,8 +1150,8 @@ class ScreenLayerMysekaiTalk
 
     private void SetScreenShotMode(bool isScreenShotMode)
     {
-        // Generated implementations: 1, 44 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        // Generated implementations: 1, 48 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1165,9 +1164,9 @@ class ScreenLayerMysekaiTalk
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B30:
         UnresolvedCall();
-        CallConstructor<Mysekai.ScreenLayerMysekaiTalk.<>c__DisplayClass73_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B23;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1238,8 +1237,8 @@ class ScreenLayerMysekaiTalk
 
     private void SetUIInScreenShotMode(bool shows, float delaySecond = 0)
     {
-        // Generated implementations: 1, 44 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 1, 48 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1248,9 +1247,9 @@ class ScreenLayerMysekaiTalk
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
-        CallConstructor<Mysekai.ScreenLayerMysekaiTalk.<>c__DisplayClass74_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B10;
         UnresolvedCall();
         if (x0 == 0) goto B13;

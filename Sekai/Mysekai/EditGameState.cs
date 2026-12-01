@@ -8,9 +8,27 @@ class EditGameState
         TailCall(System.Object..ctor);
     }
 
+    private static UniTask ForceCancelFixtureActionAsync(NPCAvatarPresenter npc)
+    {
+        // Async MoveNext: 1252 bytes, 72 blocks, 28 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: Sekai.Mysekai.NPCAvatarPresenter.ForceCancelFixtureAction x1
+        // Async call: System.String.Format x1
+        // Generated implementations: 2, 1264 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public void OnEnter()
     {
-        // Generated implementations: 2, 56 bytes total.
+        // Generated implementations: 2, 232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
@@ -109,7 +127,7 @@ class EditGameState
 
     public void OnExit()
     {
-        // Generated implementations: 2, 576 bytes total.
+        // Generated implementations: 2, 604 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();

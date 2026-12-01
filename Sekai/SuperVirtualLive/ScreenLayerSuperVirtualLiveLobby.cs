@@ -544,7 +544,7 @@ class ScreenLayerSuperVirtualLiveLobby
 
     protected override void OnScreenStart()
     {
-        // Generated implementations: 1, 224 bytes total.
+        // Generated implementations: 1, 220 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -848,8 +848,8 @@ class ScreenLayerSuperVirtualLiveLobby
         if (x0 == 0) goto B18;
         ScreenManager.ExistsDialog(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B25;
-        if (x0 == 0) goto B18;
-        SuperVirtualLive.MultiplayControllerBase.ExecuteOffline(/* … */);
+        if (x19 == 0) goto B18;
+        SuperVirtualLive.MultiplayControllerBase.ShowOfflineDialog(/* … */);
 
     B25:
         return;

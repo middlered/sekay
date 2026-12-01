@@ -5,7 +5,7 @@ class VirtualLiveShopCell.BoostItemViewData
 {
     public BoostItemViewData(UserVirtualShopItem user, MasterVirtualShopItem master)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -15,7 +15,7 @@ class VirtualLiveShopCell.BoostItemViewData
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B33:
         CallConstructor<VirtualLiveShopCell.ViewData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B27;

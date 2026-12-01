@@ -84,7 +84,7 @@ class SearchDetailModel
         if (x8 == 0) goto B34;
         if (x9 == 0) goto B34;
         if (x0 == 0) goto B34;
-        UnresolvedCall();
+        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterViewData.ApplyFilteredTagName(/* … */);
         return;
 
     B18:
@@ -268,12 +268,8 @@ class SearchDetailModel
     public void ClearFilteredTag()
     {
         if (x8 == 0) goto B5;
-        if (x19 == 0) goto B5;
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
-
-    B13:
-        TailCall(Unresolved);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterViewData.Clear);
 
     B5:
         UnresolvedCall();
@@ -377,12 +373,8 @@ class SearchDetailModel
         if (x0 == 0) goto B6;
         MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterModel.Clear(/* … */);
         if (x8 == 0) goto B6;
-        if (x19 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        TailCall(Unresolved);
+        if (x0 == 0) goto B6;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterViewData.Clear);
 
     B6:
         UnresolvedCall();

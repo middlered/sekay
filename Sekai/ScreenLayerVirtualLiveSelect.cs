@@ -346,7 +346,7 @@ class ScreenLayerVirtualLiveSelect
 
     private void FilterPublishedLives()
     {
-        // Generated implementations: 3, 776 bytes total.
+        // Generated implementations: 3, 960 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B5;
         if (w8 == 0) goto B6;
 
@@ -433,6 +433,51 @@ class ScreenLayerVirtualLiveSelect
 
     B26:
         UnresolvedCall();
+    }
+
+    private MasterVirtualLive GetSoloVirtualLiveRepresentativeLive(MasterVirtualLive[] lives)
+    {
+        // Generated implementations: 1, 184 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B7;
+        if (x8 == 0) goto B9;
+        if (w8 == 0) goto B10;
+        if (x20 != 0) goto B14;
+        goto B11;
+
+    B7:
+
+    B8:
+        return Result();
+
+    B9:
+        return Result();
+
+    B10:
+        UnresolvedCall();
+        if (x20 != 0) goto B14;
+
+    B11:
+        if (w9 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B14:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B8;
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
     }
 
     private MasterGameCharacter GetVirtualMessageCharacter(MasterVirtualLive virtualLive)
@@ -634,28 +679,120 @@ class ScreenLayerVirtualLiveSelect
 
     private void OnClickCellInfo(VirtualLiveSelectData.Setting setting)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
-
-    B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B8;
-
-    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
-
-    B5:
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B11:
+        if (x0 == 0) goto B27;
+        _ = ApiData.MasterVirtualLiveGroup.IsSoloVirtualLive;
+        if (w0 == 0) goto B27;
+        ScreenLayerVirtualLiveSelect.GetSoloVirtualLiveRepresentativeLive(/* … */);
+        if (x0 == 0) goto B31;
+        if (w8 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+        if (w8 == 0) goto B40;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B41;
 
-    B6:
+    B19:
+        if (x8 == 0) goto B46;
+        if ((w8 & (1UL << 0)) == 0) goto B47;
+
+    B21:
+        if (w8 == 0) goto B48;
+
+    B22:
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+
+    B23:
+        UnresolvedCall();
+
+    B24:
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        goto B39;
+
+    B27:
+        if (w8 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B8;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.VirtualLiveInfoDialog.Setup);
+
+    B31:
+        if (x8 == 0) goto B43;
+        if ((w8 & (1UL << 0)) == 0) goto B44;
+
+    B33:
+        if (w8 == 0) goto B45;
+
+    B34:
+        if ((w8 & (1UL << 0)) != 0) goto B36;
+
+    B35:
+        UnresolvedCall();
+
+    B36:
+        if (w8 != 0) goto B38;
+        UnresolvedCall();
+
+    B38:
+
+    B39:
+        TailCall(CP.LogUtility.LogError);
+
+    B40:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B19;
+
+    B41:
+        if (x20 == 0) goto B8;
+        TailCall(Sekai.SoloVirtualLiveInfoDialog.Setup);
+
+    B43:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B33;
+
+    B44:
+        UnresolvedCall();
+        if (w8 != 0) goto B34;
+
+    B45:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B35;
+        goto B36;
+
+    B46:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+
+    B47:
+        UnresolvedCall();
+        if (w8 != 0) goto B22;
+
+    B48:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B23;
+        goto B24;
 
     B8:
         UnresolvedCall();
@@ -668,6 +805,13 @@ class ScreenLayerVirtualLiveSelect
 
     private void OnClickCreatePrivateRoom(VirtualLiveSelectData.Setting setting)
     {
+        if (x0 == 0) goto B7;
+        _ = ApiData.MasterVirtualLiveGroup.IsSoloVirtualLive;
+        if (w0 == 0) goto B7;
+        ScreenLayerVirtualLiveSelect.ShowSoloVirtualLiveCharacterSelect(/* … */);
+        return;
+
+    B7:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -723,6 +867,13 @@ class ScreenLayerVirtualLiveSelect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        if (x0 == 0) goto B50;
+        _ = ApiData.MasterVirtualLiveGroup.IsSoloVirtualLive;
+        if (w0 == 0) goto B50;
+        ScreenLayerVirtualLiveSelect.ShowSoloVirtualLiveCharacterSelect(/* … */);
+        goto B38;
+
+    B50:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B43;
         MasterDataManager.GetMasterPaidVirtualLives(/* … */);
@@ -792,23 +943,11 @@ class ScreenLayerVirtualLiveSelect
         if (w8 == 0) goto B32;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B33;
-        goto B35;
 
-    B32:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B35;
+    B51:
+        if (w8 == 0) goto B54;
 
-    B33:
-        if (x21 == 0) goto B43;
-        ScreenLayerHeader.HideMenuButton(/* … */);
-        ScreenLayerHeader.HidePlayerInfo(/* … */);
-
-    B35:
-        if (w8 != 0) goto B37;
-        UnresolvedCall();
-
-    B37:
+    B52:
         WordingManager.Get(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -818,6 +957,21 @@ class ScreenLayerVirtualLiveSelect
 
     B38:
         return;
+
+    B32:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B51;
+
+    B33:
+        if (x21 == 0) goto B43;
+        ScreenLayerHeader.HideMenuButton(/* … */);
+        ScreenLayerHeader.HidePlayerInfo(/* … */);
+        if (w8 != 0) goto B52;
+
+    B54:
+        UnresolvedCall();
+        goto B52;
 
     B39:
         UnresolvedCall();
@@ -1092,6 +1246,106 @@ class ScreenLayerVirtualLiveSelect
     protected override void OnScreenStart()
     {
         return;
+    }
+
+    private void OnSelectSoloVirtualLiveCharacter(MasterGameCharacter gameCharacter, VirtualLiveSelectData.Setting setting, ScreenLayerVirtualLiveSelect.RoomType nextRoomType)
+    {
+        // Generated implementations: 1, 212 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x24 == 0) goto B28;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x21 == 0) goto B10;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        VirtualLiveUtility.GetAdmissibleSchedule(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B19;
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
+        Cysharp.Threading.Tasks.UniTaskVoid.Forget(/* … */);
+        goto B23;
+
+    B10:
+        if (x8 == 0) goto B28;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B25;
+
+    B13:
+        if (w8 == 0) goto B26;
+
+    B14:
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+
+    B15:
+        UnresolvedCall();
+
+    B16:
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        CP.LogUtility.LogError(/* … */);
+        goto B23;
+
+    B19:
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B28;
+        ScreenManager.Show1ButtonDialog<object>(/* … */);
+
+    B23:
+        return;
+
+    B24:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+
+    B25:
+        UnresolvedCall();
+        if (w8 != 0) goto B14;
+
+    B26:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        goto B16;
+
+    B28:
+        UnresolvedCall();
     }
 
     private void OnSelectVirtualMessageCharacter(MasterGameCharacter gameCharacter, VirtualLiveSelectData.Setting setting)
@@ -1459,7 +1713,7 @@ class ScreenLayerVirtualLiveSelect
     private void ShowMatchingMenu()
     {
         // Generated implementations: 3, 300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1469,7 +1723,8 @@ class ScreenLayerVirtualLiveSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
+        ScreenLayerVirtualLiveSelect.ExitCharacterSelectScreen(/* … */);
         // cmp w8, #1
         if (ArmCondition.EQ) goto B7;
         // cmp w8, #2
@@ -1524,6 +1779,69 @@ class ScreenLayerVirtualLiveSelect
         TailCall(Unresolved);
 
     B20:
+        UnresolvedCall();
+    }
+
+    private void ShowSoloVirtualLiveCharacterSelect(VirtualLiveSelectData.Setting setting, ScreenLayerVirtualLiveSelect.RoomType nextRoomType)
+    {
+        // Generated implementations: 1, 104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B16;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        ScreenLayerVirtualLiveSelect.FadeOutScreen(/* … */);
+        if (x0 == 0) goto B16;
+        ScreenLayerLive2DCharacter.FadeOutScreen(/* … */);
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B16;
+        ScreenManager.GetLayerComponent<object>(/* … */);
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B11;
+        goto B13;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B13;
+
+    B11:
+        if (x21 == 0) goto B16;
+        ScreenLayerHeader.HideMenuButton(/* … */);
+        ScreenLayerHeader.HidePlayerInfo(/* … */);
+
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        WordingManager.Get(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        TailCall(Sekai.ScreenLayerCommonCharacterSelect.Show);
+
+    B16:
         UnresolvedCall();
     }
 

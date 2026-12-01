@@ -35,11 +35,11 @@ class CutSceneExecutor
 
     public static UniTask DebugPlayAsync(CutScenePresenter presenter)
     {
-        // Async MoveNext: 1020 bytes, 62 blocks, 25 conditional branches.
+        // Async MoveNext: 1024 bytes, 62 blocks, 25 conditional branches.
         // Async call: Sekai.Mysekai.CutScenePresenter.PlayAsync x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1032 bytes total.
+        // Generated implementations: 2, 1036 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -268,19 +268,20 @@ class CutSceneExecutor
 
     public static UniTask PlayAsync(int[] characterUnitIds, int cutSceneId, Transform startTransform, bool useAlreadyExistCharacter, Camera camera, bool hidePlayer, bool showUI = true, Func<UniTask> onStartFadeInCallBack, Func<UniTask> onEndFadeOutCallback, Action onSkip, bool restoreBGM = true)
     {
-        // Async MoveNext: 2720 bytes, 153 blocks, 57 conditional branches.
+        // Async MoveNext: 2588 bytes, 151 blocks, 56 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.CutSceneExecutor.FadeAndSetUpAsync x1
+        // Async call: Sekai.Mysekai.CutScenePresenter..ctor x1
         // Async call: Sekai.Mysekai.CutScenePresenter.Dispose x1
+        // Async call: Sekai.Mysekai.CutScenePresenter.EndAsync x1
         // Async call: Sekai.Mysekai.CutScenePresenter.PlayAsync x1
         // Async call: Sekai.Mysekai.MysekaiMagicaClothManager.RequestReset x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
         // Async call: UnityEngine.GameObject.Find x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 2732 bytes total.
+        // Generated implementations: 2, 2600 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -299,21 +300,22 @@ class CutSceneExecutor
 
     public static UniTask PlayTutorialCutSceneAsync(int[] characterUnitIds, int tutorialcutSceneId, Transform startTransform, bool useAlreadyExistCharacter, Camera camera, bool showUI = true, Func<UniTask> onEndFadeOutCallback, Func<UniTask> onStartFadeInCallBack, bool hidePlayer = true, float fadeDuration = 0.5, bool restoreBgm = true)
     {
-        // Async MoveNext: 3052 bytes, 177 blocks, 67 conditional branches.
+        // Async MoveNext: 2920 bytes, 175 blocks, 66 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.CutSceneExecutor.FadeAndSetUpTutorialCutSceneAsync x1
+        // Async call: Sekai.Mysekai.CutScenePresenter..ctor x1
         // Async call: Sekai.Mysekai.CutScenePresenter.Dispose x1
+        // Async call: Sekai.Mysekai.CutScenePresenter.EndAsync x1
         // Async call: Sekai.Mysekai.CutScenePresenter.PlayAsync x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
         // Async call: UnityEngine.GameObject.Find x1
         // Async call: UnityEngine.GameObject.get_transform x1
         // Async call: UnityEngine.Object.op_Equality x2
-        // Generated implementations: 2, 3064 bytes total.
+        // Generated implementations: 2, 2932 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

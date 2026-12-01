@@ -42,7 +42,7 @@ class SiteEnvironmentViewController
 
     public UniTask CreateEnvironmentAsync(MysekaiSiteView siteView, string siteName, int phenomenaId)
     {
-        // Async MoveNext: 1668 bytes, 75 blocks, 25 conditional branches.
+        // Async MoveNext: 1716 bytes, 75 blocks, 25 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FieldCameraManager.SetRenderer x1
@@ -57,7 +57,7 @@ class SiteEnvironmentViewController
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshTimeline x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshUniqueEffect x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1680 bytes total.
+        // Generated implementations: 2, 1728 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -95,12 +95,13 @@ class SiteEnvironmentViewController
 
     public UniTask CrossFade(EnvironmentCrossFieldParam environmentCrossFieldParam)
     {
-        // Async MoveNext: 1340 bytes, 78 blocks, 30 conditional branches.
+        // Async MoveNext: 1184 bytes, 76 blocks, 29 conditional branches.
+        // Async call: Sekai.Mysekai.SiteEnvironmentViewController.CrossFadeCore x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
         // Async call: System.Threading.CancellationTokenSource.Dispose x2
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 2, 1352 bytes total.
+        // Generated implementations: 2, 1196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -114,7 +115,7 @@ class SiteEnvironmentViewController
 
     private UniTask CrossFadeCore(EnvironmentCrossFieldParam environmentCrossFieldParam, CancellationToken ct)
     {
-        // Async MoveNext: 3612 bytes, 175 blocks, 64 conditional branches.
+        // Async MoveNext: 3488 bytes, 170 blocks, 61 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.SuppressCancellationThrow x1
@@ -125,19 +126,20 @@ class SiteEnvironmentViewController
         // Async call: Sekai.Mysekai.EnvironmentSkyView.Setup x1
         // Async call: Sekai.Mysekai.SiteEnvironmentAssetBundleLoader.LoadEnvironmentDataAsync x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.CreateSkyEffect x1
+        // Async call: Sekai.Mysekai.SiteEnvironmentViewController.DoCrossFadeAsync x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.EmitCrossFadeUniqueEffect x1
+        // Async call: Sekai.Mysekai.SiteEnvironmentViewController.IsRequirePlainBackground x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.PushAndRotateAssetBundles x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshPostProcess x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshShaderView x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshTimeline x1
+        // Async call: Sekai.Mysekai.SiteEnvironmentViewController.ShowPlainBackground x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.StopSkyEffect x1
         // Async call: System.OperationCanceledException..ctor x2
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Async call: UnityEngine.Component.get_gameObject x1
-        // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Equality x2
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 3624 bytes total.
+        // Generated implementations: 2, 3500 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -152,13 +154,13 @@ class SiteEnvironmentViewController
 
     private UniTask DoCrossFadeAsync(float fadeTime, float startProgress, float endProgress, CancellationToken ct)
     {
-        // Async MoveNext: 1112 bytes, 64 blocks, 23 conditional branches.
+        // Async MoveNext: 1120 bytes, 64 blocks, 23 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.EnvironmentSkyView.set_FadeProgress x2
         // Async call: System.OperationCanceledException..ctor x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1124 bytes total.
+        // Generated implementations: 2, 1132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -173,19 +175,19 @@ class SiteEnvironmentViewController
 
     private UniTask EmitCrossFadeUniqueEffect(EnvironmentCrossFieldParam environmentCrossFieldParam, EnvironmentLoadData data, CancellationToken ct)
     {
-        // Async MoveNext: 1884 bytes, 128 blocks, 51 conditional branches.
+        // Async MoveNext: 1896 bytes, 127 blocks, 50 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x2
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x2
-        // Async call: Sekai.Mysekai.SiteEnvironmentViewController.GetSiteUniqueEffectController x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshEffectVisible x1
         // Async call: Sekai.Mysekai.SiteEnvironmentViewController.RefreshUniqueEffect x1
+        // Async call: Sekai.Mysekai.SiteEnvironmentViewManager.GetSiteUniqueEffectController x1
         // Async call: Sekai.Mysekai.SiteUniqueEffectController.StopSiteEnvironmentEffect x1
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1896 bytes total.
+        // Generated implementations: 2, 1908 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -220,7 +222,7 @@ class SiteEnvironmentViewController
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.SiteUniqueEffectController>(/* … */);
         if (x0 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
@@ -246,11 +248,15 @@ class SiteEnvironmentViewController
 
     private UniTask<EnvironmentLoadData> LoadData(string siteName, int phenomenaId)
     {
-        // Async MoveNext: 1008 bytes, 31 blocks, 9 conditional branches.
-        // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
-        // Async call: Sekai.Mysekai.SiteEnvironmentAssetBundleLoader.LoadEnvironmentDataAsync x1
-        // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 2, 1100 bytes total.
+        // Async MoveNext: 1592 bytes, 63 blocks, 19 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x2
+        // Async call: Sekai.Mysekai.SiteEnvironmentAssetBundleLoader.LoadEnvironmentDataAsync x2
+        // Async call: Sekai.Mysekai.SiteEnvironmentResourceLoader.LoadEnvironmentData x1
+        // Async call: Sekai.Mysekai.SiteEnvironmentUtility.GetPhenomenaAssetBundleName x1
+        // Async call: Sekai.Mysekai.SiteEnvironmentViewController.IsUseAssetBundle x1
+        // Async call: System.String.IsNullOrEmpty x2
+        // Async call: UnityEngine.Object.op_Equality x2
+        // Generated implementations: 2, 1684 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -511,7 +517,7 @@ class SiteEnvironmentViewController
     B7:
         if (x21 == 0) goto B9;
 
-    B8:
+    B26:
         Mysekai.SiteUniqueEffectController.SetShow(/* … */);
 
     B9:
@@ -535,7 +541,7 @@ class SiteEnvironmentViewController
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B21;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x21 != 0) goto B8;
+        if (x21 != 0) goto B26;
         goto B9;
 
     B19:

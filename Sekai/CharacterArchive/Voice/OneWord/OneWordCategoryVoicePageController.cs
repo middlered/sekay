@@ -90,7 +90,7 @@ class OneWordCategoryVoicePageController
         if (x8 == 0) goto B17;
         if (x0 == 0) goto B17;
         AssetBundleManager.CheckNeedsDownload(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B11;
+        if ((w0 & (1UL << 0)) == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B17;
         if (x8 == 0) goto B17;
@@ -99,16 +99,17 @@ class OneWordCategoryVoicePageController
         if (x19 == 0) goto B17;
         TailCall(Sekai.AssetManager.DownloadAssetBundle);
 
-    B11:
-        if (x1 == 0) goto B17;
-        if (x8 == 0) goto B15;
+    B18:
+        if (x20 == 0) goto B17;
+        _ = CharacterArchive.Voice.OneWord.VoicePageOneWordCellViewData.IsLive2DTalk;
+        if (w0 == 0) goto B20;
         if (x8 == 0) goto B17;
-        if (w8 == 0) goto B16;
+        if (w8 == 0) goto B21;
 
-    B15:
+    B20:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayTextOnlyVoice);
 
-    B16:
+    B21:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayLive2DTalk);
 
     B17:
@@ -185,19 +186,20 @@ class OneWordCategoryVoicePageController
     {
         if (x1 == 0) goto B9;
         // cmp w8, #9
-        if (ArmCondition.NE) goto B3;
+        if (ArmCondition.NE) goto B12;
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.ShowDownloadErrorDialog);
 
-    B3:
+    B12:
         if (x2 == 0) goto B9;
-        if (x8 == 0) goto B7;
+        _ = CharacterArchive.Voice.OneWord.VoicePageOneWordCellViewData.IsLive2DTalk;
+        if (w8 == 0) goto B14;
         if (x8 == 0) goto B9;
-        if (w8 == 0) goto B8;
+        if (w8 == 0) goto B15;
 
-    B7:
+    B14:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayTextOnlyVoice);
 
-    B8:
+    B15:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayLive2DTalk);
 
     B9:
@@ -315,14 +317,15 @@ class OneWordCategoryVoicePageController
     private void PlayVoice(VoicePageOneWordCellViewData viewData)
     {
         if (x1 == 0) goto B6;
-        if (x8 == 0) goto B4;
+        _ = CharacterArchive.Voice.OneWord.VoicePageOneWordCellViewData.IsLive2DTalk;
+        if (w0 == 0) goto B9;
         if (x8 == 0) goto B6;
-        if (w8 == 0) goto B5;
+        if (w8 == 0) goto B10;
 
-    B4:
+    B9:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayTextOnlyVoice);
 
-    B5:
+    B10:
         TailCall(Sekai.CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageController.PlayLive2DTalk);
 
     B6:

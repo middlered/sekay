@@ -35,61 +35,65 @@ class UserResourceFactory
         UnresolvedCall();
     }
 
-    private static bool CheckEnableBluePrint(MasterMysekaiBlueprint masterBlueprint, ContentListType contentListType)
+    private static bool CheckEnableBluePrint(MasterMysekaiBlueprint masterBlueprint, ContentListType contentListType, HashSet<int> ownedBlueprintIds)
     {
-        // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+    B27:
         if (x20 == 0) goto B19;
-        UnresolvedCall();
-        if (x0 == 0) goto B19;
         _ = ApiData.MasterMysekaiBlueprint.MysekaiCraftType;
         UserResourceFactory.GetCraftTargetType(/* … */);
         // cmp w0, w22
-        if (ArmCondition.EQ) goto B7;
-        // cmp w19, #9
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B17;
+        // cmp w21, #9
+        if (ArmCondition.EQ) goto B32;
         // cmp w22, #2
-        if (ArmCondition.NE) goto B15;
-
-    B7:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x8 == 0) goto B19;
-        if (x0 == 0) goto B19;
-        MasterDataManager.HasMysekaiBlueprintTerm(/* … */);
-        // cmp w19, #0x15
-        // cmp w8, w0
-        if (ArmCondition.EQ) goto B16;
-        // cmp w19, #0x15
-        if (ArmCondition.NE) goto B12;
-        UserResourceFactory.CheckEnableLimitedBluePrint(/* … */);
-        if (w0 == 0) goto B15;
-
-    B12:
-        if (x8 == 0) goto B19;
-        if ((w8 & (1UL << 0)) == 0) goto B17;
-
-    B15:
-        return Result();
-
-    B16:
-        return Result();
+        if (ArmCondition.NE) goto B32;
 
     B17:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B19;
+        // cmp w22, #2
+        MasterDataManager.HasMysekaiBlueprintTerm(/* … */);
+        // cmp w24, w0
+        if (ArmCondition.EQ) goto B33;
+        // cmp w22, #2
+        if (ArmCondition.HS) goto B35;
+
+    B32:
+        return Result();
+
+    B33:
+        // cmp w22, #1
+        if (ArmCondition.HI) goto B39;
+        UserResourceFactory.CheckEnableLimitedBluePrint(/* … */);
+        if (w0 == 0) goto B32;
+        goto B39;
+
+    B35:
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
+
+    B37:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B19;
+        MasterDataManager.IsAllMysekaiBlueprintTermTabType(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B43;
+
+    B39:
+        // cmp w22, #2
+        if (w8 == 0) goto B41;
+        return Result();
+
+    B41:
+        if (x19 == 0) goto B19;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        return Result();
+
+    B43:
+        return Result();
 
     B19:
         UnresolvedCall();
@@ -97,62 +101,66 @@ class UserResourceFactory
 
     private static bool CheckEnableLimitedBluePrint(MasterMysekaiBlueprint masterBlueprint, ContentListType contentListType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B41;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #0x15
-        if (ArmCondition.NE) goto B33;
+    B41:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.HI) goto B12;
+        UserResourceFactory.GetBlueprintTermTabType(/* … */);
+        if (x20 == 0) goto B23;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x19 == 0) goto B23;
         if (x0 == 0) goto B23;
-        MasterDataManager.GetMysekaiBlueprintTermByBlueprintId(/* … */);
-        if (x0 == 0) goto B12;
-        if (w8 == 0) goto B34;
-        if ((w8 & (1UL << 0)) == 0) goto B35;
-
-    B28:
-        if (w8 == 0) goto B36;
-
-    B29:
-        TimeUtility.GetCurrentTimestamp(/* … */);
-        System.Int64.Equals(/* … */);
-        if (w0 == 0) goto B32;
-        System.Int64.Equals(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B37;
+        MasterDataManager.GetMysekaiBlueprintTermsInSessionByBlueprintId(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
 
     B12:
         return Result();
 
-    B32:
-        // cmp x19, x20
-        if (ArmCondition.GE) goto B38;
-
-    B33:
-        return Result();
-
-    B34:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B28;
-
-    B35:
-        UnresolvedCall();
-        if (w8 != 0) goto B29;
-
-    B36:
-        UnresolvedCall();
-        goto B29;
-
-    B37:
-        // cmp x8, x19
-        return Result();
-
-    B38:
-        // cmp x8, x19
-        return Result();
-
     B23:
+        UnresolvedCall();
+    }
+
+    private static HashSet<int> CreateOwnedBlueprintIdSet()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B11;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B9;
+        if (x19 == 0) goto B10;
+
+    B7:
+        if (x8 == 0) goto B11;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        // cmp w22, w8
+        if (ArmCondition.LT) goto B7;
+
+    B9:
+        return Result();
+
+    B10:
+
+    B11:
         UnresolvedCall();
     }
 
@@ -213,7 +221,7 @@ class UserResourceFactory
     B2:
         if (x20 == 0) goto B37;
         _ = UserResource.ResourceType;
-        // cmp w0, #0x2c
+        // cmp w0, #0x32
         if (ArmCondition.HI) goto B24;
         TailJumpIndirect(x10);
 
@@ -244,13 +252,6 @@ class UserResourceFactory
         UIPartsItemThumbnail.Setup(/* … */);
         goto B17;
 
-    B24:
-        // cmp w8, #6
-        if (ArmCondition.HI) goto B18;
-        // cmp w8, #5
-        if (ArmCondition.NE) goto B5;
-        goto B18;
-
     B15:
         if (x21 == 0) goto B42;
         UIPartsItemThumbnail.Setup(/* … */);
@@ -270,15 +271,12 @@ class UserResourceFactory
 
     B23:
         return Result();
-        UnityEngine.Resources.Load<object>(/* … */);
-        CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B43;
-        Mysekai.UIPartsBlueprintThumbnail.Setup(/* … */);
-        goto B18;
-        UnityEngine.Resources.Load<object>(/* … */);
-        CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B44;
-        Mysekai.UIPartsRecordThumbnail.Setup(/* … */);
+
+    B24:
+        // cmp w8, #6
+        if (ArmCondition.HI) goto B18;
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B5;
         goto B18;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
@@ -292,6 +290,16 @@ class UserResourceFactory
         UIPartsItemThumbnail.Setup(/* … */);
         if (x0 == 0) goto B48;
         UIPartsItemThumbnail.set_Interactable(/* … */);
+        goto B18;
+        UnityEngine.Resources.Load<object>(/* … */);
+        CP.GameObjectUtility.Instantiate<object>(/* … */);
+        if (x0 == 0) goto B43;
+        Mysekai.UIPartsBlueprintThumbnail.Setup(/* … */);
+        goto B18;
+        UnityEngine.Resources.Load<object>(/* … */);
+        CP.GameObjectUtility.Instantiate<object>(/* … */);
+        if (x0 == 0) goto B44;
+        Mysekai.UIPartsRecordThumbnail.Setup(/* … */);
         goto B18;
         UnityEngine.Resources.Load<object>(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
@@ -425,20 +433,39 @@ class UserResourceFactory
         UnresolvedCall();
     }
 
-    private static MysekaiCraftType GetCraftTargetType(ContentListType contentListType)
+    private static MysekaiBlueprintTermTabType GetBlueprintTermTabType(ContentListType contentListType)
     {
-        // cmp w0, #9
-        if (ArmCondition.LE) goto B3;
-        // cmp w8, #0x14
-        if (ArmCondition.EQ) goto B6;
-        goto B7;
+        // cmp w0, #0x15
+        if (ArmCondition.EQ) goto B3;
+        // cmp w0, #0x16
+        if (ArmCondition.NE) goto B4;
+        return Result();
 
     B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private static MysekaiCraftType GetCraftTargetType(ContentListType contentListType)
+    {
         // cmp w0, #6
         if (ArmCondition.EQ) goto B6;
         // cmp w0, #9
-        if (ArmCondition.NE) goto B7;
+        if (ArmCondition.NE) goto B8;
         return Result();
+
+    B8:
+        // cmp w8, #3
+        if (ArmCondition.HS) goto B7;
 
     B6:
         return Result();
@@ -454,9 +481,9 @@ class UserResourceFactory
         UnresolvedCall();
     }
 
-    public static List<MasterMysekaiBlueprint> GetTutorialUserBluePrints(ContentListType contentListType)
+    public static List<CraftCellData> GetTutorialUserBlueprintCellDataList(ContentListType contentListType)
     {
-        // Generated implementations: 2, 284 bytes total.
+        // Generated implementations: 2, 292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -477,7 +504,7 @@ class UserResourceFactory
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
-        UserResourceFactory.GetUserBluePrints(/* … */);
+        UserResourceFactory.GetUserBlueprintCellDataList(/* … */);
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
 
@@ -494,10 +521,23 @@ class UserResourceFactory
         UnresolvedCall();
     }
 
-    public static List<MasterMysekaiBlueprint> GetUserBluePrints(ContentListType contentListType)
+    public static List<CraftCellData> GetUserBlueprintCellDataList(ContentListType contentListType)
     {
-        // Generated implementations: 1, 16 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -510,36 +550,337 @@ class UserResourceFactory
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B9;
+        if (x20 == 0) goto B89;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B89;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B8;
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B5:
+        goto B127;
+
+    B6:
+        UserResourceFactory.CreateOwnedBlueprintIdSet(/* … */);
+        UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B89;
         MasterDataManager.GetMysekaiBlueprints(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B127;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
+        if (x0 == 0) goto B5;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x9 == 0) goto B13;
 
-    B8:
+    B11:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.NE) goto B11;
+
+    B13:
+        UnresolvedCall();
+        goto B15;
+
+    B14:
+
+    B15:
+        CallIndirect(x8);
+        if (x0 == 0) goto B87;
+        goto B18;
+
+    B17:
+        if (x21 == 0) goto B87;
+
+    B18:
+        if (x9 == 0) goto B22;
+
+    B20:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.NE) goto B20;
+
+    B22:
+        UnresolvedCall();
+        goto B24;
+
+    B23:
+
+    B24:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B118;
+        if (x21 == 0) goto B88;
+        if (x9 == 0) goto B30;
+
+    B28:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.NE) goto B28;
+
+    B30:
+        UnresolvedCall();
+        goto B32;
+
+    B31:
+
+    B32:
+        CallIndirect(x8);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        // cmp w28, #2
+        if (ArmCondition.HS) goto B42;
+        UserResourceFactory.GetBlueprintTermTabType(/* … */);
+        if (x22 == 0) goto B91;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x21 == 0) goto B95;
+        if (x0 == 0) goto B94;
+        MasterDataManager.GetMysekaiBlueprintTermsInSessionByBlueprintId(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B93;
+        if (x9 == 0) goto B41;
+
+    B39:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B44;
+        if (ArmCondition.NE) goto B39;
+
+    B41:
+        UnresolvedCall();
+        goto B45;
+
+    B42:
+        UnresolvedCall();
+        CallConstructor<Mysekai.ContentList.CraftCellData>(/* … */);
+        if (x19 == 0) goto B92;
+        UnresolvedCall();
+        goto B17;
+
+    B44:
+
+    B45:
+        CallIndirect(x9);
+        if (x0 == 0) goto B62;
+
+    B46:
+        if (x9 == 0) goto B50;
+
+    B48:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B51;
+        if (ArmCondition.NE) goto B48;
+
+    B50:
+        UnresolvedCall();
+        goto B52;
+
+    B51:
+
+    B52:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B63;
+        if (x22 == 0) goto B76;
+        if (x9 == 0) goto B58;
+
+    B56:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B59;
+        if (ArmCondition.NE) goto B56;
+
+    B58:
+        UnresolvedCall();
+        goto B60;
+
+    B59:
+
+    B60:
+        CallIndirect(x8);
+        UnresolvedCall();
+        CallConstructor<Mysekai.ContentList.CraftCellData>(/* … */);
+        if (x19 == 0) goto B75;
+        UnresolvedCall();
+        if (x22 != 0) goto B46;
+
+    B62:
+        UnresolvedCall();
+        goto B96;
+
+    B63:
+        if (x22 == 0) goto B71;
+
+    B64:
+        if (x9 == 0) goto B68;
+
+    B66:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B69;
+        if (ArmCondition.NE) goto B66;
+
+    B68:
+        UnresolvedCall();
+        goto B70;
+
+    B69:
+
+    B70:
+        CallIndirect(x8);
+
+    B71:
+        if (x21 != 0) goto B90;
+        // cmp w23, #6
+        if (ArmCondition.EQ) goto B17;
+        if (w23 == 0) goto B17;
+        goto B118;
+
+    B75:
+        UnresolvedCall();
+        goto B96;
+
+    B76:
+        UnresolvedCall();
+        goto B96;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+        goto B82;
+
+    B82:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B85;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x22 != 0) goto B64;
+        goto B71;
+
+    B85:
+
+    B86:
+        UnresolvedCall();
+        goto B116;
+
+    B87:
+        UnresolvedCall();
+        goto B96;
+
+    B88:
+        UnresolvedCall();
+        goto B96;
+
+    B89:
+        UnresolvedCall();
+
+    B90:
+        UnresolvedCall();
+        goto B96;
+
+    B91:
+        UnresolvedCall();
+        goto B96;
+
+    B92:
+        UnresolvedCall();
+        goto B96;
+
+    B93:
+        UnresolvedCall();
+        goto B96;
+
+    B94:
+        UnresolvedCall();
+        goto B96;
+
+    B95:
+        UnresolvedCall();
+
+    B96:
+        goto B86;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+        goto B115;
+
+    B115:
+
+    B116:
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B129;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B118:
+        if (x20 == 0) goto B126;
+        if (x9 == 0) goto B123;
+
+    B121:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B124;
+        if (ArmCondition.NE) goto B121;
+
+    B123:
+        UnresolvedCall();
+        goto B125;
+
+    B124:
+
+    B125:
+        CallIndirect(x8);
+
+    B126:
+        if (x0 != 0) goto B128;
+
+    B127:
         return Result();
 
-    B9:
+    B128:
+        UnresolvedCall();
+
+    B129:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 
     public static List<UserResource> GetUserResources(ContentListType contentListType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B2:
-        // cmp w19, #0x15
+    B38:
+        // cmp w19, #0x16
         if (ArmCondition.HI) goto B37;
         TailJumpIndirect(x10);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B32;
+        TailCall(Sekai.UserResourceFactory.ToUserResources);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B32;
+        TailCall(Sekai.UserResourceFactory.ToUserResources);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B32;
+        TailCall(Sekai.UserResourceFactory.ToUserResources);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B32;
+        TailCall(Sekai.UserResourceFactory.ToUserResources);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B32;
+        TailCall(Sekai.UserResourceFactory.ToUserResources);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B32;
         TailCall(Sekai.UserResourceFactory.ToUserResources);
@@ -574,23 +915,23 @@ class UserResourceFactory
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B32;
         TailCall(Sekai.UserResourceFactory.ToUserResources);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
-        TailCall(Sekai.UserResourceFactory.ToUserResources);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
-        TailCall(Sekai.UserResourceFactory.ToUserResources);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
-        TailCall(Sekai.UserResourceFactory.ToUserResources);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
-        TailCall(Sekai.UserResourceFactory.ToUserResources);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B32;
-        TailCall(Sekai.UserResourceFactory.ToUserResources);
 
     B32:
+        UnresolvedCall();
+    }
+
+    private static bool IsLimitedTermBlueprintShownOnNormalTab(MasterMysekaiBlueprint masterBlueprint)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x19 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.MasterDataManager.IsAllMysekaiBlueprintTermTabType);
+
+    B5:
         UnresolvedCall();
     }
 
@@ -600,6 +941,12 @@ class UserResourceFactory
         // cmp w20, #2
         // ccmp w19, #9, #4, eq
         // cmp w0, w20
+        return Result();
+    }
+
+    private static bool IsTermContentListType(ContentListType contentListType)
+    {
+        // cmp w8, #2
         return Result();
     }
 

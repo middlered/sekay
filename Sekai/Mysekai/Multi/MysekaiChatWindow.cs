@@ -664,13 +664,8 @@ class MysekaiChatWindow
         if (x0 == 0) goto B15;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
         if (w0 == 0) goto B29;
-        if ((w8 & (1UL << 0)) != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        if (x20 == 0) goto B15;
-        UnresolvedCall();
-        if (x0 == 0) goto B24;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B15;
         if (x9 == 0) goto B28;
 
     B9:
@@ -691,9 +686,6 @@ class MysekaiChatWindow
         TailJumpIndirect(x5);
 
     B15:
-        UnresolvedCall();
-
-    B24:
         UnresolvedCall();
     }
 
@@ -877,7 +869,7 @@ class MysekaiChatWindow
 
     private void ShowReportDialog(int index, string otherUserId)
     {
-        // Generated implementations: 2, 904 bytes total.
+        // Generated implementations: 2, 776 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();

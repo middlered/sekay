@@ -132,6 +132,48 @@ class AreaIconShop
         UnresolvedCall();
     }
 
+    public void HideWithRelatedObjects()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B14;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x20 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B13;
+        goto B7;
+
+    B6:
+        // cmp x21, x8
+        if (ArmCondition.GE) goto B13;
+
+    B7:
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B6;
+        goto B11;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B6;
+
+    B11:
+        if (x19 == 0) goto B14;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B6;
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
+    }
+
     protected override void OnClickObject()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -151,10 +193,10 @@ class AreaIconShop
         UnityEngine.Component.GetComponentInParent<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         AreaIconShop.CreateIcon(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();
@@ -168,6 +210,52 @@ class AreaIconShop
     public void Setup(int shopId)
     {
         TailCall(Sekai.AreaIconShop.Setup);
+    }
+
+    public void ShowWithRelatedObjects()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B16;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        if (x21 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B13;
+        goto B7;
+
+    B6:
+        // cmp x22, x8
+        if (ArmCondition.GE) goto B13;
+
+    B7:
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B6;
+        goto B11;
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B6;
+
+    B11:
+        if (x20 == 0) goto B16;
+        UnityEngine.GameObject.SetActive(/* … */);
+        goto B6;
+
+    B13:
+        if ((w8 & (1UL << 0)) == 0) goto B15;
+        return;
+
+    B15:
+        TailCall(Sekai.AreaIconShop.Setup);
+
+    B16:
+        UnresolvedCall();
     }
 
     public void UpdateReadHistory()
@@ -204,6 +292,11 @@ class AreaIconShop
         UnresolvedCall();
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Start<__Il2CppFullySharedGenericType>(/* … */);
         return;
+    }
+
+    public bool get_IsHiddenByRelease()
+    {
+        return Result();
     }
 
     public override AreaObjectRoleType get_RoleType()
@@ -244,6 +337,11 @@ class AreaIconShop
     public Transform get_Transform()
     {
         TailCall(UnityEngine.Component.get_transform);
+    }
+
+    private void set_IsHiddenByRelease(bool value)
+    {
+        return;
     }
 
 }

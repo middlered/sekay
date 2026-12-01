@@ -26,6 +26,35 @@ class ContentListSelectorCell
         return Result();
     }
 
+    public void SetHorizontalFitUnconstrained()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B8;
+        TailCall(UnityEngine.UI.ContentSizeFitter.set_horizontalFit);
+
+    B8:
+        UnresolvedCall();
+    }
+
     public void SetMission(bool isMission)
     {
         if (x0 == 0) goto B3;
@@ -34,6 +63,96 @@ class ContentListSelectorCell
         TailCall(UnityEngine.GameObject.SetActive);
 
     B3:
+        UnresolvedCall();
+    }
+
+    public void SetMissionIconPositionOffset(Vector2 offset)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B18;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B3;
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        _ = UnityEngine.RectTransform.anchoredPosition;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B17:
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
+        return;
+
+    B18:
+        UnresolvedCall();
+    }
+
+    public void SetMissionIconScale(float scale)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B9;
+        _ = UnityEngine.GameObject.transform;
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.Transform.set_localScale);
+
+    B9:
         UnresolvedCall();
     }
 

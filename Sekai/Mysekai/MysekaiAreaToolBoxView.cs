@@ -16,7 +16,15 @@ class MysekaiAreaToolBoxView
 
     public MysekaiAreaToolBoxView()
     {
-        TailCall(Sekai.Mysekai.HarvestBaseView..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void BoostOrEnhanceStaminaDamageEffect()
@@ -26,14 +34,8 @@ class MysekaiAreaToolBoxView
 
     public override UniTask ChangeAfterObject()
     {
-        // Async MoveNext: 1664 bytes, 106 blocks, 44 conditional branches.
-        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
-        // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
-        // Async call: System.TimeSpan.FromSeconds x1
-        // Async call: UnityEngine.GameObject.SetActive x1
-        // Async call: UnityEngine.Object.op_Inequality x1
-        // Async call: UnityEngine.ParticleSystem.Stop x1
-        // Generated implementations: 2, 1676 bytes total.
+        // Async MoveNext: 1056 bytes, 59 blocks, 25 conditional branches.
+        // Generated implementations: 2, 1068 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -45,10 +47,39 @@ class MysekaiAreaToolBoxView
         return Result();
     }
 
+    private UniTask ChangeAfterObjectImpl(bool immediate = false)
+    {
+        // Async MoveNext: 1164 bytes, 74 blocks, 30 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
+        // Async call: System.TimeSpan.FromSeconds x1
+        // Async call: UnityEngine.GameObject.SetActive x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Async call: UnityEngine.ParticleSystem.Stop x1
+        // Generated implementations: 2, 1176 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public override void ForceChangeAfterObject()
     {
-        CallIndirect(x9);
-        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        return;
     }
 
     public void OnCollisionEnter()

@@ -93,7 +93,7 @@ class HonorSettingCell
         if (x8 == 0) goto B32;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x22 == 0) goto B32;
+        if (x21 == 0) goto B32;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (x23 == 0) goto B14;
         if (x9 == 0) goto B11;
@@ -128,7 +128,7 @@ class HonorSettingCell
 
     B21:
         if (x9 == 0) goto B28;
-        // cmp w21, #0
+        // cmp w22, #0
         if (w8 != 0) goto B24;
 
     B23:
@@ -137,6 +137,10 @@ class HonorSettingCell
     B24:
         HonorUtility.GetHonorMissionProgress(/* … */);
         if (x8 == 0) goto B32;
+        if (x8 == 0) goto B32;
+        HonorUtility.FindEquippedProfileHonor(/* … */);
+        if (x8 == 0) goto B32;
+        HonorCustomize.FromProfileHonor(/* … */);
         HonorUtility.Instantiate(/* … */);
         UnresolvedCall();
         HonorUtility.GetSlotSize(/* … */);
@@ -153,7 +157,7 @@ class HonorSettingCell
     B28:
         if (x0 == 0) goto B32;
         MasterHonor.IsLiveMasterHonor(/* … */);
-        // cmp w21, #0
+        // cmp w22, #0
         if (x8 == 0) goto B32;
         if (w8 != 0) goto B24;
         goto B23;

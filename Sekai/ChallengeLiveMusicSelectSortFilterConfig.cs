@@ -38,11 +38,22 @@ class ChallengeLiveMusicSelectSortFilterConfig
     public override void Save()
     {
         ApplicationLocalSettings.LoadFromStorage(/* … */);
-        if (x0 == 0) goto B4;
+        if (x0 == 0) goto B13;
         UnresolvedCall();
-        TailCall(Sekai.ApplicationLocalSettings.SaveToStorage);
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B4:
+    B11:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        PersistentDataUtility.Save<__Il2CppFullySharedGenericType>(/* … */);
+        TailCall(Unresolved);
+
+    B13:
         UnresolvedCall();
     }
 

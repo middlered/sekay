@@ -37,23 +37,20 @@ class VirtualLiveInfoScheduleData
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B106;
-        // cmp w9, #2
-        if (ArmCondition.LO) goto B129;
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B22;
-        if (w8 != 0) goto B101;
-
-    B129:
-        if (x23 == 0) goto B106;
+        // cmp w8, #7
+        if (ArmCondition.HI) goto B101;
+        // tst w9, w10
+        if (ArmCondition.EQ) goto B161;
+        if (x22 == 0) goto B106;
         // cmp w8, #1
         if (ArmCondition.LT) goto B101;
 
     B131:
         if (x21 == 0) goto B106;
-        if (w8 != 0) goto B12;
+        if (w9 != 0) goto B159;
         UnresolvedCall();
 
-    B12:
+    B159:
         TimeUtility.TimestampToDateString(/* … */);
         UnresolvedCall();
         // cmp w9, #4
@@ -76,20 +73,18 @@ class VirtualLiveInfoScheduleData
         UnresolvedCall();
         if (x0 == 0) goto B106;
         UnresolvedCall();
-        // cmp w24, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B131;
         goto B101;
 
-    B22:
-        if (w8 == 0) goto B25;
-        if (x21 != 0) goto B29;
-        goto B26;
-
-    B25:
+    B161:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B101;
+        if (w8 != 0) goto B23;
         UnresolvedCall();
-        if (x21 != 0) goto B29;
 
-    B26:
+    B23:
+        if (x21 != 0) goto B29;
         if (w9 != 0) goto B28;
         UnresolvedCall();
 

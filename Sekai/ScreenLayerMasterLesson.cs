@@ -967,15 +967,40 @@ class ScreenLayerMasterLesson
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
         ScreenLayerPracticeItemSelectBase.OnInitComponent(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
+
+    B6:
+        return;
+    }
+
+    protected override void SetDataFromBootArgs(ScreenLayer.BootArgBase bootArg)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B5;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B5;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B6;
+
+    B5:
+        return;
+
+    B6:
+        CallConstructor<ScreenLayerPracticeItemSelectBase.DataShip>(/* … */);
+        return;
     }
 
     private void ShowReleaseAnotherCutInDialog(int masterRankBefore, int masterRankAfter)

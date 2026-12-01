@@ -135,7 +135,7 @@ class StreamingLiveArchiveInfoDialog
     public void Setup(MasterStreamingLiveArchive masterStreamingLiveArchive)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -147,9 +147,9 @@ class StreamingLiveArchiveInfoDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<StreamingLiveArchiveInfoDialog.<>c__DisplayClass4_0>(/* … */);
         if (x22 == 0) goto B15;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

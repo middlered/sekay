@@ -13,7 +13,7 @@ class CardList.CellData
         if (x20 == 0) goto B5;
         if (x8 == 0) goto B5;
         UnresolvedCall();
-        CallConstructor<CardViewDataBase>(/* … */);
+        CallConstructor<CardThumbnailViewDataBase>(/* … */);
         UnresolvedCall();
         return Result();
 
@@ -31,7 +31,7 @@ class CardList.CellData
 
     public CellData(UserCard userCard)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B78;
+        if ((w8 & (1UL << 0)) != 0) goto B91;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -44,10 +44,10 @@ class CardList.CellData
         UnresolvedCall();
         UnresolvedCall();
 
-    B78:
+    B91:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        CallConstructor<CardViewDataBase>(/* … */);
+        CallConstructor<CardThumbnailViewDataBase>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B75;
         if (x9 == 0) goto B15;

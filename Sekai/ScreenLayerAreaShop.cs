@@ -83,12 +83,12 @@ class ScreenLayerAreaShop
         MasterDataManager.GetMasterShopItem(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B52;
-        if (w8 == 0) goto B50;
+        if (w8 == 0) goto B56;
         TimeUtility.IsWithinTime(/* … */);
         if (w0 == 0) goto B45;
         goto B16;
 
-    B50:
+    B56:
         UnresolvedCall();
         TimeUtility.IsWithinTime(/* … */);
         if (w0 == 0) goto B45;
@@ -115,6 +115,10 @@ class ScreenLayerAreaShop
         if (x9 == 0) goto B52;
         if (x0 == 0) goto B52;
         MasterDataManager.GetMasterAreaItemLevel(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B52;
+        if (x9 == 0) goto B52;
+        AreaItemUtility.GetMultiUnitEffectLevel(/* … */);
         UnresolvedCall();
         if (x0 != 0) goto B44;
 
@@ -177,19 +181,23 @@ class ScreenLayerAreaShop
 
     public void OnFinishPutAnimation()
     {
-        // Generated implementations: 2, 456 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 40 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B4:
+        if ((w8 & (1UL << 0)) == 0) goto B6;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         CP.SystemUtility.DelayCall(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.ScreenLayerAreaShop.ShowContent);
+
+    B6:
+        TailCall(Sekai.ScreenLayerAreaShop.ShowPurchaseResultDialog);
     }
 
     protected override void OnFinishStartAnimation()
@@ -350,8 +358,20 @@ class ScreenLayerAreaShop
     B2:
         if (x0 == 0) goto B12;
         UI.ListView.GetContentPosition(/* … */);
-        ScreenLayerAreaShop.CloseContent(/* … */);
         UnresolvedCall();
+        if (x8 == 0) goto B19;
+        if (x9 == 0) goto B12;
+        if (x9 == 0) goto B12;
+        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        goto B21;
+
+    B19:
+
+    B20:
+        ScreenLayerAreaShop.CloseContent(/* … */);
+
+    B21:
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>(/* … */);
@@ -364,11 +384,12 @@ class ScreenLayerAreaShop
         if (x8 == 0) goto B12;
         if (x8 == 0) goto B12;
         System.Int32.ToString(/* … */);
-        if (x20 == 0) goto B12;
+        if (x19 == 0) goto B12;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
-        TailCall(AdjustManager.TrackEvent);
+        AdjustManager.TrackEvent(/* … */);
+        return;
 
     B12:
         UnresolvedCall();
@@ -527,12 +548,64 @@ class ScreenLayerAreaShop
         UnresolvedCall();
     }
 
+    private void ShowPurchaseResultDialog()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        _ = ScreenManager.Instance;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x22 == 0) goto B12;
+        ScreenManager.ShowSubWindowDialog<object>(/* … */);
+        if (w8 == 0) goto B10;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B11;
+
+    B7:
+        if (x0 == 0) goto B12;
+        _ = AreaShopCell.ImageTexture;
+        if (x20 == 0) goto B12;
+        TailCall(Sekai.AreaShopResultSubWindowDialog.SetupAreaItem);
+
+    B10:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B7;
+
+    B11:
+        return;
+
+    B12:
+        UnresolvedCall();
+    }
+
     public Action<MasterAreaItem> get_OnStartAreaItemPutAnimation()
     {
         return Result();
     }
 
+    public Func<MasterAreaItem, bool> get_PlaysAreaItemPutAnimation()
+    {
+        return Result();
+    }
+
     public void set_OnStartAreaItemPutAnimation(Action<MasterAreaItem> value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_PlaysAreaItemPutAnimation(Func<MasterAreaItem, bool> value)
     {
         TailCall(Unresolved);
     }

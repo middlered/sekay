@@ -139,8 +139,8 @@ class SingleInputState
         CustomProfile.FrameViewController.Refresh(/* … */);
         if (x8 == 0) goto B19;
         if (x8 == 0) goto B19;
-        if (x8 == 0) goto B19;
-        return;
+        if (x0 == 0) goto B19;
+        TailCall(Sekai.CustomProfile.EditTargetUtilityButtonGroup.Refresh);
 
     B19:
         UnresolvedCall();

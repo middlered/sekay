@@ -34,7 +34,14 @@ class HomeToMyRoomActionState
         if (x0 == 0) goto B36;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
-        Mysekai.SiteEnvironmentManager.CrossFade(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B43;
+        UnresolvedCall();
+
+    B43:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         return;
 
@@ -56,7 +63,7 @@ class HomeToMyRoomActionState
         UnresolvedCall();
 
     B18:
-        goto B39;
+        goto B44;
 
     B19:
         if (x8 == 0) goto B32;
@@ -77,7 +84,7 @@ class HomeToMyRoomActionState
 
     B26:
 
-    B39:
+    B44:
         TailCall(CP.LogUtility.LogError);
 
     B28:
@@ -112,7 +119,7 @@ class HomeToMyRoomActionState
 
     private UniTask MoveMyRoom(ChangeSiteEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 4492 bytes, 321 blocks, 119 conditional branches.
+        // Async MoveNext: 4724 bytes, 321 blocks, 117 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: CP.SystemUtility.DelayCall x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
@@ -121,6 +128,7 @@ class HomeToMyRoomActionState
         // Async call: Sekai.Mysekai.HomeToMyRoomActionState.ChangeEnvironment x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x2
         // Async call: Sekai.Mysekai.MysekaiBGMManager.PlayBGMAsync x1
+        // Async call: Sekai.Mysekai.MysekaiSiteModel.get_SiteId x2
         // Async call: Sekai.Mysekai.MysekaiTransitioner.SafeFinish x1
         // Async call: Sekai.Mysekai.MysekaiTutorialManager.TryExecuteProcess x1
         // Async call: Sekai.Mysekai.MysekaiTutorialUtility.FileterNavigateIcon x1
@@ -129,8 +137,6 @@ class HomeToMyRoomActionState
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.Show x1
         // Async call: Sekai.Mysekai.PlayerAvatarView.ForceSetPosition x1
         // Async call: Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag x2
-        // Async call: Sekai.Mysekai.RoomController.CloseDoorAsync x1
-        // Async call: Sekai.Mysekai.RoomController.OpenDoorAsync x1
         // Async call: Sekai.Mysekai.Site.SiteManager.GetSite x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
         // Async call: Sekai.Mysekai.SiteEnvironmentUtility.GetSiteEnvironmentId x1
@@ -145,7 +151,7 @@ class HomeToMyRoomActionState
         // Async call: UnityEngine.Transform.get_forward x1
         // Async call: UnityEngine.Transform.get_position x1
         // Async call: UnityEngine.Transform.set_rotation x1
-        // Generated implementations: 4, 4636 bytes total.
+        // Generated implementations: 4, 4868 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

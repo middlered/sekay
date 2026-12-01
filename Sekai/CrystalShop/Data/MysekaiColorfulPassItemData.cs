@@ -5,14 +5,22 @@ class MysekaiColorfulPassItemData
 {
     public MysekaiColorfulPassItemData(UserMysekaiColorfulPass response)
     {
-        CallConstructor<CrystalShop.Data.ShopBaseItemData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
     }
 
     public override List<ShopBaseItemData.Setting> Create(UserShopItemResponse response)
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B121;
+        if ((w8 & (1UL << 0)) != 0) goto B145;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35,19 +43,31 @@ class MysekaiColorfulPassItemData
         UnresolvedCall();
         UnresolvedCall();
 
-    B121:
+    B145:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         if (x26 == 0) goto B45;
-        if (w8 == 0) goto B140;
-        if (x1 == 0) goto B7;
+        if (w8 == 0) goto B149;
+        if (x23 != 0) goto B152;
+        goto B7;
 
-    B124:
+    B149:
+        UnresolvedCall();
+        if (x23 != 0) goto B152;
+
+    B7:
+        if (w9 != 0) goto B151;
+        UnresolvedCall();
+
+    B151:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B152:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B32;
-
-    B11:
+        if (x22 == 0) goto B32;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B45;
         MasterDataManager.GetMasterBillingShopItem(/* … */);
@@ -55,72 +75,69 @@ class MysekaiColorfulPassItemData
         if (x0 == 0) goto B45;
         MasterDataManager.GetMasterBillingProduct(/* … */);
         UnresolvedCall();
-        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B155;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B155:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         CrystalShop.Data.ShopBaseItemData.CommonBillingSetting(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x23 == 0) goto B45;
+        if (x24 == 0) goto B45;
         if (x0 == 0) goto B45;
         MasterDataManager.GetMasterResourceBox(/* … */);
         if (x0 == 0) goto B19;
-        if (x23 != 0) goto B127;
+        if (x21 != 0) goto B157;
 
     B19:
         UnresolvedCall();
 
-    B127:
+    B157:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B45;
         UnresolvedCall();
-        if (x23 == 0) goto B45;
+        if (x21 == 0) goto B45;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B135;
+        if (ArmCondition.LT) goto B164;
 
-    B130:
+    B160:
         UnresolvedCall();
-        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting.PackDetailSetting>(/* … */);
-        if (x22 == 0) goto B45;
+        CallConstructor<System.Object>(/* … */);
+        if (x24 == 0) goto B45;
         UnresolvedCall();
         CallConstructor<UserResource>(/* … */);
-        if (x24 == 0) goto B45;
+        if (x26 == 0) goto B45;
         UnresolvedCall();
         Utility.ResourceBoxUtility.GetResourceName(/* … */);
         UnresolvedCall();
+        if (x0 == 0) goto B45;
+        UnresolvedCall();
+        // cmp w22, w8
+        if (ArmCondition.LT) goto B160;
+
+    B164:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B166;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B166:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
         if (x8 == 0) goto B45;
         if (x0 == 0) goto B45;
         UnresolvedCall();
-        // cmp w19, w8
-        if (ArmCondition.LT) goto B130;
-
-    B135:
-        UnresolvedCall();
-        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting.ExtensionSetting>(/* … */);
-        if (x23 == 0) goto B45;
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<CrystalShop.Data.ShopBaseItemData.Setting.BillingServerSetting>(/* … */);
-        if (x0 == 0) goto B45;
-        UnresolvedCall();
-        if (x1 == 0) goto B45;
-        if (x8 == 0) goto B45;
-        if (x0 == 0) goto B45;
-        UnresolvedCall();
-        goto B99;
-
-    B140:
-        UnresolvedCall();
-        if (x1 != 0) goto B124;
-
-    B7:
-        if (w9 != 0) goto B141;
-        UnresolvedCall();
-
-    B141:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 != 0) goto B11;
+        goto B171;
 
     B32:
         if (x8 == 0) goto B41;
@@ -136,15 +153,15 @@ class MysekaiColorfulPassItemData
         UnresolvedCall();
 
     B37:
-        if (w8 != 0) goto B143;
+        if (w8 != 0) goto B170;
         UnresolvedCall();
 
-    B143:
+    B170:
         CP.LogUtility.LogError(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
 
-    B99:
+    B171:
         return Result();
 
     B41:

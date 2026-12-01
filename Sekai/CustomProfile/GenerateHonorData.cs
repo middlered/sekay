@@ -9,7 +9,7 @@ class GenerateHonorData
         return Result();
     }
 
-    public GenerateHonorData(int id, int level, int missionProgress, bool fullSize)
+    public GenerateHonorData(int id, int level, int missionProgress, bool fullSize, int honorBackgroundId = 0, int honorWordId = 0)
     {
         CallConstructor<System.Object>(/* … */);
         return Result();

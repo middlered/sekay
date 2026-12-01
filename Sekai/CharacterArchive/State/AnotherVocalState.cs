@@ -357,13 +357,13 @@ class AnotherVocalState
 
     private UniTask DisposeAsync()
     {
-        // Async MoveNext: 924 bytes, 55 blocks, 21 conditional branches.
+        // Async MoveNext: 920 bytes, 54 blocks, 21 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.CharacterArchive.State.BaseCharacterArchivePageState.DisposeAsset x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
-        // Generated implementations: 2, 936 bytes total.
+        // Generated implementations: 2, 932 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -433,11 +433,11 @@ class AnotherVocalState
 
     private void OnSelectedItem(int pageIndex, int dataIndex)
     {
-        // Async MoveNext: 388 bytes, 24 blocks, 8 conditional branches.
+        // Async MoveNext: 404 bytes, 24 blocks, 8 conditional branches.
         // Async call: Sekai.CharacterArchive.State.AnotherVocalState.ShowAnotherVocalArchiveLockSubWindowDialog x1
         // Async call: Sekai.CharacterArchive.State.AnotherVocalState.ShowAnotherVocalArchiveWindowDialog x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 2, 400 bytes total.
+        // Generated implementations: 2, 416 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

@@ -11,8 +11,8 @@ class MysekaiSelectFrameView
     public void Dispose()
     {
         Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
-        if (x8 == 0) goto B2;
-        Extensions.TransformExtensions.DestroyAllChildren(/* … */);
+        if (x0 == 0) goto B2;
+        Mysekai.MysekaiPhotoShotAnimation.Dispose(/* … */);
         TailCall(Unresolved);
 
     B2:
@@ -241,34 +241,13 @@ class MysekaiSelectFrameView
 
     private void RefreshSelectedPhotoFrame()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
-
-    B2:
-        if (x22 == 0) goto B17;
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-        if (w8 == 0) goto B8;
-
-    B5:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B9;
-        goto B11;
-
-    B7:
-        UnresolvedCall();
-        if (w8 != 0) goto B5;
-
-    B8:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B11;
 
     B9:
         if (x0 == 0) goto B17;
-        UIPartsPhotoFramePreview.RefreshFrame(/* … */);
-
-    B11:
+        Mysekai.MysekaiPhotoShotAnimation.RefreshFrame(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
         MasterDataManager.GetMasterMysekaiPhotoFilm(/* … */);
@@ -294,8 +273,8 @@ class MysekaiSelectFrameView
     {
         // Async MoveNext: 1160 bytes, 66 blocks, 26 conditional branches.
         // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x2
+        // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
         // Async call: Sekai.Mysekai.MysekaiPhotoShotAnimation.SetupAsync x1
-        // Async call: Sekai.Mysekai.MysekaiSelectFrameView.InitToken x1
         // Async call: System.Action..ctor x2
         // Generated implementations: 2, 1172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;

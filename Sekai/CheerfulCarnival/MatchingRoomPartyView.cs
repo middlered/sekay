@@ -174,8 +174,12 @@ class MatchingRoomPartyView
         if (ArmCondition.LO) goto B11;
         // cmp x9, x8
         if (ArmCondition.NE) goto B11;
-        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.Hide(/* … */);
-        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.DeleteMasterCache(/* … */);
+        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.SetActive(/* … */);
+        if (x0 == 0) goto B11;
+        UnityEngine.GameObject.SetActive(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         // cmp w21, w8
         if (ArmCondition.LT) goto B5;
 
@@ -528,31 +532,34 @@ class MatchingRoomPartyView
 
     public void ShowLiveBonus()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
 
-    B21:
-        if (x19 == 0) goto B12;
+    B27:
+        if (x20 == 0) goto B12;
         // cmp w8, #1
         if (ArmCondition.LT) goto B13;
-        goto B24;
+        goto B30;
 
-    B22:
-        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.Show(/* … */);
+    B28:
+        UnityEngine.GameObject.SetActive(/* … */);
+        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.UpdateView(/* … */);
 
-    B23:
-        // cmp w20, w8
+    B29:
+        // cmp w21, w8
         if (ArmCondition.GE) goto B13;
 
-    B24:
-        if (x23 == 0) goto B12;
+    B30:
+        if (x19 == 0) goto B12;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B23;
-        if (x0 == 0) goto B12;
+        if ((w0 & (1UL << 0)) != 0) goto B29;
+        if (x19 == 0) goto B12;
         // cmp w11, w10
         if (ArmCondition.LO) goto B12;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.NE) goto B12;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 != 0) goto B28;
 
     B12:
         UnresolvedCall();
@@ -563,42 +570,45 @@ class MatchingRoomPartyView
 
     public void ShowLiveBonus(Dictionary<string, Player> players)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B16;
+    B39:
+        if (x21 == 0) goto B16;
         // cmp w8, #1
         if (x19 == 0) goto B17;
         if (ArmCondition.LT) goto B22;
-        goto B34;
+        goto B2;
 
-    B33:
-        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.Show(/* … */);
+    B41:
+        UnityEngine.GameObject.SetActive(/* … */);
+        CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.UpdateView(/* … */);
 
-    B26:
-        // cmp w22, w8
+    B42:
+        // cmp w23, w8
         if (ArmCondition.GE) goto B22;
 
-    B34:
-        if (x28 == 0) goto B16;
+    B2:
+        if (x20 == 0) goto B16;
         System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B26;
+        if ((w0 & (1UL << 0)) != 0) goto B42;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B26;
+        if ((w0 & (1UL << 0)) == 0) goto B42;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B16;
+        if (x20 == 0) goto B16;
         // cmp w11, w10
         if (ArmCondition.LO) goto B16;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B33;
+        if (ArmCondition.NE) goto B16;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 != 0) goto B41;
 
     B16:
         UnresolvedCall();
@@ -628,7 +638,7 @@ class MatchingRoomPartyView
         if (ArmCondition.LT) goto B13;
         goto B7;
 
-    B15:
+    B16:
         CheerfulCarnival.MatchingPlayerCellLiveBoostOverlay.ShowPresentButton(/* … */);
 
     B6:
@@ -643,7 +653,7 @@ class MatchingRoomPartyView
         // cmp w11, w10
         if (ArmCondition.LO) goto B12;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.EQ) goto B16;
 
     B12:
         UnresolvedCall();

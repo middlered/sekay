@@ -46,7 +46,7 @@ class BondsUtility
     public static MasterBondsHonorWord[] FindMasterBondsHonorWords(int bondsGroupId)
     {
         // Generated implementations: 3, 460 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -61,9 +61,9 @@ class BondsUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BondsUtility.<>c__DisplayClass5_0>(/* … */);
         if (x20 == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
@@ -179,7 +179,7 @@ class BondsUtility
     public static MasterBondsHonor[] FindMasterBondsHonors(int bondsGroupId)
     {
         // Generated implementations: 2, 436 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -191,9 +191,9 @@ class BondsUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BondsUtility.<>c__DisplayClass4_0>(/* … */);
         if (x20 == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;
@@ -721,7 +721,7 @@ class BondsUtility
 
     public static List<MasterBondsReward> GetMasterBondRewards(int masterBondGroupId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -730,9 +730,9 @@ class BondsUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BondsUtility.<>c__DisplayClass17_0>(/* … */);
         if (x20 == 0) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
@@ -750,7 +750,7 @@ class BondsUtility
 
     public static List<MasterBondsReward> GetMasterBondRewards(int masterBondGroupId, int rank)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -759,9 +759,9 @@ class BondsUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BondsUtility.<>c__DisplayClass16_0>(/* … */);
         if (x21 == 0) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B6;
@@ -808,7 +808,7 @@ class BondsUtility
     public static MasterBondsHonor[] GetMasterHonors(int bondGroupId)
     {
         // Generated implementations: 2, 436 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -820,9 +820,9 @@ class BondsUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<BondsUtility.<>c__DisplayClass7_0>(/* … */);
         if (x20 == 0) goto B11;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B11;

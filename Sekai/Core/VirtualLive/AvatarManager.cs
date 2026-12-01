@@ -431,7 +431,7 @@ class AvatarManager
     public void OnItemAction(int itemId, VirtualLiveCurrencyType currencyType)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B76;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -449,7 +449,7 @@ class AvatarManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B76:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -513,33 +513,41 @@ class AvatarManager
         if (w23 == 0) goto B64;
 
     B29:
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B77;
         UnresolvedCall();
 
-    B31:
+    B77:
         VirtualLiveUtility.GetVirtualItemQuantity(/* … */);
+        if (x0 == 0) goto B65;
+        Core.VirtualLive.VirtualLiveController.TryGetConsumedResourceType(/* … */);
+        if (w0 == 0) goto B64;
         // cmp w22, #2
-        if (ArmCondition.EQ) goto B40;
-        if (x9 == 0) goto B65;
-        if (w22 == 0) goto B36;
+        if (ArmCondition.EQ) goto B82;
         if (x8 == 0) goto B65;
-        goto B40;
+        Core.VirtualLive.AvatarManager.UseCurrencyCache(/* … */);
 
-    B36:
+    B82:
+        UnresolvedCall();
+        CallConstructor<UsedVirtualItemOrCheerMessage>(/* … */);
+        System.Enum.ToString(/* … */);
+        if (x23 == 0) goto B65;
+        UnresolvedCall();
         if (x8 == 0) goto B65;
-        if (ArmCondition.GE) goto B39;
-        goto B40;
+        // cmp w22, #3
+        if (ArmCondition.NE) goto B39;
+        if (x8 == 0) goto B65;
+        if (x22 == 0) goto B65;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
+        UnresolvedCall();
+
+    B88:
+        if (x8 == 0) goto B90;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        goto B90;
 
     B39:
 
-    B40:
-        UnresolvedCall();
-        CallConstructor<UsedVirtualItemOrCheerMessage>(/* … */);
-        Extensions.VirtualLiveCurrencyTypeExtensions.ToResourceType(/* … */);
-        System.Enum.ToString(/* … */);
-        if (x24 == 0) goto B65;
-        UnresolvedCall();
-        if (x8 == 0) goto B65;
+    B90:
         if (x8 == 0) goto B65;
         if (x8 == 0) goto B65;
         if (x8 == 0) goto B65;
@@ -591,22 +599,25 @@ class AvatarManager
 
     public void OnMessageAction(int quantity, string message, bool isAnonymous, VirtualLiveCurrencyType currencyType)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w22 & (1UL << 0)) == 0) goto B4;
-        goto B8;
+    B34:
+        if (x0 == 0) goto B29;
+        Core.VirtualLive.VirtualLiveController.TryGetConsumedResourceType(/* … */);
+        if (w0 == 0) goto B28;
+        if ((w22 & (1UL << 0)) == 0) goto B37;
+        goto B38;
 
-    B4:
+    B37:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
         if (x8 == 0) goto B29;
         if (x8 == 0) goto B29;
 
-    B8:
+    B38:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
         if (x8 == 0) goto B29;
@@ -620,7 +631,7 @@ class AvatarManager
 
     B14:
         CallIndirect(x9);
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B39;
         if (x9 == 0) goto B31;
 
     B17:
@@ -637,15 +648,8 @@ class AvatarManager
     B32:
         CallIndirect(x9);
 
-    B22:
-        if (w20 == 0) goto B25;
-        if (x8 == 0) goto B29;
-        return;
-
-    B25:
-        if (x8 == 0) goto B29;
-        if (ArmCondition.GE) goto B28;
-        return;
+    B39:
+        Core.VirtualLive.AvatarManager.UseCurrencyCache(/* … */);
 
     B28:
         return;
@@ -1522,21 +1526,50 @@ class AvatarManager
         TailCall(Sekai.Core.VirtualLive.AvatarManager.UpdateVirtualLiveAisac);
     }
 
-    private void UseCurrencyCache(bool isJewel, int costJewel, int costVirtualCoin)
+    private void UseCurrencyCache(VirtualLiveCurrencyType currencyType, int costJewel, int costVirtualCoin)
     {
-        if (w1 == 0) goto B4;
+        // cmp w1, #1
+        if (ArmCondition.GT) goto B14;
+        if (w1 == 0) goto B19;
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B22;
         if (x8 == 0) goto B7;
-        if (ArmCondition.GE) goto B6;
+
+    B13:
         return;
 
-    B4:
+    B14:
+        // cmp w1, #2
+        if (ArmCondition.EQ) goto B13;
+        // cmp w1, #3
+        if (ArmCondition.NE) goto B22;
+        if (x8 == 0) goto B7;
         if (x8 == 0) goto B7;
         return;
 
-    B6:
+    B19:
+        if (x8 == 0) goto B7;
+        if (ArmCondition.GE) goto B21;
+        return;
+
+    B21:
         return;
 
     B7:
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
     }
 

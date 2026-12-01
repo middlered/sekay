@@ -142,33 +142,25 @@ class NGWordChecker
 
     public static void ShowNGWordSubWindow(Action onClickOk)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
-        if (w8 == 0) goto B11;
+    B13:
+        if (w8 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
         WordingManager.Get(/* … */);
-        if (w8 == 0) goto B12;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
 
     B6:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
-
-    B7:
         TailCall(Sekai.ScreenManager.ShowSubWindowDialog<object>);
-
-    B11:
-        UnresolvedCall();
-        WordingManager.Get(/* … */);
-        if (w8 != 0) goto B6;
-
-    B12:
-        UnresolvedCall();
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B7;
 
     B8:
         UnresolvedCall();

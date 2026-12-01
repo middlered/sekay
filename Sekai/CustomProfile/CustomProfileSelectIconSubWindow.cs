@@ -26,7 +26,7 @@ class CustomProfileSelectIconSubWindow
 
     private List<CustomProfileSelectIconSubWindow.IconCellData> BuildCellDataList(CustomProfileSelectIconSubWindow.IconViewPage page)
     {
-        // Generated implementations: 4, 488 bytes total.
+        // Generated implementations: 4, 480 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

@@ -5,21 +5,19 @@ class FenceEditState
 {
     public FenceEditState(SiteLayoutEditor controller)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<Mysekai.FenceEditView>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<Mysekai.FenceEditModel>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        CallIndirect(x9);
+        CallConstructor<Mysekai.LayoutEditorStateBase>(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.FenceEditStateMachine>(/* … */);
         TailCall(Unresolved);
@@ -1306,9 +1304,7 @@ class FenceEditState
         Mysekai.FenceEditModel.ClearPlanningData(/* … */);
         if (x0 == 0) goto B5;
         Mysekai.FenceEditView.ClearPlannedFixtureList(/* … */);
-        if (x1 == 0) goto B5;
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetFocus);
+        TailCall(Sekai.Mysekai.LayoutEditorStateBase.SetFocus);
 
     B5:
         UnresolvedCall();
@@ -1422,7 +1418,6 @@ class FenceEditState
         // Async MoveNext: 2268 bytes, 176 blocks, 67 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FenceEditModel.SetTargetData x1
-        // Async call: Sekai.Mysekai.FenceTargetData..ctor x1
         // Async call: Sekai.Mysekai.FixtureSelectorEventData.get_FixtureId x3
         // Async call: Sekai.Mysekai.LayoutEditorStateBase.UnSelectFixture x1
         // Async call: Sekai.Mysekai.TutorialGuideController.IsTutorialNavigation x1
@@ -1431,6 +1426,7 @@ class FenceEditState
         // Async call: Sekai.Mysekai.TutorialGuideController.SetupGuild x1
         // Async call: Sekai.Mysekai.TutorialGuideController.ShowTutorialGuideFixture x1
         // Async call: Sekai.Mysekai.TutorialGuideController.UpdateGuideStatus x1
+        // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.Transform.get_position x2
         // Generated implementations: 2, 2280 bytes total.
@@ -1740,7 +1736,7 @@ class FenceEditState
         if (x0 == 0) goto B17;
         Mysekai.FixtureController.RotationSquareToRight(/* … */);
         Mysekai.FenceEditState.<OnPushRotationButton>g__IsRotationEnd|45_0(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B18;
 
     B11:
         if (x0 == 0) goto B17;
@@ -1748,10 +1744,9 @@ class FenceEditState
         Mysekai.FenceEditState.<OnPushRotationButton>g__IsRotationEnd|45_0(/* … */);
         if (w0 == 0) goto B11;
 
-    B13:
-        if (x1 == 0) goto B17;
-        if (x0 == 0) goto B17;
-        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
+    B18:
+        if (x8 == 0) goto B17;
+        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
         Mysekai.FenceEditState.UpdateConnectPreview(/* … */);
 
     B16:
@@ -2098,7 +2093,7 @@ class FenceEditState
 
     public override void RemoveFixture()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B121;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2107,7 +2102,7 @@ class FenceEditState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B121:
         Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
         if (x0 == 0) goto B88;
         _ = Mysekai.FenceEditModel.PlanningDataList;
@@ -2217,9 +2212,8 @@ class FenceEditState
         if (x20 != 0) goto B89;
         // cmp w8, #8
         if (ArmCondition.NE) goto B74;
-        if (x1 == 0) goto B88;
-        if (x0 == 0) goto B88;
-        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
+        if (x8 == 0) goto B88;
+        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
         if (x0 == 0) goto B88;
         Mysekai.FenceEditModel.ClearPlanningData(/* … */);
         if (x0 == 0) goto B88;
@@ -2231,10 +2225,10 @@ class FenceEditState
         if (x8 == 0) goto B88;
         if (x0 == 0) goto B88;
         _ = Mysekai.MysekaiSiteModel.SiteId;
-        if (w9 != 0) goto B119;
+        if (w9 != 0) goto B124;
         UnresolvedCall();
 
-    B119:
+    B124:
         Mysekai.SiteLayoutUtility.UpdateConnectFence(/* … */);
         Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
         Mysekai.FenceEditState.HideActionSelector(/* … */);
@@ -2352,16 +2346,15 @@ class FenceEditState
 
     public override void RemoveFixtureAll()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
         Mysekai.FenceEditState.RemoveFixtureList(/* … */);
-        if (x1 == 0) goto B17;
-        if (x0 == 0) goto B17;
-        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
+        if (x8 == 0) goto B17;
+        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
         Mysekai.FenceEditState.HideActionSelector(/* … */);
         Mysekai.LayoutEditorStateBase.RegisterLayoutCheckCallback(/* … */);
         if (x8 == 0) goto B17;
@@ -2777,9 +2770,8 @@ class FenceEditState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
         Mysekai.EventDispatcher.Publish(/* … */);
-        if (x1 == 0) goto B12;
-        if (x0 == 0) goto B12;
-        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
+        if (x8 == 0) goto B12;
+        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
         TailCall(Sekai.Mysekai.FixtureController.PlayScaleAnimation);
 
     B11:
@@ -3222,7 +3214,7 @@ class FenceEditState
         _ = Mysekai.FixtureController.FixtureId;
         _ = Mysekai.FixtureController.UId;
         _ = Mysekai.FixtureController.LayoutData;
-        if (x19 == 0) goto B4;
+        if (x20 == 0) goto B4;
         Mysekai.MysekaiSiteModel.AddJointData(/* … */);
         TailCall(Sekai.Mysekai.LayoutEditorStateBase.RegisterLayoutCheckCallback);
 

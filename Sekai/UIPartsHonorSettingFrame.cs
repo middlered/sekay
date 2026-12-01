@@ -199,22 +199,31 @@ class UIPartsHonorSettingFrame
 
     private void set_IsLock(bool value)
     {
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
         if (x0 == 0) goto B8;
         UnityEngine.GameObject.SetActive(/* … */);
         if (w21 == 0) goto B4;
         PaletteUtility.GetColor(/* … */);
         if (x20 == 0) goto B8;
         CallIndirect(x9);
-        goto B6;
+        if (w8 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        if (x19 == 0) goto B8;
+        goto B7;
 
     B4:
         PaletteUtility.GetColor(/* … */);
         if (x20 == 0) goto B8;
         CallIndirect(x9);
-
-    B6:
         PaletteUtility.GetColor(/* … */);
         if (x19 == 0) goto B8;
+
+    B7:
         TailJumpIndirect(x2);
 
     B8:

@@ -23,13 +23,13 @@ class StoryFavoriteContentView
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         _ = ScreenManager.Instance;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<StoryFavorite.ScreenLayerAddStoryFavorite.BootData>(/* … */);
         if (x19 == 0) goto B9;
         if (x21 == 0) goto B9;
         UnresolvedCall();
@@ -231,7 +231,7 @@ class StoryFavoriteContentView
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<StoryFavorite.FriendStoryFavoriteComment>(/* … */);
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         if (x22 == 0) goto B26;
         if (x23 == 0) goto B26;

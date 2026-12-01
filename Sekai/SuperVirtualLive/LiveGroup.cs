@@ -19,7 +19,6 @@ class LiveGroup
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -50,7 +49,6 @@ class LiveGroup
     protected override void CreateReentryMatchingCondition(int scheduleId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

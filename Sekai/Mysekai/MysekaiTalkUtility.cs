@@ -16,6 +16,28 @@ class MysekaiTalkUtility
         TailCall(Unresolved);
     }
 
+    private static bool ApproachesActionPointByTalkId(int talkId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B8;
+        MasterDataManager.GetMasterMysekaiCharacterTalkPreActionByTalkId(/* … */);
+        if (x0 == 0) goto B6;
+        if (w8 == 0) goto B7;
+
+    B6:
+        return Result();
+
+    B7:
+        TailCall(Sekai.ApiData.MasterMysekaiCharacterTalkPreAction.get_IsWaitWithCommunication);
+
+    B8:
+        UnresolvedCall();
+    }
+
     private static void CacheCharacterAndFixture(ITalkCharacter character, int talkId)
     {
         // Generated implementations: 1, 32 bytes total.
@@ -180,88 +202,11 @@ class MysekaiTalkUtility
         TailCall(Sekai.Mysekai.MysekaiTalkUtility.IsAvailableFixtureCasePutStatus);
     }
 
-    private static bool CanPlayMultiCharacterFixtureActionStatus(NPCAvatarPresenter npc)
-    {
-        if (x0 == 0) goto B25;
-        _ = Mysekai.NPCAvatarPresenter.TalkData;
-        if (x0 == 0) goto B4;
-        // cmp w8, #3
-        if (ArmCondition.NE) goto B4;
-        return Result();
-
-    B4:
-        _ = Mysekai.NPCAvatarPresenter.CurrentObjectiveType;
-        // cmp w0, #7
-        if (ArmCondition.NE) goto B6;
-        return Result();
-
-    B6:
-        _ = Mysekai.NPCAvatarPresenter.CurrentObjectiveType;
-        // cmp w0, #0x12
-        if (ArmCondition.NE) goto B8;
-        return Result();
-
-    B8:
-        _ = Mysekai.NPCAvatarPresenter.CurrentObjectiveType;
-        // cmp w0, #6
-        if (ArmCondition.NE) goto B10;
-        return Result();
-
-    B10:
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #0x10
-        if (ArmCondition.NE) goto B12;
-        return Result();
-
-    B12:
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #0x11
-        if (ArmCondition.NE) goto B14;
-        return Result();
-
-    B14:
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #0x12
-        if (ArmCondition.NE) goto B16;
-        return Result();
-
-    B16:
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #0x13
-        if (ArmCondition.NE) goto B18;
-        return Result();
-
-    B18:
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #4
-        if (ArmCondition.NE) goto B20;
-        return Result();
-
-    B20:
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #0xb
-        if (ArmCondition.NE) goto B22;
-        return Result();
-
-    B22:
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #0xc
-        if (ArmCondition.NE) goto B24;
-        return Result();
-
-    B24:
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #0xe
-        return Result();
-
-    B25:
-        UnresolvedCall();
-    }
-
     public static bool CanPlayableFixtureCondition(ITalkCharacter character, MysekaiTalkData talkData)
     {
         // Generated implementations: 1, 32 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -280,49 +225,114 @@ class MysekaiTalkUtility
         _ = Mysekai.MysekaiTalkData.MasterMysekaiCharacterTalk;
         if (x0 == 0) goto B78;
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiCharacterTalkConditions(/* … */);
-        if (w8 == 0) goto B7;
-        if (x22 != 0) goto B11;
-        goto B8;
+        if (w9 == 0) goto B98;
+        if (x21 != 0) goto B102;
+        goto B99;
 
-    B7:
+    B98:
         UnresolvedCall();
-        if (x22 != 0) goto B11;
+        if (x21 != 0) goto B102;
 
-    B8:
-        if (w9 != 0) goto B10;
+    B99:
+        if (w10 != 0) goto B101;
         UnresolvedCall();
 
-    B10:
+    B101:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B11:
+    B102:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x23 == 0) goto B30;
         _ = Mysekai.MysekaiTalkData.MasterMysekaiCharacterTalk;
+        if (x24 == 0) goto B129;
         if (x0 == 0) goto B78;
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiGameCharacterUnitGroup(/* … */);
         if (x0 == 0) goto B78;
         _ = ApiData.MasterMysekaiGameCharacterUnitGroup.None0GameCharacterUnitIds;
         if (x0 == 0) goto B78;
         // cmp w8, #1
+        if (x20 == 0) goto B133;
         if (ArmCondition.LT) goto B23;
+        goto B110;
 
-    B17:
+    B107:
+        UnresolvedCall();
+
+    B108:
+        CallIndirect(x8);
+        Mysekai.NPCTalkReservationUtility.CanReserve(/* … */);
+        if (w0 == 0) goto B134;
+
+    B109:
+        // cmp x25, x8
+        if (ArmCondition.GE) goto B23;
+
+    B110:
+        if (x9 == 0) goto B114;
+
+    B112:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B116;
+        if (ArmCondition.NE) goto B112;
+
+    B114:
+        UnresolvedCall();
+        CallIndirect(x8);
+        // cmp w23, w0
+        if (ArmCondition.EQ) goto B109;
+        goto B117;
+
+    B116:
+        CallIndirect(x8);
+        // cmp w23, w0
+        if (ArmCondition.EQ) goto B109;
+
+    B117:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B78;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B31;
-        if (w8 != 0) goto B21;
+        if ((w0 & (1UL << 0)) != 0) goto B134;
+        if (w8 == 0) goto B122;
+        if ((w8 & (1UL << 0)) == 0) goto B123;
+
+    B120:
+        if (x9 != 0) goto B124;
+        goto B107;
+
+    B122:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B120;
+
+    B123:
+        UnresolvedCall();
+        if (x9 == 0) goto B107;
+
+    B124:
+
+    B125:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B128;
+        if (ArmCondition.NE) goto B125;
+        goto B107;
+
+    B128:
+        goto B108;
+
+    B129:
+        if (x0 == 0) goto B78;
+        _ = ApiData.MasterMysekaiCharacterTalk.IsCommonSomeCharacterTalk;
+        if (w0 == 0) goto B31;
+        if (w8 != 0) goto B132;
         UnresolvedCall();
 
-    B21:
-        Mysekai.MysekaiTalkUtility.CanPlayMultiCharacterFixtureActionStatus(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B31;
-        // cmp x24, x8
-        if (ArmCondition.LT) goto B17;
+    B132:
+        Mysekai.MysekaiTalkUtility.CanReserveAllCommonSomeCharacterTalkMembers(/* … */);
+        goto B74;
+
+    B133:
+        if (ArmCondition.GE) goto B78;
 
     B23:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -341,9 +351,6 @@ class MysekaiTalkUtility
         CallIndirect(x9);
         if (x0 != 0) goto B34;
         goto B75;
-
-    B30:
-        goto B74;
 
     B31:
         goto B74;
@@ -435,6 +442,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         goto B72;
 
+    B134:
+        goto B74;
+
     B71:
 
     B72:
@@ -479,6 +489,148 @@ class MysekaiTalkUtility
     B90:
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private static bool CanReachActionableFixture(NPCAvatarPresenter characterPresenter, FixtureController fixture, bool approachesActionPoint)
+    {
+        if (x0 == 0) goto B3;
+        if ((w2 & (1UL << 0)) == 0) goto B4;
+        TailCall(Sekai.Mysekai.NPCAvatarPresenter.CanReachFixtureActionPoint);
+
+    B3:
+        return Result();
+
+    B4:
+        TailCall(Sekai.Mysekai.NPCAvatarPresenter.CanReachNearFixture);
+    }
+
+    private static bool CanRecruitOrReserveTalkMember(ITalkCharacter character, NPCAvatarPresenter npc)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B10;
+        if (x9 == 0) goto B7;
+
+    B5:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.NE) goto B5;
+
+    B7:
+        UnresolvedCall();
+        goto B9;
+
+    B8:
+
+    B9:
+        CallIndirect(x8);
+        TailCall(Sekai.Mysekai.NPCTalkReservationUtility.CanReserve);
+
+    B10:
+        UnresolvedCall();
+    }
+
+    private static bool CanReserveAllCommonSomeCharacterTalkMembers(ITalkCharacter character, MysekaiTalkData talkData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B36;
+        _ = Mysekai.MysekaiTalkData.MasterMysekaiCharacterTalk;
+        if (x0 == 0) goto B36;
+        ApiData.MasterMysekaiCharacterTalk.GetMysekaiGameCharacterUnitGroup(/* … */);
+        if (x0 == 0) goto B36;
+        _ = ApiData.MasterMysekaiGameCharacterUnitGroup.None0GameCharacterUnitIds;
+        if (x0 == 0) goto B36;
+        if (x19 == 0) goto B32;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B35;
+        goto B12;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        CallIndirect(x8);
+        Mysekai.NPCTalkReservationUtility.CanReserve(/* … */);
+        if (w0 == 0) goto B34;
+
+    B11:
+        // cmp x24, x8
+        if (ArmCondition.GE) goto B33;
+
+    B12:
+        if (x9 == 0) goto B16;
+
+    B14:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.NE) goto B14;
+
+    B16:
+        UnresolvedCall();
+        CallIndirect(x8);
+        // cmp w23, w0
+        if (ArmCondition.EQ) goto B11;
+        goto B19;
+
+    B18:
+        CallIndirect(x8);
+        // cmp w23, w0
+        if (ArmCondition.EQ) goto B11;
+
+    B19:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B36;
+        Mysekai.AvatarDataStore.FindNPC(/* … */);
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B34;
+        if (w8 == 0) goto B25;
+        if ((w8 & (1UL << 0)) == 0) goto B26;
+
+    B23:
+        if (x9 != 0) goto B27;
+        goto B9;
+
+    B25:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B23;
+
+    B26:
+        UnresolvedCall();
+        if (x9 == 0) goto B9;
+
+    B27:
+
+    B28:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.NE) goto B28;
+        goto B9;
+
+    B31:
+        goto B10;
+
+    B32:
+        // cmp w8, #1
+        if (ArmCondition.GE) goto B36;
+
+    B33:
+        goto B35;
+
+    B34:
+
+    B35:
+        return Result();
+
+    B36:
         UnresolvedCall();
     }
 
@@ -636,17 +788,20 @@ class MysekaiTalkUtility
 
     public static IEnumerable<FixtureNpcActionLocateData> CreateFixtureNpcActionLocateDataFprWhileDoingTalk(MasterMysekaiCharacterTalk masterTalk, FixtureController targetFixture, ITalkCharacter character)
     {
-        // Generated implementations: 8, 1064 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 1068 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        _ = System.Environment.CurrentManagedThreadId;
+        CallConstructor<Mysekai.MysekaiTalkUtility.<CreateFixtureNpcActionLocateDataFprWhileDoingTalk>d__54>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public static List<FixtureNpcActionLocateData> CreateFixtureNpcActionLocateDataList(FixtureController targetFixture, int unitGroupId, MasterMysekaiCharacterTalkFixtureTimeline masterTimeline)
@@ -905,8 +1060,8 @@ class MysekaiTalkUtility
 
     public static int DebugLotteryTalkId(ITalkCharacter character, int fixtureId)
     {
-        // Generated implementations: 5, 708 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 568 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -918,9 +1073,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass7_0>(/* … */);
         if (x19 == 0) goto B8;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1285,10 +1440,10 @@ class MysekaiTalkUtility
         if (x21 != 0) goto B20;
 
     B17:
-        if (w9 != 0) goto B19;
+        if (w9 != 0) goto B50;
         UnresolvedCall();
 
-    B19:
+    B50:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1360,8 +1515,8 @@ class MysekaiTalkUtility
 
     private static List<int> GetFixtureActionTalkId(ITalkCharacter character, IEnumerable<MysekaiTalkData> talkData)
     {
-        // Generated implementations: 8, 1376 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 8, 1140 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1383,9 +1538,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass65_0>(/* … */);
         if (x19 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
@@ -1452,15 +1607,18 @@ class MysekaiTalkUtility
     public static IEnumerable<MasterMysekaiFixture> GetFixtureTimelineIds(int[] talkIds)
     {
         // Generated implementations: 11, 2312 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        _ = System.Environment.CurrentManagedThreadId;
+        CallConstructor<Mysekai.MysekaiTalkUtility.<GetFixtureTimelineIds>d__46>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private static ValueTuple<bool, int> GetPrevTalkId(ITalkCharacter character)
@@ -1512,7 +1670,9 @@ class MysekaiTalkUtility
 
     private static FixtureController GetRandomCharacterTalkFixture(int talkId, ITalkCharacter character, MasterMysekaiCharacterTalkCondition condition)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1525,36 +1685,89 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B82:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x22 == 0) goto B58;
-        if (x0 == 0) goto B58;
+        if (x23 == 0) goto B56;
+        if (x0 == 0) goto B56;
         Mysekai.FixtureManager.GetFixtures(/* … */);
-        if (x0 == 0) goto B58;
-        if (x9 == 0) goto B75;
+        if (w8 == 0) goto B87;
+        if ((w8 & (1UL << 0)) == 0) goto B88;
+
+    B85:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B89;
+        goto B56;
+
+    B87:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B85;
+
+    B88:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B56;
+
+    B89:
+        MasterDataManager.GetMasterMysekaiCharacterTalkPreActionByTalkId(/* … */);
+        if (x0 == 0) goto B93;
+        if (w8 == 0) goto B95;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x20 != 0) goto B96;
+        goto B56;
+
+    B93:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x20 != 0) goto B96;
+        goto B56;
+
+    B95:
+        _ = ApiData.MasterMysekaiCharacterTalkPreAction.IsWaitWithCommunication;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x20 == 0) goto B56;
+
+    B96:
+        if (x9 == 0) goto B97;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B77;
+        if (ArmCondition.EQ) goto B98;
         if (ArmCondition.NE) goto B7;
 
-    B75:
+    B97:
         UnresolvedCall();
-        CallIndirect(x9);
-        if (x0 != 0) goto B12;
-        goto B54;
+        CallIndirect(x8);
+        if (x24 != 0) goto B99;
+        goto B56;
 
-    B77:
-        CallIndirect(x9);
+    B98:
+        CallIndirect(x8);
+        if (x24 == 0) goto B56;
+
+    B99:
+        Mysekai.AvatarDataStore.FindNPC(/* … */);
+        if (x25 == 0) goto B56;
+        if (x9 == 0) goto B104;
+
+    B102:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B105;
+        if (ArmCondition.NE) goto B102;
+
+    B104:
+        UnresolvedCall();
+        goto B106;
+
+    B105:
+
+    B106:
+        CallIndirect(x8);
         if (x0 == 0) goto B54;
-
-    B12:
         goto B14;
 
-    B13:
-        if (x23 == 0) goto B54;
+    B108:
+        if (x25 == 0) goto B54;
 
     B14:
         if (x9 == 0) goto B18;
@@ -1573,7 +1786,7 @@ class MysekaiTalkUtility
     B20:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B43;
-        if (x23 == 0) goto B55;
+        if (x25 == 0) goto B55;
         if (x9 == 0) goto B26;
 
     B24:
@@ -1594,7 +1807,7 @@ class MysekaiTalkUtility
 
     B30:
         Mysekai.MysekaiTalkUtility.CanUseFixtureCaseActionPoints(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B108;
         if (w8 != 0) goto B33;
         UnresolvedCall();
 
@@ -1608,16 +1821,30 @@ class MysekaiTalkUtility
 
     B37:
         Mysekai.MysekaiTalkUtility.IsAvailableFixtureCaseCharacter(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B108;
         if (w8 != 0) goto B40;
         UnresolvedCall();
 
     B40:
         Mysekai.MysekaiTalkUtility.IsAvailableFixtureCasePutStatus(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
-        if (x19 == 0) goto B56;
+        if ((w0 & (1UL << 0)) == 0) goto B108;
+        if (w8 != 0) goto B112;
+        UnresolvedCall();
+
+    B112:
+        if (x24 == 0) goto B108;
+        if ((w8 & (1UL << 0)) == 0) goto B115;
+        Mysekai.NPCAvatarPresenter.CanReachFixtureActionPoint(/* … */);
+        goto B116;
+
+    B115:
+        Mysekai.NPCAvatarPresenter.CanReachNearFixture(/* … */);
+
+    B116:
+        if ((w0 & (1UL << 0)) == 0) goto B108;
+        if (x19 == 0) goto B121;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
-        goto B13;
+        goto B108;
 
     B43:
         if (x21 == 0) goto B51;
@@ -1640,10 +1867,15 @@ class MysekaiTalkUtility
         CallIndirect(x8);
 
     B51:
-        if (x20 != 0) goto B59;
+        if (x20 != 0) goto B122;
         System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B60;
+        if ((w0 & (1UL << 0)) == 0) goto B119;
         Extensions.CollectionExtensions.RandomPick<__Il2CppFullySharedGenericType>(/* … */);
+        goto B120;
+
+    B119:
+
+    B120:
         return Result();
 
     B54:
@@ -1657,21 +1889,15 @@ class MysekaiTalkUtility
     B56:
         UnresolvedCall();
 
+    B121:
+        UnresolvedCall();
+
     B57:
 
-    B58:
+    B122:
         UnresolvedCall();
-
-    B59:
-        UnresolvedCall();
-
-    B60:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Exception>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        goto B78;
+        goto B78;
         goto B78;
         goto B78;
         goto B78;
@@ -1737,10 +1963,10 @@ class MysekaiTalkUtility
         if (x22 != 0) goto B16;
 
     B13:
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B30;
         UnresolvedCall();
 
-    B15:
+    B30:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -1797,6 +2023,8 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1810,7 +2038,7 @@ class MysekaiTalkUtility
     B42:
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 != 0) goto B17;
-        goto B37;
+        goto B78;
 
     B7:
         if (x8 == 0) goto B30;
@@ -1830,15 +2058,15 @@ class MysekaiTalkUtility
         if (x21 != 0) goto B42;
 
     B44:
-        if (w10 != 0) goto B46;
+        if (w10 != 0) goto B52;
         UnresolvedCall();
 
-    B46:
+    B52:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x21 == 0) goto B37;
+        if (x21 == 0) goto B78;
 
     B17:
         ApiData.MasterMysekaiCharacterTalk.GetMysekaiGameCharacterUnitGroup(/* … */);
@@ -1846,25 +2074,79 @@ class MysekaiTalkUtility
         _ = ApiData.MasterMysekaiGameCharacterUnitGroup.None0GameCharacterUnitIds;
         if (x0 == 0) goto B39;
         // cmp w8, #1
+        if (x19 == 0) goto B79;
         if (ArmCondition.LT) goto B27;
-        goto B23;
+        goto B58;
 
-    B47:
-        Mysekai.MysekaiTalkUtility.CanPlayMultiCharacterFixtureActionStatus(/* … */);
-        if (w0 == 0) goto B37;
+    B14:
+        UnresolvedCall();
 
-    B22:
-        // cmp x24, x8
+    B56:
+        CallIndirect(x8);
+        Mysekai.NPCTalkReservationUtility.CanReserve(/* … */);
+        if (w0 == 0) goto B78;
+
+    B57:
+        // cmp x25, x8
         if (ArmCondition.GE) goto B27;
 
-    B23:
+    B58:
+        if (x9 == 0) goto B62;
+
+    B60:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B64;
+        if (ArmCondition.NE) goto B60;
+
+    B62:
+        UnresolvedCall();
+        CallIndirect(x8);
+        // cmp w24, w0
+        if (ArmCondition.EQ) goto B57;
+        goto B65;
+
+    B64:
+        CallIndirect(x8);
+        // cmp w24, w0
+        if (ArmCondition.EQ) goto B57;
+
+    B65:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
-        if (x0 == 0) goto B22;
-        if (w9 != 0) goto B47;
+        CP.GameObjectUtility.IsNull<object>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B78;
+        if (w8 == 0) goto B71;
+        if ((w8 & (1UL << 0)) == 0) goto B72;
+
+    B69:
+        if (x9 != 0) goto B73;
+        goto B14;
+
+    B71:
         UnresolvedCall();
-        goto B47;
+        if ((w8 & (1UL << 0)) != 0) goto B69;
+
+    B72:
+        UnresolvedCall();
+        if (x9 == 0) goto B14;
+
+    B73:
+
+    B74:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B77;
+        if (ArmCondition.NE) goto B74;
+        goto B14;
+
+    B77:
+        goto B56;
+
+    B78:
+        goto B38;
+
+    B79:
+        if (ArmCondition.GE) goto B39;
 
     B27:
         if (w8 != 0) goto B29;
@@ -1888,13 +2170,11 @@ class MysekaiTalkUtility
         UnresolvedCall();
 
     B34:
-        if (w8 != 0) goto B50;
+        if (w8 != 0) goto B81;
         UnresolvedCall();
 
-    B50:
+    B81:
         CP.LogUtility.LogError(/* … */);
-
-    B37:
 
     B38:
         return Result();
@@ -1905,7 +2185,9 @@ class MysekaiTalkUtility
 
     public static FixtureController GetTargetCharacterTalkFixture(int talkId, ITalkCharacter character, MasterMysekaiCharacterTalkCondition condition)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B81;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1913,34 +2195,93 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B81:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B58;
+        if (x22 == 0) goto B58;
         if (x0 == 0) goto B58;
         Mysekai.FixtureManager.GetFixtures(/* … */);
+        if (w8 == 0) goto B86;
+        if ((w8 & (1UL << 0)) == 0) goto B87;
+
+    B84:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B88;
+        goto B58;
+
+    B86:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B84;
+
+    B87:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B58;
-        if (x9 == 0) goto B73;
+
+    B88:
+        MasterDataManager.GetMasterMysekaiCharacterTalkPreActionByTalkId(/* … */);
+        if (x0 == 0) goto B92;
+        if (w8 == 0) goto B94;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x19 != 0) goto B95;
+        goto B58;
+
+    B92:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x19 != 0) goto B95;
+        goto B58;
+
+    B94:
+        _ = ApiData.MasterMysekaiCharacterTalkPreAction.IsWaitWithCommunication;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x19 == 0) goto B58;
+
+    B95:
+        if (x9 == 0) goto B96;
 
     B7:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B75;
+        if (ArmCondition.EQ) goto B97;
         if (ArmCondition.NE) goto B7;
 
-    B73:
+    B96:
         UnresolvedCall();
-        CallIndirect(x9);
-        if (x0 != 0) goto B12;
-        goto B55;
+        CallIndirect(x8);
+        if (x23 != 0) goto B98;
+        goto B58;
 
-    B75:
-        CallIndirect(x9);
+    B97:
+        CallIndirect(x8);
+        if (x23 == 0) goto B58;
+
+    B98:
+        Mysekai.AvatarDataStore.FindNPC(/* … */);
+        if (x24 == 0) goto B58;
+        if (x9 == 0) goto B103;
+
+    B101:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B104;
+        if (ArmCondition.NE) goto B101;
+
+    B103:
+        UnresolvedCall();
+        goto B105;
+
+    B104:
+
+    B105:
+        CallIndirect(x8);
         if (x0 == 0) goto B55;
-
-    B12:
         goto B14;
 
-    B13:
-        if (x22 == 0) goto B55;
+    B107:
+        Mysekai.NPCAvatarPresenter.CanReachFixtureActionPoint(/* … */);
+
+    B108:
+        if ((w0 & (1UL << 0)) != 0) goto B118;
+
+    B109:
+        if (x24 == 0) goto B55;
 
     B14:
         if (x9 == 0) goto B18;
@@ -1958,8 +2299,8 @@ class MysekaiTalkUtility
 
     B20:
         CallIndirect(x8);
-        if ((w0 & (1UL << 0)) == 0) goto B43;
-        if (x22 == 0) goto B56;
+        if ((w0 & (1UL << 0)) == 0) goto B116;
+        if (x24 == 0) goto B56;
         if (x9 == 0) goto B26;
 
     B24:
@@ -1980,7 +2321,7 @@ class MysekaiTalkUtility
 
     B30:
         Mysekai.MysekaiTalkUtility.CanUseFixtureCaseActionPoints(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B109;
         if (w8 != 0) goto B33;
         UnresolvedCall();
 
@@ -1994,17 +2335,23 @@ class MysekaiTalkUtility
 
     B37:
         Mysekai.MysekaiTalkUtility.IsAvailableFixtureCaseCharacter(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B109;
         if (w8 != 0) goto B40;
         UnresolvedCall();
 
     B40:
         Mysekai.MysekaiTalkUtility.IsAvailableFixtureCasePutStatus(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
-        if (x20 != 0) goto B44;
-        goto B51;
+        if ((w0 & (1UL << 0)) == 0) goto B109;
+        if (w8 != 0) goto B113;
+        UnresolvedCall();
 
-    B43:
+    B113:
+        if (x23 == 0) goto B109;
+        if ((w22 & (1UL << 0)) != 0) goto B107;
+        Mysekai.NPCAvatarPresenter.CanReachNearFixture(/* … */);
+        goto B108;
+
+    B116:
         if (x20 == 0) goto B51;
 
     B44:
@@ -2026,10 +2373,11 @@ class MysekaiTalkUtility
 
     B51:
         if (x19 != 0) goto B60;
-        // cmp w21, #5
-        if (ArmCondition.EQ) goto B59;
-        if (w21 == 0) goto B59;
         return Result();
+
+    B118:
+        if (x20 != 0) goto B44;
+        goto B51;
 
     B55:
         UnresolvedCall();
@@ -2043,16 +2391,10 @@ class MysekaiTalkUtility
     B58:
         UnresolvedCall();
 
-    B59:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Exception>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-
     B60:
         UnresolvedCall();
+        goto B76;
+        goto B76;
         goto B76;
         goto B76;
         goto B76;
@@ -2085,6 +2427,7 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B67;
@@ -2106,19 +2449,19 @@ class MysekaiTalkUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B67;
         Mysekai.FixtureManager.GetAllFixture(/* … */);
-        if (x0 == 0) goto B67;
-        if (x9 == 0) goto B83;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x9 == 0) goto B88;
 
     B13:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B85;
+        if (ArmCondition.EQ) goto B89;
         if (ArmCondition.NE) goto B13;
 
-    B83:
+    B88:
         UnresolvedCall();
-        CallIndirect(x9);
-        if (x0 != 0) goto B20;
-        goto B63;
+        CallIndirect(x8);
+        if (x21 != 0) goto B90;
+        goto B67;
 
     B16:
         CallIndirect(x8);
@@ -2128,15 +2471,39 @@ class MysekaiTalkUtility
     B17:
         goto B62;
 
-    B85:
-        CallIndirect(x9);
-        if (x0 == 0) goto B63;
+    B89:
+        CallIndirect(x8);
+        if (x21 == 0) goto B67;
 
-    B20:
+    B90:
+        Mysekai.AvatarDataStore.FindNPC(/* … */);
+        if (x22 == 0) goto B67;
+        if (x9 == 0) goto B95;
+
+    B93:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B96;
+        if (ArmCondition.NE) goto B93;
+
+    B95:
+        UnresolvedCall();
+        goto B97;
+
+    B96:
+
+    B97:
+        CallIndirect(x8);
+        if (x0 == 0) goto B63;
         goto B22;
 
-    B21:
-        if (x22 == 0) goto B63;
+    B98:
+        Mysekai.NPCAvatarPresenter.CanReachNearFixture(/* … */);
+
+    B99:
+        if ((w0 & (1UL << 0)) != 0) goto B51;
+
+    B100:
+        if (x23 == 0) goto B63;
 
     B22:
         if (x9 == 0) goto B26;
@@ -2155,7 +2522,7 @@ class MysekaiTalkUtility
     B28:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B53;
-        if (x22 == 0) goto B64;
+        if (x23 == 0) goto B64;
         if (x9 == 0) goto B34;
 
     B32:
@@ -2174,13 +2541,13 @@ class MysekaiTalkUtility
         if (x0 == 0) goto B65;
         _ = Mysekai.FixtureController.FixtureId;
         // cmp w0, w8
-        if (ArmCondition.NE) goto B21;
+        if (ArmCondition.NE) goto B100;
         if (w8 != 0) goto B40;
         UnresolvedCall();
 
     B40:
         Mysekai.MysekaiTalkUtility.CanUseFixtureCaseActionPointsCaseTimelineGroupId(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B21;
+        if ((w0 & (1UL << 0)) == 0) goto B100;
         if (w8 != 0) goto B43;
         UnresolvedCall();
 
@@ -2194,15 +2561,21 @@ class MysekaiTalkUtility
 
     B47:
         Mysekai.MysekaiTalkUtility.IsAvailableFixtureCaseCharacter(/* … */);
-        if (w0 == 0) goto B21;
+        if (w0 == 0) goto B100;
         if (w8 != 0) goto B50;
         UnresolvedCall();
 
     B50:
         Mysekai.MysekaiTalkUtility.IsAvailableFixtureCasePutStatus(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B21;
-        if (x20 != 0) goto B54;
-        goto B61;
+        if ((w0 & (1UL << 0)) == 0) goto B100;
+        if (w8 != 0) goto B104;
+        UnresolvedCall();
+
+    B104:
+        if (x21 == 0) goto B100;
+        if (w8 == 0) goto B98;
+        Mysekai.NPCAvatarPresenter.CanReachFixtureActionPoint(/* … */);
+        goto B99;
 
     B53:
         if (x20 == 0) goto B61;
@@ -2230,6 +2603,10 @@ class MysekaiTalkUtility
     B62:
         return Result();
 
+    B51:
+        if (x20 != 0) goto B54;
+        goto B61;
+
     B63:
         UnresolvedCall();
         goto B66;
@@ -2248,25 +2625,27 @@ class MysekaiTalkUtility
 
     B68:
         UnresolvedCall();
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
-        goto B77;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
 
-    B77:
+    B109:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B81;
+        if (ArmCondition.NE) goto B112;
         UnresolvedCall();
         UnresolvedCall();
         if (x20 != 0) goto B54;
         goto B61;
 
-    B81:
+    B112:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2314,7 +2693,7 @@ class MysekaiTalkUtility
     private static bool IsAvailableFixtureCaseCharacter(ITalkCharacter character, FixtureController fixture)
     {
         // Generated implementations: 1, 16 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2325,51 +2704,49 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B77:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B53;
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass19_0>(/* … */);
+        if (x21 == 0) goto B90;
         UnresolvedCall();
-        if (x19 == 0) goto B53;
+        if (x19 == 0) goto B90;
         _ = Mysekai.FixtureController.NPCOnlyTalkUsingFlag;
+        if ((w0 & (1UL << 0)) != 0) goto B47;
+        Mysekai.FixtureController.IsAnyActionSlotUsing(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B47:
         return Result();
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B53;
-        if (x23 != 0) goto B9;
+        if (x0 == 0) goto B90;
+        if (x1 != 0) goto B82;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B9:
+    B82:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B53;
-        if (x9 == 0) goto B68;
+        if (x0 == 0) goto B90;
+        if (x9 == 0) goto B83;
 
     B12:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B70;
+        if (ArmCondition.EQ) goto B84;
         if (ArmCondition.NE) goto B12;
 
-    B68:
+    B83:
         UnresolvedCall();
-        CallIndirect(x9);
-        if (x0 != 0) goto B17;
-        goto B48;
+        goto B85;
 
-    B70:
-        CallIndirect(x9);
-        if (x0 == 0) goto B48;
+    B84:
 
-    B17:
-        goto B19;
+    B85:
+        CallIndirect(x9);
 
     B18:
         if (x21 == 0) goto B48;
-
-    B19:
         if (x9 == 0) goto B23;
 
     B21:
@@ -2405,6 +2782,14 @@ class MysekaiTalkUtility
         // cmp x0, x8
         if (ArmCondition.EQ) goto B18;
         if (x22 == 0) goto B50;
+        _ = Mysekai.NPCAvatarPresenter.ActionModel;
+        if (x0 == 0) goto B89;
+        if (x0 == 0) goto B89;
+        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
+
+    B89:
+        // cmp x0, x19
+        if (ArmCondition.EQ) goto B71;
         _ = Mysekai.NPCAvatarPresenter.TalkData;
         if (x0 == 0) goto B18;
         _ = Mysekai.NPCAvatarPresenter.TalkData;
@@ -2445,6 +2830,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         goto B52;
 
+    B90:
+        UnresolvedCall();
+
     B50:
         UnresolvedCall();
         goto B52;
@@ -2454,11 +2842,10 @@ class MysekaiTalkUtility
 
     B52:
 
-    B53:
-        UnresolvedCall();
-
     B54:
         UnresolvedCall();
+        goto B62;
+        goto B62;
         goto B62;
         goto B62;
         goto B62;
@@ -2485,7 +2872,7 @@ class MysekaiTalkUtility
     private static bool IsAvailableFixtureCasePutStatus(ITalkCharacter character, FixtureController fixture)
     {
         // Generated implementations: 1, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2497,9 +2884,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B67:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass20_0>(/* … */);
         if (x22 == 0) goto B60;
         UnresolvedCall();
         if (x20 == 0) goto B60;
@@ -2645,7 +3032,7 @@ class MysekaiTalkUtility
     private static bool IsEnvironmentMatched(Dictionary<int, NPCAvatarPresenter> npcAvatarPresenters, int[] talkCharacterUnitIds, MysekaiTalkData talkData)
     {
         // Generated implementations: 1, 124 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2657,9 +3044,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass42_0>(/* … */);
         if (x22 == 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
@@ -3525,7 +3912,7 @@ class MysekaiTalkUtility
     private static bool IsMatchedFixtureCondition(ITalkCharacter character, MasterMysekaiCharacterTalk masterTalk)
     {
         // Generated implementations: 2, 244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3537,9 +3924,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass14_0>(/* … */);
         if (x19 == 0) goto B19;
         UnresolvedCall();
         if (x20 == 0) goto B19;
@@ -3589,7 +3976,7 @@ class MysekaiTalkUtility
     private static bool IsMatchedFixtureConditionByFixtureId(ITalkCharacter character, int fixtureId, MysekaiTalkData talkData)
     {
         // Generated implementations: 2, 244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3601,9 +3988,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass15_0>(/* … */);
         if (x20 == 0) goto B20;
         UnresolvedCall();
         if (x21 == 0) goto B20;
@@ -3742,7 +4129,7 @@ class MysekaiTalkUtility
     private static bool IsMatchedFixtureTagCondition(MasterMysekaiCharacterTalkCondition condition)
     {
         // Generated implementations: 1, 116 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -3761,9 +4148,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B82:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass36_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x20 == 0) goto B59;
         if (x0 == 0) goto B59;
@@ -4226,7 +4613,7 @@ class MysekaiTalkUtility
     private static bool IsMatchedSubCharacterSite(ITalkCharacter character, MysekaiTalkData talkData)
     {
         // Generated implementations: 2, 416 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B39;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4244,9 +4631,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B39:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass67_0>(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
@@ -4344,7 +4731,7 @@ class MysekaiTalkUtility
     private static bool IsMultiPersonFurnitureTalkAnContainsCharacterUnitId(MasterMysekaiCharacterTalk masterTalk, int[] talkCharacterUnitIds)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4357,9 +4744,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass44_0>(/* … */);
         if (x22 == 0) goto B11;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -4394,7 +4781,7 @@ class MysekaiTalkUtility
     private static bool IsMultiPersonFurnitureTalkAndMainCharacter(ITalkCharacter character, MasterMysekaiCharacterTalk masterTalk)
     {
         // Generated implementations: 2, 248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B58;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4410,9 +4797,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B58:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass43_0>(/* … */);
         if (x21 == 0) goto B57;
         UnresolvedCall();
         UnresolvedCall();
@@ -4560,7 +4947,7 @@ class MysekaiTalkUtility
     private static bool IsSamePuttingFixture(ITalkCharacter character, MysekaiTalkData talk)
     {
         // Generated implementations: 2, 244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4574,9 +4961,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass9_0>(/* … */);
         if (x19 == 0) goto B20;
         UnresolvedCall();
         if (x20 == 0) goto B20;
@@ -4632,7 +5019,7 @@ class MysekaiTalkUtility
     private static bool IsSingleTalkAndContainsCharacterUnitId(ITalkCharacter character, int[] talkCharacterUnitIds, MasterMysekaiCharacterTalk masterTalk)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4642,9 +5029,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass41_0>(/* … */);
         if (x22 == 0) goto B18;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -4712,8 +5099,8 @@ class MysekaiTalkUtility
 
     public static int[] LotteryAllGeneralTalk(ITalkCharacter character)
     {
-        // Generated implementations: 5, 704 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 692 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4729,9 +5116,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass12_0>(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -4808,15 +5195,16 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B12;
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B14;
         UnresolvedCall();
 
-    B5:
-        if (x21 != 0) goto B9;
+    B14:
+        if (x21 != 0) goto B15;
         if (w9 != 0) goto B8;
         UnresolvedCall();
 
@@ -4825,8 +5213,9 @@ class MysekaiTalkUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B9:
+    B15:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
@@ -4839,8 +5228,8 @@ class MysekaiTalkUtility
 
     public static int LotteryGeneralTalkId(ITalkCharacter character)
     {
-        // Generated implementations: 6, 1096 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 1052 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -4855,13 +5244,13 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B33:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B29;
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass10_0>(/* … */);
+        if (x20 == 0) goto B26;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B29;
+        if (x0 == 0) goto B26;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
@@ -4909,35 +5298,24 @@ class MysekaiTalkUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B29;
-        if (x1 == 0) goto B30;
+        if (x0 == 0) goto B26;
+        if (x1 == 0) goto B34;
         UnityEngine.Random.Range(/* … */);
         // cmp w0, w8
-        if (ArmCondition.HS) goto B26;
+        if (ArmCondition.HS) goto B29;
+        if (x8 == 0) goto B26;
+        goto B22;
 
-    B20:
-        if (x8 == 0) goto B29;
+    B34:
+        if (w9 != 0) goto B36;
+        UnresolvedCall();
+
+    B36:
+        Mysekai.MysekaiTalkUtility.GetPrevTalkId(/* … */);
+        // tst w0, #1
 
     B22:
         return Result();
-
-    B30:
-        if (w9 == 0) goto B32;
-        Mysekai.MysekaiTalkUtility.GetPrevTalkId(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B25;
-
-    B28:
-        goto B22;
-
-    B32:
-        UnresolvedCall();
-        Mysekai.MysekaiTalkUtility.GetPrevTalkId(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B28;
-
-    B25:
-        UnityEngine.Random.Range(/* … */);
-        // cmp w0, w8
-        if (ArmCondition.LO) goto B20;
 
     B26:
         UnresolvedCall();
@@ -5145,7 +5523,7 @@ class MysekaiTalkUtility
     private static int LotteryMemberCount(int[] enableTalkCounts)
     {
         // Generated implementations: 2, 120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5158,9 +5536,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass71_0>(/* … */);
         if (x19 == 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
@@ -5193,10 +5571,10 @@ class MysekaiTalkUtility
         if (x20 != 0) goto B15;
 
     B12:
-        if (w9 != 0) goto B14;
+        if (w9 != 0) goto B26;
         UnresolvedCall();
 
-    B14:
+    B26:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -5287,9 +5665,13 @@ class MysekaiTalkUtility
     B20:
         _ = Mysekai.MysekaiTalkData.MasterMysekaiCharacterTalk;
         if (x0 == 0) goto B5;
-        _ = ApiData.MasterMysekaiCharacterTalk.IsFixtureActionTalk;
-        if (w0 == 0) goto B5;
         if ((w8 & (1UL << 0)) != 0) goto B5;
+        _ = ApiData.MasterMysekaiCharacterTalk.IsFixtureActionTalk;
+        if ((w0 & (1UL << 0)) != 0) goto B23;
+        _ = ApiData.MasterMysekaiCharacterTalk.IsCommonSomeCharacterTalk;
+        if (w0 == 0) goto B5;
+
+    B23:
         if (x20 == 0) goto B28;
         UnresolvedCall();
         goto B5;
@@ -5347,16 +5729,16 @@ class MysekaiTalkUtility
     private static MysekaiTalkData LotteryTalkByMemberCount(List<MysekaiTalkData> targetList, int memberCount)
     {
         // Generated implementations: 1, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass68_0>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -5370,7 +5752,22 @@ class MysekaiTalkUtility
 
     public static int LotteryTalkId(ITalkCharacter character, IEnumerable<MysekaiTalkData> talkData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B46;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5384,32 +5781,32 @@ class MysekaiTalkUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B46:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x20 == 0) goto B32;
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass63_0>(/* … */);
+        if (x19 == 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w0, #1
-        if (ArmCondition.LT) goto B17;
-        if (x21 == 0) goto B12;
+        if (ArmCondition.LT) goto B50;
+        if (x20 == 0) goto B12;
         goto B33;
 
     B6:
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         // cmp w23, w0
-        if (ArmCondition.GE) goto B17;
+        if (ArmCondition.GE) goto B50;
 
     B33:
         System.Linq.Enumerable.ElementAt<__Il2CppFullySharedGenericType>(/* … */);
-        if (w9 == 0) goto B35;
+        if (w9 == 0) goto B48;
         Mysekai.MysekaiTalkUtility.MatchesLotteryConditions(/* … */);
         if (w0 == 0) goto B6;
         goto B11;
 
-    B35:
+    B48:
         UnresolvedCall();
         Mysekai.MysekaiTalkUtility.MatchesLotteryConditions(/* … */);
         if (w0 == 0) goto B6;
@@ -5432,41 +5829,158 @@ class MysekaiTalkUtility
         // cmp w23, w0
         if (ArmCondition.LT) goto B36;
 
-    B17:
-        if (x21 == 0) goto B32;
-        if (w8 == 0) goto B42;
+    B50:
+        if (x20 == 0) goto B32;
+        if (w8 == 0) goto B64;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B21;
+        if (w8 == 0) goto B66;
+        Mysekai.MysekaiTalkUtility.GetEnableTalkCounts(/* … */);
+        if (w8 == 0) goto B67;
+
+    B53:
+        if (x1 != 0) goto B57;
+        if (w9 != 0) goto B56;
         UnresolvedCall();
 
-    B21:
-        Mysekai.MysekaiTalkUtility.GetEnableTalkCounts(/* … */);
+    B56:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B57:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B32;
+        // cmp x24, #0
+        if (w9 == 0) goto B68;
         Mysekai.MysekaiTalkUtility.LotteryMemberCount(/* … */);
+        // cmp w0, #0
+        // ccmp x24, #0, #4, eq
+        if (ArmCondition.NE) goto B69;
+
+    B60:
+        _ = Mysekai.NPCHFSMController.EnableFileLog;
+        if (w0 == 0) goto B71;
+
+    B61:
+        if (w8 == 0) goto B77;
+        if (x1 != 0) goto B81;
+        goto B78;
+
+    B64:
+        if ((w8 & (1UL << 0)) != 0) goto B96;
+        UnresolvedCall();
+        goto B30;
+
+    B66:
+        UnresolvedCall();
+        Mysekai.MysekaiTalkUtility.GetEnableTalkCounts(/* … */);
+        if (w8 != 0) goto B53;
+
+    B67:
+        UnresolvedCall();
+        goto B53;
+
+    B68:
+        UnresolvedCall();
+        Mysekai.MysekaiTalkUtility.LotteryMemberCount(/* … */);
+        // cmp w0, #0
+        // ccmp x24, #0, #4, eq
+        if (ArmCondition.EQ) goto B60;
+
+    B69:
+        if (w8 != 0) goto B70;
+        UnresolvedCall();
+
+    B70:
+        Mysekai.MysekaiTalkUtility.LotteryMemberCount(/* … */);
+        _ = Mysekai.NPCHFSMController.EnableFileLog;
+        if (w0 != 0) goto B61;
+
+    B71:
+        if (w22 == 0) goto B96;
+
+    B72:
+        if (w8 != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
         Mysekai.MysekaiTalkUtility.LotteryTalkByMemberCount(/* … */);
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B28;
-        if (x19 == 0) goto B32;
+        if (w0 == 0) goto B76;
+        if (x20 == 0) goto B32;
         if (w9 != 0) goto B41;
         UnresolvedCall();
 
     B41:
         Mysekai.MysekaiTalkUtility.CacheCharacterAndFixture(/* … */);
-        goto B43;
+        goto B27;
 
-    B42:
-        if ((w8 & (1UL << 0)) == 0) goto B44;
+    B76:
+        if (x20 == 0) goto B32;
+
+    B27:
         goto B30;
 
-    B28:
-        if (x19 == 0) goto B32;
-
-    B43:
-        goto B30;
-
-    B44:
+    B77:
         UnresolvedCall();
+        if (x1 != 0) goto B81;
+
+    B78:
+        if (w9 != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B81:
+        System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B84;
+        if (x1 != 0) goto B88;
+        goto B85;
+
+    B84:
+        UnresolvedCall();
+        if (x1 != 0) goto B88;
+
+    B85:
+        if (w9 != 0) goto B87;
+        UnresolvedCall();
+
+    B87:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B88:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B91;
+        if (x1 != 0) goto B95;
+        goto B92;
+
+    B91:
+        UnresolvedCall();
+        if (x1 != 0) goto B95;
+
+    B92:
+        if (w9 != 0) goto B94;
+        UnresolvedCall();
+
+    B94:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B95:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.String.Join(/* … */);
+        if (w22 != 0) goto B72;
+
+    B96:
 
     B30:
         return Result();
@@ -5478,6 +5992,7 @@ class MysekaiTalkUtility
     public static int LotteryTalkId(ITalkCharacter character, int fixtureId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -5512,12 +6027,12 @@ class MysekaiTalkUtility
         CallIndirect(x8);
         // cmp w22, w0
         if (ArmCondition.LT) goto B13;
-        goto B27;
+        goto B33;
 
     B12:
         CallIndirect(x8);
         // cmp w22, w0
-        if (ArmCondition.GE) goto B27;
+        if (ArmCondition.GE) goto B33;
 
     B13:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -5553,7 +6068,9 @@ class MysekaiTalkUtility
         UnresolvedCall();
         goto B4;
 
-    B27:
+    B33:
+        if (x21 == 0) goto B31;
+        if (w8 == 0) goto B29;
         Extensions.CollectionExtensions.RandomPick<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B29;
         goto B30;
@@ -5564,6 +6081,99 @@ class MysekaiTalkUtility
         return Result();
 
     B31:
+        UnresolvedCall();
+    }
+
+    internal static bool MatchesLotteryConditions(ITalkCharacter character, int fixtureId, MysekaiTalkData talk)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B35;
+        if (x9 == 0) goto B36;
+
+    B5:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B38;
+        if (ArmCondition.NE) goto B5;
+
+    B36:
+        UnresolvedCall();
+        CallIndirect(x8);
+        if (w9 == 0) goto B39;
+
+    B37:
+        Mysekai.MysekaiTalkUtility.IsMatchedPrevTalk(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B13;
+        goto B34;
+
+    B38:
+        CallIndirect(x8);
+        if (w9 != 0) goto B37;
+
+    B39:
+        UnresolvedCall();
+        Mysekai.MysekaiTalkUtility.IsMatchedPrevTalk(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B34;
+
+    B13:
+        if (w8 == 0) goto B16;
+        Mysekai.MysekaiTalkUtility.IsMatchedFixtureConditionByFixtureId(/* … */);
+        if (w0 != 0) goto B17;
+        goto B34;
+
+    B16:
+        UnresolvedCall();
+        Mysekai.MysekaiTalkUtility.IsMatchedFixtureConditionByFixtureId(/* … */);
+        if (w0 == 0) goto B34;
+
+    B17:
+        if (w8 == 0) goto B20;
+        Mysekai.MysekaiTalkUtility.CanPlayableFixtureCondition(/* … */);
+        if (w0 != 0) goto B21;
+        goto B34;
+
+    B20:
+        UnresolvedCall();
+        Mysekai.MysekaiTalkUtility.CanPlayableFixtureCondition(/* … */);
+        if (w0 == 0) goto B34;
+
+    B21:
+        if (w8 == 0) goto B24;
+        Mysekai.MysekaiTalkUtility.IsSamePuttingFixture(/* … */);
+        if (w0 != 0) goto B25;
+        goto B34;
+
+    B24:
+        UnresolvedCall();
+        Mysekai.MysekaiTalkUtility.IsSamePuttingFixture(/* … */);
+        if (w0 == 0) goto B34;
+
+    B25:
+        if (w8 != 0) goto B27;
+        UnresolvedCall();
+
+    B27:
+        Mysekai.MysekaiTalkUtility.IsMatchedFixtureMotionArea(/* … */);
+        if (w0 == 0) goto B34;
+        if (w8 != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        Mysekai.MysekaiTalkUtility.IsMatchedCharactersAndSiteCondition(/* … */);
+        if (w0 == 0) goto B34;
+        if (w8 != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        TailCall(Sekai.Mysekai.MysekaiTalkUtility.IsMatchedCondition);
+
+    B34:
+        return Result();
+
+    B35:
         UnresolvedCall();
     }
 
@@ -5698,99 +6308,6 @@ class MysekaiTalkUtility
         return Result();
 
     B51:
-        UnresolvedCall();
-    }
-
-    private static bool MatchesLotteryConditions(ITalkCharacter character, int fixtureId, MysekaiTalkData talk)
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        if (x20 == 0) goto B35;
-        if (x9 == 0) goto B36;
-
-    B5:
-        // cmp x11, x1
-        if (ArmCondition.EQ) goto B38;
-        if (ArmCondition.NE) goto B5;
-
-    B36:
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (w9 == 0) goto B39;
-
-    B37:
-        Mysekai.MysekaiTalkUtility.IsMatchedPrevTalk(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B13;
-        goto B34;
-
-    B38:
-        CallIndirect(x8);
-        if (w9 != 0) goto B37;
-
-    B39:
-        UnresolvedCall();
-        Mysekai.MysekaiTalkUtility.IsMatchedPrevTalk(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B34;
-
-    B13:
-        if (w8 == 0) goto B16;
-        Mysekai.MysekaiTalkUtility.IsMatchedFixtureConditionByFixtureId(/* … */);
-        if (w0 != 0) goto B17;
-        goto B34;
-
-    B16:
-        UnresolvedCall();
-        Mysekai.MysekaiTalkUtility.IsMatchedFixtureConditionByFixtureId(/* … */);
-        if (w0 == 0) goto B34;
-
-    B17:
-        if (w8 == 0) goto B20;
-        Mysekai.MysekaiTalkUtility.CanPlayableFixtureCondition(/* … */);
-        if (w0 != 0) goto B21;
-        goto B34;
-
-    B20:
-        UnresolvedCall();
-        Mysekai.MysekaiTalkUtility.CanPlayableFixtureCondition(/* … */);
-        if (w0 == 0) goto B34;
-
-    B21:
-        if (w8 == 0) goto B24;
-        Mysekai.MysekaiTalkUtility.IsSamePuttingFixture(/* … */);
-        if (w0 != 0) goto B25;
-        goto B34;
-
-    B24:
-        UnresolvedCall();
-        Mysekai.MysekaiTalkUtility.IsSamePuttingFixture(/* … */);
-        if (w0 == 0) goto B34;
-
-    B25:
-        if (w8 != 0) goto B27;
-        UnresolvedCall();
-
-    B27:
-        Mysekai.MysekaiTalkUtility.IsMatchedFixtureMotionArea(/* … */);
-        if (w0 == 0) goto B34;
-        if (w8 != 0) goto B30;
-        UnresolvedCall();
-
-    B30:
-        Mysekai.MysekaiTalkUtility.IsMatchedCharactersAndSiteCondition(/* … */);
-        if (w0 == 0) goto B34;
-        if (w8 != 0) goto B33;
-        UnresolvedCall();
-
-    B33:
-        TailCall(Sekai.Mysekai.MysekaiTalkUtility.IsMatchedCondition);
-
-    B34:
-        return Result();
-
-    B35:
         UnresolvedCall();
     }
 
@@ -6173,16 +6690,16 @@ class MysekaiTalkUtility
     public static bool TryGenerateFixturePlayerActionLocateData(List<MasterMysekaiFixturePlayerTimeline> masterTimeline, FixtureAttachPoint component, int index, out FixturePlayerActionLocateData data)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiTalkUtility.<>c__DisplayClass49_0>(/* … */);
         if (x23 == 0) goto B10;
         if (w8 == 0) goto B6;
         Mysekai.MysekaiTalkUtility.TryParseActionPointNameToActionPointIdAndSlotId(/* … */);
@@ -6446,5 +6963,5 @@ class MysekaiTalkUtility
         UnresolvedCall();
     }
 
-    // Generated implementations without a unique parent method: 3.
+    // Generated implementations without a unique parent method: 7.
 }

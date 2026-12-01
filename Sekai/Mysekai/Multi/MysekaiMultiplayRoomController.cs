@@ -64,13 +64,14 @@ class MysekaiMultiplayRoomController
 
     public UniTaskVoid DestroySpawnedNPC(CancellationToken token)
     {
-        // Async MoveNext: 1348 bytes, 76 blocks, 29 conditional branches.
+        // Async MoveNext: 1208 bytes, 74 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayNPCController.ShowAllNPCWarpEffect x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.DestroySpawnedNpcImmediately x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 3, 1388 bytes total.
+        // Generated implementations: 3, 1248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -958,7 +959,7 @@ class MysekaiMultiplayRoomController
 
     private UniTask Rejoin()
     {
-        // Async MoveNext: 5128 bytes, 325 blocks, 121 conditional branches.
+        // Async MoveNext: 4944 bytes, 314 blocks, 117 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.get_InRoom x1
         // Async call: CP.Realtime.Room.RoomIdIsValid x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
@@ -973,6 +974,7 @@ class MysekaiMultiplayRoomController
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.OpenErrorDialog x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.ShowLoading x2
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.StopRejoin x4
+        // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.get_Room x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.ChangeState x1
         // Async call: Sekai.Mysekai.PlayerAvatarPresenter.get_CurrentState x1
         // Async call: Sekai.Mysekai.PlayerStateActionData.SetInterceptFlag x1
@@ -984,7 +986,7 @@ class MysekaiMultiplayRoomController
         // Async call: System.Linq.Enumerable.All<__Il2CppFullySharedGenericType> x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x4
         // Async call: System.TimeSpan.FromSeconds x3
-        // Generated implementations: 6, 5312 bytes total.
+        // Generated implementations: 6, 5128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

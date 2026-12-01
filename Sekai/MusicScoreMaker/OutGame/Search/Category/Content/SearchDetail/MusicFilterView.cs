@@ -10,16 +10,9 @@ class MusicFilterView
 
     private void ApplyFilterState()
     {
-        if (x8 == 0) goto B8;
-        if (x9 == 0) goto B4;
-        if (x0 != 0) goto B5;
-        goto B8;
-
-    B4:
-        System.String.IsNullOrEmpty(/* … */);
         if (x0 == 0) goto B8;
-
-    B5:
+        _ = MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterViewData.IsFiltered;
+        if (x0 == 0) goto B8;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B8;
         UnityEngine.GameObject.SetActive(/* … */);

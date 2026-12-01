@@ -96,17 +96,17 @@ class CardList
 
     protected virtual List<CardList.CellData> GetFilteredCellDataList(CardList.CellData[] cellDatas)
     {
-        // Generated implementations: 2, 924 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 2, 852 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CardList.<>c__DisplayClass43_0>(/* … */);
         if (x21 == 0) goto B11;
         UnresolvedCall();
         CardList.GetFilteredEpisodeStates(/* … */);
@@ -954,20 +954,22 @@ class CardList
 
     public UniTask InitializeAsync(CardList.CellData[] data, CardList.FilterUnit unit, CardList.FilterAttribute attribute, CardList.FilterEpisode episode, CardList.FilterAnotherCutIn anotherCutIn, CardRarityFilterType[] rarities, SkillFilterType[] skills, CardList.SortKey key, SortOrderBy sortOrderBy, int[] characterIds, int frameCount, CancellationToken ctx, CardList.FilterCostumeType[] costumes, bool isUseFilterCostume = false)
     {
-        // Async MoveNext: 2416 bytes, 147 blocks, 63 conditional branches.
+        // Async MoveNext: 2212 bytes, 138 blocks, 58 conditional branches.
+        // Async call: Sekai.CardList.ResetBackupScrollPosition x1
+        // Async call: Sekai.CardList.ResetListViewContentPosition x1
         // Async call: Sekai.CardList.SetupSort x1
         // Async call: Sekai.CardList.UpdateCellDataList x1
+        // Async call: Sekai.CardList.UpdateSortOrderByDisplay x1
         // Async call: Sekai.CardListFilterDialog.ViewData..ctor x1
         // Async call: Sekai.EnumUtility.GetValues<__Il2CppFullySharedGenericStructType> x1
         // Async call: Sekai.EventUtility.get_CheckPlayableInSession x1
         // Async call: Sekai.UI.ListView.CreateViewItemAsync x1
-        // Async call: Sekai.UI.ListView.SetContentPosition x2
+        // Async call: Sekai.UI.ListView.SetContentPosition x1
         // Async call: Sekai.UIPartsMasterLevel.SetupTween x1
-        // Async call: Sekai.UIPartsSortOrder.Setup x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 2428 bytes total.
+        // Generated implementations: 2, 2224 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

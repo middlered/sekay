@@ -5,12 +5,17 @@ class MysekaiMultiplayNPCController
 {
     public MysekaiMultiplayNPCController()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -39,9 +44,33 @@ class MysekaiMultiplayNPCController
         return Result();
     }
 
-    public void CreateNPC(int characterUnitId, int categoryId, Vector3 position, Quaternion rotation, int visitCount)
+    private void CancelTalkRotation(int characterId)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B9;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B8;
+        if (x0 == 0) goto B9;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+        if (x0 == 0) goto B9;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
+        if (x0 == 0) goto B9;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove(/* … */);
+
+    B8:
+        return;
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public void CreateNPC(int characterUnitId, int categoryId, Vector3 position, Quaternion rotation, int visitCount)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -50,9 +79,9 @@ class MysekaiMultiplayNPCController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.MysekaiMultiplayNPCController.<>c__DisplayClass8_0>(/* … */);
         if (x21 == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
@@ -62,13 +91,8 @@ class MysekaiMultiplayNPCController
         if (w0 == 0) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        if (x22 == 0) goto B18;
-        UnresolvedCall();
-        if (x0 == 0) goto B19;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B18;
         if (x9 == 0) goto B22;
 
     B12:
@@ -89,15 +113,12 @@ class MysekaiMultiplayNPCController
         TailJumpIndirect(x5);
 
     B18:
-        UnresolvedCall();
-
-    B19:
         UnresolvedCall();
     }
 
     public void CreateNPC(int characterUnitId, int categoryId, int visitCount)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -106,9 +127,9 @@ class MysekaiMultiplayNPCController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.MysekaiMultiplayNPCController.<>c__DisplayClass7_0>(/* … */);
         if (x21 == 0) goto B18;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
@@ -118,13 +139,8 @@ class MysekaiMultiplayNPCController
         if (w0 == 0) goto B15;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        if (x22 == 0) goto B18;
-        UnresolvedCall();
-        if (x0 == 0) goto B19;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B18;
         if (x9 == 0) goto B22;
 
     B12:
@@ -145,9 +161,6 @@ class MysekaiMultiplayNPCController
         TailJumpIndirect(x5);
 
     B18:
-        UnresolvedCall();
-
-    B19:
         UnresolvedCall();
     }
 
@@ -301,15 +314,15 @@ class MysekaiMultiplayNPCController
     private void HideNpcWithSpawnFlag(NPCAvatarPresenter npc, bool showsEffect)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.MysekaiMultiplayNPCController.<>c__DisplayClass19_0>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B13;
@@ -347,13 +360,8 @@ class MysekaiMultiplayNPCController
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B17;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        if (x20 == 0) goto B17;
-        UnresolvedCall();
-        if (x0 == 0) goto B18;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B17;
         if (x9 == 0) goto B22;
 
     B9:
@@ -381,9 +389,6 @@ class MysekaiMultiplayNPCController
         return;
 
     B17:
-        UnresolvedCall();
-
-    B18:
         UnresolvedCall();
     }
 
@@ -413,12 +418,11 @@ class MysekaiMultiplayNPCController
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
         UnityEngine.GameObject.SetActive(/* … */);
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
+        if (w9 == 0) goto B35;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 == 0) goto B9;
+
+    B8:
         UnityEngine.GameObject.AddComponent<object>(/* … */);
 
     B9:
@@ -428,13 +432,8 @@ class MysekaiMultiplayNPCController
         Mysekai.Multi.MysekaiMultiplayNPCController.InitNpcPlace(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B25;
-        if ((w8 & (1UL << 0)) != 0) goto B27;
-        UnresolvedCall();
-
-    B27:
-        if (x21 == 0) goto B25;
-        UnresolvedCall();
-        if (x0 == 0) goto B26;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B25;
         if (x9 == 0) goto B29;
 
     B16:
@@ -452,6 +451,12 @@ class MysekaiMultiplayNPCController
         Mysekai.NPCAvatarPresenter.Show(/* … */);
         goto B24;
 
+    B35:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B8;
+        goto B9;
+
     B30:
         CallIndirect(x9);
         if (w0 != 0) goto B19;
@@ -459,14 +464,18 @@ class MysekaiMultiplayNPCController
     B22:
         if (x20 == 0) goto B25;
         Mysekai.NPCAvatarPresenter.Hide(/* … */);
+        Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
+        if (w0 == 0) goto B24;
+        Mysekai.MysekaiGateUtility.IsVisitingCharacterFromGate(/* … */);
+        if (w0 == 0) goto B24;
+        if (x8 == 0) goto B25;
+        if (x0 == 0) goto B25;
+        Mysekai.NPCAvatarAIModel.ForceUpdateEntrySiteObjective(/* … */);
 
     B24:
         return;
 
     B25:
-        UnresolvedCall();
-
-    B26:
         UnresolvedCall();
     }
 
@@ -566,7 +575,7 @@ class MysekaiMultiplayNPCController
     private static bool IsEnabledTalk(NPCAvatarPresenter presenter, out Vector3 avoidancePos)
     {
         // Generated implementations: 1, 160 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B150;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -585,9 +594,9 @@ class MysekaiMultiplayNPCController
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B150:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.MysekaiMultiplayNPCController.<>c__DisplayClass36_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B114;
         if (x0 == 0) goto B114;
@@ -974,12 +983,12 @@ class MysekaiMultiplayNPCController
 
     public UniTask OnInstantiateNPC(NetworkObject nobj, GameObject gameObject)
     {
-        // Async MoveNext: 1180 bytes, 67 blocks, 28 conditional branches.
+        // Async MoveNext: 1184 bytes, 67 blocks, 28 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayNPCController.InstantiateNPC x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 1284 bytes total.
+        // Generated implementations: 3, 1288 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1006,15 +1015,11 @@ class MysekaiMultiplayNPCController
         if (x0 == 0) goto B33;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
         if (x0 == 0) goto B43;
+        Mysekai.Multi.MysekaiMultiplayNPCController.CancelTalkRotation(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
-        if ((w8 & (1UL << 0)) != 0) goto B38;
-        UnresolvedCall();
-
-    B38:
-        if (x22 == 0) goto B33;
-        UnresolvedCall();
-        if (x0 == 0) goto B34;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B33;
         if (x9 == 0) goto B40;
 
     B11:
@@ -1057,7 +1062,7 @@ class MysekaiMultiplayNPCController
         if (w0 == 0) goto B43;
         _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
         // cmp w0, #4
-        if (ArmCondition.NE) goto B44;
+        if (ArmCondition.NE) goto B50;
         UnresolvedCall();
         if (x0 == 0) goto B33;
         UnresolvedCall();
@@ -1066,14 +1071,12 @@ class MysekaiMultiplayNPCController
         UnresolvedCall();
         Mysekai.MysekaiPlayerTalkAction.ChangeIdleState(/* … */);
 
-    B44:
+    B50:
         Mysekai.NPCAvatarPresenter.SetEnableSyncTransformRotate(/* … */);
+        Mysekai.Multi.MysekaiMultiplayNPCController.SetTalkStateToTalkDataMembers(/* … */);
         return;
 
     B33:
-        UnresolvedCall();
-
-    B34:
         UnresolvedCall();
 
     B35:
@@ -1098,13 +1101,8 @@ class MysekaiMultiplayNPCController
         if (x0 == 0) goto B52;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B53;
-        if ((w8 & (1UL << 0)) != 0) goto B43;
-        UnresolvedCall();
-
-    B43:
-        if (x23 == 0) goto B53;
-        UnresolvedCall();
-        if (x0 == 0) goto B54;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B53;
         if (x9 == 0) goto B57;
 
     B11:
@@ -1134,12 +1132,12 @@ class MysekaiMultiplayNPCController
 
     B21:
         Mysekai.Multi.MysekaiMultiplayNPCController.IsEnabledTalk(/* … */);
-        if (w0 == 0) goto B38;
+        if (w0 == 0) goto B71;
         _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
         // cmp w0, #0xe
         if (ArmCondition.NE) goto B25;
         _ = Mysekai.NPCAvatarPresenter.IsTweeting;
-        if (w0 == 0) goto B38;
+        if (w0 == 0) goto B71;
 
     B28:
         if ((w8 & (1UL << 0)) != 0) goto B30;
@@ -1151,41 +1149,38 @@ class MysekaiMultiplayNPCController
         Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B52;
         // fcmp s0, s1
-        if (ArmCondition.MI) goto B37;
+        if (ArmCondition.MI) goto B70;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B53;
         if (x8 == 0) goto B53;
         if (x0 == 0) goto B53;
         Mysekai.PlayerAvatarView.ForceSetPosition(/* … */);
 
-    B37:
+    B70:
         Mysekai.NPCAvatarPresenter.ChangeState(/* … */);
         Mysekai.NPCAvatarPresenter.SetEnableSyncTransformRotate(/* … */);
+        Mysekai.Multi.MysekaiMultiplayNPCController.SetTalkStateToTalkDataMembers(/* … */);
+        Mysekai.Multi.MysekaiMultiplayNPCController.RotateNpcTowardTalkingPlayer(/* … */);
         goto B61;
 
     B25:
         _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
         // cmp w0, #4
-        if (ArmCondition.EQ) goto B38;
+        if (ArmCondition.EQ) goto B71;
         _ = Mysekai.NPCAvatarPresenter.EnableTalk;
-        if (w0 == 0) goto B38;
+        if (w0 == 0) goto B71;
         Mysekai.Multi.MysekaiMultiplayNPCController.IsPlayerTalkingToNpc(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B28;
 
-    B38:
+    B71:
         Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B52;
 
     B61:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B53;
-        if ((w8 & (1UL << 0)) != 0) goto B62;
-        UnresolvedCall();
-
-    B62:
-        if (x22 == 0) goto B53;
-        UnresolvedCall();
-        if (x0 == 0) goto B55;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B53;
         if (x9 == 0) goto B64;
 
     B47:
@@ -1206,12 +1201,6 @@ class MysekaiMultiplayNPCController
         return;
 
     B53:
-        UnresolvedCall();
-
-    B54:
-        UnresolvedCall();
-
-    B55:
         UnresolvedCall();
     }
 
@@ -1282,13 +1271,8 @@ class MysekaiMultiplayNPCController
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B37;
-        if ((w8 & (1UL << 0)) != 0) goto B42;
-        UnresolvedCall();
-
-    B42:
-        if (x20 == 0) goto B37;
-        UnresolvedCall();
-        if (x0 == 0) goto B38;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B37;
         if (x9 == 0) goto B44;
 
     B31:
@@ -1309,14 +1293,17 @@ class MysekaiMultiplayNPCController
 
     B37:
         UnresolvedCall();
-
-    B38:
-        UnresolvedCall();
     }
 
     public void OnReceiveNPCAITalkData(MysekaiNPCAvatarAITalkPayloadDictionary payload)
     {
+        // Generated implementations: 1, 684 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1326,10 +1313,38 @@ class MysekaiMultiplayNPCController
 
     B2:
         if (x19 == 0) goto B16;
+        _ = Mysekai.NPCHFSMController.EnableFileLog;
+        if (w0 == 0) goto B37;
+        if (w8 == 0) goto B32;
+        if (x21 != 0) goto B36;
+        goto B33;
+
+    B32:
+        UnresolvedCall();
+        if (x21 != 0) goto B36;
+
+    B33:
+        if (w9 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B36:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.String.Join(/* … */);
+
+    B37:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B18;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B46;
+        if (x0 == 0) goto B46;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B6;
+
+    B39:
+        Mysekai.NPCAvatarPresenter.ClearReceivedAITalkData(/* … */);
 
     B6:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
@@ -1348,12 +1363,13 @@ class MysekaiMultiplayNPCController
     B12:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B17;
+        if (x20 == 0) goto B18;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
-        // cmp x0, #0
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B39;
+        if (x0 == 0) goto B6;
         Mysekai.NPCAvatarAITalkData.ConvertNPCAvatarAITalkDataPayloadToNPCAvatarAITalkData(/* … */);
-        Mysekai.NPCAvatarPresenter.ForceSetAITalkData(/* … */);
+        if (x8 == 0) goto B44;
+        Mysekai.NPCAvatarPresenter.ApplyReceivedAITalkData(/* … */);
         goto B6;
 
     B15:
@@ -1362,11 +1378,20 @@ class MysekaiMultiplayNPCController
     B16:
         return;
 
-    B17:
-        UnresolvedCall();
-
     B18:
         UnresolvedCall();
+        goto B45;
+
+    B44:
+        UnresolvedCall();
+
+    B45:
+
+    B46:
+        UnresolvedCall();
+        goto B22;
+        goto B22;
+        goto B22;
         goto B22;
         goto B22;
         goto B22;
@@ -1398,14 +1423,6 @@ class MysekaiMultiplayNPCController
         if (x0 == 0) goto B9;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
         if (x0 == 0) goto B8;
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #0x10
-        if (ArmCondition.EQ) goto B7;
-        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
-        // cmp w0, #0xb
-        if (ArmCondition.NE) goto B8;
-
-    B7:
         TailCall(Sekai.Mysekai.NPCAvatarPresenter.CancelFixtureTimeline);
 
     B8:
@@ -1418,7 +1435,7 @@ class MysekaiMultiplayNPCController
     public void OnReceiveNPCFixtureTimelineEndOccured(NPCFixtureTimelineOccuredPayload payload)
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1430,30 +1447,43 @@ class MysekaiMultiplayNPCController
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B26:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.MysekaiMultiplayNPCController.<>c__DisplayClass12_0>(/* … */);
         // cmp w8, #1
         if (ArmCondition.NE) goto B17;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x23 == 0) goto B19;
         // cmp w8, #1
-        if (x21 == 0) goto B10;
+        if (x20 == 0) goto B32;
         if (ArmCondition.LT) goto B11;
+        goto B24;
+
+    B29:
+        // cmp x25, x8
+        if (ArmCondition.GE) goto B11;
 
     B24:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Int32.Parse(/* … */);
         if (x22 == 0) goto B19;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
+        if (x0 == 0) goto B29;
         UnresolvedCall();
-        // cmp x25, x8
-        if (ArmCondition.LT) goto B24;
-        goto B11;
+        goto B29;
 
-    B10:
-        if (ArmCondition.GE) goto B18;
+    B32:
+        if (ArmCondition.LT) goto B11;
+
+    B34:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        System.Int32.Parse(/* … */);
+        if (x22 == 0) goto B19;
+        Mysekai.AvatarDataStore.FindNPC(/* … */);
+        if (x0 != 0) goto B19;
+        // cmp x25, x8
+        if (ArmCondition.LT) goto B34;
 
     B11:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -1472,16 +1502,7 @@ class MysekaiMultiplayNPCController
     B17:
         return;
 
-    B18:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        System.Int32.Parse(/* … */);
-        if (x19 != 0) goto B20;
-
     B19:
-        UnresolvedCall();
-
-    B20:
-        Mysekai.AvatarDataStore.FindNPC(/* … */);
         UnresolvedCall();
     }
 
@@ -1506,41 +1527,55 @@ class MysekaiMultiplayNPCController
         // cmp w8, #1
         if (ArmCondition.NE) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B8;
+        if (w9 != 0) goto B36;
         UnresolvedCall();
 
-    B8:
+    B36:
         Mysekai.MysekaiUniqueID.Build(/* … */);
         if (x21 == 0) goto B24;
         Mysekai.FixtureManager.GetFixture(/* … */);
+        if (x0 == 0) goto B22;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x26 == 0) goto B24;
         // cmp w8, #1
-        if (x22 == 0) goto B16;
+        if (x22 == 0) goto B43;
         if (ArmCondition.LT) goto B17;
+        goto B29;
+
+    B40:
+        // cmp x28, x8
+        if (ArmCondition.GE) goto B17;
 
     B29:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.Int32.Parse(/* … */);
         if (x24 == 0) goto B24;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
+        if (x0 == 0) goto B40;
         UnresolvedCall();
-        // cmp x28, x8
-        if (ArmCondition.LT) goto B29;
-        goto B17;
+        goto B40;
 
-    B16:
-        if (ArmCondition.GE) goto B23;
+    B43:
+        if (ArmCondition.LT) goto B17;
+
+    B45:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        System.Int32.Parse(/* … */);
+        if (x24 == 0) goto B24;
+        Mysekai.AvatarDataStore.FindNPC(/* … */);
+        if (x0 != 0) goto B24;
+        // cmp x21, x8
+        if (ArmCondition.LT) goto B45;
 
     B17:
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B22;
-        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B49;
         Mysekai.NPCAvatarPresenter.MultiCreateImmediateFixtureTimelineForNPCAsync(/* … */);
         goto B21;
 
-    B33:
+    B49:
         Mysekai.NPCAvatarPresenter.MultiCreateFixtureTimelineForNPCAsync(/* … */);
 
     B21:
@@ -1549,16 +1584,7 @@ class MysekaiMultiplayNPCController
     B22:
         return;
 
-    B23:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        System.Int32.Parse(/* … */);
-        if (x19 != 0) goto B25;
-
     B24:
-        UnresolvedCall();
-
-    B25:
-        Mysekai.AvatarDataStore.FindNPC(/* … */);
         UnresolvedCall();
     }
 
@@ -1703,6 +1729,186 @@ class MysekaiMultiplayNPCController
         TailCall(Sekai.Mysekai.Multi.MysekaiMultiplayNPCController.HideNpcWithSpawnFlag);
     }
 
+    private CancellationTokenSource RenewTalkRotationCts(int characterId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Mysekai.Multi.MysekaiMultiplayNPCController.CancelTalkRotation(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Threading.CancellationTokenSource>(/* … */);
+        if (x0 == 0) goto B4;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        return Result();
+
+    B4:
+        UnresolvedCall();
+    }
+
+    public void RotateNpcTowardTalkingPlayer(int characterId, string userId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B14;
+        Mysekai.AvatarDataStore.FindNPC(/* … */);
+        if (x0 == 0) goto B13;
+        _ = Mysekai.NPCAvatarPresenter.IsInFixtureTimeline;
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B14;
+        Mysekai.AvatarDataStore.FindPlayer(/* … */);
+        if (x0 == 0) goto B13;
+        _ = Mysekai.PlayerAvatarPresenter.Position;
+        _ = Mysekai.NPCAvatarPresenter.Position;
+        Mysekai.Multi.MysekaiMultiplayNPCController.RenewTalkRotationCts(/* … */);
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        Mysekai.MysekaiUtility.GetRotateTime(/* … */);
+        if (x19 == 0) goto B14;
+        _ = System.Threading.CancellationTokenSource.Token;
+        Mysekai.NPCAvatarPresenter.DoLookAtAsync(/* … */);
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget<__Il2CppFullySharedGenericType>(/* … */);
+
+    B13:
+        return;
+
+    B14:
+        UnresolvedCall();
+    }
+
+    private void SetTalkStateToTalkDataMembers(NPCAvatarPresenter npc, bool isTalkStart)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B31;
+        _ = Mysekai.NPCAvatarPresenter.TalkData;
+        if (x0 == 0) goto B29;
+        if (x0 == 0) goto B29;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+        goto B7;
+
+    B6:
+        Mysekai.NPCAvatarPresenter.ChangeState(/* … */);
+
+    B7:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B28;
+        if ((w9 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B12;
+        goto B13;
+
+    B11:
+        if ((w9 & (1UL << 0)) != 0) goto B13;
+
+    B12:
+        UnresolvedCall();
+
+    B13:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x23 == 0) goto B7;
+        // cmp w24, w8
+        if (ArmCondition.EQ) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        if (x0 == 0) goto B30;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp x8, #0
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if (w19 == 0) goto B23;
+        _ = Mysekai.NPCAvatarPresenter.ActionModel;
+        if (x0 == 0) goto B6;
+        if (x8 != 0) goto B7;
+        goto B6;
+
+    B23:
+        _ = Mysekai.NPCAvatarPresenter.CurrentStateType;
+        // cmp w0, #4
+        if (ArmCondition.NE) goto B7;
+        UnresolvedCall();
+        if (x0 == 0) goto B34;
+        UnresolvedCall();
+        if (x0 == 0) goto B32;
+        if (w8 == 0) goto B33;
+        UnresolvedCall();
+        Mysekai.MysekaiPlayerTalkAction.ChangeIdleState(/* … */);
+        goto B7;
+
+    B28:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B29:
+        return;
+
+    B30:
+        UnresolvedCall();
+        goto B35;
+
+    B31:
+        UnresolvedCall();
+
+    B32:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B35;
+
+    B33:
+        UnresolvedCall();
+        goto B35;
+
+    B34:
+        UnresolvedCall();
+
+    B35:
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+        goto B44;
+
+    B44:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B47;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B29;
+        UnresolvedCall();
+
+    B47:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     public UniTask ShowAllNPCWarpEffect(CancellationToken token)
     {
         // Async MoveNext: 1904 bytes, 113 blocks, 45 conditional branches.
@@ -1795,15 +2001,15 @@ class MysekaiMultiplayNPCController
     private void ShowNpcWithSpawnFlag(NPCAvatarPresenter npc, bool showsEffect)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Multi.MysekaiMultiplayNPCController.<>c__DisplayClass18_0>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B13;
@@ -1833,7 +2039,7 @@ class MysekaiMultiplayNPCController
 
     public void SyncNPCFixtureTimelineOccured()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B62;
+        if ((w8 & (1UL << 0)) != 0) goto B71;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1846,16 +2052,13 @@ class MysekaiMultiplayNPCController
         UnresolvedCall();
         UnresolvedCall();
 
-    B62:
+    B71:
+        Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B49;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B51;
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-
-    B5:
-        if (x21 == 0) goto B51;
-        UnresolvedCall();
-        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B76;
+        _ = Mysekai.Multi.MysekaiMultiplayRoomController.Room;
+        if (x0 == 0) goto B76;
         if (x9 == 0) goto B11;
 
     B9:
@@ -1875,8 +2078,8 @@ class MysekaiMultiplayNPCController
 
     B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B51;
-        if (x0 == 0) goto B51;
+        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B76;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
         goto B19;
 
@@ -1907,7 +2110,8 @@ class MysekaiMultiplayNPCController
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B28;
         Mysekai.NPCAvatarAITalkData.ConvertNPCAvatarAITalkDataPayloadToNPCAvatarAITalkData(/* … */);
-        Mysekai.NPCAvatarPresenter.ForceSetAITalkData(/* … */);
+        if (x8 == 0) goto B68;
+        Mysekai.NPCAvatarPresenter.ApplyReceivedAITalkData(/* … */);
 
     B28:
         if (x9 == 0) goto B32;
@@ -1964,28 +2168,30 @@ class MysekaiMultiplayNPCController
     B50:
         return;
 
-    B51:
+    B68:
         UnresolvedCall();
 
-    B52:
+    B76:
         UnresolvedCall();
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
-        goto B66;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
+        goto B79;
 
-    B66:
+    B79:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B69;
+        if (ArmCondition.NE) goto B82;
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
         if (x20 == 0) goto B49;
         UnresolvedCall();
 
-    B69:
+    B82:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

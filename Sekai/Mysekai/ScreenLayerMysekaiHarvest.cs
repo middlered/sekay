@@ -8,6 +8,15 @@ class ScreenLayerMysekaiHarvest
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
+    public void CancelBulkHarvestLongPress()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.BulkHarvestActionButton.CancelPress);
+
+    B2:
+        UnresolvedCall();
+    }
+
     private void CheckAndNotifyMaxBreakPoint()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -69,7 +78,9 @@ class ScreenLayerMysekaiHarvest
         if (x0 == 0) goto B3;
         Mysekai.ToolSelectorViewController.Dispose(/* … */);
         if (x0 == 0) goto B3;
-        TailCall(Sekai.Mysekai.SelectedToolView.Dispose);
+        Mysekai.SelectedToolView.Dispose(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Mysekai.BulkHarvestActionButton.Dispose);
 
     B3:
         UnresolvedCall();
@@ -105,6 +116,8 @@ class ScreenLayerMysekaiHarvest
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B5;
         UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B5;
+        Mysekai.BulkHarvestActionButton.SetToolSelectorOpen(/* … */);
         if (x0 == 0) goto B5;
         Mysekai.SelectedToolView.Hide(/* … */);
         if (x0 == 0) goto B5;
@@ -150,13 +163,64 @@ class ScreenLayerMysekaiHarvest
         UnresolvedCall();
     }
 
-    private void OnClickHarvestActionButton()
+    private void OnBulkHarvestLongPressCancel()
     {
         if (x8 == 0) goto B2;
         TailJumpIndirect(x2);
 
     B2:
         return;
+    }
+
+    private void OnBulkHarvestLongPressComplete()
+    {
+        if (x8 == 0) goto B2;
+        TailJumpIndirect(x2);
+
+    B2:
+        return;
+    }
+
+    private void OnBulkHarvestLongPressStart()
+    {
+        if (x0 == 0) goto B7;
+        _ = Mysekai.HarvestActionButton.IsLongTap;
+        if (w0 == 0) goto B4;
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Mysekai.BulkHarvestActionButton.CancelPress);
+
+    B4:
+        if (x8 == 0) goto B6;
+        TailJumpIndirect(x2);
+
+    B6:
+        return;
+
+    B7:
+        UnresolvedCall();
+    }
+
+    private void OnClickBulkHarvestActionCannotButton()
+    {
+        if (x8 == 0) goto B2;
+        TailJumpIndirect(x2);
+
+    B2:
+        return;
+    }
+
+    private void OnClickHarvestActionButton()
+    {
+        if (x8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if (x8 == 0) goto B2;
+        TailJumpIndirect(x2);
+
+    B2:
+        return;
+
+    B5:
+        UnresolvedCall();
     }
 
     private void OnClickHarvestActionCannotButton()
@@ -173,7 +237,9 @@ class ScreenLayerMysekaiHarvest
         if (x0 == 0) goto B3;
         Mysekai.ToolSelectorViewController.Dispose(/* … */);
         if (x0 == 0) goto B3;
-        TailCall(Sekai.Mysekai.SelectedToolView.Dispose);
+        Mysekai.SelectedToolView.Dispose(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Mysekai.BulkHarvestActionButton.Dispose);
 
     B3:
         UnresolvedCall();
@@ -184,7 +250,9 @@ class ScreenLayerMysekaiHarvest
         if (x0 == 0) goto B3;
         Mysekai.ToolSelectorViewController.Dispose(/* … */);
         if (x0 == 0) goto B3;
-        TailCall(Sekai.Mysekai.SelectedToolView.Dispose);
+        Mysekai.SelectedToolView.Dispose(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.Mysekai.BulkHarvestActionButton.Dispose);
 
     B3:
         UnresolvedCall();
@@ -272,6 +340,10 @@ class ScreenLayerMysekaiHarvest
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B9;
@@ -282,16 +354,28 @@ class ScreenLayerMysekaiHarvest
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        if (x0 == 0) goto B9;
+        Mysekai.BulkHarvestActionButton.Setup(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B9;
+        Mysekai.BulkHarvestActionButton.RegisterActions(/* … */);
         Mysekai.ScreenLayerMysekaiHarvest.CheckAndNotifyMaxBreakPoint(/* … */);
         if (x0 == 0) goto B9;
         Mysekai.SelectedToolView.Setup(/* … */);
         if (x0 == 0) goto B9;
         Mysekai.ToolSelectorViewController.SetUp(/* … */);
         Mysekai.ScreenLayerMysekaiHarvest.HideHarvestUI(/* … */);
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B17;
         TailJumpIndirect(x2);
 
-    B8:
+    B17:
         return;
 
     B9:
@@ -335,6 +419,24 @@ class ScreenLayerMysekaiHarvest
         UnresolvedCall();
 
     B6:
+        UnresolvedCall();
+    }
+
+    public void SetBulkHarvestActionButtonExecutable(bool isExecutable)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.BulkHarvestActionButton.SetExecutable);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public void SetToolSelectorOpen(bool isOpen)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.BulkHarvestActionButton.SetToolSelectorOpen);
+
+    B2:
         UnresolvedCall();
     }
 
@@ -382,6 +484,24 @@ class ScreenLayerMysekaiHarvest
         UnresolvedCall();
     }
 
+    public void ShowBulkHarvestActionButton(bool isShow)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.BulkHarvestActionButton.SetAvailable);
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public UniTask ShowBulkHarvestCannotBalloonAsync(string message)
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.BulkHarvestActionButton.ShowCannotBalloonAsync);
+
+    B2:
+        UnresolvedCall();
+    }
+
     private void ShowDashButton()
     {
         if (x0 == 0) goto B5;
@@ -417,6 +537,8 @@ class ScreenLayerMysekaiHarvest
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B14;
         UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B14;
+        Mysekai.BulkHarvestActionButton.SetToolSelectorOpen(/* … */);
         Mysekai.HarvestUtility.IsToolRequiredForHarvest(/* … */);
         if (x21 == 0) goto B10;
         if (w0 == 0) goto B10;
@@ -443,6 +565,15 @@ class ScreenLayerMysekaiHarvest
         UnresolvedCall();
     }
 
+    public float get_BulkHarvestLongPressProgress()
+    {
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.Mysekai.BulkHarvestActionButton.get_PressProgress);
+
+    B2:
+        UnresolvedCall();
+    }
+
     public HarvestActionButton get_HarvestActionButton()
     {
         return Result();
@@ -451,6 +582,15 @@ class ScreenLayerMysekaiHarvest
     public CustomButton get_HarvestActionCannotButton()
     {
         return Result();
+    }
+
+    public bool get_IsBulkHarvestLongPressing()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
     }
 
     public bool get_IsCoolDown()
@@ -478,6 +618,26 @@ class ScreenLayerMysekaiHarvest
         return Result();
     }
 
+    public Action get_onBulkHarvestLongPressCancel()
+    {
+        return Result();
+    }
+
+    public Action get_onBulkHarvestLongPressComplete()
+    {
+        return Result();
+    }
+
+    public Action get_onBulkHarvestLongPressStart()
+    {
+        return Result();
+    }
+
+    public Action get_onClickBulkHarvestActionCannotButton()
+    {
+        return Result();
+    }
+
     public Action get_onClickHarvestActionButton()
     {
         return Result();
@@ -489,6 +649,26 @@ class ScreenLayerMysekaiHarvest
     }
 
     public void set_OnScreenStartAction(Action value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_onBulkHarvestLongPressCancel(Action value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_onBulkHarvestLongPressComplete(Action value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_onBulkHarvestLongPressStart(Action value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_onClickBulkHarvestActionCannotButton(Action value)
     {
         TailCall(Unresolved);
     }

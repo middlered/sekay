@@ -1368,7 +1368,7 @@ class ScreenLayerHonorSetting
     private bool ExecuteHonorAPI()
     {
         // Generated implementations: 2, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B79;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1391,35 +1391,35 @@ class ScreenLayerHonorSetting
         UnresolvedCall();
         UnresolvedCall();
 
-    B79:
+    B80:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass53_0>(/* … */);
+        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass54_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B73;
         if (x8 == 0) goto B6;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B73;
-        goto B7;
+        goto B81;
 
     B6:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
 
-    B7:
+    B81:
         // cmp w8, #1
-        if (x26 == 0) goto B72;
-        if (x21 == 0) goto B73;
+        if (x24 == 0) goto B95;
+        if (x22 == 0) goto B73;
         // cmp w8, #2
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B73;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
-        if ((w0 & (1UL << 31)) == 0) goto B12;
+        if ((w0 & (1UL << 31)) == 0) goto B61;
         UnresolvedCall();
         CallConstructor<UserProfileHonor>(/* … */);
         UnresolvedCall();
 
-    B12:
+    B61:
         if (x0 == 0) goto B73;
         _ = UserProfileHonor.IsEmpty;
         if ((w0 & (1UL << 0)) != 0) goto B45;
@@ -1512,6 +1512,7 @@ class ScreenLayerHonorSetting
         if (x0 == 0) goto B73;
         UserDataManager.GetHonor(/* … */);
         if (x0 == 0) goto B73;
+        if (x8 == 0) goto B73;
         UnresolvedCall();
         CallConstructor<UserProfileHonor>(/* … */);
         goto B63;
@@ -1525,14 +1526,14 @@ class ScreenLayerHonorSetting
         _ = UserProfileHonor.BondsViewType;
         // cmp w0, #4
         if (ArmCondition.NE) goto B59;
-        goto B61;
+        goto B90;
 
     B59:
         if (x0 == 0) goto B73;
         _ = UserProfileHonor.BondsViewType;
         // cmp w0, #2
 
-    B61:
+    B90:
         if (x0 == 0) goto B73;
         _ = UserProfileHonor.useUnitVirtualSinger;
         UnresolvedCall();
@@ -1542,20 +1543,20 @@ class ScreenLayerHonorSetting
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B64:
-        if (w8 != 0) goto B76;
+        if (w8 != 0) goto B91;
         UnresolvedCall();
 
-    B76:
-        if (x1 != 0) goto B78;
-        if (w9 != 0) goto B77;
+    B91:
+        if (x21 != 0) goto B93;
+        if (w9 != 0) goto B92;
         UnresolvedCall();
 
-    B77:
+    B92:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B78:
+    B93:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAll(/* … */);
         UnresolvedCall();
         CallConstructor<PutUserProfileHonorAPI>(/* … */);
@@ -1565,8 +1566,8 @@ class ScreenLayerHonorSetting
         if (x22 == 0) goto B73;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
-    B72:
-        // cmp x26, #0
+    B95:
+        // cmp x24, #0
         return Result();
 
     B73:
@@ -2278,8 +2279,9 @@ class ScreenLayerHonorSetting
 
     private void OnSelectHonor(HonorSettingCell cell)
     {
-        // Generated implementations: 6, 1124 bytes total.
+        // Generated implementations: 6, 1132 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B73;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2315,7 +2317,7 @@ class ScreenLayerHonorSetting
         if (ArmCondition.LE) goto B28;
         if (x0 == 0) goto B67;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B42;
+        if (ArmCondition.NE) goto B76;
         UnresolvedCall();
         CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass44_1>(/* … */);
         if (w8 != 0) goto B11;
@@ -2360,7 +2362,7 @@ class ScreenLayerHonorSetting
     B28:
         if (x0 == 0) goto B67;
         // cmp w8, #2
-        if (ArmCondition.NE) goto B48;
+        if (ArmCondition.NE) goto B80;
         if (w8 != 0) goto B32;
         UnresolvedCall();
 
@@ -2383,6 +2385,31 @@ class ScreenLayerHonorSetting
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
 
+    B76:
+        if (x8 == 0) goto B67;
+        if (w9 == 0) goto B85;
+        HonorUtility.CanSelectHonorBackgroundAndWord(/* … */);
+        if (w0 == 0) goto B42;
+
+    B79:
+        goto B84;
+
+    B80:
+        if (x8 == 0) goto B67;
+        if (w9 == 0) goto B86;
+        HonorUtility.CanSelectHonorBackgroundAndWord(/* … */);
+        if (w0 == 0) goto B87;
+
+    B83:
+
+    B84:
+        TailCall(Sekai.ScreenLayerHonorSetting.OpenHonorBackgroundAndWordSelectDialog);
+
+    B85:
+        UnresolvedCall();
+        HonorUtility.CanSelectHonorBackgroundAndWord(/* … */);
+        if (w0 != 0) goto B79;
+
     B42:
         if (w8 != 0) goto B70;
         UnresolvedCall();
@@ -2398,25 +2425,19 @@ class ScreenLayerHonorSetting
         if (x0 == 0) goto B67;
         TailCall(Sekai.HonorRaritySelectDialog.Setup);
 
-    B48:
+    B86:
+        UnresolvedCall();
+        HonorUtility.CanSelectHonorBackgroundAndWord(/* … */);
+        if (w0 != 0) goto B83;
+
+    B87:
         if (x19 == 0) goto B67;
         if (x8 == 0) goto B67;
-        if ((w9 & (1UL << 0)) == 0) goto B72;
+        if ((w9 & (1UL << 0)) == 0) goto B88;
         if (x8 == 0) goto B65;
 
     B52:
-        goto B66;
-
-    B72:
-        if (x9 == 0) goto B67;
-        if (x8 != 0) goto B52;
-
-    B65:
-
-    B66:
-        UnresolvedCall();
-        CallConstructor<UserProfileHonor>(/* … */);
-        TailCall(Sekai.ScreenLayerHonorSetting.SelectHonor);
+        goto B89;
 
     B53:
         if (x8 == 0) goto B67;
@@ -2436,6 +2457,17 @@ class ScreenLayerHonorSetting
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         return;
+
+    B88:
+        if (x9 == 0) goto B67;
+        if (x8 != 0) goto B52;
+
+    B65:
+
+    B89:
+        UnresolvedCall();
+        CallConstructor<UserProfileHonor>(/* … */);
+        TailCall(Sekai.ScreenLayerHonorSetting.SelectHonor);
 
     B67:
         UnresolvedCall();
@@ -2646,6 +2678,97 @@ class ScreenLayerHonorSetting
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
     B3:
+        UnresolvedCall();
+    }
+
+    private void OpenHonorBackgroundAndWordSelectDialog(HonorSettingCell cell)
+    {
+        // Generated implementations: 3, 648 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<ScreenLayerHonorSetting.<>c__DisplayClass45_0>(/* … */);
+        if (x20 == 0) goto B27;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        _ = ScreenManager.Instance;
+        if (x0 == 0) goto B27;
+        ScreenManager.Show2ButtonDialog<object>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B27;
+        if (x23 == 0) goto B16;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x26 == 0) goto B17;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B27;
+        MasterDataManager.GetMasterHonor(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B18;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x24 == 0) goto B27;
+        MasterDataManager.GetMasterHonorBackground(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+        goto B20;
+
+    B16:
+        goto B24;
+
+    B17:
+        goto B24;
+
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+
+    B19:
+        UnresolvedCall();
+
+    B20:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B23;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
+        if (x25 == 0) goto B27;
+        MasterDataManager.GetMasterHonorWord(/* … */);
+        goto B24;
+
+    B23:
+
+    B24:
+        if (x8 == 0) goto B27;
+        if (x22 == 0) goto B27;
+        HonorBackgroundAndWordSelectDialog.Setup(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        return;
+
+    B27:
         UnresolvedCall();
     }
 

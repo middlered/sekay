@@ -29,17 +29,20 @@ class MasterSubGameCharacterPenlightColorModel
         return Result();
     }
 
-    public static MasterSubGameCharacterPenlightColorModel CreateDummyModel(int id, string colorCode)
+    public static MasterSubGameCharacterPenlightColorModel CreateDummyModel(int id, string colorCode, VirtualLivePenlightSelector.SubGameCharacterCellType cellType = (VirtualLivePenlightSelector.SubGameCharacterCellType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
         UnresolvedCall();
         CallConstructor<ApiData.MasterSubGameCharacterPenlightColor>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x20 == 0) goto B4;
         UnresolvedCall();
+        UnresolvedCall();
+        System.Enum.ToString(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<MasterSubGameCharacterPenlightColorModel>(/* … */);

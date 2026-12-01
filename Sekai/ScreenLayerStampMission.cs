@@ -60,20 +60,21 @@ class ScreenLayerStampMission
 
     private void CreateSelectedCardData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B41;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x8 == 0) goto B27;
-        UnresolvedCall();
-        UnresolvedCall();
+    B41:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
         UserDataManager.GetPanelMissionCampaign(/* … */);
+        UnresolvedCall();
+        ScreenLayerStampMission.SetupInitialSelectedSheetCache(/* … */);
+        if (x8 == 0) goto B27;
+        UnresolvedCall();
         UnresolvedCall();
         ScreenLayerStampMission.LoadSheetData(/* … */);
         if (x8 == 0) goto B27;
@@ -1340,6 +1341,194 @@ class ScreenLayerStampMission
         TailCall(Sekai.StampMissionEndAtNode.UpdateView);
 
     B5:
+        UnresolvedCall();
+    }
+
+    private void SetupInitialSelectedSheetCache(UserPanelMissionCampaign campaign)
+    {
+        // Generated implementations: 4, 368 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B60;
+        if (w8 == 0) goto B6;
+        if (x1 != 0) goto B10;
+        goto B7;
+
+    B6:
+        UnresolvedCall();
+        if (x1 != 0) goto B10;
+
+    B7:
+        if (w9 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B13;
+        if (x1 != 0) goto B17;
+        goto B14;
+
+    B13:
+        UnresolvedCall();
+        if (x1 != 0) goto B17;
+
+    B14:
+        if (w9 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B17:
+        System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        if (x1 != 0) goto B23;
+        if (w9 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B23:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B60;
+        if (x8 == 0) goto B54;
+        if (x20 == 0) goto B27;
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B54;
+
+    B27:
+        StampMissionSelectCardLocalCacheData.LoadFromStorage(/* … */);
+        if (x0 == 0) goto B60;
+        if (x9 == 0) goto B32;
+        if (x8 == 0) goto B60;
+        // cmp w9, w10
+        if (ArmCondition.NE) goto B33;
+        goto B54;
+
+    B32:
+        if (x8 == 0) goto B60;
+
+    B33:
+        if (ArmCondition.MI) goto B45;
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B41;
+        if (x20 == 0) goto B62;
+
+    B37:
+        ScreenLayerStampMission.CreateDummyData(/* … */);
+        if (x0 == 0) goto B39;
+        UnresolvedCall();
+        if (x0 == 0) goto B61;
+
+    B39:
+        // cmp x8, x9
+        if (ArmCondition.HS) goto B59;
+        UnresolvedCall();
+        // cmp x25, x8
+        if (ArmCondition.LT) goto B37;
+
+    B41:
+        UnresolvedCall();
+        CallConstructor<UserPanelMissionCampaign>(/* … */);
+        if (x8 == 0) goto B60;
+        if (x21 == 0) goto B60;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<StampMissionSelectCardLocalCacheData>(/* … */);
+        if (x19 == 0) goto B60;
+        UnresolvedCall();
+        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        TailCall(Sekai.StampMissionSelectCardLocalCacheData.SaveToStorage);
+
+    B45:
+        UnresolvedCall();
+        if (x8 == 0) goto B60;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B55;
+        if ((w8 & (1UL << 0)) == 0) goto B56;
+
+    B48:
+        if (w8 == 0) goto B57;
+
+    B49:
+        if ((w8 & (1UL << 0)) != 0) goto B51;
+
+    B50:
+        UnresolvedCall();
+
+    B51:
+        if (w8 != 0) goto B53;
+        UnresolvedCall();
+
+    B53:
+        CP.LogUtility.LogError(/* … */);
+
+    B54:
+        return;
+
+    B55:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B48;
+
+    B56:
+        UnresolvedCall();
+        if (w8 != 0) goto B49;
+
+    B57:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B50;
+        goto B51;
+
+    B59:
+        UnresolvedCall();
+
+    B60:
+        UnresolvedCall();
+
+    B61:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B62:
+        ScreenLayerStampMission.CreateDummyData(/* … */);
         UnresolvedCall();
     }
 

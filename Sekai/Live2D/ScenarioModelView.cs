@@ -44,7 +44,7 @@ class ScenarioModelView
         UnresolvedCall();
     }
 
-    Il2CppObject* Sekai_Live2D_ScenarioModelView__AttachEffect_object_ (Sekai_Live2D_ScenarioModelView_o* __this, int32_t effectType, const MethodInfo_4630DA8* method) // Native signature
+    Il2CppObject* Sekai_Live2D_ScenarioModelView__AttachEffect_object_ (Sekai_Live2D_ScenarioModelView_o* __this, int32_t effectType, const MethodInfo_46D6600* method) // Native signature
     {
         if (x8 != 0) goto B40;
         UnresolvedCall();
@@ -502,13 +502,7 @@ class ScenarioModelView
         UnresolvedCall();
         Live2D.Live2DModelView<object>.BindModel(/* … */);
         if (x20 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        UnresolvedCall();
-        CallConstructor<Character2DModel>(/* … */);
-        Live2D.ScenarioModel.SetLipSyncPowKValue(/* … */);
+        Live2D.ScenarioModel.SetCharacterId(/* … */);
         TailCall(Sekai.Live2D.ScenarioModelView.DetachEffectAll);
 
     B4:
@@ -529,13 +523,7 @@ class ScenarioModelView
         UnresolvedCall();
         Live2D.Live2DModelView<object>.BindModel(/* … */);
         if (x20 == 0) goto B4;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        UnresolvedCall();
-        CallConstructor<Character2DModel>(/* … */);
-        Live2D.ScenarioModel.SetLipSyncPowKValue(/* … */);
+        Live2D.ScenarioModel.SetCharacterId(/* … */);
         TailCall(Sekai.Live2D.ScenarioModelView.DetachEffectAll);
 
     B4:
@@ -756,33 +744,18 @@ class ScenarioModelView
 
     B6:
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B19;
+        if (ArmCondition.EQ) goto B27;
         // cmp w8, #2
         if (ArmCondition.NE) goto B10;
-        if (x19 == 0) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B17;
-        UnresolvedCall();
-
-    B17:
-        _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B13;
-        goto B24;
+        TailCall(Sekai.Live2D.Live2DModel.set_IsRender);
 
     B10:
         return;
 
-    B19:
-        if (x19 == 0) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-        UnresolvedCall();
-
-    B22:
-        _ = UnityEngine.Component.gameObject;
+    B27:
         if (x0 == 0) goto B13;
-
-    B24:
-        UnityEngine.GameObject.SetActive(/* … */);
-        TailCall(CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType>);
+        TailCall(Sekai.Live2D.Live2DModel.set_IsRender);
 
     B13:
         UnresolvedCall();

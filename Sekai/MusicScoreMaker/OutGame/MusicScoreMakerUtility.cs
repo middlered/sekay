@@ -33,7 +33,7 @@ class MusicScoreMakerUtility
 
     public static UserCustomMusicScorePublishedResponse ConvertToUserCustomMusicScorePublishedResponse(MusicScoreData musicScoreData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B21;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -42,9 +42,9 @@ class MusicScoreMakerUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B19:
+    B21:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ApiData.UserCustomMusicScorePublishedResponse>(/* … */);
         if (x19 == 0) goto B17;
         if (x20 == 0) goto B17;
         UnresolvedCall();
@@ -61,12 +61,12 @@ class MusicScoreMakerUtility
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
-        if (x1 != 0) goto B20;
+        if (x1 != 0) goto B22;
 
-    B20:
+    B22:
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ApiData.UserCustomMusicScoreInfo>(/* … */);
         if (x1 != 0) goto B11;
 
     B11:
@@ -157,7 +157,8 @@ class MusicScoreMakerUtility
     B20:
         ScreenManager.ShowSubWindowDialog<object>(/* … */);
         if (x0 == 0) goto B22;
-        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreMakerMusicScoreIdCopyCompleteSubWindowDialog.Setup);
+        if (x0 == 0) goto B22;
+        TailJumpIndirect(x3);
 
     B22:
         UnresolvedCall();
@@ -814,21 +815,22 @@ class MusicScoreMakerUtility
 
     public static MusicScoreData[] SyncBookmarkStatus(MusicScoreData[] dataArray)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B2:
+    B13:
         MusicScoreMaker.OutGame.MusicScoreDataFactory.CreateBookmarkedIdSet(/* … */);
         if (x19 == 0) goto B12;
         // cmp w8, #1
         if (x0 == 0) goto B9;
         if (ArmCondition.LT) goto B10;
 
-    B6:
-        if (x24 == 0) goto B12;
+    B14:
+        if (x21 == 0) goto B12;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        // cmp w22, w8
-        if (ArmCondition.LT) goto B6;
+        MusicScoreMaker.OutGame.MusicScoreData.SetIsBookmarked(/* … */);
+        // cmp w23, w8
+        if (ArmCondition.LT) goto B14;
         goto B10;
 
     B9:
@@ -1030,7 +1032,7 @@ class MusicScoreMakerUtility
         if (ArmCondition.EQ) goto B17;
         // cmp w8, #0xbba
         if (ArmCondition.NE) goto B28;
-        if ((w20 & (1UL << 0)) == 0) goto B38;
+        if ((w20 & (1UL << 0)) == 0) goto B44;
         if (w8 != 0) goto B15;
         UnresolvedCall();
 
@@ -1089,9 +1091,10 @@ class MusicScoreMakerUtility
         if (x0 == 0) goto B43;
         goto B42;
 
-    B38:
+    B44:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.Search.ScreenLayerMusicScoreMakerSearchBootArg>(/* … */);
+        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
+        UnresolvedCall();
         if (w8 != 0) goto B40;
         UnresolvedCall();
 

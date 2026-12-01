@@ -91,8 +91,11 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     B24:
         if (x8 == 0) goto B10;
+        if (x20 == 0) goto B15;
+        Extensions.CancellationTokenSourceExtensions.SafeDispose(/* … */);
         if (x0 == 0) goto B15;
-        Mysekai.MysekaiSelectFrameView.Dispose(/* … */);
+        Mysekai.MysekaiPhotoShotAnimation.Dispose(/* … */);
+        UnresolvedCall();
 
     B10:
         UnresolvedCall();
@@ -133,8 +136,13 @@ class ScreenLayerMysekaiPhotoShotPresenter
     {
         if (x0 == 0) goto B9;
         Mysekai.MysekaiPhotoShotView.Hide(/* … */);
+        if (x19 == 0) goto B9;
         if (x0 == 0) goto B9;
-        TailCall(Sekai.Mysekai.MysekaiSelectFrameView.Hide);
+        UnityEngine.CanvasGroup.set_alpha(/* … */);
+        if (x0 == 0) goto B9;
+        UnityEngine.CanvasGroup.set_interactable(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(UnityEngine.CanvasGroup.set_blocksRaycasts);
 
     B9:
         UnresolvedCall();
@@ -161,11 +169,10 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     public UniTask InitializeAsync(Action<int> onSelectAvatarMotion, Action onShowSelectPhotoEffectDialog, Action<float> onAdjustDof, Action<int, string> onSavePhoto)
     {
-        // Async MoveNext: 1172 bytes, 68 blocks, 28 conditional branches.
-        // Async call: Sekai.Mysekai.MysekaiPhotoShotView.Hide x1
-        // Async call: Sekai.Mysekai.MysekaiSelectFrameView.Hide x1
+        // Async MoveNext: 1148 bytes, 66 blocks, 26 conditional branches.
+        // Async call: Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.HideAll x1
         // Async call: Sekai.Mysekai.ScreenLayerMysekaiPhotoShotPresenter.LoadAssetBundle x1
-        // Generated implementations: 2, 1184 bytes total.
+        // Generated implementations: 2, 1160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -325,7 +332,7 @@ class ScreenLayerMysekaiPhotoShotPresenter
 
     private UniTask SetupViewStateMachineAsync()
     {
-        // Async MoveNext: 1800 bytes, 77 blocks, 28 conditional branches.
+        // Async MoveNext: 1796 bytes, 77 blocks, 28 conditional branches.
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: Sekai.FSM.StateMachine<__Il2CppFullySharedGenericType>.Add x2
         // Async call: Sekai.Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner x1
@@ -335,7 +342,7 @@ class ScreenLayerMysekaiPhotoShotPresenter
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x3
-        // Generated implementations: 2, 1812 bytes total.
+        // Generated implementations: 2, 1808 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

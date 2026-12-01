@@ -342,24 +342,28 @@ class UIPartsSelectCost
 
     B16:
         if (x21 == 0) goto B40;
-        UI.UIPartsNumericInputField.SetActive(/* … */);
+        if (x0 == 0) goto B40;
+        UnityEngine.GameObject.SetActive(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B40;
+        UnityEngine.GameObject.SetActive(/* … */);
 
     B20:
-        if ((w8 & (1UL << 0)) == 0) goto B58;
-        if (w8 == 0) goto B59;
+        if ((w8 & (1UL << 0)) == 0) goto B73;
+        if (w9 == 0) goto B74;
 
-    B57:
+    B72:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B26;
 
     B45:
         goto B27;
 
-    B58:
+    B73:
         UnresolvedCall();
-        if (w8 != 0) goto B57;
+        if (w9 != 0) goto B72;
 
-    B59:
+    B74:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B45;
@@ -369,41 +373,45 @@ class UIPartsSelectCost
     B27:
         if (x21 == 0) goto B40;
         UI.CustomTextMesh.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B62;
-        if (w8 == 0) goto B63;
+        if ((w8 & (1UL << 0)) == 0) goto B77;
+        if (w9 == 0) goto B78;
 
-    B61:
+    B76:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B53;
-        goto B66;
+        goto B81;
 
-    B62:
+    B77:
         UnresolvedCall();
-        if (w8 != 0) goto B61;
+        if (w9 != 0) goto B76;
 
-    B63:
+    B78:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B66;
+        if (w0 == 0) goto B81;
 
     B53:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B66;
+        if (ArmCondition.NE) goto B81;
         if (x20 == 0) goto B40;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B40;
         UI.UIPartsNumericInputField.Initialize(/* … */);
-        if (x0 == 0) goto B40;
-        UI.UIPartsNumericInputField.SetNumber(/* … */);
+        if (x21 == 0) goto B40;
+        // cmp w20, w9
+        // cmp w8, w20
+        System.Int32.ToString(/* … */);
+        TMPro.TMP_InputField.set_text(/* … */);
 
-    B66:
+    B81:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        return;
 
     B40:
         UnresolvedCall();
@@ -505,8 +513,11 @@ class UIPartsSelectCost
         // cmp w8, #1
         if (ArmCondition.NE) goto B14;
         if (x8 == 0) goto B17;
-        if (x0 == 0) goto B17;
-        UI.UIPartsNumericInputField.SetNumber(/* … */);
+        if (x20 == 0) goto B17;
+        // cmp w21, w9
+        // cmp w8, w21
+        System.Int32.ToString(/* … */);
+        TMPro.TMP_InputField.set_text(/* … */);
 
     B14:
         if (x8 == 0) goto B17;
@@ -559,7 +570,7 @@ class UIPartsSelectCost
         // cmp w8, #1
         if (ArmCondition.NE) goto B23;
         if (x8 == 0) goto B36;
-        // cmp w20, w8
+        // cmp w21, w8
         if (ArmCondition.EQ) goto B23;
         if ((w8 & (1UL << 0)) != 0) goto B23;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -591,8 +602,11 @@ class UIPartsSelectCost
     B49:
         // cmp w8, #1
         if (ArmCondition.NE) goto B32;
-        if (x0 == 0) goto B36;
-        UI.UIPartsNumericInputField.SetNumber(/* … */);
+        if (x20 == 0) goto B36;
+        // cmp w21, w9
+        // cmp w8, w21
+        System.Int32.ToString(/* … */);
+        TMPro.TMP_InputField.set_text(/* … */);
 
     B32:
         if (x8 == 0) goto B36;

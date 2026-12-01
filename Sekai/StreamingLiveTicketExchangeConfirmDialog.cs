@@ -11,11 +11,9 @@ class StreamingLiveTicketExchangeConfirmDialog
     private void AdjustSize(int itemCount)
     {
         // cmp w1, #2
-        if (ArmCondition.GE) goto B19;
-        if (x8 == 0) goto B11;
+        if (ArmCondition.GE) goto B24;
         if (x0 == 0) goto B11;
-        // cmp w8, #0
-        DialogSizeFitter.Setup(/* … */);
+        DialogSetting.SetSize(/* … */);
         if (x20 == 0) goto B11;
         _ = UnityEngine.RectTransform.sizeDelta;
         UnityEngine.RectTransform.set_sizeDelta(/* … */);
@@ -23,11 +21,9 @@ class StreamingLiveTicketExchangeConfirmDialog
         if (x0 == 0) goto B11;
         TailCall(UnityEngine.RectOffset.set_top);
 
-    B19:
-        if (x8 == 0) goto B11;
+    B24:
         if (x0 == 0) goto B11;
-        // cmp w8, #0
-        DialogSizeFitter.Setup(/* … */);
+        DialogSetting.SetSize(/* … */);
         if (x19 == 0) goto B11;
         _ = UnityEngine.RectTransform.sizeDelta;
         TailCall(UnityEngine.RectTransform.set_sizeDelta);

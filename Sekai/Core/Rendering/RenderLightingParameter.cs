@@ -50,6 +50,16 @@ class RenderLightingParameter
         return Result();
     }
 
+    public float get_CharacterContrast()
+    {
+        return Result();
+    }
+
+    public float get_CharacterHue()
+    {
+        return Result();
+    }
+
     public float get_CharacterRimBrightness()
     {
         return Result();
@@ -66,6 +76,16 @@ class RenderLightingParameter
     }
 
     public Vector3 get_CharacterRimVector()
+    {
+        return Result();
+    }
+
+    public float get_CharacterSaturation()
+    {
+        return Result();
+    }
+
+    public float get_CharacterValue()
     {
         return Result();
     }
@@ -185,6 +205,16 @@ class RenderLightingParameter
         return Result();
     }
 
+    public float get_StageContrast()
+    {
+        return Result();
+    }
+
+    public float get_StageHue()
+    {
+        return Result();
+    }
+
     public Vector4[] get_StagePointLightColorArray()
     {
         return Result();
@@ -200,12 +230,42 @@ class RenderLightingParameter
         return Result();
     }
 
+    public float get_StageSaturation()
+    {
+        return Result();
+    }
+
+    public float get_StageValue()
+    {
+        return Result();
+    }
+
+    public bool get_UseCharacterHsvc()
+    {
+        return Result();
+    }
+
+    public bool get_UseStageHsvc()
+    {
+        return Result();
+    }
+
     public void set_AmbientLightColor(Color value)
     {
         return;
     }
 
     public void set_AmbientLightIntensity(float value)
+    {
+        return;
+    }
+
+    public void set_CharacterContrast(float value)
+    {
+        return;
+    }
+
+    public void set_CharacterHue(float value)
     {
         return;
     }
@@ -226,6 +286,16 @@ class RenderLightingParameter
     }
 
     public void set_CharacterRimVector(Vector3 value)
+    {
+        return;
+    }
+
+    public void set_CharacterSaturation(float value)
+    {
+        return;
+    }
+
+    public void set_CharacterValue(float value)
     {
         return;
     }
@@ -341,6 +411,36 @@ class RenderLightingParameter
     }
 
     public void set_NonLutPoint(Vector2 value)
+    {
+        return;
+    }
+
+    public void set_StageContrast(float value)
+    {
+        return;
+    }
+
+    public void set_StageHue(float value)
+    {
+        return;
+    }
+
+    public void set_StageSaturation(float value)
+    {
+        return;
+    }
+
+    public void set_StageValue(float value)
+    {
+        return;
+    }
+
+    public void set_UseCharacterHsvc(bool value)
+    {
+        return;
+    }
+
+    public void set_UseStageHsvc(bool value)
     {
         return;
     }

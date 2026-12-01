@@ -60,26 +60,21 @@ class RoadNativeArrayCache
     B37:
         if ((w8 & (1UL << 0)) == 0) goto B10;
         // cmp w8, w22
-        if (ArmCondition.LE) goto B35;
-        if (x21 == 0) goto B30;
-        _ = Mysekai.RoadCell.IsConnectXPlus;
-        // cmp w0, #0
-        _ = Mysekai.RoadCell.IsConnectXMinus;
-        // cmp w0, #0
-        _ = Mysekai.RoadCell.IsConnectYPlus;
-        // cmp w0, #0
-        _ = Mysekai.RoadCell.IsConnectYMinus;
-        // cmp w0, #0
+        if (ArmCondition.LE) goto B50;
+        if (x20 == 0) goto B30;
+        // cmp w8, #0
+        // cmp w8, #0
+        // cmp w8, #0
+        // cmp w8, #0
         Unity.Mathematics.float4.op_Implicit(/* … */);
         Mysekai.RoadCell.GetAlphaTilingOffset(/* … */);
         _ = UnityEngine.Component.transform;
         if (x0 == 0) goto B30;
         _ = UnityEngine.Transform.position;
-        Mysekai.RoadCell.IsAlphaClipOn(/* … */);
-        // cmp w0, #0
-
-    B35:
-        return;
+        // cmp w19, #3
+        if (ArmCondition.HI) goto B48;
+        if ((w9 & (1UL << 0)) == 0) goto B48;
+        goto B49;
 
     B10:
         if (x8 == 0) goto B18;
@@ -93,10 +88,10 @@ class RoadNativeArrayCache
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B39;
+        if (w8 != 0) goto B47;
         UnresolvedCall();
 
-    B39:
+    B47:
         TailCall(CP.LogUtility.LogError);
 
     B18:
@@ -110,6 +105,14 @@ class RoadNativeArrayCache
     B40:
         UnresolvedCall();
         goto B38;
+
+    B48:
+
+    B49:
+        // cmp w10, #0
+
+    B50:
+        return;
 
     B30:
         UnresolvedCall();

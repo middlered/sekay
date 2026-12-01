@@ -23,11 +23,11 @@ class StampCardData
         if (x8 == 0) goto B20;
         if (x24 == 0) goto B20;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B24;
+        if (ArmCondition.LT) goto B29;
 
-    B21:
+    B26:
         UnresolvedCall();
-        CallConstructor<StampMissionData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B20;
         // cmp w8, #1
         if (ArmCondition.LT) goto B11;
@@ -45,11 +45,11 @@ class StampCardData
         if (x0 == 0) goto B20;
         UnresolvedCall();
         // cmp w26, w8
-        if (ArmCondition.LT) goto B21;
+        if (ArmCondition.LT) goto B26;
 
-    B24:
+    B29:
         UnresolvedCall();
-        CallConstructor<StampMissionData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B20;
         if (x9 == 0) goto B20;
         if (x21 == 0) goto B20;
@@ -93,7 +93,7 @@ class StampCardData
         if (x8 == 0) goto B102;
         if (x20 == 0) goto B102;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B130;
+        if (ArmCondition.LT) goto B137;
 
     B6:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -196,13 +196,13 @@ class StampCardData
         // cmp w8, w9
         if (ArmCondition.NE) goto B32;
         _ = MasterPanelMission.IsAmPmMission;
-        if ((w0 & (1UL << 0)) == 0) goto B125;
+        if ((w0 & (1UL << 0)) == 0) goto B132;
         StampCardData.CreateMultiProgressMissionData(/* … */);
         goto B31;
 
-    B125:
+    B132:
         UnresolvedCall();
-        CallConstructor<StampMissionData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x24 == 0) goto B76;
         StampMissionData.CreateData(/* … */);
         goto B31;
@@ -236,7 +236,7 @@ class StampCardData
     B64:
         if (x22 != 0) goto B70;
         UnresolvedCall();
-        CallConstructor<StampMissionData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = MasterPanelMission.IsAmPmMission;
         if (w0 == 0) goto B68;
         if (x22 == 0) goto B102;
@@ -252,7 +252,7 @@ class StampCardData
         UnresolvedCall();
         // cmp w19, w8
         if (ArmCondition.LT) goto B6;
-        goto B130;
+        goto B137;
 
     B73:
         UnresolvedCall();
@@ -287,9 +287,9 @@ class StampCardData
         if (x24 != 0) goto B54;
         goto B61;
 
-    B130:
+    B137:
         UnresolvedCall();
-        CallConstructor<StampMissionData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (w8 != 0) goto B120;
         UnresolvedCall();
 
@@ -333,7 +333,7 @@ class StampCardData
     private StampMissionData CreateMultiProgressMissionData(MasterPanelMission missionMaster, UserPanelMission userMission)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B34;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -344,13 +344,13 @@ class StampCardData
         UnresolvedCall();
         UnresolvedCall();
 
-    B34:
+    B38:
         UnresolvedCall();
-        CallConstructor<StampCardData.<>c__DisplayClass34_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<StampMissionData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x8 == 0) goto B30;
         // cmp w8, #2
         if (ArmCondition.NE) goto B31;

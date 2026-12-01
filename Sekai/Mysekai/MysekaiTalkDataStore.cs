@@ -17,6 +17,31 @@ class MysekaiTalkDataStore
         TailCall(Sekai.Mysekai.MysekaiSingletonMonoBehaviour<object>..ctor);
     }
 
+    public void MarkTalkAsRead(int talkId)
+    {
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B6;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B5;
+
+    B5:
+        return;
+
+    B6:
+        UnresolvedCall();
+    }
+
     public void SetTalkList(ICollection<MysekaiTalkData> talkData)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

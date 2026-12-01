@@ -179,6 +179,15 @@ class MysekaiGateDetailInfoViewController
         UnresolvedCall();
     }
 
+    public void Setup(MysekaiGateShuffleDetailInfoViewDataModel viewDataModel)
+    {
+        if (x0 == 0) goto B2;
+        TailJumpIndirect(x3);
+
+    B2:
+        UnresolvedCall();
+    }
+
     public void Setup(MysekaiGateSkinDetailInfoViewDataModel viewDataModel)
     {
         if (x0 == 0) goto B5;
@@ -306,9 +315,16 @@ class MysekaiGateDetailInfoViewController
 
     B43:
         if (x21 != 0) goto B57;
-        if (w20 != 0) goto B58;
+        if (w20 == 0) goto B77;
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B79;
+        goto B45;
+
+    B77:
+
+    B45:
         UnresolvedCall();
-        if (x19 == 0) goto B59;
+        if (x19 == 0) goto B78;
         if (x9 == 0) goto B50;
 
     B48:
@@ -342,14 +358,14 @@ class MysekaiGateDetailInfoViewController
     B57:
         UnresolvedCall();
 
-    B58:
+    B78:
+        UnresolvedCall();
+
+    B79:
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.ArgumentOutOfRangeException>(/* … */);
         UnresolvedCall();
-        UnresolvedCall();
-
-    B59:
         UnresolvedCall();
         goto B71;
         goto B71;
@@ -372,7 +388,7 @@ class MysekaiGateDetailInfoViewController
 
     private IEnumerable<IMysekaiGateDetailInfoView> get_DetailInfoViews()
     {
-        // Generated implementations: 8, 504 bytes total.
+        // Generated implementations: 8, 536 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

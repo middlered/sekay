@@ -5,7 +5,15 @@ class MysekaiAreaPlantView
 {
     public MysekaiAreaPlantView()
     {
-        TailCall(Sekai.Mysekai.HarvestBaseView..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B6:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void BoostOrEnhanceStaminaDamageEffect()
@@ -157,11 +165,11 @@ class MysekaiAreaPlantView
 
     public override void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B29:
         Mysekai.HarvestBaseView.Setup(/* … */);
         if (x0 == 0) goto B20;
         UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType>(/* … */);

@@ -13,11 +13,8 @@ class FixOpponentState
     {
         if (x8 == 0) goto B6;
         if (x8 == 0) goto B6;
-        if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B6;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.RankLive.Matching.MatchingView.HideFixOpponentView);
 
     B6:
         UnresolvedCall();
@@ -161,8 +158,8 @@ class FixOpponentState
     {
         if (x8 == 0) goto B4;
         if (x8 == 0) goto B4;
-        if (x8 == 0) goto B4;
-        return;
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.RankLive.Matching.MatchingView.UpdateFixOpponentView);
 
     B4:
         UnresolvedCall();

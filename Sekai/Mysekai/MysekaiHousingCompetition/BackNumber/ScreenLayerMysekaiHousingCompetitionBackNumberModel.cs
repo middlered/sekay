@@ -53,7 +53,8 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberModel
 
     B2:
         if (x8 == 0) goto B7;
-        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListModel.Dispose(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
@@ -95,9 +96,10 @@ class ScreenLayerMysekaiHousingCompetitionBackNumberModel
 
     public UniTask RefreshAsync()
     {
-        // Async MoveNext: 1856 bytes, 108 blocks, 46 conditional branches.
+        // Async MoveNext: 1740 bytes, 106 blocks, 45 conditional branches.
+        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.BackNumber.List.BackNumberListModel.RefreshAsync x1
         // Async call: System.ArgumentOutOfRangeException..ctor x1
-        // Generated implementations: 2, 1868 bytes total.
+        // Generated implementations: 2, 1752 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

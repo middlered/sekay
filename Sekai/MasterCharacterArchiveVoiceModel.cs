@@ -226,7 +226,7 @@ class MasterCharacterArchiveVoiceModel
 
     public static MasterCharacterArchiveVoiceModel CreateMasterCharacterArchiveVoiceModel(MasterLiveClearVoiceModel liveClearVoice)
     {
-        // Generated implementations: 1, 184 bytes total.
+        // Generated implementations: 1, 180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -247,18 +247,18 @@ class MasterCharacterArchiveVoiceModel
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
         MasterDataManager.GetMasterCharacterArchiveVoices(/* … */);
-        if (x0 == 0) goto B7;
+        if (x0 == 0) goto B25;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B7;
+        if (x19 == 0) goto B25;
         UnresolvedCall();
         CallConstructor<MasterCharacterArchiveVoiceModel>(/* … */);
         return Result();
 
-    B7:
-        if (x8 == 0) goto B21;
-        if (x8 == 0) goto B21;
+    B25:
+        if (x0 == 0) goto B21;
+        _ = MasterLiveClearVoiceModel.Id;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x8 == 0) goto B18;

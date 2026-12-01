@@ -20,6 +20,7 @@ class HonorData
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         CallConstructor<System.Object>(/* … */);
@@ -41,12 +42,22 @@ class HonorData
 
     B10:
         UnresolvedCall();
-        goto B12;
+        goto B16;
 
     B11:
 
-    B12:
+    B16:
         CallIndirect(x8);
+        _ = HonorCustomize.HasBackground;
+        if (w0 == 0) goto B18;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B18:
+        _ = HonorCustomize.HasWord;
+        if (w0 == 0) goto B20;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B20:
         return Result();
 
     B13:

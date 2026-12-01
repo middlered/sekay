@@ -860,43 +860,6 @@ class ResultUtility
         UnresolvedCall();
     }
 
-    private static UserResource GetUserResourceReword(int resourceBoxId)
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B11;
-        MasterDataManager.GetMasterResourceBox(/* … */);
-        if (x0 == 0) goto B11;
-        MasterResourceBox.IsExistDetails(/* … */);
-        if (w8 == 0) goto B15;
-        System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B10;
-        if (x8 == 0) goto B11;
-        if (w9 == 0) goto B12;
-        UnresolvedCall();
-        CallConstructor<UserResource>(/* … */);
-
-    B15:
-        return Result();
-
-    B10:
-        UnresolvedCall();
-        CallConstructor<UserResource>(/* … */);
-        return Result();
-
-    B11:
-        UnresolvedCall();
-
-    B12:
-        UnresolvedCall();
-    }
-
     public static UniTask<DialogBase> ShowBondsRankUpDialog(int characterId1, int characterId2, int beforeRank, int afterRank, Action onFinish)
     {
         // Async MoveNext: 1176 bytes, 59 blocks, 22 conditional branches.
@@ -1345,6 +1308,7 @@ class ResultUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -1364,8 +1328,8 @@ class ResultUtility
         ResultUtility.GetMusicAchievementRewardId(/* … */);
         // cmn w0, #1
         if (ArmCondition.EQ) goto B23;
-        ResultUtility.GetUserResourceReword(/* … */);
-        UnresolvedCall();
+        Utility.ResourceBoxUtility.GetResourcesByViewType(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         goto B23;
 
     B10:
@@ -1375,7 +1339,7 @@ class ResultUtility
         if (x8 == 0) goto B19;
         ResultUtility.GetMusicAchievementRewardId(/* … */);
         // cmn w0, #1
-        if (ArmCondition.NE) goto B20;
+        if (ArmCondition.NE) goto B32;
         // cmp w22, w8
         if (ArmCondition.LT) goto B12;
 
@@ -1393,8 +1357,8 @@ class ResultUtility
     B19:
         UnresolvedCall();
 
-    B20:
-        ResultUtility.GetUserResourceReword(/* … */);
+    B32:
+        Utility.ResourceBoxUtility.GetResourcesByViewType(/* … */);
         UnresolvedCall();
     }
 

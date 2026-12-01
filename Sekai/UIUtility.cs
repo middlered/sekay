@@ -924,7 +924,7 @@ class UIUtility
         UnresolvedCall();
     }
 
-    private static void ShowMysekaiGetResourceSubWindowDialog(ChainDialogPlayer chainDialogPlayer, List<UserResource> resources, string messageBodyKey)
+    public static void ShowMysekaiGetResourceSubWindowDialog(ChainDialogPlayer chainDialogPlayer, List<UserResource> resources, string messageBodyKey)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

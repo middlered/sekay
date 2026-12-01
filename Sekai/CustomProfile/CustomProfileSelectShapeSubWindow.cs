@@ -133,10 +133,10 @@ class CustomProfileSelectShapeSubWindow
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B25;
         UnresolvedCall();
 
-    B24:
+    B25:
         CustomProfile.CustomProfileUtility.GetAllShapeMasterData(/* … */);
         UnresolvedCall();
         UnresolvedCall();

@@ -496,7 +496,6 @@ class MotionStreamingMusicItemProp
 
     public void Setup(int id = 0)
     {
-        // Generated implementations: 2, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -712,6 +711,236 @@ class MotionStreamingMusicItemProp
         UnresolvedCall();
     }
 
+    public void Setup(int id, TransportDefine define)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B5;
+        if (x23 != 0) goto B9;
+        goto B6;
+
+    B5:
+        UnresolvedCall();
+        if (x23 != 0) goto B9;
+
+    B6:
+        if (w9 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B9:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x1 != 0) goto B18;
+        if (w8 == 0) goto B13;
+        if (x1 != 0) goto B17;
+        goto B14;
+
+    B13:
+        UnresolvedCall();
+        if (x1 != 0) goto B17;
+
+    B14:
+        if (w9 != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B17:
+        System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+
+    B18:
+        UnresolvedCall();
+        if (w8 == 0) goto B27;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B28;
+
+    B20:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B69;
+        if (x0 == 0) goto B23;
+        UnresolvedCall();
+        if (x0 == 0) goto B67;
+
+    B23:
+        if (w8 == 0) goto B71;
+        UnresolvedCall();
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        goto B38;
+
+    B27:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B20;
+
+    B28:
+        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B69;
+        _ = UnityEngine.SkinnedMeshRenderer.bones;
+        UnresolvedCall();
+        if (w8 == 0) goto B39;
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 == 0) goto B40;
+
+    B31:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x19 == 0) goto B69;
+        if (x0 == 0) goto B34;
+        UnresolvedCall();
+        if (x0 == 0) goto B67;
+
+    B34:
+        if (w8 == 0) goto B71;
+        UnresolvedCall();
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+
+    B38:
+        CP.LogUtility.LogError(/* … */);
+        goto B66;
+
+    B39:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w0 != 0) goto B31;
+
+    B40:
+        if (x20 == 0) goto B69;
+        if (x8 == 0) goto B69;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B69;
+        if (x0 == 0) goto B58;
+        goto B46;
+
+    B45:
+        if (x8 == 0) goto B69;
+
+    B46:
+        // cmp x25, x8
+        if (ArmCondition.GE) goto B59;
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x8 == 0) goto B69;
+        // cmp x25, x9
+        if (ArmCondition.HS) goto B71;
+        if (x23 == 0) goto B69;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
+        if (x8 == 0) goto B69;
+        // cmp x25, x9
+        if (ArmCondition.HS) goto B71;
+        if (x8 == 0) goto B69;
+        // cmp x25, x9
+        if (ArmCondition.HS) goto B71;
+        System.String.op_Equality(/* … */);
+        if (w0 == 0) goto B45;
+        if (x8 == 0) goto B69;
+        // cmp x25, x9
+        if (ArmCondition.HS) goto B71;
+        goto B45;
+
+    B58:
+        // cmp w8, #1
+        if (ArmCondition.GE) goto B68;
+
+    B59:
+        UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
+        UnresolvedCall();
+        if (x22 == 0) goto B69;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B65;
+
+    B62:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B69;
+        UnityEngine.Renderer.GetSharedMaterials(/* … */);
+        if (x0 == 0) goto B69;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
+        // cmp w23, w8
+        if (ArmCondition.LT) goto B62;
+
+    B65:
+        Streaming.MotionStreamingMusicItemProp.InitializeRenderers(/* … */);
+
+    B66:
+        return;
+
+    B67:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B68:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x8 != 0) goto B70;
+
+    B69:
+        UnresolvedCall();
+
+    B70:
+        if (w9 != 0) goto B72;
+
+    B71:
+        UnresolvedCall();
+
+    B72:
+        if (x19 == 0) goto B69;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+    }
+
     public SkinnedMeshRenderer get_BoneMesh()
     {
         return Result();
@@ -728,6 +957,11 @@ class MotionStreamingMusicItemProp
     }
 
     public MusicItemModel get_MusicItemModel()
+    {
+        return Result();
+    }
+
+    public MusicItemSource get_Source()
     {
         return Result();
     }
@@ -752,9 +986,15 @@ class MotionStreamingMusicItemProp
         TailCall(Unresolved);
     }
 
+    private void set_Source(MusicItemSource value)
+    {
+        return;
+    }
+
     private void set_ValidBoneIndexies(int[] value)
     {
         TailCall(Unresolved);
     }
 
+    // Generated implementations without a unique parent method: 5.
 }

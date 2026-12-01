@@ -331,37 +331,57 @@ class FixtureView
 
     public void ChangeFixtureCharacterEyePattern(string pattern)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if (x20 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        Mysekai.NPCAvatarEyeDataStore.FindBy(/* … */);
+        UnresolvedCall();
+        Mysekai.FixtureIdleAnimation.ChangeEyeOffset(/* … */);
+
+    B14:
         return;
 
-    B4:
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.Mysekai.FixtureIdleAnimation.ChangeEyeBlinkPattern);
-
-    B6:
+    B15:
         UnresolvedCall();
     }
 
     public void ChangeFixtureCharacterMouthPattern(string pattern)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B2:
+    B8:
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B4;
+        if ((w0 & (1UL << 0)) != 0) goto B14;
+        if (x20 == 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        Mysekai.NPCAvatarLipSyncDataStore.FindBy(/* … */);
+        UnresolvedCall();
+        Mysekai.FixtureIdleAnimation.ChangeMouthOffset(/* … */);
+
+    B14:
         return;
 
-    B4:
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.Mysekai.FixtureIdleAnimation.ChangeMouthPattern);
-
-    B6:
+    B15:
         UnresolvedCall();
     }
 
@@ -2847,8 +2867,15 @@ class FixtureView
         UnresolvedCall();
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B5;
-        if (x0 == 0) goto B6;
-        Mysekai.FixtureIdleAnimation.Initialize(/* … */);
+        if (x20 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
 
     B5:
@@ -3223,10 +3250,10 @@ class FixtureView
 
     public UniTask ShowEmoticonAsync(string emoticonName, bool isPlaySe, Camera camera)
     {
-        // Async MoveNext: 1016 bytes, 62 blocks, 26 conditional branches.
+        // Async MoveNext: 1012 bytes, 62 blocks, 26 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: Sekai.Mysekai.FixtureIdleAnimation.ShowEmoticonAsync x1
-        // Generated implementations: 2, 1028 bytes total.
+        // Generated implementations: 2, 1024 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3306,7 +3333,7 @@ class FixtureView
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 == 0) goto B23;
 
     B3:
         if (x8 == 0) goto B15;
@@ -3338,9 +3365,10 @@ class FixtureView
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B3;
 
-    B13:
-        if (x0 == 0) goto B19;
-        TailCall(Sekai.Mysekai.FixtureIdleAnimation.StartLipSync);
+    B23:
+        if (x20 == 0) goto B19;
+        UnresolvedCall();
+        TailCall(Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate);
 
     B15:
         UnresolvedCall();
@@ -3402,7 +3430,7 @@ class FixtureView
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
+        if ((w0 & (1UL << 0)) == 0) goto B9;
 
     B3:
         return;
@@ -3416,9 +3444,10 @@ class FixtureView
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B6:
-        if (x0 == 0) goto B8;
-        TailCall(Sekai.Mysekai.FixtureIdleAnimation.StopLipSync);
+    B9:
+        if (x19 == 0) goto B8;
+        UnresolvedCall();
+        TailCall(Sekai.Extensions.CancellationTokenSourceExtensions.SafeDispose);
 
     B8:
         UnresolvedCall();

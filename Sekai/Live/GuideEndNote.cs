@@ -5,21 +5,21 @@ class GuideEndNote
 {
     public GuideEndNote()
     {
-        TailCall(Sekai.Live.ConnectionNote..ctor);
+        TailCall(System.Object..ctor);
     }
 
     public GuideEndNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, LiveBundleBuildData bundleBuildData, NoteType type, float speedRatio, NoteLineType lineType = (NoteLineType)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
 
-    B11:
-        if (w8 != 0) goto B13;
+    B15:
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B13:
+    B16:
         LiveUtility.GetLaneOffset(/* … */);
-        CallConstructor<Live.ConnectionNote>(/* … */);
+        CallConstructor<Live.NoteBase>(/* … */);
         return Result();
     }
 

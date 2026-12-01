@@ -16,7 +16,7 @@ class MobWatchState
 
     B2:
         if (x19 == 0) goto B16;
-        if ((w8 & (1UL << 0)) == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         Core.Streaming.MobWatchState.RotateMobAvatar(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B6;
         _ = UnityEngine.Time.deltaTime;
@@ -26,7 +26,7 @@ class MobWatchState
     B6:
         return;
 
-    B19:
+    B21:
         TailCall(Sekai.Core.Streaming.MobAvatar.ChangeState);
 
     B8:
@@ -44,11 +44,11 @@ class MobWatchState
         if (w0 == 0) goto B14;
 
     B13:
-        goto B20;
+        goto B22;
 
     B14:
 
-    B20:
+    B22:
         TailCall(Sekai.Core.Streaming.MobAvatar.Play);
 
     B16:
@@ -79,7 +79,7 @@ class MobWatchState
 
     public void Init(MobAvatar mobAvatar)
     {
-        // Generated implementations: 2, 376 bytes total.
+        // Generated implementations: 2, 368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

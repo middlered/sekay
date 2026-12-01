@@ -86,6 +86,24 @@ class LoopFlagClip
         UnresolvedCall();
     }
 
+    public void ResetSkipLoopFlag(GameObject owner)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B6;
+        if (x8 == 0) goto B7;
+
+    B6:
+        return;
+
+    B7:
+        UnresolvedCall();
+    }
+
     public void SetSkipLoopFlag(GameObject owner)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;

@@ -1609,7 +1609,7 @@ class DeliverySiteController
 
     private UniTask SetupField(int siteId)
     {
-        // Async MoveNext: 1976 bytes, 129 blocks, 41 conditional branches.
+        // Async MoveNext: 1980 bytes, 129 blocks, 41 conditional branches.
         // Async call: CP.GameObjectUtility.DestroyInTransform x1
         // Async call: CP.GameObjectUtility.Instantiate x1
         // Async call: CP.GameObjectUtility.IsNull<object> x2
@@ -1632,7 +1632,7 @@ class DeliverySiteController
         // Async call: UnityEngine.Object.set_name x1
         // Async call: UnityEngine.Transform.SetParent x1
         // Async call: UnityEngine.Transform.set_localPosition x2
-        // Generated implementations: 2, 1988 bytes total.
+        // Generated implementations: 2, 1992 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

@@ -5,7 +5,7 @@ class TournamentMusicScoreDetailSubWindowDialog
 {
     public TournamentMusicScoreDetailSubWindowDialog()
     {
-        TailCall(Sekai.SubWindowDialog..ctor);
+        TailCall(Sekai.DialogBase..ctor);
     }
 
     public void Initialize(UserPreliminaryTournamentLiveResultModel tournamentResult)

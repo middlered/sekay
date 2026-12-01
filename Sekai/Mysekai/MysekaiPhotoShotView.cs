@@ -369,9 +369,10 @@ class MysekaiPhotoShotView
 
     private UniTask OnCallCharacterAsync()
     {
-        // Async MoveNext: 1056 bytes, 59 blocks, 25 conditional branches.
+        // Async MoveNext: 952 bytes, 57 blocks, 24 conditional branches.
+        // Async call: Sekai.Mysekai.MysekaiPhotoShotView.PlayCallCharacterEffectAsync x1
         // Async call: Sekai.Mysekai.MysekaiPhotoShotView.SetNpcPhotoMode x1
-        // Generated implementations: 2, 1068 bytes total.
+        // Generated implementations: 2, 964 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1109,7 +1110,7 @@ class MysekaiPhotoShotView
     public void ShowCallCharacterTutorialGuide()
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1123,9 +1124,9 @@ class MysekaiPhotoShotView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B50:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.MysekaiPhotoShotView.<>c__DisplayClass63_0>(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
 

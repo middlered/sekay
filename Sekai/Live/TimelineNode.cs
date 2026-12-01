@@ -341,7 +341,8 @@ class TimelineNode
         if (x0 == 0) goto B94;
         UnityEngine.GameObject.AddComponent<object>(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B94;
+        if (x0 == 0) goto B94;
+        Live.LiveEffectTimelineManager.Setup(/* … */);
 
     B108:
         if (x25 == 0) goto B94;
@@ -771,12 +772,8 @@ class TimelineNode
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B7;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B7;
-        if (w19 == 0) goto B5;
-        if ((w9 & (1UL << 0)) != 0) goto B5;
-
-    B5:
-        return;
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Live.LiveEffectTimelineManager.SetTimelineActive);
 
     B7:
         UnresolvedCall();

@@ -249,7 +249,7 @@ class MyRoomSiteSelector
 
     public override void Setup(List<ValueTuple<PlayerActionButtonType, MysekaiUniqueID>> onShowButtonStack, Action onAction, CancellationToken cancellationToken)
     {
-        // Generated implementations: 3, 336 bytes total.
+        // Generated implementations: 3, 360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

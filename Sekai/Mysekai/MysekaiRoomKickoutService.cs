@@ -10,8 +10,8 @@ class MysekaiRoomKickoutService
 
     public void ExecuteKickout(string otherUserId)
     {
-        // Generated implementations: 2, 80 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        // Generated implementations: 2, 64 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -23,9 +23,9 @@ class MysekaiRoomKickoutService
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiRoomKickoutService.<>c__DisplayClass1_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
@@ -58,7 +58,7 @@ class MysekaiRoomKickoutService
     private void ExecutePostUserMysekaiRoomKickoutApi(bool withBlock, string otherUserId)
     {
         // Generated implementations: 1, 300 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,9 +69,9 @@ class MysekaiRoomKickoutService
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B33:
         UnresolvedCall();
-        CallConstructor<Mysekai.MysekaiRoomKickoutService.<>c__DisplayClass2_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B24;
         UnresolvedCall();
         CallConstructor<ApiData.UserMysekaiRoomKickoutRequest>(/* … */);

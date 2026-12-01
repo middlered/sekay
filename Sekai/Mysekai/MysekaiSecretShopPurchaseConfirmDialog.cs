@@ -48,24 +48,26 @@ class MysekaiSecretShopPurchaseConfirmDialog
         System.Int32.ToString(/* … */);
         if (x20 == 0) goto B26;
         UI.CustomTextMesh.SetText(/* … */);
-        if (x8 == 0) goto B26;
+        if (x0 == 0) goto B26;
+        _ = Mysekai.SecretShopPurchaseConfirmViewModel.IsEnoughCost;
         // cmp w8, #0
-        if (w9 != 0) goto B29;
+        if (w10 != 0) goto B29;
         UnresolvedCall();
 
     B29:
         if (x20 == 0) goto B26;
         CallIndirect(x9);
-        if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
-        // cmp w8, #0
+        _ = Mysekai.SecretShopPurchaseConfirmViewModel.IsEnoughCost;
+        if (x20 == 0) goto B26;
         UI.CustomTextMesh.SetActive(/* … */);
-        if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
+        _ = Mysekai.SecretShopPurchaseConfirmViewModel.IsEnoughCost;
+        if (x20 == 0) goto B26;
         UI.CustomButton.SetActive(/* … */);
-        if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
-        // cmp w8, #0
+        _ = Mysekai.SecretShopPurchaseConfirmViewModel.IsEnoughCost;
+        if (x19 == 0) goto B26;
         UI.CustomButton.SetActive(/* … */);
         return;
 

@@ -396,7 +396,7 @@ class BookMarkMusicScoreListSelectModel
 
     private void CreateFilterTabs()
     {
-        // Generated implementations: 1, 124 bytes total.
+        // Generated implementations: 1, 212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -419,13 +419,14 @@ class BookMarkMusicScoreListSelectModel
         if (x20 == 0) goto B8;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B5:
+    B9:
         WordingManager.Get(/* … */);
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.Common.MusicScoreFilterTab.MusicScoreFilterTabData>(/* … */);
+        CallConstructor<UI.GenericTabData>(/* … */);
+        UnresolvedCall();
         if (x21 == 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();

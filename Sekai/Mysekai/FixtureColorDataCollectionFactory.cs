@@ -8,7 +8,7 @@ class FixtureColorDataCollectionFactory
         return Result();
     }
 
-    public static FixtureColorDataCollection CreateByResourceName(MasterMysekaiFixture fixtureMaster, AssetBundleLoader fixtureLoader, string resourceName)
+    public static FixtureColorDataCollection CreateByResourceName(MasterMysekaiFixture fixtureMaster, AssetBundleLoader fixtureLoader, string resourceName, MasterMysekaiBlueprintTerm term)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -18,7 +18,7 @@ class FixtureColorDataCollectionFactory
 
     B2:
         if (x8 == 0) goto B6;
-        if (x21 == 0) goto B6;
+        if (x22 == 0) goto B6;
         System.String.Substring(/* … */);
         System.String.Concat(/* … */);
         Mysekai.FixtureColorDataCollectionFactory.GetMasterMysekaiFixtureToColors(/* … */);
@@ -33,7 +33,7 @@ class FixtureColorDataCollectionFactory
         UnresolvedCall();
     }
 
-    public static FixtureColorDataCollection CreateByResourceName(MasterMysekaiFixture fixtureMaster, string resourceName)
+    public static FixtureColorDataCollection CreateByResourceName(MasterMysekaiFixture fixtureMaster, string resourceName, MasterMysekaiBlueprintTerm term)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -42,7 +42,7 @@ class FixtureColorDataCollectionFactory
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B18;
+        if (x21 == 0) goto B18;
         if (w8 == 0) goto B6;
         Mysekai.MysekaiFixtureUtility.IsWallAppearance(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B7;
@@ -65,7 +65,7 @@ class FixtureColorDataCollectionFactory
 
     B11:
         AssetBundleNames.GetMyRoomSkinAssetBundleName(/* … */);
-        if (x21 != 0) goto B15;
+        if (x22 != 0) goto B15;
         goto B18;
 
     B13:
@@ -76,13 +76,13 @@ class FixtureColorDataCollectionFactory
     B14:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         System.String.Concat(/* … */);
-        if (x21 == 0) goto B18;
+        if (x22 == 0) goto B18;
 
     B15:
         AssetManager.LoadAssetBundle(/* … */);
         Mysekai.FixtureColorDataCollectionFactory.CreateByResourceName(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B18;
+        if (x22 == 0) goto B18;
         if (x0 == 0) goto B18;
         AssetManager.DisposeImmediate(/* … */);
         return Result();
@@ -91,9 +91,9 @@ class FixtureColorDataCollectionFactory
         UnresolvedCall();
     }
 
-    public static List<FixtureColorData> GetMasterMysekaiFixtureToColors(MasterMysekaiFixture fixtureMaster, AssetBundleLoader fixtureLoader, string baseTextureName)
+    public static List<FixtureColorData> GetMasterMysekaiFixtureToColors(MasterMysekaiFixture fixtureMaster, AssetBundleLoader fixtureLoader, string baseTextureName, MasterMysekaiBlueprintTerm term)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -111,10 +111,10 @@ class FixtureColorDataCollectionFactory
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B87:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B53;
+        if (x24 == 0) goto B53;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B61;
         MasterDataManager.GetMysekaiBlueprint(/* … */);
@@ -128,15 +128,15 @@ class FixtureColorDataCollectionFactory
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B11;
 
-    B8:
+    B89:
         System.String.IsNullOrEmpty(/* … */);
-        if (x23 != 0) goto B19;
-        goto B21;
+        if (x24 != 0) goto B91;
+        goto B92;
 
     B10:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B89;
 
     B11:
         UnresolvedCall();
@@ -155,43 +155,43 @@ class FixtureColorDataCollectionFactory
         UnresolvedCall();
 
     B16:
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B90;
         UnresolvedCall();
 
-    B18:
+    B90:
         CP.LogUtility.LogError(/* … */);
         System.String.IsNullOrEmpty(/* … */);
-        if (x23 == 0) goto B21;
+        if (x24 == 0) goto B92;
 
-    B19:
+    B91:
         MysekaiUserDataUtility.IsCreateCountLimit(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.FixtureColorData>(/* … */);
         if (x19 == 0) goto B61;
         UnresolvedCall();
 
-    B21:
+    B92:
         if (x0 == 0) goto B61;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
     B23:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B52;
+        if ((w0 & (1UL << 0)) == 0) goto B97;
         if ((w9 & (1UL << 0)) != 0) goto B81;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B28;
-        goto B29;
+        goto B93;
 
     B81:
-        if ((w9 & (1UL << 0)) != 0) goto B29;
+        if ((w9 & (1UL << 0)) != 0) goto B93;
 
     B28:
         UnresolvedCall();
 
-    B29:
+    B93:
         UnresolvedCall();
         UnresolvedCall();
-        if (x19 == 0) goto B58;
+        if (x23 == 0) goto B58;
         if (w8 != 0) goto B32;
         UnresolvedCall();
 
@@ -202,7 +202,7 @@ class FixtureColorDataCollectionFactory
 
     B34:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B47;
+        if ((w0 & (1UL << 0)) == 0) goto B94;
         UnresolvedCall();
         UnresolvedCall();
         System.String.Format(/* … */);
@@ -232,22 +232,22 @@ class FixtureColorDataCollectionFactory
     B46:
         CP.LogUtility.LogError(/* … */);
 
-    B47:
+    B94:
         System.String.IsNullOrEmpty(/* … */);
-        if (x23 == 0) goto B23;
-        if (w8 != 0) goto B50;
+        if (x24 == 0) goto B23;
+        if (w8 != 0) goto B95;
         UnresolvedCall();
 
-    B50:
+    B95:
         Mysekai.MysekaiFixtureUtility.LoadAdditionalTextures(/* … */);
         MysekaiUserDataUtility.IsCreateCountLimit(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.FixtureColorData>(/* … */);
-        if (x0 == 0) goto B59;
+        if (x19 == 0) goto B59;
         UnresolvedCall();
         goto B23;
 
-    B52:
+    B97:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B53:
@@ -277,24 +277,24 @@ class FixtureColorDataCollectionFactory
 
     B61:
         UnresolvedCall();
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
-        goto B82;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
+        goto B98;
 
-    B82:
+    B98:
         // cmp w1, #1
         if (ArmCondition.NE) goto B85;
         UnresolvedCall();

@@ -711,7 +711,7 @@ class MusicScore
 
     B2:
         // cmp w20, #1
-        if (ArmCondition.LT) goto B31;
+        if (ArmCondition.LT) goto B52;
         System.Int32.ToString(/* … */);
         System.String.Concat(/* … */);
         if (w9 != 0) goto B5;
@@ -724,11 +724,11 @@ class MusicScore
         if ((w0 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         CallConstructor<SUS.Converter>(/* … */);
-        if (x21 == 0) goto B36;
+        if (x21 == 0) goto B46;
         SUS.Converter.Convert(/* … */);
         if (x0 == 0) goto B10;
-        if (x9 != 0) goto B19;
-        goto B23;
+        if (x8 != 0) goto B42;
+        goto B47;
 
     B10:
         UnresolvedCall();
@@ -746,41 +746,45 @@ class MusicScore
         UnresolvedCall();
 
     B15:
-        if (w8 != 0) goto B17;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B17:
+    B40:
         CP.LogUtility.LogError(/* … */);
         Live.MusicScoreFactory.CreateDifficultyOnly(/* … */);
-        if (x0 == 0) goto B31;
-        if (x9 == 0) goto B23;
+        if (x0 == 0) goto B52;
+        if (x8 == 0) goto B47;
 
-    B19:
-        // cmp w10, #1
-        if (ArmCondition.LT) goto B23;
+    B42:
 
-    B21:
-        if (x11 == 0) goto B36;
-        if (ArmCondition.NE) goto B21;
+    B43:
+        // cmp x23, x9
+        if (ArmCondition.GE) goto B47;
+        if (x0 == 0) goto B46;
+        Live.EventBase.ResetEvent(/* … */);
+        if (x8 != 0) goto B43;
 
-    B23:
-        if (w8 == 0) goto B26;
-        if (w9 != 0) goto B28;
-        goto B27;
-
-    B26:
-        if (w9 != 0) goto B28;
-
-    B27:
+    B46:
         UnresolvedCall();
 
-    B28:
+    B47:
+        if (w22 == 0) goto B49;
+        if (w8 != 0) goto B51;
+        goto B50;
+
+    B49:
+        if (w8 != 0) goto B51;
+
+    B50:
+        UnresolvedCall();
+
+    B51:
         MusicScoreMaker.Ingame.Models.MusicScoreMakerData.BuildCreatorScoreSkillFeverEvents(/* … */);
-        if (x0 == 0) goto B31;
-        if (x8 == 0) goto B31;
+        if (x0 == 0) goto B52;
+        if (x8 == 0) goto B52;
         UnresolvedCall();
 
-    B31:
+    B52:
         return;
 
     B32:
@@ -795,26 +799,24 @@ class MusicScore
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B14;
         goto B15;
-
-    B36:
-        UnresolvedCall();
     }
 
     public void ResetEvent()
     {
-        if (x9 == 0) goto B5;
-        // cmp w8, #1
-        if (ArmCondition.LT) goto B5;
+        if (x8 == 0) goto B12;
 
-    B3:
-        if (x10 == 0) goto B6;
-        if (ArmCondition.NE) goto B3;
-
-    B5:
-        return;
+    B9:
+        // cmp w20, w9
+        if (ArmCondition.GE) goto B12;
+        if (x0 == 0) goto B6;
+        Live.EventBase.ResetEvent(/* … */);
+        if (x8 != 0) goto B9;
 
     B6:
         UnresolvedCall();
+
+    B12:
+        return;
     }
 
     public void ResetNote()

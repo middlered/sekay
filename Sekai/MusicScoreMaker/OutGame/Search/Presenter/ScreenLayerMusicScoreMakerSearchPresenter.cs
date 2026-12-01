@@ -72,12 +72,12 @@ class ScreenLayerMusicScoreMakerSearchPresenter
     {
         // Async MoveNext: 2308 bytes, 147 blocks, 58 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.ContentNavigationData..ctor x2
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.MusicScoreInfoBootData..ctor x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Model.ScreenLayerMusicScoreMakerSearchModel.GetDefaultContentType x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.ActivateCategoryAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Presenter.ScreenLayerMusicScoreMakerSearchPresenter.CreateAndRegisterCategory x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue x1
         // Async call: System.Exception..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
         // Generated implementations: 2, 2320 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;

@@ -542,7 +542,7 @@ class MusicScoreMakerEventDispatcher
         UnresolvedCall();
     }
 
-    System_Collections_Generic_List_TResult__o* Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Publish_object____Il2CppFullySharedGenericType_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, Il2CppObject* eventData, const MethodInfo_460EC78* method) // Native signature
+    System_Collections_Generic_List_TResult__o* Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Publish_object____Il2CppFullySharedGenericType_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, Il2CppObject* eventData, const MethodInfo_46B44E0* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -665,7 +665,7 @@ class MusicScoreMakerEventDispatcher
         UnresolvedCall();
     }
 
-    void Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Publish_object_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, Il2CppObject* eventData, const MethodInfo_460E884* method) // Native signature
+    void Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Publish_object_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, Il2CppObject* eventData, const MethodInfo_46B40EC* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -1306,7 +1306,7 @@ class MusicScoreMakerEventDispatcher
         UnresolvedCall();
     }
 
-    void Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Register_object____Il2CppFullySharedGenericType_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, System_Func_T__TResult__o* func, const MethodInfo_460F4FC* method) // Native signature
+    void Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Register_object____Il2CppFullySharedGenericType_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, System_Func_T__TResult__o* func, const MethodInfo_46B4D64* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -1344,7 +1344,7 @@ class MusicScoreMakerEventDispatcher
         UnresolvedCall();
     }
 
-    void Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Register_object_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, System_Action_T__o* action, const MethodInfo_460F37C* method) // Native signature
+    void Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Register_object_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, System_Action_T__o* action, const MethodInfo_46B4BE4* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -1592,7 +1592,7 @@ class MusicScoreMakerEventDispatcher
         UnresolvedCall();
     }
 
-    void Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Remove_object____Il2CppFullySharedGenericType_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, System_Func_T__TResult__o* func, const MethodInfo_460F890* method) // Native signature
+    void Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Remove_object____Il2CppFullySharedGenericType_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, System_Func_T__TResult__o* func, const MethodInfo_46B50F8* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();
@@ -1659,7 +1659,7 @@ class MusicScoreMakerEventDispatcher
         UnresolvedCall();
     }
 
-    void Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Remove_object_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, System_Action_T__o* action, const MethodInfo_460F67C* method) // Native signature
+    void Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher__Remove_object_ (Sekai_MusicScoreMaker_Ingame_Events_MusicScoreMakerEventDispatcher_o* __this, System_Action_T__o* action, const MethodInfo_46B4EE4* method) // Native signature
     {
         if (x8 != 0) goto B3;
         UnresolvedCall();

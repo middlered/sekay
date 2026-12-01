@@ -14,14 +14,14 @@ class NPCAvatarModel
 
     public NPCAvatarModel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.NPCAvatarAIModel>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -31,8 +31,8 @@ class NPCAvatarModel
 
     public void ChangeNpcAvatarSomeCharacterCommunicationStateType(NPCAvatarSomeCharacterCommunicationStateType type)
     {
-        if (x8 == 0) goto B7;
-        return;
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetSomeCharacterCommunicationStateType);
 
     B7:
         UnresolvedCall();
@@ -65,33 +65,6 @@ class NPCAvatarModel
         return;
     }
 
-    public void DebugForceUpdateFixtureActionObjective(int targetFixtureId)
-    {
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.DebugChangeFixtureActionObjective);
-
-    B6:
-        UnresolvedCall();
-    }
-
-    public void DebugForceUpdateFixtureNoneTalkActionObjective(int targetFixtureId)
-    {
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.DebugChangeNoneTalkFixtureActionObjective);
-
-    B6:
-        UnresolvedCall();
-    }
-
-    public void DebugUpdateCommonTalkObjective(int targetTalkId)
-    {
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.DebugChangeCommonTalkObjective);
-
-    B6:
-        UnresolvedCall();
-    }
-
     public void Dispose()
     {
         return;
@@ -117,28 +90,14 @@ class NPCAvatarModel
 
     public void ForceUpdateCutSceneObjective()
     {
-        if (x19 == 0) goto B10;
-        UnresolvedCall();
-        Mysekai.NPCAvatarAIModel.ResetAITalkData(/* … */);
-        UnresolvedCall();
-        Mysekai.NPCAvatarAIModel.ResetAITalkData(/* … */);
-        Mysekai.NPCAvatarAITalkData.CreateCutSceneTalkData(/* … */);
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetAITalkData);
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateCutSceneObjective);
 
-    B10:
+    B13:
         UnresolvedCall();
     }
 
     public void ForceUpdateFixtureCommonTalkObjective()
-    {
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.ChangeFixtureCommonTalkObjective);
-
-    B6:
-        UnresolvedCall();
-    }
-
-    public void ForceUpdateFixtureCommonTalkObjective(int targetFixtureId, MasterMysekaiCharacterTalk masterTalk)
     {
         if (x0 == 0) goto B6;
         TailCall(Sekai.Mysekai.NPCAvatarAIModel.ChangeFixtureCommonTalkObjective);
@@ -158,46 +117,32 @@ class NPCAvatarModel
 
     public bool ForceUpdateNoneTalkObjective()
     {
-        if (x19 == 0) goto B14;
-        UnresolvedCall();
-        Mysekai.NPCAvatarAIModel.ResetAITalkData(/* … */);
-        Mysekai.NPCAvatarAITalkDataFactory.CreateNoneTalkData(/* … */);
-        if (x0 == 0) goto B13;
-        Mysekai.NPCAvatarAIModel.SetAITalkData(/* … */);
+        if (x0 == 0) goto B17;
+        TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateNoneTalkObjective);
 
-    B13:
-        // cmp x20, #0
-        return Result();
-
-    B14:
+    B17:
         UnresolvedCall();
     }
 
     public void ForceUpdateObjective()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B18;
-        if (x19 == 0) goto B19;
-        Mysekai.Multi.MysekaiMultiplayRoomController.IsOwner(/* … */);
-        if (w0 == 0) goto B18;
-        UnresolvedCall();
-        Mysekai.NPCAvatarAIModel.ResetAITalkData(/* … */);
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.UpdateObjective);
-
-    B18:
+        if ((w8 & (1UL << 0)) == 0) goto B22;
         return;
 
-    B19:
+    B22:
+        if (x0 == 0) goto B24;
+        TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateObjective);
+
+    B24:
         UnresolvedCall();
     }
 
     public void ForceUpdateObjectiveImmediatelyTimeline(string timelineAssetBundleName, string timelineAssetName, MysekaiUniqueID fixtureUId, NPCAvatarPresenter mainCharacter, ICollection<NPCAvatarPresenter> npcAvatarPresenters, List<FixtureNpcActionLocateData> fixtureNpcActionLocateDataList)
     {
-        if (x25 == 0) goto B10;
-        UnresolvedCall();
-        Mysekai.NPCAvatarAIModel.ResetAITalkData(/* … */);
-        TailCall(Sekai.Mysekai.NPCAvatarAIModel.UpdateObjectiveImmediattelyFixtureTimeline);
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.Mysekai.NPCAvatarAIModel.ForceUpdateObjectiveByImmediatelyFixtureTimeline);
 
-    B10:
+    B13:
         UnresolvedCall();
     }
 
@@ -304,8 +249,8 @@ class NPCAvatarModel
 
     public void ResetMoveRestFlag()
     {
-        if (x8 == 0) goto B7;
-        return;
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetRecalcucatePathAndMove);
 
     B7:
         UnresolvedCall();
@@ -338,8 +283,8 @@ class NPCAvatarModel
 
     public void SetPhotoShotMode(bool isPhotoShotMode)
     {
-        if (x8 == 0) goto B7;
-        return;
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Mysekai.NPCAvatarAIModel.SetPhotoShotMode);
 
     B7:
         UnresolvedCall();
@@ -376,8 +321,8 @@ class NPCAvatarModel
 
     public void Setup(int characterUnitId, float updateInterval, float pauseSeconds, ITalkCharacter talkCharacter, MasterMysekaiCharacterTalkMotion masterMysekaiCharacterTalkMotion, int visitCount)
     {
-        if (x22 == 0) goto B2;
-        UnresolvedCall();
+        if (x0 == 0) goto B2;
+        Mysekai.NPCAvatarAIModel.Setup(/* … */);
         UnresolvedCall();
         return;
 
@@ -412,8 +357,8 @@ class NPCAvatarModel
 
     public void UpdateCurrentSiteType(MysekaiSiteType siteType)
     {
-        if (x8 == 0) goto B7;
-        return;
+        if (x0 == 0) goto B7;
+        TailCall(Sekai.Mysekai.NPCAvatarAIModel.UpdateCurrentSiteType);
 
     B7:
         UnresolvedCall();

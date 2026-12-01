@@ -141,7 +141,7 @@ class WorldMapBalloon
 
     public UniTask Setup(int[] areaCharacterIds, bool isNew)
     {
-        // Async MoveNext: 3004 bytes, 181 blocks, 63 conditional branches.
+        // Async MoveNext: 3016 bytes, 181 blocks, 63 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: CP.LogUtility.LogError x1
         // Async call: Sekai.UIPartsCharacterIcon.Setup x1
@@ -161,7 +161,7 @@ class WorldMapBalloon
         // Async call: UnityEngine.RectTransform.set_sizeDelta x3
         // Async call: UnityEngine.Transform.SetParent x2
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
-        // Generated implementations: 6, 3188 bytes total.
+        // Generated implementations: 6, 3200 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

@@ -389,8 +389,8 @@ class MultiRoomMatchingOrganizer
 
     public void StartRandomRoomMatching(Action onJoinComplete, Action onMatchingFailed, MultiRoomMatchingOrganizer.Mode mode = (MultiRoomMatchingOrganizer.Mode)1)
     {
-        // Generated implementations: 1, 588 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        // Generated implementations: 1, 624 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -401,9 +401,9 @@ class MultiRoomMatchingOrganizer
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B17:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.MultiRoomMatchingOrganizer.<>c__DisplayClass28_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
@@ -452,8 +452,8 @@ class MultiRoomMatchingOrganizer
 
     public void StartSelectRoomMatching(long mysekaiOwnerUserId, Action onJoinComplete, Action onMatchingFailed, MultiRoomMatchingOrganizer.Mode mode = (MultiRoomMatchingOrganizer.Mode)1)
     {
-        // Generated implementations: 1, 712 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        // Generated implementations: 1, 760 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -464,9 +464,9 @@ class MultiRoomMatchingOrganizer
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B17:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.MultiRoomMatchingOrganizer.<>c__DisplayClass27_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();

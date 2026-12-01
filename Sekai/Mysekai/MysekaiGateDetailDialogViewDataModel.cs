@@ -3,7 +3,7 @@ namespace Sekai.Mysekai;
 
 class MysekaiGateDetailDialogViewDataModel
 {
-    public MysekaiGateDetailDialogViewDataModel(string gateName, int gateLevel, string thumbnailAssetBundleName, string thumbnailFileName, UnitType unitType, Dictionary<int, float> characterVisitCountRateDictionary, float powerBonusRate, bool isMaxLevel)
+    public MysekaiGateDetailDialogViewDataModel(string gateName, int gateLevel, string thumbnailAssetBundleName, string thumbnailFileName, UnitType unitType, Dictionary<int, float> characterVisitCountRateDictionary, float powerBonusRate, bool isMaxLevel, bool isShuffleGate = false)
     {
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();

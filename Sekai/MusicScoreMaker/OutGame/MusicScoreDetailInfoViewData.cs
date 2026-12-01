@@ -13,9 +13,9 @@ class MusicScoreDetailInfoViewData
     {
         if (x1 == 0) goto B2;
         UnresolvedCall();
-        Utility.UserDataUtility.GetDisplayUserName(/* … */);
+        MusicScoreMaker.OutGame.MusicScoreData.GetDisplayAuthorName(/* … */);
         MusicScoreMaker.OutGame.MusicScoreDetailInfoViewData.GetTagNames(/* … */);
-        System.String.IsNullOrEmpty(/* … */);
+        _ = MusicScoreMaker.OutGame.MusicScoreData.HasBaseMusicScore;
         MusicScoreMaker.OutGame.MusicScoreDetailInfoViewData.Apply(/* … */);
         return;
 

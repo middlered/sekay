@@ -782,8 +782,8 @@ class FenceConnectData
     B10:
         UnresolvedCall();
         UnresolvedCall();
-        if (x20 == 0) goto B18;
-        _ = Mysekai.FixtureController.UId;
+        if (x20 == 0) goto B32;
+        if (x8 == 0) goto B33;
         if (w8 != 0) goto B13;
         UnresolvedCall();
 
@@ -800,8 +800,14 @@ class FenceConnectData
     B17:
         return Result();
 
-    B18:
+    B32:
         UnresolvedCall();
+        goto B34;
+
+    B33:
+        UnresolvedCall();
+
+    B34:
 
     B19:
         UnresolvedCall();
@@ -1562,19 +1568,12 @@ class FenceConnectData
         CP.GameObjectUtility.IsNull<object>(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B6;
         if (x21 == 0) goto B22;
-        _ = Mysekai.FixtureController.FixtureId;
-        // cmp w0, w8
+        if (x8 == 0) goto B22;
+        // cmp w9, w10
         if (ArmCondition.NE) goto B6;
-        _ = Mysekai.FixtureController.FixtureDirection;
-        if (w0 == 0) goto B19;
-        _ = Mysekai.FixtureController.FixtureDirection;
-        // cmp w8, #2
-        goto B20;
-
-    B19:
-
-    B20:
+        if (x8 == 0) goto B22;
         if (x0 == 0) goto B22;
+        // tst w8, w9
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         return;
 

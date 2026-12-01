@@ -30,7 +30,7 @@ class MysekaiStaminaView
 
     public void Hide(Action onComplete)
     {
-        // Generated implementations: 1, 92 bytes total.
+        // Generated implementations: 1, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -311,6 +311,17 @@ class MysekaiStaminaView
         return Result();
 
     B5:
+        UnresolvedCall();
+    }
+
+    public bool get_IsShowing()
+    {
+        if (x0 == 0) goto B3;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B3;
+        TailCall(UnityEngine.GameObject.get_activeSelf);
+
+    B3:
         UnresolvedCall();
     }
 

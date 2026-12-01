@@ -204,12 +204,12 @@ class SekaiSingletonManager
         if (w8 == 0) goto B37;
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B38;
-        goto B87;
+        goto B100;
 
     B37:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B87;
+        if (w0 == 0) goto B100;
 
     B38:
         if (w8 != 0) goto B40;
@@ -219,7 +219,7 @@ class SekaiSingletonManager
         UnityEngine.Object.FindObjectOfType<object>(/* … */);
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B87;
+        if (w0 == 0) goto B100;
         UnityEngine.Resources.Load<object>(/* … */);
         _ = UnityEngine.Component.transform;
         CP.GameObjectUtility.Instantiate<object>(/* … */);
@@ -227,30 +227,13 @@ class SekaiSingletonManager
         if (x0 == 0) goto B72;
         UnityEngine.Object.set_name(/* … */);
 
-    B87:
-        if (w8 == 0) goto B91;
-        if (w8 == 0) goto B92;
-
-    B89:
-        _ = EnvironmentConfig.EnableDebugger;
-        if (w0 != 0) goto B93;
-        goto B52;
-
-    B91:
-        UnresolvedCall();
-        if (w8 != 0) goto B89;
-
-    B92:
-        UnresolvedCall();
-        _ = EnvironmentConfig.EnableDebugger;
-        if (w0 == 0) goto B52;
-
-    B93:
-        if (w8 != 0) goto B94;
+    B100:
+        if (w8 != 0) goto B102;
         UnresolvedCall();
 
-    B94:
-        SRDebug.Init(/* … */);
+    B102:
+        if (w8 != 0) goto B52;
+        UnresolvedCall();
 
     B52:
         CP.JWTSerializer.Initialize(/* … */);
@@ -284,10 +267,10 @@ class SekaiSingletonManager
 
     B57:
         UnityEngine.Application.add_logMessageReceived(/* … */);
-        if (w8 != 0) goto B95;
+        if (w8 != 0) goto B103;
         UnresolvedCall();
 
-    B95:
+    B103:
         EnvironmentConfig.SetupLogFliter(/* … */);
         CP.SingletonManager.OnInitialize(/* … */);
         CP.SingletonManager.Create<__Il2CppFullySharedGenericType>(/* … */);
@@ -318,15 +301,32 @@ class SekaiSingletonManager
         UnityEngine.Screen.set_autorotateToLandscapeRight(/* … */);
         ApplicationLocalVersionData.LoadFromStorage(/* … */);
         if (w8 == 0) goto B84;
-        if ((w8 & (1UL << 0)) == 0) goto B98;
+        if ((w8 & (1UL << 0)) == 0) goto B107;
 
     B62:
-        if (w8 == 0) goto B99;
+        if (w8 == 0) goto B108;
 
-    B97:
+    B105:
+        UnresolvedCall();
+        _ = EnvironmentConfig.VersionData;
+        if (x0 != 0) goto B65;
+        goto B72;
+
+    B84:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B62;
+
+    B107:
+        UnresolvedCall();
+        if (w8 != 0) goto B105;
+
+    B108:
+        UnresolvedCall();
         UnresolvedCall();
         _ = EnvironmentConfig.VersionData;
         if (x0 == 0) goto B72;
+
+    B65:
         UnresolvedCall();
         if (w8 != 0) goto B67;
         UnresolvedCall();
@@ -337,18 +337,6 @@ class SekaiSingletonManager
         UnityEngine.Shader.Find(/* … */);
         if (x19 == 0) goto B72;
         TailCall(UnityEngine.Material.set_shader);
-
-    B84:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B62;
-
-    B98:
-        UnresolvedCall();
-        if (w8 != 0) goto B97;
-
-    B99:
-        UnresolvedCall();
-        goto B97;
 
     B72:
         UnresolvedCall();

@@ -14,12 +14,12 @@ class MusicScoreMakerPublishExecutor
 
     public UniTask<bool> ExecuteAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1500 bytes, 65 blocks, 20 conditional branches.
+        // Async MoveNext: 1496 bytes, 65 blocks, 20 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishConfirmDialog.ShowAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishExecutor.ExecuteRequestAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishExecutor.ShowPublishCompletedDialogAsync x1
         // Async call: System.String.IsNullOrEmpty x1
-        // Generated implementations: 2, 1592 bytes total.
+        // Generated implementations: 2, 1588 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -76,17 +76,16 @@ class MusicScoreMakerPublishExecutor
 
     private UniTask<bool> ShowPublishCompletedDialogAsync(UserCustomMusicScorePublishedResponse publishedResponse, CancellationToken ct)
     {
-        // Async MoveNext: 1660 bytes, 98 blocks, 36 conditional branches.
+        // Async MoveNext: 1784 bytes, 100 blocks, 37 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterMusicAll x1
         // Async call: Sekai.MasterMusicAllModel..ctor x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishCompletedDialog.ShowAsync x1
         // Async call: Sekai.MusicUtility.GetJacketResourceInfo x1
         // Async call: System.Enum.TryParse<__Il2CppFullySharedGenericStructType> x1
         // Async call: System.Object..ctor x1
         // Async call: System.String.Concat x1
-        // Generated implementations: 2, 1752 bytes total.
+        // Generated implementations: 2, 1876 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

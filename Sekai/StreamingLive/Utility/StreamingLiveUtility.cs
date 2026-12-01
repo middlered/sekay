@@ -15,7 +15,7 @@ class StreamingLiveUtility
     public static int CalcShopItemBuyRemainCount(int virtualShopItemId)
     {
         // Generated implementations: 2, 280 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B62;
+        if ((w8 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -36,9 +36,9 @@ class StreamingLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B62:
+    B63:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<>c__DisplayClass19_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B39;
         MasterDataManager.GetMasterVirtualShopItem(/* … */);
@@ -200,8 +200,8 @@ class StreamingLiveUtility
 
     private static void DownloadAssetBundles(List<string> assetBundleList, bool showIndicator = false, Action<bool> onFinish, Action<float> onProgress)
     {
-        // Generated implementations: 5, 804 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        // Generated implementations: 5, 976 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -214,9 +214,9 @@ class StreamingLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B23:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<>c__DisplayClass39_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
@@ -225,7 +225,7 @@ class StreamingLiveUtility
         if (ArmCondition.LE) goto B9;
         if ((w20 & (1UL << 0)) == 0) goto B12;
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<>c__DisplayClass39_1>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B15;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1221,7 +1221,7 @@ class StreamingLiveUtility
 
     B8:
         StreamingLive.Utility.StreamingLiveUtility.GetScheduleStatusFromCache(/* … */);
-        if (x0 == 0) goto B12;
+        if (x0 == 0) goto B13;
 
     B9:
         return Result();
@@ -1236,10 +1236,9 @@ class StreamingLiveUtility
         StreamingLive.Utility.StreamingLiveUtility.GetScheduleStatusFromCache(/* … */);
         if (x0 != 0) goto B9;
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<StreamingLive.StreamingLiveScheduleStatusResponse>(/* … */);
         return Result();
     }
 
@@ -1298,38 +1297,17 @@ class StreamingLiveUtility
 
     public static NoticeGroup.StageState GetStageState()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B24;
-        if ((w8 & (1UL << 0)) == 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+        UnresolvedCall();
 
-    B22:
-        _ = StreamingLive.LobbyMultiplayController.Instance;
-        if (w9 == 0) goto B26;
-
-    B23:
-        UnityEngine.Object.op_Inequality(/* … */);
+    B32:
+        _ = StreamingLive.LobbyMultiplayController.Exsits;
         if (w0 == 0) goto B18;
-        goto B27;
-
-    B24:
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B22;
-
-    B25:
-        UnresolvedCall();
-        _ = StreamingLive.LobbyMultiplayController.Instance;
-        if (w9 != 0) goto B23;
-
-    B26:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B18;
-
-    B27:
         _ = StreamingLive.LobbyMultiplayController.Instance;
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B18;
-        goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+        goto B18;
 
     B13:
         UnresolvedCall();
@@ -1542,7 +1520,7 @@ class StreamingLiveUtility
     private static StreamingLiveUtility.EnteringState GetTicketStatusByVirtualLiveId(int virtualLiveId, int scheduleId)
     {
         // Generated implementations: 4, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B43;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1559,9 +1537,9 @@ class StreamingLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B43:
+    B48:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<>c__DisplayClass31_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B28;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B28;
@@ -1603,13 +1581,13 @@ class StreamingLiveUtility
         UnresolvedCall();
 
     B19:
-        if ((w8 & (1UL << 0)) != 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
 
-    B44:
+    B49:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<TicketsToVirtualLiveScheduleIds>d__35>(/* … */);
-        if (x21 == 0) goto B28;
+        CallConstructor<System.Object>(/* … */);
+        _ = System.Environment.CurrentManagedThreadId;
         UnresolvedCall();
         goto B42;
 
@@ -1618,13 +1596,13 @@ class StreamingLiveUtility
         UnresolvedCall();
 
     B24:
-        if ((w8 & (1UL << 0)) != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B50;
         UnresolvedCall();
 
-    B46:
+    B50:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<TicketsToVirtualLiveIds>d__34>(/* … */);
-        if (x21 == 0) goto B28;
+        CallConstructor<System.Object>(/* … */);
+        _ = System.Environment.CurrentManagedThreadId;
         UnresolvedCall();
 
     B42:
@@ -1671,91 +1649,43 @@ class StreamingLiveUtility
 
     public static bool IsActiveLobbyEntranceView()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B48;
-        if ((w8 & (1UL << 0)) == 0) goto B49;
+        if ((w8 & (1UL << 0)) != 0) goto B73;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B45:
-        _ = StreamingLive.LobbyMultiplayController.Instance;
-        if (w9 == 0) goto B58;
-
-    B57:
-        UnityEngine.Object.op_Inequality(/* … */);
+    B73:
+        _ = StreamingLive.LobbyMultiplayController.Exsits;
         if (w0 == 0) goto B25;
-
-    B51:
         _ = StreamingLive.LobbyMultiplayController.Instance;
         if (w8 == 0) goto B13;
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B14;
-        goto B70;
-
-    B48:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B45;
-
-    B49:
-        UnresolvedCall();
-        _ = StreamingLive.LobbyMultiplayController.Instance;
-        if (w9 != 0) goto B57;
-
-    B58:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B51;
-
-    B25:
-        return Result();
+        goto B25;
 
     B13:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B70;
+        if ((w0 & (1UL << 0)) != 0) goto B25;
 
     B14:
         if (x19 == 0) goto B28;
         if (x0 == 0) goto B28;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
-        if ((w0 & (1UL << 0)) != 0) goto B60;
+        if ((w0 & (1UL << 0)) != 0) goto B77;
         if (x8 == 0) goto B28;
-        if (x8 == 0) goto B70;
-        if ((w8 & (1UL << 0)) != 0) goto B21;
-        UnresolvedCall();
-
-    B21:
-        if (x8 == 0) goto B28;
-        // cmp w12, w11
-        if (ArmCondition.LO) goto B28;
-        // cmp x10, x9
-        if (ArmCondition.NE) goto B28;
-        // cmn w8, #5
-        if (ArmCondition.LO) goto B70;
-
-    B60:
-        if (x19 == 0) goto B28;
-        if ((w8 & (1UL << 0)) != 0) goto B63;
-        UnresolvedCall();
-
-    B63:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B25;
+        _ = StreamingLive.LobbyMultiplayController.Room;
         if (x0 == 0) goto B28;
-        if ((w8 & (1UL << 0)) == 0) goto B66;
+        // cmn w8, #5
+        if (ArmCondition.HS) goto B77;
 
-    B65:
+    B25:
         return Result();
 
-    B66:
-        // cmp w8, #1
-        if (ArmCondition.HI) goto B70;
-        if (w8 == 0) goto B65;
-        // cmp w8, #0x63
-        if (ArmCondition.EQ) goto B65;
-        // cmp w8, #3
-        if (ArmCondition.EQ) goto B65;
-
-    B70:
-        return Result();
+    B77:
+        if (x0 == 0) goto B28;
+        TailCall(Sekai.StreamingLive.NoticeGroup.get_IsStageOpen);
 
     B28:
         UnresolvedCall();
@@ -1810,7 +1740,7 @@ class StreamingLiveUtility
 
     public static void LoadScheduleStatus(int virtualLiveId, Action<StreamingLiveScheduleStatusResponse> callback)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1819,33 +1749,24 @@ class StreamingLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B21:
+    B29:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<>c__DisplayClass14_0>(/* … */);
-        if (x20 == 0) goto B12;
-        UnresolvedCall();
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
-
-    B24:
-        if (w8 != 0) goto B26;
-        UnresolvedCall();
-
-    B26:
-        CallConstructor<APICaller<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        CallConstructor<StreamingLive.GetStreamingLiveScheduleStateAPI>(/* … */);
         _ = APIExecutor.Instance;
         UnresolvedCall();
         CallConstructor<APICore.OnAPIEventHandler<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B12;
+        if (x22 == 0) goto B25;
         APIExecutor.Execute<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<APICoreParam.ApiErrorHandlingMessageChangeHandler>(/* … */);
-        if (x20 == 0) goto B12;
+        if (x20 == 0) goto B25;
         TailCall(Sekai.APICoreParam.set_ErrorHandlingMessageChange);
 
-    B12:
+    B25:
         UnresolvedCall();
     }
 
@@ -1867,18 +1788,14 @@ class StreamingLiveUtility
     private static IEnumerator OnDownloadRetry(AssetBundleManager.DownloadInfo info)
     {
         // Generated implementations: 6, 348 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<OnDownloadRetry>d__40>(/* … */);
-        if (x20 == 0) goto B9;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B9:
-        UnresolvedCall();
     }
 
     public static void PlayStreamingLiveArchive(int virtualLiveId, int streamingLiveArchiveId, string archiveAssetBundleName, int archiveStartChapterIndex = -1, float archiveStartSeconds = 0)
@@ -1977,7 +1894,7 @@ class StreamingLiveUtility
     public static void ShowEnterStreamingLiveDialog(MasterVirtualLive virtualLiveMaster, int scheduleId, bool isOnlyPaid, Action<StreamingLiveUtility.EnteringState> goToLive, Action onCancel)
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B58;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1994,9 +1911,9 @@ class StreamingLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B58:
+    B59:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<>c__DisplayClass6_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x24 == 0) goto B41;
         UnresolvedCall();
         if (x20 == 0) goto B41;
@@ -2095,7 +2012,7 @@ class StreamingLiveUtility
     private static void ShowEnterStreamingLiveWithTicketDialog(Action<StreamingLiveUtility.EnteringState> goToLive, Action onCancel, int virtualLiveId, string ticketName, int ownTicketCount, PostUserUsedVirtualLiveTicketAPI api, bool isAfterEvent = false)
     {
         // Generated implementations: 2, 368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2106,9 +2023,9 @@ class StreamingLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B25:
+    B26:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<>c__DisplayClass33_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x24 == 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
@@ -2169,7 +2086,7 @@ class StreamingLiveUtility
     private static void ShowEnterStreamingLiveWithTicketOrWithoutTicketDialog(Action<StreamingLiveUtility.EnteringState> goToLive, Action onCancel, int virtualLiveId, int ownTicketCount, PostUserUsedVirtualLiveTicketAPI api, bool isAfterEvent = false)
     {
         // Generated implementations: 2, 420 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2177,9 +2094,9 @@ class StreamingLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<>c__DisplayClass32_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
@@ -2216,7 +2133,7 @@ class StreamingLiveUtility
     private static void ShowEnterStreamingLiveWithoutTicketDialog(Action<StreamingLiveUtility.EnteringState> goToLive, Action onCancel)
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2224,9 +2141,9 @@ class StreamingLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<>c__DisplayClass29_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -2333,7 +2250,7 @@ class StreamingLiveUtility
     public static void ShowOperationMessage(string message, int count, byte userType, int virtualLiveId, int scheduleId, ScreenLayerOperationMessage.ViewType viewType)
     {
         // Generated implementations: 1, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B58;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2342,9 +2259,9 @@ class StreamingLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B58:
+    B59:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<>c__DisplayClass8_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B46;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -2466,7 +2383,7 @@ class StreamingLiveUtility
     private static void ShowReEnterStreamingLiveDialog(Action<StreamingLiveUtility.EnteringState> goToLive, string ticketName, Action onCancel)
     {
         // Generated implementations: 1, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2474,9 +2391,9 @@ class StreamingLiveUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<>c__DisplayClass30_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B13;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -2555,35 +2472,29 @@ class StreamingLiveUtility
     private static IEnumerable<int> TicketsToVirtualLiveIds(IEnumerable<UserStreamingLiveTicket> tickets, int scheduleId)
     {
         // Generated implementations: 9, 2200 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<TicketsToVirtualLiveIds>d__34>(/* … */);
-        if (x21 == 0) goto B9;
+        CallConstructor<System.Object>(/* … */);
+        _ = System.Environment.CurrentManagedThreadId;
         UnresolvedCall();
         return Result();
-
-    B9:
-        UnresolvedCall();
     }
 
     private static IEnumerable<int> TicketsToVirtualLiveScheduleIds(IEnumerable<UserStreamingLiveTicket> tickets)
     {
         // Generated implementations: 9, 1904 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B7:
+    B10:
         UnresolvedCall();
-        CallConstructor<StreamingLive.Utility.StreamingLiveUtility.<TicketsToVirtualLiveScheduleIds>d__35>(/* … */);
-        if (x20 == 0) goto B9;
+        CallConstructor<System.Object>(/* … */);
+        _ = System.Environment.CurrentManagedThreadId;
         UnresolvedCall();
         return Result();
-
-    B9:
-        UnresolvedCall();
     }
 
     public static string get_StreamingLiveUseGuideLinePath()

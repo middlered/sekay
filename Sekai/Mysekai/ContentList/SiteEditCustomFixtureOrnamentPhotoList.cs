@@ -183,9 +183,7 @@ class SiteEditCustomFixtureOrnamentPhotoList
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B6;
-        if (x21 == 0) goto B6;
-        Mysekai.MysekaiPhotoUtility.CreatePhotoThumbnailViewData(/* … */);
-        TailCall(Sekai.Mysekai.ContentList.UIPartsPhotoThumbnailListViewItem.Setup);
+        TailCall(Sekai.Mysekai.ContentList.UIPartsPhotoThumbnailListViewItem.SetupPhoto);
 
     B6:
         UnresolvedCall();
@@ -292,10 +290,9 @@ class SiteEditCustomFixtureOrnamentPhotoList
 
     public override void UpdateView()
     {
-        if (x0 == 0) goto B3;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortType;
-        if (x0 == 0) goto B3;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortOrderBy;
+        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B3;
+        if (x8 == 0) goto B3;
         TailCall(Sekai.Mysekai.ContentList.SiteEditCustomFixtureOrnamentPhotoList.UpdateCellDataList);
 
     B3:

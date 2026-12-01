@@ -49,12 +49,12 @@ class WorldBloomEventResultScoreBonus
         System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         if (w8 == 0) goto B49;
-        if (x25 != 0) goto B52;
+        if (x25 != 0) goto B54;
         goto B50;
 
     B49:
         UnresolvedCall();
-        if (x25 != 0) goto B52;
+        if (x25 != 0) goto B54;
 
     B50:
         if (w9 != 0) goto B51;
@@ -65,7 +65,7 @@ class WorldBloomEventResultScoreBonus
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B52:
+    B54:
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
         WorldBloomChapterUtility.GetDifferentTypeBonusRateByTypeCount(/* … */);
         EventLiveResult.EventResultScoreBonusCalculator.CalcShuffleUnitBonusRate(/* … */);

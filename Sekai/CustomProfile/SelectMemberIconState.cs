@@ -401,14 +401,17 @@ class SelectMemberIconState
     B2:
         if (x0 == 0) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x23 == 0) goto B9;
-        if (w8 != 0) goto B6;
+        if (x22 == 0) goto B9;
+        if (w8 != 0) goto B11;
         UnresolvedCall();
 
-    B6:
+    B11:
         CustomProfile.CustomProfileUtility.BuildIconViewName(/* … */);
         UnresolvedCall();
-        CallConstructor<CustomProfile.GenerateImageData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         CP.BinarySerializer.Serialize<__Il2CppFullySharedGenericType>(/* … */);
         CallConstructor<CustomProfile.SelectContentInfo>(/* … */);
         if (x8 == 0) goto B9;

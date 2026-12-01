@@ -1047,7 +1047,7 @@ class BirthdayPartyPresenter
 
     private void SetCharacterWaitTalkObjective(int seq)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1055,19 +1055,19 @@ class BirthdayPartyPresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B42:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
         MasterDataManager.GetMasterBirthdayScenario(/* … */);
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B45;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
         Mysekai.AvatarDataStore.FindNPC(/* … */);
         if (x0 == 0) goto B19;
         Mysekai.NPCAvatarPresenter.TryCancelCurrentObjective(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B44;
         if (x8 == 0) goto B31;
         if ((w8 & (1UL << 0)) == 0) goto B32;
 
@@ -1087,12 +1087,11 @@ class BirthdayPartyPresenter
     B38:
         CP.LogUtility.LogError(/* … */);
 
-    B17:
+    B44:
         Mysekai.NPCAvatarPresenter.SetBirthdayLua(/* … */);
-        Mysekai.NPCAvatarPresenter.ForceUpdateBirthdayWaitTalk(/* … */);
-        Mysekai.NPCAvatarPresenter.SetImmediatelyExecuteNextObjective(/* … */);
+        TailCall(Sekai.Mysekai.NPCAvatarPresenter.ForceUpdateBirthdayWaitTalk);
 
-    B18:
+    B45:
         return;
 
     B19:
@@ -1109,10 +1108,10 @@ class BirthdayPartyPresenter
         UnresolvedCall();
 
     B24:
-        if (w8 != 0) goto B40;
+        if (w8 != 0) goto B46;
         UnresolvedCall();
 
-    B40:
+    B46:
         TailCall(CP.LogUtility.LogError);
 
     B27:

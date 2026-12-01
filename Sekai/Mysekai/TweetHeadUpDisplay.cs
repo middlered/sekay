@@ -14,195 +14,24 @@ class TweetHeadUpDisplay
 
     private ValueTuple<bool, Vector3> CalculateCenterPosition()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B87;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B71;
-        Mysekai.AvatarDataStore.FindNPC(/* … */);
-        if (x0 == 0) goto B7;
-        if (x8 == 0) goto B7;
-        // cmp x0, x9
-        if (ArmCondition.NE) goto B7;
-        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+    B87:
+        CP.GameObjectUtility.IsNull<object>(/* … */);
         if (w0 == 0) goto B9;
+        goto B90;
 
-    B7:
+    B9:
+        if (x0 == 0) goto B28;
+        _ = UnityEngine.Transform.position;
 
-    B8:
+    B90:
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         return Result();
 
-    B9:
-        if (x0 == 0) goto B71;
-        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
-        CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B15;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B71;
-        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
-        if (x0 == 0) goto B71;
-        _ = Mysekai.FixtureController.FixtureId;
-        if (x21 == 0) goto B71;
-        MasterDataManager.GetMasterMysekaiFixtureCharacter2ds(/* … */);
-        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B38;
-
-    B15:
-        if (x8 == 0) goto B71;
-        if (x9 == 0) goto B71;
-        // cmp w9, #1
-        if (ArmCondition.LE) goto B32;
-        if ((w8 & (1UL << 0)) != 0) goto B82;
-        UnresolvedCall();
-
-    B82:
-        _ = Mysekai.NPCAvatarPresenter.TalkData;
-        if (x0 == 0) goto B71;
-        if (x0 == 0) goto B71;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-
-    B23:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B34;
-        if ((w9 & (1UL << 0)) != 0) goto B83;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B28;
-        goto B29;
-
-    B83:
-        if ((w9 & (1UL << 0)) != 0) goto B29;
-
     B28:
-        UnresolvedCall();
-
-    B29:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x0 == 0) goto B49;
-        _ = Mysekai.NPCAvatarPresenter.HipTransform;
-        if (x0 == 0) goto B50;
-        _ = UnityEngine.Transform.position;
-        goto B23;
-
-    B32:
-        if (x0 == 0) goto B71;
-        _ = Mysekai.NPCAvatarPresenter.Position;
-        goto B69;
-
-    B34:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-
-    B35:
-        _ = Mysekai.NPCAvatarPresenter.TalkData;
-        if (x0 == 0) goto B71;
-        if (x8 == 0) goto B71;
-        goto B70;
-
-    B38:
-        UnresolvedCall();
-        if (x8 == 0) goto B71;
-        if (x0 == 0) goto B71;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
-
-    B41:
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B62;
-        if ((w9 & (1UL << 0)) != 0) goto B84;
-        UnresolvedCall();
-        if ((w9 & (1UL << 0)) == 0) goto B46;
-        goto B47;
-
-    B84:
-        if ((w9 & (1UL << 0)) != 0) goto B47;
-
-    B46:
-        UnresolvedCall();
-
-    B47:
-        UnresolvedCall();
-        UnresolvedCall();
-        if (x0 == 0) goto B51;
-        _ = Mysekai.NPCAvatarPresenter.Position;
-        goto B41;
-
-    B49:
-        UnresolvedCall();
-        goto B52;
-
-    B50:
-        UnresolvedCall();
-        goto B52;
-
-    B51:
-        UnresolvedCall();
-
-    B52:
-        goto B60;
-        goto B60;
-        goto B60;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-        goto B73;
-
-    B60:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B72;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B62:
-        UnresolvedCall();
-        if (x0 == 0) goto B71;
-        _ = Mysekai.NPCAvatarAITalkData.TargetFixture;
-        if (x0 == 0) goto B71;
-        _ = Mysekai.FixtureController.ViewObject;
-        if (x0 == 0) goto B71;
-        _ = UnityEngine.GameObject.transform;
-        if (x0 == 0) goto B71;
-        _ = UnityEngine.Transform.position;
-        if (x8 == 0) goto B71;
-        if (x8 == 0) goto B71;
-
-    B69:
-
-    B70:
-        goto B8;
-
-    B71:
-        UnresolvedCall();
-
-    B72:
-        UnresolvedCall();
-        goto B77;
-
-    B73:
-        // cmp w1, #1
-        if (ArmCondition.NE) goto B76;
-        UnresolvedCall();
-        UnresolvedCall();
-        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x19 == 0) goto B35;
-        UnresolvedCall();
-
-    B76:
-        UnresolvedCall();
-
-    B77:
-        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -349,6 +178,69 @@ class TweetHeadUpDisplay
         UnresolvedCall();
     }
 
+    private bool IsTalkParticipantUID(MysekaiUniqueID uid)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B22;
+        Mysekai.AvatarDataStore.FindNPC(/* … */);
+        if (x0 == 0) goto B7;
+        _ = Mysekai.NPCAvatarPresenter.UniqueID;
+        if (w9 == 0) goto B8;
+        Mysekai.MysekaiUniqueID.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B9;
+
+    B6:
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+        Mysekai.MysekaiUniqueID.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B9:
+        _ = Mysekai.NPCAvatarPresenter.TalkData;
+        if (x0 == 0) goto B20;
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B21;
+        if (x20 == 0) goto B22;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B21;
+
+    B14:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B22;
+        _ = Mysekai.NPCAvatarPresenter.UniqueID;
+        if (w9 != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        Mysekai.MysekaiUniqueID.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+        // cmp w21, w8
+        if (ArmCondition.LT) goto B14;
+        goto B7;
+
+    B20:
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B22;
+
+    B21:
+        return Result();
+
+    B22:
+        UnresolvedCall();
+    }
+
     private void OnReceiveSelectingEvent(MysekaiEventDataBase data)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -404,33 +296,13 @@ class TweetHeadUpDisplay
 
     public void SetSelecting(bool isSelecting, MysekaiUniqueID uid)
     {
-        // Generated implementations: 1, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B19;
-        UnresolvedCall();
-        if (x8 == 0) goto B6;
-        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        ImprovedLinq.All<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B7;
-
-    B6:
-        return;
-
-    B7:
+    B22:
+        Mysekai.TweetHeadUpDisplay.IsTalkParticipantUID(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B24;
         if (x0 == 0) goto B9;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
@@ -441,6 +313,12 @@ class TweetHeadUpDisplay
         if (x0 == 0) goto B19;
         goto B16;
 
+    B24:
+        if ((w21 & (1UL << 0)) != 0) goto B26;
+
+    B26:
+        return;
+
     B13:
         if (x0 == 0) goto B19;
         UI.CustomImage.set_Alpha(/* … */);
@@ -448,10 +326,10 @@ class TweetHeadUpDisplay
 
     B16:
         UI.CustomImage.set_Alpha(/* … */);
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B18:
+    B27:
         DG.Tweening.DOTween.Sequence(/* … */);
         DG.Tweening.ShortcutExtensions.DOScale(/* … */);
         DG.Tweening.TweenSettingsExtensions.Append(/* … */);
@@ -466,18 +344,17 @@ class TweetHeadUpDisplay
 
     private UniTask SetUp(TweetHUDEvent TweetHUDEvent)
     {
-        // Async MoveNext: 1268 bytes, 84 blocks, 28 conditional branches.
+        // Async MoveNext: 1224 bytes, 80 blocks, 27 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.Mysekai.AvatarDataStore.FindNPC x1
         // Async call: Sekai.Mysekai.HeadUpDisplayBase.Setup x1
-        // Async call: Sekai.Mysekai.NPCAvatarPresenter.get_TalkData x1
         // Async call: Sekai.Mysekai.TweetHeadUpDisplay.IsNeedShow x1
         // Async call: Sekai.UI.CustomTextMesh.SetText x1
         // Async call: TMPro.TMP_Text.set_alignment x1
         // Async call: UnityEngine.CanvasGroup.set_alpha x1
-        // Generated implementations: 2, 1280 bytes total.
+        // Generated implementations: 2, 1236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -524,18 +401,18 @@ class TweetHeadUpDisplay
         if (x0 == 0) goto B8;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         Mysekai.TweetHeadUpDisplay.CalculateCenterPosition(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B3;
+        if ((w0 & (1UL << 0)) == 0) goto B11;
         CallIndirect(x9);
         TailCall(Sekai.Mysekai.TweetHeadUpDisplay.UpdateScale);
 
     B10:
         if (x0 == 0) goto B8;
+
+    B6:
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
-    B3:
-        if (x0 == 0) goto B8;
-        UnityEngine.CanvasGroup.set_alpha(/* … */);
-        TailCall(Unresolved);
+    B11:
+        if (x0 != 0) goto B6;
 
     B8:
         UnresolvedCall();

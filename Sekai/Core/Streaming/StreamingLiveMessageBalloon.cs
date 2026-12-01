@@ -373,7 +373,7 @@ class StreamingLiveMessageBalloon
 
     private void PlayTweenOtherPlayer(Vector3 displayPosition, float displaySec, CancellationToken ct)
     {
-        // Generated implementations: 2, 256 bytes total.
+        // Generated implementations: 2, 248 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
@@ -493,13 +493,11 @@ class StreamingLiveMessageBalloon
 
     private UniTask SetupAsOtherPlayerMessageAsync(MasterVirtualLiveCheerMessage master, string userName, string userId, VirtualLiveCurrencyType currencyType, int quantity, string message, StreamingLiveBalloonGrid balloonGrid, Transform playerTransform, float worldPositionScale, Vector3 stagePositionOffset, Vector3 displayPositionOffset, float displayDelayTime, Func<float> balloonZoomScaleFunc, Func<float> playerDistanceFunc, CancellationToken ct)
     {
-        // Async MoveNext: 2676 bytes, 196 blocks, 68 conditional branches.
+        // Async MoveNext: 2636 bytes, 193 blocks, 67 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.AssetBundleNames.GetVirtualLiveCheerMessageBalloonBundleName x1
         // Async call: Sekai.AssetBundleUtility.LoadAsset<object> x1
         // Async call: Sekai.AtlasImage.set_SpriteName x1
-        // Async call: Sekai.Core.Streaming.StreamingLiveBalloonGrid.SetReserve x2
-        // Async call: Sekai.Core.Streaming.StreamingLiveBalloonGrid.Use x1
         // Async call: Sekai.Core.Streaming.StreamingLiveMessageBalloon.PlayTweenOtherPlayer x1
         // Async call: System.Int32.ToString x2
         // Async call: System.String.Concat x1
@@ -518,7 +516,7 @@ class StreamingLiveMessageBalloon
         // Async call: UnityEngine.Transform.SetAsLastSibling x1
         // Async call: UnityEngine.UI.Graphic.get_rectTransform x1
         // Async call: UnityEngine.UI.Image.set_sprite x1
-        // Generated implementations: 2, 2688 bytes total.
+        // Generated implementations: 2, 2648 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

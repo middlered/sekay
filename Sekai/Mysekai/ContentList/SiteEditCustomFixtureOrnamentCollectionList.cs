@@ -425,15 +425,13 @@ class SiteEditCustomFixtureOrnamentCollectionList
         if (ArmCondition.LE) goto B18;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         Mysekai.ContentList.SiteEditCustomFixtureOrnamentCollectionList.SetupCell(/* … */);
-        if (x8 == 0) goto B19;
         if (x0 == 0) goto B19;
-        UIPartsItemThumbnail.SetSeName(/* … */);
+        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetClickSe(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         CallConstructor<Mysekai.MysekaiEventAction>(/* … */);
         if (x21 == 0) goto B19;
-        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.RemoveAllEventDispatcher(/* … */);
-        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetupEventDispatcher(/* … */);
+        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.RemoveAllAndSetupEventDispatcher(/* … */);
         if (x8 == 0) goto B18;
         CallIndirect(x9);
 
@@ -519,13 +517,8 @@ class SiteEditCustomFixtureOrnamentCollectionList
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B10;
-        Mysekai.ContentList.UIPartsItemThumbnailListViewItem.Setup(/* … */);
         if (x22 == 0) goto B10;
-        if (x0 == 0) goto B10;
-        UIPartsThumbnail.SetQuantity(/* … */);
-        if (x0 == 0) goto B10;
-        TailCall(Sekai.UIPartsThumbnail.set_VisibleInnerText);
+        TailCall(Sekai.Mysekai.ContentList.UIPartsItemThumbnailListViewItem.SetupCustomProfileCollectionResource);
 
     B10:
         UnresolvedCall();
@@ -721,10 +714,9 @@ class SiteEditCustomFixtureOrnamentCollectionList
 
     public override void UpdateView()
     {
-        if (x0 == 0) goto B4;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortType;
-        if (x0 == 0) goto B4;
-        _ = Mysekai.ContentList.ContentListSortDropDown.SortOrderBy;
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
         Mysekai.ContentList.SiteEditCustomFixtureOrnamentCollectionList.UpdateCellDataList(/* … */);
         if (x0 == 0) goto B4;
         // cmp w8, #7

@@ -14,20 +14,8 @@ class ScreenLayerMysekaiDeliveryView
         Mysekai.DeliveryActionButton.Dispose(/* … */);
         if (x0 == 0) goto B10;
         Mysekai.MysekaiDeliveryCharacterCellGroup.Dispose(/* … */);
-        if (x19 == 0) goto B10;
-        if (x0 == 0) goto B5;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B5:
-        if (x0 == 0) goto B7;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B7:
-        if (x0 == 0) goto B9;
-        TailCall(DG.Tweening.TweenExtensions.Kill);
-
-    B9:
-        return;
+        if (x0 == 0) goto B10;
+        TailCall(Sekai.Mysekai.MysekaiDeliveryGaugeContents.Dispose);
 
     B10:
         UnresolvedCall();
@@ -72,11 +60,10 @@ class ScreenLayerMysekaiDeliveryView
 
     public void HideAddDeliveryText()
     {
-        if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(Sekai.UI.CustomTextMesh.Hide);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.Mysekai.MysekaiDeliveryGaugeContents.HideAddDeliveryText);
 
-    B3:
+    B5:
         UnresolvedCall();
     }
 
@@ -132,13 +119,9 @@ class ScreenLayerMysekaiDeliveryView
         if (x0 == 0) goto B7;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B7;
-        _ = UnityEngine.Component.gameObject;
+        Mysekai.MysekaiDeliveryCharacterCellGroup.SetActive(/* … */);
         if (x0 == 0) goto B7;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B7;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B7;
-        TailCall(UnityEngine.GameObject.SetActive);
+        TailCall(Sekai.Mysekai.MysekaiDeliveryGaugeContents.SetActive);
 
     B7:
         UnresolvedCall();
@@ -288,9 +271,9 @@ class ScreenLayerMysekaiDeliveryView
         // cmp w19, #0
         Mysekai.MysekaiMenuUIContent.EnableSiteMap(/* … */);
         if (x21 == 0) goto B8;
+        _ = Mysekai.MysekaiBirthdayDeliveryViewData.CanDelivery;
         if (x0 == 0) goto B8;
-        // cmp w8, #0
-        // ccmp w19, #2, #2, gt
+        // cmp w19, #2
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;

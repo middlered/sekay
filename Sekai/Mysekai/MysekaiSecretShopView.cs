@@ -57,9 +57,11 @@ class MysekaiSecretShopView
 
     public void DisposePreviewInDetailView()
     {
-        if (x8 == 0) goto B3;
+        if (x19 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.Mysekai.MysekaiBlueprintPreview.Dispose);
+        Mysekai.MysekaiBlueprintPreview.Dispose(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.UI.UITextureLoader.Unload);
 
     B3:
         UnresolvedCall();
@@ -271,25 +273,38 @@ class MysekaiSecretShopView
 
     public void RefreshListView(SecretShopListViewModel listViewModel)
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.Mysekai.SecretShopListView.Refresh);
+        if (x19 == 0) goto B8;
+        UnresolvedCall();
+        Mysekai.SecretShopListView.ClearAllListContents(/* … */);
+        Mysekai.SecretShopListView.SetupTabList(/* … */);
+        // cmp w8, #0
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        // cmp w8, #1
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        // cmp w8, #2
+        Mysekai.SecretShopListView.SetActiveContentListView(/* … */);
+        TailCall(Sekai.Mysekai.SecretShopListView.BuildTabIfNeeded);
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 
-    public void RefreshResultView(SecretShopResultViewModel viewModel)
+    public UniTask RefreshResultViewAsync(SecretShopResultViewModel viewModel, CancellationToken cancellationToken)
     {
-        if (x8 == 0) goto B5;
-        if (x1 == 0) goto B4;
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.UI.CustomTextMesh.SetText);
-
-    B4:
-        return;
-
-    B5:
+        // Async MoveNext: 956 bytes, 60 blocks, 25 conditional branches.
+        // Async call: Sekai.Mysekai.SecretShopResultView.RefreshAsync x1
+        // Generated implementations: 2, 968 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
     }
 
     public void Setup()

@@ -5,7 +5,7 @@ class ConnectionNote
 {
     public ConnectionNote()
     {
-        TailCall(Sekai.Live.NoteBase..ctor);
+        TailCall(System.Object..ctor);
     }
 
     public ConnectionNote(MusicScoreInfo info, int id, int laneStart, int laneEnd, NoteCategory category, NoteType type, float speedRatio, float laneOffset, NoteLineType lineType = (NoteLineType)0)
@@ -53,13 +53,23 @@ class ConnectionNote
 
     B5:
         CallIndirect(x9);
-        if (w0 != 0) goto B33;
+        if (w0 != 0) goto B35;
         CallIndirect(x9);
 
-    B33:
-        Live.NoteBase.CalcProgress(/* … */);
+    B35:
+        System.Single.Equals(/* … */);
+        if (w0 == 0) goto B37;
+        // fcmp s0, s1
+        if (ArmCondition.LS) goto B11;
+
+    B9:
+        return;
+
+    B37:
         // fcmp s0, s1
         if (ArmCondition.HI) goto B9;
+
+    B11:
         if (x8 == 0) goto B32;
         if (x20 == 0) goto B32;
         if (x9 == 0) goto B17;
@@ -102,10 +112,8 @@ class ConnectionNote
     B28:
         CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
 
-    B34:
+    B38:
         CallIndirect(x9);
-
-    B9:
         return;
 
     B30:
@@ -114,7 +122,7 @@ class ConnectionNote
         if (ArmCondition.EQ) goto B27;
 
     B31:
-        goto B34;
+        goto B38;
 
     B32:
         UnresolvedCall();

@@ -12,15 +12,9 @@ class ScreenLayerMysekaiDeliveryPresenter
     {
         if (x0 == 0) goto B6;
         Mysekai.ScreenLayerMysekaiDeliveryModel.ChangeSelectedCellIndex(/* … */);
-        if (x20 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
         if (x0 == 0) goto B6;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        Mysekai.ScreenLayerMysekaiDeliveryPresenter.SetupViewContents(/* … */);
-        return;
+        Mysekai.ScreenLayerMysekaiDeliveryModel.GetSelectedBirthdayDeliveryData(/* … */);
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiDeliveryPresenter.SetupViewContents);
 
     B6:
         UnresolvedCall();
@@ -28,15 +22,20 @@ class ScreenLayerMysekaiDeliveryPresenter
 
     public void Dispose()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B9:
+        if (x20 == 0) goto B6;
         if (x0 == 0) goto B6;
-        Mysekai.ScreenLayerMysekaiDeliveryView.Dispose(/* … */);
+        Mysekai.DeliveryActionButton.Dispose(/* … */);
+        if (x0 == 0) goto B6;
+        Mysekai.MysekaiDeliveryCharacterCellGroup.Dispose(/* … */);
+        if (x0 == 0) goto B6;
+        Mysekai.MysekaiDeliveryGaugeContents.Dispose(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -94,24 +93,17 @@ class ScreenLayerMysekaiDeliveryPresenter
     B2:
         if (x0 == 0) goto B12;
         Mysekai.ScreenLayerMysekaiDeliveryModel.Setup(/* … */);
-        if (x20 == 0) goto B12;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
-        UnresolvedCall();
-
-    B6:
         if (x0 == 0) goto B12;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x1 == 0) goto B9;
-        Mysekai.ScreenLayerMysekaiDeliveryPresenter.SetupView(/* … */);
-        return;
+        Mysekai.ScreenLayerMysekaiDeliveryModel.GetSelectedBirthdayDeliveryData(/* … */);
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiDeliveryPresenter.SetupView);
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B11:
-        UnityEngine.Debug.LogError(/* … */);
-        return;
+    B20:
+        TailCall(UnityEngine.Debug.LogError);
 
     B12:
         UnresolvedCall();
@@ -129,7 +121,7 @@ class ScreenLayerMysekaiDeliveryPresenter
 
     public void RegisterDeliveryStartAction(Action<int> action)
     {
-        // Generated implementations: 1, 176 bytes total.
+        // Generated implementations: 1, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -177,15 +169,7 @@ class ScreenLayerMysekaiDeliveryPresenter
         UnresolvedCall();
         if (x8 != 0) goto B17;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B5;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B5:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.ScreenLayerMysekaiDeliveryModel>(/* … */);
         UnresolvedCall();
 
     B17:
@@ -244,9 +228,7 @@ class ScreenLayerMysekaiDeliveryPresenter
     private void SetupViewContents(MysekaiBirthdayDeliveryViewData viewData)
     {
         if (x1 == 0) goto B6;
-        UnresolvedCall();
-        // fcmp s0, s1
-        // fcmp s0, #0.0
+        Mysekai.MysekaiBirthdayDeliveryViewData.GetDeliveryGaugeFill(/* … */);
         if (x21 == 0) goto B6;
         if (x0 == 0) goto B6;
         Mysekai.MysekaiDeliveryGaugeContents.Setup(/* … */);
@@ -264,59 +246,46 @@ class ScreenLayerMysekaiDeliveryPresenter
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B32;
+        if (x20 == 0) goto B51;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B32;
+        if (ArmCondition.LO) goto B51;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B32;
-        if (x21 == 0) goto B33;
-        if (w8 != 0) goto B11;
-        if (x8 == 0) goto B33;
+        if (ArmCondition.NE) goto B51;
+        if (x0 == 0) goto B33;
+        Mysekai.ScreenLayerMysekaiDeliveryModel.ChangeActionState(/* … */);
+        if (w8 != 0) goto B13;
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
-        UI.CustomTextMesh.Hide(/* … */);
-        if (x21 == 0) goto B33;
-
-    B11:
-        if ((w8 & (1UL << 0)) != 0) goto B13;
-        UnresolvedCall();
+        Mysekai.MysekaiDeliveryGaugeContents.HideAddDeliveryText(/* … */);
 
     B13:
         if (x0 == 0) goto B33;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        Mysekai.ScreenLayerMysekaiDeliveryModel.GetSelectedBirthdayDeliveryData(/* … */);
         if (x8 == 0) goto B33;
         if (x0 == 0) goto B33;
         Mysekai.ScreenLayerMysekaiDeliveryView.UpdateEnableButtons(/* … */);
         if (x0 == 0) goto B33;
         Mysekai.ScreenLayerMysekaiDeliveryModel.UpdateViewData(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B32;
+        if (ArmCondition.NE) goto B51;
         if (x0 == 0) goto B33;
         Mysekai.ScreenLayerMysekaiDeliveryModel.GetCharacterCellViewDataList(/* … */);
         if (x20 == 0) goto B33;
         if (x0 == 0) goto B33;
         Mysekai.MysekaiDeliveryCharacterCellGroup.UpdateView(/* … */);
         if (x21 == 0) goto B33;
-        UnresolvedCall();
-        // fcmp s0, s1
-        // fcmp s0, #0.0
-        if (x25 == 0) goto B33;
+        Mysekai.MysekaiBirthdayDeliveryViewData.GetDeliveryGaugeFill(/* … */);
+        if (x23 == 0) goto B33;
         if (x0 == 0) goto B33;
         Mysekai.MysekaiDeliveryGaugeContents.UpdateFill(/* … */);
         if (x0 == 0) goto B33;
         Mysekai.MysekaiDeliveryGaugeContents.UpdateRemainingPoint(/* … */);
         if (x0 == 0) goto B33;
         Mysekai.MysekaiDeliveryGaugeContents.UpdateAddedDeliveryPoint(/* … */);
-        if (x19 == 0) goto B33;
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-
-    B29:
         if (x0 == 0) goto B33;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B33;
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiDeliveryModel.ResetAnimationTime);
 
-    B32:
+    B51:
         return;
 
     B33:

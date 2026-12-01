@@ -72,14 +72,16 @@ class MusicScoreMakerPreviewStartPreview
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B15;
 
-    B12:
+    B30:
+        if (x20 == 0) goto B16;
         if (x0 == 0) goto B16;
-        TailCall(Sekai.MusicScoreMaker.Ingame.Views.BarLinePreview.UpdateView);
+        _ = UnityEngine.RectTransform.rect;
+        TailCall(Sekai.MusicScoreMaker.Ingame.Views.BarLinePreview.DisplayBarAndBeatLines);
 
     B29:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B12;
+        if (w0 != 0) goto B30;
 
     B15:
         return;
@@ -691,19 +693,8 @@ class MusicScoreMakerPreviewStartPreview
 
     B50:
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B28;
-
-    B19:
-        MusicScoreMaker.Ingame.Views.MusicScoreMakerPreviewStartPreview.UpdateFocusTickLine(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B33;
-
-    B20:
-        if (w9 == 0) goto B34;
-
-    B21:
-        UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B35;
-        goto B38;
+        if (w0 != 0) goto B54;
+        goto B19;
 
     B23:
         UnresolvedCall();
@@ -723,15 +714,30 @@ class MusicScoreMakerPreviewStartPreview
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B19;
 
-    B28:
-        if (ArmCondition.LE) goto B30;
+    B54:
+        if (ArmCondition.LE) goto B56;
+        // fcmp s0, #0.0
+        goto B30;
+
+    B56:
 
     B30:
         if (x8 == 0) goto B39;
+        if (x22 == 0) goto B39;
+        if (w9 == 0) goto B19;
         if (x0 == 0) goto B39;
-        MusicScoreMaker.Ingame.Views.BarLinePreview.UpdateView(/* … */);
+        _ = UnityEngine.RectTransform.rect;
+        MusicScoreMaker.Ingame.Views.BarLinePreview.DisplayBarAndBeatLines(/* … */);
+
+    B19:
         MusicScoreMaker.Ingame.Views.MusicScoreMakerPreviewStartPreview.UpdateFocusTickLine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if (w9 == 0) goto B34;
+
+    B21:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B35;
+        goto B38;
 
     B33:
         UnresolvedCall();

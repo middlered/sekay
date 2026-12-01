@@ -6,7 +6,7 @@ class DisassembleUtility
     public static KeyValuePair<MasterMysekaiMaterial, int>[] CalcDisassembleReward(UIPartsFixtureThumbnail.FixtureThumbnailData data, int selectedNum)
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -16,9 +16,9 @@ class DisassembleUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Inventory.DisassembleUtility.<>c__DisplayClass0_0>(/* … */);
         if (x21 == 0) goto B20;
         UnresolvedCall();
         if (x0 == 0) goto B20;
@@ -75,7 +75,7 @@ class DisassembleUtility
     private static KeyValuePair<MasterMysekaiMaterial, int>[] CalcDisassembleRewardFromBlueprint(UIPartsFixtureThumbnail.FixtureThumbnailData data, int selectedNum)
     {
         // Generated implementations: 2, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B53;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -91,9 +91,9 @@ class DisassembleUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B53:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Mysekai.Inventory.DisassembleUtility.<>c__DisplayClass1_0>(/* … */);
         if (x20 == 0) goto B41;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

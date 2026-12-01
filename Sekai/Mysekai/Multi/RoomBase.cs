@@ -358,22 +358,22 @@ class RoomBase
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B16;
+        if (x19 == 0) goto B18;
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
-        if (w0 == 0) goto B17;
+        if (w0 == 0) goto B19;
         if (x0 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         return Result();
 
-    B16:
+    B18:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.AvatarInfoData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         return Result();
 
-    B17:
+    B19:
         UnresolvedCall();
-        CallConstructor<Mysekai.Multi.AvatarInfoData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x0 == 0) goto B15;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         if (x21 == 0) goto B15;

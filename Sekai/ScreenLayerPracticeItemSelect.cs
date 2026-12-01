@@ -191,7 +191,7 @@ class ScreenLayerPracticeItemSelect
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        TailCall(Sekai.ScreenLayer.ScreenBootDone);
+        TailCall(Sekai.ScreenLayerPracticeItemSelectBase.OnBoot);
     }
 
     protected override void OnClickAuto()
@@ -456,8 +456,13 @@ class ScreenLayerPracticeItemSelect
 
     protected override void OnExited()
     {
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B8;
         if (x0 == 0) goto B6;
         TailCall(Sekai.UIPartsCardSmallStill.Unload);
+
+    B8:
+        return;
 
     B6:
         UnresolvedCall();
@@ -498,6 +503,25 @@ class ScreenLayerPracticeItemSelect
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
+    }
+
+    protected override void SetDataFromBootArgs(ScreenLayer.BootArgBase bootArg)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B5;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B5;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B6;
+
+    B5:
+        return;
+
+    B6:
+        return;
     }
 
     private void UpdateAutoButton(int lvAfter, int lvMax)

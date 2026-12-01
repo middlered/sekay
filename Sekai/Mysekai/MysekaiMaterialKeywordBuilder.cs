@@ -90,7 +90,7 @@ class MysekaiMaterialKeywordBuilder
 
     public static void UpdateShaderKeyword(Material material, out bool isModified)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B23;
+        if ((w8 & (1UL << 0)) != 0) goto B33;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -99,57 +99,60 @@ class MysekaiMaterialKeywordBuilder
         UnresolvedCall();
         UnresolvedCall();
 
-    B23:
+    B33:
         if (x20 == 0) goto B22;
         _ = UnityEngine.Material.shader;
         if (x0 == 0) goto B22;
         _ = UnityEngine.Object.name;
         System.String.op_Equality(/* … */);
         if (w0 == 0) goto B9;
-        if (w8 != 0) goto B24;
+        if (w8 != 0) goto B34;
         UnresolvedCall();
 
-    B24:
+    B34:
         UnityEngine.Material.GetInt(/* … */);
         Mysekai.MysekaiMaterialKeywordBuilder.SetUsageKeyword(/* … */);
-        Mysekai.MysekaiMaterialExtension.TryGetInt(/* … */);
+        UnityEngine.Material.HasProperty(/* … */);
         if (w0 == 0) goto B9;
-        // cmp w8, #1
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
         Mysekai.MysekaiMaterialKeywordBuilder.SetKeywordActive(/* … */);
 
     B9:
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B36;
         UnresolvedCall();
 
-    B26:
-        Mysekai.MysekaiMaterialExtension.TryGetInt(/* … */);
+    B36:
+        UnityEngine.Material.HasProperty(/* … */);
         if (w0 == 0) goto B13;
-        // cmp w8, #1
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
         Mysekai.MysekaiMaterialKeywordBuilder.SetKeywordActive(/* … */);
 
     B13:
-        if (w8 != 0) goto B28;
+        if (w8 != 0) goto B38;
         UnresolvedCall();
 
-    B28:
-        Mysekai.MysekaiMaterialExtension.TryGetInt(/* … */);
+    B38:
+        UnityEngine.Material.HasProperty(/* … */);
         if (w0 == 0) goto B17;
-        // cmp w8, #1
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
         Mysekai.MysekaiMaterialKeywordBuilder.SetKeywordActive(/* … */);
 
     B17:
-        if (w8 != 0) goto B30;
+        if (w8 != 0) goto B40;
         UnresolvedCall();
 
-    B30:
-        Mysekai.MysekaiMaterialExtension.TryGetInt(/* … */);
-        if (w0 == 0) goto B32;
-        // cmp w8, #1
+    B40:
+        UnityEngine.Material.HasProperty(/* … */);
+        if (w0 == 0) goto B42;
+        UnityEngine.Material.GetInt(/* … */);
+        // cmp w0, #1
         Mysekai.MysekaiMaterialKeywordBuilder.SetKeywordActive(/* … */);
 
-    B32:
-        Mysekai.MysekaiMaterialKeywordBuilder.SetShadowKeyword(/* … */);
-        return;
+    B42:
+        TailCall(Sekai.Mysekai.MysekaiMaterialKeywordBuilder.SetShadowKeyword);
 
     B22:
         UnresolvedCall();

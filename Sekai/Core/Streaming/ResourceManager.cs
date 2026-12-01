@@ -98,10 +98,6 @@ class ResourceManager
         Core.Streaming.MobAvatarManager.Release(/* … */);
 
     B20:
-        if (x0 == 0) goto B11;
-        Core.Streaming.PlayerActionManager.Release(/* … */);
-
-    B11:
         if (x0 == 0) goto B18;
         TailCall(Sekai.Core.Streaming.StageSoundManager.Release);
 
@@ -168,8 +164,15 @@ class ResourceManager
         Core.Streaming.PlayerActionManager.Create(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B25;
-        if (x0 == 0) goto B25;
-        Core.Streaming.PlayerActionManager.Setup(/* … */);
+        if (x22 == 0) goto B25;
+        Core.Streaming.PlayerActionManager.SetupStamp(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B68;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B68:
+        UnityEngine.Resources.Load<object>(/* … */);
+        UnresolvedCall();
         _ = UnityEngine.Component.transform;
         Core.Streaming.StageSoundManager.Create(/* … */);
         UnresolvedCall();
@@ -195,7 +198,7 @@ class ResourceManager
     B57:
         UnresolvedCall();
         // cmp x0, x20
-        if (ArmCondition.EQ) goto B58;
+        if (ArmCondition.EQ) goto B69;
 
     B39:
         System.Delegate.Combine(/* … */);
@@ -204,7 +207,7 @@ class ResourceManager
         if (ArmCondition.EQ) goto B57;
         UnresolvedCall();
 
-    B58:
+    B69:
         return;
 
     B59:

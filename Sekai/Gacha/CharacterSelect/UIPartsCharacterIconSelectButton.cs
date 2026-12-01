@@ -51,6 +51,35 @@ class UIPartsCharacterIconSelectButton
         UnresolvedCall();
     }
 
+    public void SetLabelActive(bool isActive)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+        if (w8 == 0) goto B6;
+
+    B2:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B7;
+
+    B3:
+        if (x0 == 0) goto B8;
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B5:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B3;
+
+    B7:
+        return;
+
+    B8:
+        UnresolvedCall();
+    }
+
     public void SetSelected(bool isSelected)
     {
         if ((w8 & (1UL << 0)) == 0) goto B5;

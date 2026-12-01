@@ -380,7 +380,7 @@ class WorldMapArea
         CallIndirect(x9);
 
     B19:
-        if (x22 == 0) goto B61;
+        if (x22 == 0) goto B66;
         if (x9 == 0) goto B24;
 
     B22:
@@ -397,7 +397,7 @@ class WorldMapArea
     B26:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B51;
-        if (x22 == 0) goto B63;
+        if (x22 == 0) goto B67;
         if (x9 == 0) goto B32;
 
     B30:
@@ -413,32 +413,28 @@ class WorldMapArea
 
     B34:
         CallIndirect(x8);
-        if (x0 == 0) goto B64;
-        if (x8 == 0) goto B62;
+        if (x0 == 0) goto B69;
+        if (x8 == 0) goto B68;
         // cmp w9, w8
         if (ArmCondition.NE) goto B19;
-        if (x21 == 0) goto B65;
+        if (x21 == 0) goto B70;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B49;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B67;
-        MasterDataManager.GetMasterReleaseCondition(/* … */);
-        if (x0 == 0) goto B66;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B68;
-        if (x8 == 0) goto B70;
-        if (x8 == 0) goto B69;
-        // cmp w23, w8
-        if (ArmCondition.GT) goto B19;
+        if (w8 != 0) goto B118;
+        UnresolvedCall();
+
+    B118:
+        AreaUtility.IsShopReleased(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B19;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x0 == 0) goto B75;
+        if (x0 == 0) goto B74;
         WorldMapShopIcon.SetUp(/* … */);
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B73;
+        if (x0 == 0) goto B75;
         _ = UnityEngine.RectTransform.sizeDelta;
         _ = UnityEngine.Component.transform;
-        if (x0 == 0) goto B74;
+        if (x0 == 0) goto B73;
         UnityEngine.Transform.set_localPosition(/* … */);
 
     B49:
@@ -471,26 +467,6 @@ class WorldMapArea
 
     B60:
         return;
-
-    B61:
-        UnresolvedCall();
-        goto B76;
-
-    B62:
-        UnresolvedCall();
-        goto B76;
-
-    B63:
-        UnresolvedCall();
-        goto B76;
-
-    B64:
-        UnresolvedCall();
-        goto B76;
-
-    B65:
-        UnresolvedCall();
-        goto B76;
 
     B66:
         UnresolvedCall();
@@ -531,12 +507,6 @@ class WorldMapArea
         UnresolvedCall();
 
     B76:
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
-        goto B112;
         goto B112;
         goto B112;
         goto B112;

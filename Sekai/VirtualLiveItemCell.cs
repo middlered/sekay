@@ -61,6 +61,25 @@ class VirtualLiveItemCell
         UnresolvedCall();
     }
 
+    protected void SetCostIconActive(VirtualLiveCurrencyType currencyType)
+    {
+        if (x0 == 0) goto B5;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B5;
+        // cmp w20, #1
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B5;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B5;
+        // cmp w20, #0
+        UnityEngine.GameObject.SetActive(/* … */);
+        // cmp w20, #3
+        TailCall(Sekai.VirtualLiveItemCell.SetupOverrideCostIcon);
+
+    B5:
+        UnresolvedCall();
+    }
+
     public void Setup(VirtualLiveItemCellViewData viewData, VirtualLiveCurrencyType currencyType, VirtualLiveController controller)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -90,6 +109,73 @@ class VirtualLiveItemCell
         TailCall(UnityEngine.Events.UnityEvent.AddListener);
 
     B11:
+        UnresolvedCall();
+    }
+
+    private void SetupOverrideCostIcon(bool isActive)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (w20 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        _ = Core.VirtualLive.VirtualLiveOverrideCostData.IconAssetbundleName;
+        if (x19 != 0) goto B12;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        if (x0 == 0) goto B10;
+
+    B12:
+        TailCall(Sekai.UIPartsVirtualLiveOverrideCostIcon.Setup);
+    }
+
+    public void UnloadOverrideCostIcon()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.UIPartsVirtualLiveOverrideCostIcon.Unload);
+
+    B8:
         UnresolvedCall();
     }
 
@@ -179,6 +265,7 @@ class VirtualLiveItemCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         // cmp w20, #2
@@ -189,14 +276,7 @@ class VirtualLiveItemCell
         UI.CustomButton.HideCover(/* … */);
         if (x0 == 0) goto B53;
         CallIndirect(x9);
-        if (x0 == 0) goto B53;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B53;
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B53;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B53;
-        UnityEngine.GameObject.SetActive(/* … */);
+        VirtualLiveItemCell.SetCostIconActive(/* … */);
         if (x0 == 0) goto B53;
         UnityEngine.GameObject.SetActive(/* … */);
         if (w8 != 0) goto B13;
@@ -229,12 +309,24 @@ class VirtualLiveItemCell
         CallIndirect(x9);
         if (x0 == 0) goto B53;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (w20 == 0) goto B38;
         if (x8 == 0) goto B53;
-        if (x8 == 0) goto B53;
-        if (x9 == 0) goto B53;
-        if (x0 != 0) goto B42;
-        goto B53;
+        if (w8 != 0) goto B62;
+        UnresolvedCall();
+
+    B62:
+        VirtualLiveUtility.GetVirtualItemQuantity(/* … */);
+        if (x0 == 0) goto B53;
+        Core.VirtualLive.VirtualLiveController.GetCurrencyCache(/* … */);
+        if (x0 == 0) goto B53;
+        // cmp w22, w21
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        // cmp w22, w21
+        if (ArmCondition.GT) goto B36;
+        if (x0 == 0) goto B53;
+        UI.CustomButton.HideCover(/* … */);
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        goto B47;
 
     B31:
         if (x0 == 0) goto B53;
@@ -243,32 +335,11 @@ class VirtualLiveItemCell
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B53;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if ((w20 & (1UL << 0)) == 0) goto B36;
+        if ((w20 & (1UL << 0)) == 0) goto B67;
         if (x0 == 0) goto B53;
         TailCall(Sekai.UI.CustomButton.ShowCover);
 
     B36:
-        if (x0 == 0) goto B53;
-        TailCall(Sekai.UI.CustomButton.HideCover);
-
-    B38:
-        if (x8 == 0) goto B53;
-        if (x8 == 0) goto B53;
-        if (x9 == 0) goto B53;
-        if (x0 == 0) goto B53;
-
-    B42:
-        // cmp w23, w21
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        // cmp w23, w21
-        if (ArmCondition.GT) goto B45;
-        if (x0 == 0) goto B53;
-        UI.CustomButton.HideCover(/* … */);
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        goto B47;
-
-    B45:
         if (x0 == 0) goto B53;
         UI.CustomButton.ShowCover(/* … */);
         PaletteUtility.GetColorCode(/* … */);
@@ -278,17 +349,12 @@ class VirtualLiveItemCell
     B47:
         if (x21 == 0) goto B53;
         CallIndirect(x9);
-        if (x0 == 0) goto B53;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B53;
-        // cmp w20, #0
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B53;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B53;
-        // cmp w20, #0
-        UnityEngine.GameObject.SetActive(/* … */);
+        VirtualLiveItemCell.SetCostIconActive(/* … */);
         return;
+
+    B67:
+        if (x0 == 0) goto B53;
+        TailCall(Sekai.UI.CustomButton.HideCover);
 
     B53:
         UnresolvedCall();

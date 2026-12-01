@@ -53,7 +53,7 @@ class VirtualLiveItemSelector
 
     protected override void CreateCellList()
     {
-        // Generated implementations: 14, 1560 bytes total.
+        // Generated implementations: 14, 1576 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B200;
         UnresolvedCall();
         UnresolvedCall();
@@ -674,17 +674,7 @@ class VirtualLiveItemSelector
 
     private VirtualLiveItemCellViewData CreateMessageItemHistory()
     {
-        // Generated implementations: 4, 112 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -717,90 +707,16 @@ class VirtualLiveItemSelector
         if (x8 == 0) goto B43;
         if (x8 == 0) goto B43;
         if (x8 == 0) goto B12;
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B67;
         goto B43;
 
     B12:
         if (x0 == 0) goto B43;
 
-    B13:
+    B67:
         MasterDataManager.GetMasterVirtualLiveCheerMessageFromType(/* … */);
-        if (w8 == 0) goto B45;
-        if (x1 != 0) goto B47;
-        goto B17;
-
-    B45:
-        UnresolvedCall();
-        if (x1 != 0) goto B47;
-
-    B17:
-        if (w9 != 0) goto B46;
-        UnresolvedCall();
-
-    B46:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B47:
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B49;
-        if (x1 != 0) goto B53;
-        goto B50;
-
-    B49:
-        UnresolvedCall();
-        if (x1 != 0) goto B53;
-
-    B50:
-        if (w9 != 0) goto B52;
-        UnresolvedCall();
-
-    B52:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B53:
-        System.Linq.Enumerable.Min<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B56;
-        if (x1 != 0) goto B58;
-        goto B24;
-
-    B56:
-        UnresolvedCall();
-        if (x1 != 0) goto B58;
-
-    B24:
-        if (w9 != 0) goto B57;
-        UnresolvedCall();
-
-    B57:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B58:
-        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B60;
-        if (x1 != 0) goto B64;
-        goto B61;
-
-    B60:
-        UnresolvedCall();
-        if (x1 != 0) goto B64;
-
-    B61:
-        if (w9 != 0) goto B62;
-        UnresolvedCall();
-
-    B62:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B64:
-        System.Linq.Enumerable.Min<__Il2CppFullySharedGenericType>(/* … */);
+        VirtualLiveItemSelector.GetMinCheerMessageCost(/* … */);
+        VirtualLiveItemSelector.GetMinCheerMessageCost(/* … */);
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B43;
@@ -994,6 +910,56 @@ class VirtualLiveItemSelector
         UnresolvedCall();
     }
 
+    private static int GetMinCheerMessageCost(MasterVirtualLiveCheerMessage[] masterCheerMessages, CheerMessageResourceType resourceType)
+    {
+        // Generated implementations: 2, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B13;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B7;
+        if (w8 == 0) goto B8;
+        if (x20 != 0) goto B12;
+        goto B9;
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+        if (x20 != 0) goto B12;
+
+    B9:
+        if (w9 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B12:
+        TailCall(System.Linq.Enumerable.Min<__Il2CppFullySharedGenericType>);
+
+    B13:
+        UnresolvedCall();
+    }
+
     protected override void Hide(Action onCompleted)
     {
         // Generated implementations: 1, 80 bytes total.
@@ -1116,35 +1082,29 @@ class VirtualLiveItemSelector
 
     private void OnChangeCurrency()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B14;
-        // cmp w8, #0
+    B16:
+        if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
+        _ = Core.VirtualLive.VirtualLiveOverrideCostData.IsEnabled;
+        if ((w0 & (1UL << 0)) == 0) goto B20;
+        return;
+
+    B20:
         // cmp w8, #0
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B14;
-        // cmp w8, #0
-        UnityEngine.GameObject.SetActive(/* … */);
+        VirtualLiveItemSelector.UpdateCurrencyObjects(/* … */);
         // cmp w8, #3
-        if (ArmCondition.NE) goto B13;
+        if (ArmCondition.NE) goto B24;
         CallIndirect(x9);
-        if (w1 == 0) goto B10;
-        if (x8 == 0) goto B14;
-        if (x0 != 0) goto B12;
-        goto B14;
-
-    B10:
-        if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
-
-    B12:
+        Core.VirtualLive.VirtualLiveController.GetCurrencyCache(/* … */);
+        if (x0 == 0) goto B14;
         Core.VirtualLive.VirtualLiveItemMessageDialog.UpdateDialog(/* … */);
 
-    B13:
+    B24:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Sekai.VirtualLiveItemSelector.OnExcuteAllCell);
@@ -1300,6 +1260,11 @@ class VirtualLiveItemSelector
 
     B8:
         UnresolvedCall();
+    }
+
+    private void OnDisable()
+    {
+        TailCall(Sekai.VirtualLiveItemSelector.UnloadOverrideCostIcons);
     }
 
     private void OnExcuteAllCell(Action<ListViewItem, int> onExcuteAllCell)
@@ -1553,7 +1518,8 @@ class VirtualLiveItemSelector
     {
         VirtualLiveSelectorBase.Open(/* … */);
         if (x0 == 0) goto B2;
-        TailCall(Sekai.UI.UIPartsTabGroup.SetSelectedIndex);
+        UI.UIPartsTabGroup.SetSelectedIndex(/* … */);
+        TailCall(Sekai.VirtualLiveItemSelector.UpdateCurrencyObjects);
 
     B2:
         UnresolvedCall();
@@ -1605,25 +1571,12 @@ class VirtualLiveItemSelector
 
     public void SetController(VirtualLiveController controller)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
         UnresolvedCall();
         if (x20 == 0) goto B7;
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x21 == 0) goto B7;
-        CallIndirect(x9);
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x21 == 0) goto B7;
-        CallIndirect(x9);
-        System.Int32.ToString(/* … */);
-        if (x19 == 0) goto B7;
-        CallIndirect(x9);
-        return;
+        if (x0 == 0) goto B7;
+        _ = Core.VirtualLive.VirtualLiveOverrideCostData.IsEnabled;
+        // cmp w0, #0
+        TailCall(Sekai.VirtualLiveItemSelector.UpdateHaveCurrencyTexts);
 
     B7:
         UnresolvedCall();
@@ -1733,6 +1686,17 @@ class VirtualLiveItemSelector
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        if (x8 == 0) goto B30;
+        if (x0 == 0) goto B30;
+        _ = Core.VirtualLive.VirtualLiveOverrideCostData.IsEnabled;
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B30;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B30;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B30;
+        UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B30;
         Core.VirtualLive.VirtualLiveItemMessageDialog.Setup(/* … */);
         UnresolvedCall();
@@ -1768,9 +1732,7 @@ class VirtualLiveItemSelector
         if (x0 == 0) goto B30;
         CallIndirect(x9);
         if (x0 == 0) goto B30;
-        UnityEngine.UI.Selectable.set_interactable(/* … */);
-        if (x0 != 0) goto B24;
-        goto B30;
+        goto B42;
 
     B20:
         if (w8 != 0) goto B16;
@@ -1779,15 +1741,10 @@ class VirtualLiveItemSelector
         if (x0 == 0) goto B30;
         CallIndirect(x9);
         if (x0 == 0) goto B30;
-        UnityEngine.UI.Selectable.set_interactable(/* … */);
-        if (x0 == 0) goto B30;
 
-    B24:
-        // cmp w8, #1
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B30;
-        // cmp w8, #0
-        UnityEngine.GameObject.SetActive(/* … */);
+    B42:
+        UnityEngine.UI.Selectable.set_interactable(/* … */);
+        VirtualLiveItemSelector.UpdateCurrencyObjects(/* … */);
         CallIndirect(x9);
         if (x8 == 0) goto B30;
         UnresolvedCall();
@@ -1805,6 +1762,44 @@ class VirtualLiveItemSelector
 
     B30:
         UnresolvedCall();
+    }
+
+    private void SetupOverrideCostIcon(bool isActive)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (w20 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        _ = Core.VirtualLive.VirtualLiveOverrideCostData.IconAssetbundleName;
+        if (x19 != 0) goto B12;
+
+    B10:
+        UnresolvedCall();
+
+    B11:
+        if (x0 == 0) goto B10;
+
+    B12:
+        TailCall(Sekai.UIPartsVirtualLiveOverrideCostIcon.Setup);
     }
 
     protected override void Show(Action onCompleted)
@@ -1889,10 +1884,140 @@ class VirtualLiveItemSelector
         UnresolvedCall();
     }
 
+    private void UnloadOverrideCostIcons()
+    {
+        // Generated implementations: 1, 272 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B35;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B35;
+
+    B6:
+        if (w9 == 0) goto B12;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B13;
+
+    B8:
+        if (w8 == 0) goto B15;
+
+    B9:
+        if (x21 == 0) goto B16;
+
+    B10:
+        VirtualLiveItemSelector.OnExcuteAllCell(/* … */);
+        if (x22 != 0) goto B19;
+        goto B36;
+
+    B12:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B8;
+
+    B13:
+        if (x0 == 0) goto B36;
+        UIPartsVirtualLiveOverrideCostIcon.Unload(/* … */);
+        if (w8 != 0) goto B9;
+
+    B15:
+        UnresolvedCall();
+        if (x21 != 0) goto B10;
+
+    B16:
+        if (w9 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        VirtualLiveItemSelector.OnExcuteAllCell(/* … */);
+        if (x22 == 0) goto B36;
+
+    B19:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B35;
+        goto B22;
+
+    B21:
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B35;
+
+    B22:
+        if (w8 == 0) goto B25;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B21;
+        goto B26;
+
+    B25:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B21;
+
+    B26:
+        if (x20 == 0) goto B36;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        if (w8 == 0) goto B32;
+
+    B29:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B21;
+        goto B33;
+
+    B31:
+        UnresolvedCall();
+        if (w8 != 0) goto B29;
+
+    B32:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B21;
+
+    B33:
+        if (x0 == 0) goto B36;
+        UIPartsVirtualLiveOverrideCostIcon.Unload(/* … */);
+        goto B21;
+
+    B35:
+        return;
+
+    B36:
+        UnresolvedCall();
+    }
+
     private void UpdateAllTabCellDataList()
     {
-        // Generated implementations: 1, 248 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 452 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1905,7 +2030,64 @@ class VirtualLiveItemSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B11;
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B33;
+        if (x21 == 0) goto B33;
+        if (w8 == 0) goto B21;
+        if (x22 != 0) goto B25;
+        goto B22;
+
+    B21:
+        UnresolvedCall();
+        if (x22 != 0) goto B25;
+
+    B22:
+        if (w9 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B25:
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B28;
+        if (x22 != 0) goto B32;
+        goto B29;
+
+    B28:
+        UnresolvedCall();
+        if (x22 != 0) goto B32;
+
+    B29:
+        if (w9 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B32:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToHashSet<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 != 0) goto B34;
+
+    B33:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+
+    B34:
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
@@ -1940,33 +2122,73 @@ class VirtualLiveItemSelector
 
     public void UpdateCoin()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B12;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B12:
+        VirtualLiveItemSelector.UpdateHaveCurrencyTexts(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        TailCall(Sekai.VirtualLiveItemSelector.OnExcuteAllCell);
+    }
+
+    private void UpdateCurrencyObjects()
+    {
+        if (x0 == 0) goto B5;
+        // cmp w20, #3
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B5;
+        // cmp w20, #3
+        UnityEngine.GameObject.SetActive(/* … */);
+        VirtualLiveItemSelector.SetupOverrideCostIcon(/* … */);
+        if (x0 == 0) goto B5;
+        // cmp w8, #1
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B5;
+        // cmp w8, #0
+        TailCall(UnityEngine.GameObject.SetActive);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    private void UpdateHaveCurrencyTexts()
+    {
         if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B16;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x20 == 0) goto B9;
+        if (x20 == 0) goto B16;
         CallIndirect(x9);
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B16;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x20 == 0) goto B9;
+        if (x20 == 0) goto B16;
         CallIndirect(x9);
-        if (x8 == 0) goto B9;
+        if (x8 == 0) goto B16;
         System.Int32.ToString(/* … */);
-        if (x20 == 0) goto B9;
+        if (x20 == 0) goto B16;
         CallIndirect(x9);
+        if (x8 == 0) goto B16;
+        if (x0 == 0) goto B16;
+        _ = Core.VirtualLive.VirtualLiveOverrideCostData.IsEnabled;
+        if (w0 == 0) goto B15;
+        if (x8 == 0) goto B16;
+        if (x8 == 0) goto B16;
         UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        VirtualLiveItemSelector.OnExcuteAllCell(/* … */);
+        System.String.Format(/* … */);
+        if (x19 == 0) goto B16;
+        CallIndirect(x9);
+
+    B15:
         return;
 
-    B9:
+    B16:
         UnresolvedCall();
     }
 
@@ -1989,7 +2211,15 @@ class VirtualLiveItemSelector
         if ((w8 & (1UL << 0)) == 0) goto B6;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         CP.SystemUtility.SafeCallback<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        VirtualLiveItemSelector.UpdateCoin(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B24:
+        VirtualLiveItemSelector.UpdateHaveCurrencyTexts(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        VirtualLiveItemSelector.OnExcuteAllCell(/* … */);
         return;
 
     B6:
@@ -2025,7 +2255,7 @@ class VirtualLiveItemSelector
 
     private void UseMessageItem(int messageLengthLimit)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2041,15 +2271,9 @@ class VirtualLiveItemSelector
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (w9 == 0) goto B5;
-        if (x8 == 0) goto B24;
-        goto B7;
-
-    B5:
-        if (x8 == 0) goto B24;
-
-    B7:
+    B25:
+        if (x0 == 0) goto B24;
+        Core.VirtualLive.VirtualLiveController.GetCurrencyCache(/* … */);
         DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
         if (w8 == 0) goto B10;
         if (x23 != 0) goto B14;
@@ -2129,6 +2353,7 @@ class VirtualLiveItemSelector
     B34:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B20;
+        Extensions.VirtualLiveCurrencyTypeExtensions.ToCheerMessageResourceType(/* … */);
         VirtualLiveItemSelector.GetMasterFromQuantity(/* … */);
         if (x23 == 0) goto B32;
         UnresolvedCall();
@@ -2145,7 +2370,7 @@ class VirtualLiveItemSelector
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x24 == 0) goto B32;
         UnresolvedCall();
-        if (x8 == 0) goto B17;
+        if (x8 == 0) goto B46;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -2158,11 +2383,21 @@ class VirtualLiveItemSelector
         VirtualLiveItemCellViewData.AddStartTempLimitTimestamp(/* … */);
 
     B17:
-        if (x8 == 0) goto B19;
+        if (x8 == 0) goto B42;
         CallIndirect(x9);
 
-    B19:
-        VirtualLiveItemSelector.UpdateCoin(/* … */);
+    B42:
+        if ((w8 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B44:
+        VirtualLiveItemSelector.UpdateHaveCurrencyTexts(/* … */);
+        UnresolvedCall();
+
+    B45:
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        VirtualLiveItemSelector.OnExcuteAllCell(/* … */);
         return;
 
     B20:
@@ -2194,6 +2429,20 @@ class VirtualLiveItemSelector
     B39:
         UnresolvedCall();
         goto B37;
+
+    B46:
+        if (x8 == 0) goto B48;
+        CallIndirect(x9);
+
+    B48:
+        if ((w8 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B50:
+        VirtualLiveItemSelector.UpdateHaveCurrencyTexts(/* … */);
+        UnresolvedCall();
+        goto B45;
 
     B32:
         UnresolvedCall();

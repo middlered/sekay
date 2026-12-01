@@ -22,32 +22,14 @@ class MusicAchievementsCell
 
     public void ClickCell()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B16;
-        MasterDataManager.GetMasterResourceBox(/* … */);
-        if (x0 == 0) goto B16;
-        MasterResourceBox.IsExistDetails(/* … */);
-        if (w0 == 0) goto B9;
-        System.String.op_Equality(/* … */);
-        if (w0 == 0) goto B14;
-        if (x8 == 0) goto B16;
-        if (w9 == 0) goto B17;
-        UnresolvedCall();
-        CallConstructor<UserResource>(/* … */);
-
-    B9:
+    B20:
+        Utility.ResourceBoxUtility.GetResourcesByViewType(/* … */);
         if (w8 != 0) goto B11;
-
-    B10:
         UnresolvedCall();
 
     B11:
@@ -57,16 +39,7 @@ class MusicAchievementsCell
         if (x0 == 0) goto B16;
         TailCall(Sekai.MusicRewardDialog.Setup);
 
-    B14:
-        UnresolvedCall();
-        CallConstructor<UserResource>(/* … */);
-        if (w8 != 0) goto B11;
-        goto B10;
-
     B16:
-        UnresolvedCall();
-
-    B17:
         UnresolvedCall();
     }
 

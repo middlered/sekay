@@ -5,18 +5,20 @@ class NPCAvatarView
 {
     static NPCAvatarView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
+        Mysekai.Rendering.MysekaiShaderProperty.CreateProperty(/* … */);
         Mysekai.Rendering.MysekaiShaderProperty.CreateProperty(/* … */);
         return Result();
     }
 
     public NPCAvatarView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -29,7 +31,7 @@ class NPCAvatarView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -55,16 +57,164 @@ class NPCAvatarView
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
+    private void ApplyEyeTextureIfNeeded(int textureIndex)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B5;
+
+    B2:
+        if (w20 != 0) goto B6;
+        goto B23;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (w20 == 0) goto B23;
+
+    B6:
+        if ((w20 & (1UL << 31)) != 0) goto B13;
+        if (x8 == 0) goto B13;
+        // cmp w9, w20
+        if (ArmCondition.LT) goto B13;
+        // cmp w10, w9
+        if (ArmCondition.HS) goto B55;
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B23;
+
+    B13:
+        // cmp w8, w20
+        if (ArmCondition.EQ) goto B22;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) == 0) goto B40;
+
+    B16:
+        if (w8 == 0) goto B41;
+
+    B17:
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+
+    B18:
+        UnresolvedCall();
+
+    B19:
+        if (w8 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        CP.LogUtility.LogError(/* … */);
+
+    B22:
+
+    B23:
+        // cmp w20, w8
+        if (ArmCondition.EQ) goto B53;
+        if (w8 == 0) goto B27;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B28;
+        goto B53;
+
+    B27:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B53;
+
+    B28:
+        if (w20 == 0) goto B43;
+        if (x8 == 0) goto B54;
+        // cmp w9, w10
+        if (ArmCondition.HS) goto B55;
+        if (w8 != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        if (x23 == 0) goto B54;
+        UnityEngine.Material.SetTexture(/* … */);
+        if (w8 == 0) goto B48;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B49;
+
+    B36:
+        if (w8 == 0) goto B50;
+
+    B37:
+        if (x22 != 0) goto B51;
+        goto B54;
+
+    B39:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+
+    B40:
+        UnresolvedCall();
+        if (w8 != 0) goto B17;
+
+    B41:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        goto B19;
+
+    B43:
+        if (w8 != 0) goto B45;
+        UnresolvedCall();
+
+    B45:
+        if (x21 == 0) goto B54;
+        UnityEngine.Material.SetTexture(/* … */);
+        if (x0 == 0) goto B54;
+        goto B52;
+
+    B48:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B36;
+
+    B49:
+        if (w8 != 0) goto B37;
+
+    B50:
+        UnresolvedCall();
+        if (x22 == 0) goto B54;
+
+    B51:
+
+    B52:
+        UnityEngine.Material.SetTexture(/* … */);
+
+    B53:
+        return;
+
+    B54:
+        UnresolvedCall();
+
+    B55:
+        UnresolvedCall();
+    }
+
     private UniTask Blink()
     {
-        // Async MoveNext: 5124 bytes, 363 blocks, 148 conditional branches.
+        // Async MoveNext: 5148 bytes, 363 blocks, 148 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x6
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.NPCAvatarView.ChangeEyeTexture x6
         // Async call: System.Threading.CancellationTokenSource.get_IsCancellationRequested x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x7
         // Async call: UnityEngine.Random.Range x7
-        // Generated implementations: 2, 5136 bytes total.
+        // Generated implementations: 2, 5160 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -78,36 +228,34 @@ class NPCAvatarView
 
     private void CacheFaceMaterials(SkinnedMeshRenderer skinnedMeshRenderer)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B38;
-        if (w8 == 0) goto B39;
+        if ((w8 & (1UL << 0)) == 0) goto B121;
+        if (w8 == 0) goto B122;
 
-    B2:
+    B81:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B40;
+        if (w0 != 0) goto B40;
 
-    B74:
-        if (x20 == 0) goto B72;
+    B3:
+        if (x21 == 0) goto B72;
         _ = UnityEngine.Renderer.sharedMaterials;
         if (x0 == 0) goto B72;
-        goto B77;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B33;
+        goto B87;
 
-    B76:
+    B84:
+
+    B85:
         CP.LogUtility.LogError(/* … */);
 
-    B7:
-        _ = UnityEngine.Renderer.sharedMaterials;
-        if (x0 == 0) goto B72;
-
-    B77:
-        // cmp x26, x8
+    B86:
+        // cmp x28, x8
         if (ArmCondition.GE) goto B33;
-        _ = UnityEngine.Renderer.sharedMaterials;
-        if (x0 == 0) goto B72;
-        // cmp x26, x8
-        if (ArmCondition.HS) goto B73;
+
+    B87:
         if (w8 == 0) goto B21;
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B3;
+        if (w0 == 0) goto B90;
 
     B13:
         _ = UnityEngine.Component.gameObject;
@@ -115,11 +263,11 @@ class NPCAvatarView
         _ = UnityEngine.Object.name;
         UnresolvedCall();
         System.String.Format(/* … */);
-        if (x8 == 0) goto B29;
-        if ((w8 & (1UL << 0)) == 0) goto B30;
+        if (x8 == 0) goto B102;
+        if ((w8 & (1UL << 0)) == 0) goto B103;
 
     B16:
-        if (w8 == 0) goto B31;
+        if (w8 == 0) goto B104;
 
     B17:
         if ((w8 & (1UL << 0)) != 0) goto B19;
@@ -128,17 +276,17 @@ class NPCAvatarView
         UnresolvedCall();
 
     B19:
-        if (w8 != 0) goto B76;
+        if (w8 != 0) goto B84;
         UnresolvedCall();
-        goto B76;
+        goto B84;
 
     B21:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
         if (w0 != 0) goto B13;
 
-    B3:
-        if (x21 == 0) goto B72;
+    B90:
+        if (x23 == 0) goto B72;
         _ = UnityEngine.Object.name;
         if (x0 == 0) goto B72;
         System.String.Contains(/* … */);
@@ -149,22 +297,79 @@ class NPCAvatarView
         _ = UnityEngine.Object.name;
         if (x0 == 0) goto B72;
         System.String.Contains(/* … */);
-        if (w0 == 0) goto B7;
-        UnresolvedCall();
-        goto B7;
+        if (w0 == 0) goto B86;
+        if (w9 == 0) goto B106;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B107;
 
-    B29:
+    B93:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B72;
+        _ = UnityEngine.Object.name;
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B30;
+
+    B96:
+        if (w8 == 0) goto B31;
+
+    B97:
+        if ((w8 & (1UL << 0)) != 0) goto B99;
+
+    B98:
+        UnresolvedCall();
+
+    B99:
+        if (w8 != 0) goto B101;
+        UnresolvedCall();
+
+    B101:
+        goto B85;
+
+    B102:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B16;
 
-    B30:
+    B103:
         UnresolvedCall();
         if (w8 != 0) goto B17;
 
-    B31:
+    B104:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B18;
         goto B19;
+
+    B106:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B93;
+
+    B107:
+        UnresolvedCall();
+        CallConstructor<UnityEngine.Material>(/* … */);
+        UnresolvedCall();
+        if (x23 == 0) goto B109;
+        UnresolvedCall();
+        if (x0 == 0) goto B127;
+
+    B109:
+        // cmp x28, x8
+        if (ArmCondition.HS) goto B73;
+        UnresolvedCall();
+        goto B86;
+
+    B29:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B96;
+
+    B30:
+        UnresolvedCall();
+        if (w8 != 0) goto B97;
+
+    B31:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B98;
+        goto B99;
 
     B33:
         if (w8 == 0) goto B41;
@@ -172,14 +377,41 @@ class NPCAvatarView
         if (w0 != 0) goto B42;
 
     B35:
-        if (w8 == 0) goto B52;
+        if (w8 == 0) goto B123;
 
-    B36:
+    B110:
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 != 0) goto B53;
+        if (w0 == 0) goto B124;
+
+    B111:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B72;
+        _ = UnityEngine.Object.name;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B72;
+        _ = UnityEngine.Object.name;
+        System.String.Concat(/* … */);
+        if (x8 == 0) goto B68;
+        if ((w8 & (1UL << 0)) == 0) goto B69;
+
+    B115:
+        if (w8 == 0) goto B70;
+
+    B116:
+        if ((w8 & (1UL << 0)) != 0) goto B118;
+
+    B117:
+        UnresolvedCall();
+
+    B118:
+        if (w8 != 0) goto B120;
+        UnresolvedCall();
+
+    B120:
+        CP.LogUtility.LogError(/* … */);
         goto B63;
 
-    B38:
+    B121:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -190,12 +422,15 @@ class NPCAvatarView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B81;
 
-    B39:
+    B122:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B74;
+        if (w0 == 0) goto B3;
 
     B40:
         _ = UnityEngine.Component.gameObject;
@@ -241,39 +476,26 @@ class NPCAvatarView
 
     B51:
         CP.LogUtility.LogError(/* … */);
-        if (w8 != 0) goto B36;
+        if (w8 != 0) goto B110;
 
-    B52:
+    B123:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if (w0 == 0) goto B63;
+        if (w0 != 0) goto B111;
 
-    B53:
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B72;
-        _ = UnityEngine.Object.name;
-        _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B72;
-        _ = UnityEngine.Object.name;
-        System.String.Concat(/* … */);
-        if (x8 == 0) goto B68;
-        if ((w8 & (1UL << 0)) == 0) goto B69;
-
-    B57:
-        if (w8 == 0) goto B70;
-
-    B58:
-        if ((w8 & (1UL << 0)) != 0) goto B60;
-
-    B59:
+    B124:
+        UnityEngine.Renderer.set_sharedMaterials(/* … */);
+        if (w8 != 0) goto B74;
         UnresolvedCall();
 
-    B60:
-        if (w8 != 0) goto B62;
+    B74:
+        if (x20 == 0) goto B72;
+        UnityEngine.Material.GetTexture(/* … */);
         UnresolvedCall();
-
-    B62:
-        CP.LogUtility.LogError(/* … */);
+        if (x0 == 0) goto B72;
+        UnityEngine.Material.GetTexture(/* … */);
+        UnresolvedCall();
+        Mysekai.NPCAvatarView.RequestEyeTexturesFullMipmap(/* … */);
 
     B63:
         return;
@@ -293,21 +515,25 @@ class NPCAvatarView
 
     B68:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B57;
+        if ((w8 & (1UL << 0)) != 0) goto B115;
 
     B69:
         UnresolvedCall();
-        if (w8 != 0) goto B58;
+        if (w8 != 0) goto B116;
 
     B70:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B59;
-        goto B60;
+        if ((w8 & (1UL << 0)) == 0) goto B117;
+        goto B118;
 
     B72:
         UnresolvedCall();
 
     B73:
+        UnresolvedCall();
+
+    B127:
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -392,6 +618,53 @@ class NPCAvatarView
         UnresolvedCall();
     }
 
+    private bool CanApplyEyeTexture(int textureIndex)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w19 == 0) goto B7;
+        if ((w19 & (1UL << 31)) != 0) goto B6;
+        if (x8 == 0) goto B6;
+        // cmp w9, w19
+        if (ArmCondition.GE) goto B8;
+
+    B6:
+        return Result();
+
+    B7:
+        return Result();
+
+    B8:
+        // cmp w10, w9
+        if (ArmCondition.HS) goto B12;
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        TailCall(UnityEngine.Object.op_Inequality);
+
+    B12:
+        UnresolvedCall();
+    }
+
+    private bool CanPlayEyeTextureTransitionBlink(NPCAvatarEyeData from, NPCAvatarEyeData to)
+    {
+        // cmp w8, w9
+        if (ArmCondition.NE) goto B2;
+        return Result();
+
+    B2:
+        // cmp w8, #0
+        if (ArmCondition.LE) goto B4;
+        return Result();
+
+    B4:
+        // cmp w8, #0
+        return Result();
+    }
+
     public UniTask ChangeAnimationAsync(int unitId, string animationName, bool hasExitTime, Action onEndCallback, float animationSpeed = 1, bool playEndMotion = true, float animationBlendTime = 0.5)
     {
         // Async MoveNext: 3504 bytes, 217 blocks, 90 conditional branches.
@@ -449,77 +722,139 @@ class NPCAvatarView
 
     public void ChangeEyePattern(string patternName, bool loadFromResources = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
-        if (w8 != 0) goto B4;
+    B17:
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B4:
+    B18:
         Mysekai.NPCAvatarEyeDataStore.FindBy(/* … */);
+        // cmp w8, #0
+        // ccmp w21, #0, #0, le
+        // cmp w23, w22
         UnresolvedCall();
+        if ((w25 & (1UL << 0)) == 0) goto B20;
+        Mysekai.NPCAvatarView.PlayEyeTextureTransitionBlink(/* … */);
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+        goto B22;
+
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         Mysekai.NPCAvatarView.ChangeEyeTexture(/* … */);
+
+    B22:
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B24;
         return;
+
+    B24:
+        UnresolvedCall();
+        goto B8;
+        goto B8;
         goto B8;
         goto B8;
         goto B8;
 
     B8:
         // cmp w1, #1
-        if (ArmCondition.NE) goto B15;
+        if (ArmCondition.NE) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w0 == 0) goto B14;
+        if (w0 == 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B28;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x0 == 0) goto B13;
         _ = MasterGameCharacter.FullName;
-        return;
+        goto B22;
+
+    B27:
+        UnresolvedCall();
+        UnresolvedCall();
+        goto B29;
+
+    B28:
+        UnresolvedCall();
+        goto B29;
 
     B13:
         UnresolvedCall();
 
-    B14:
+    B29:
         UnresolvedCall();
-        UnresolvedCall();
+        goto B32;
+        if (w1 == 0) goto B32;
         UnresolvedCall();
 
-    B15:
-        UnresolvedCall();
+    B32:
         UnresolvedCall();
     }
 
-    private void ChangeEyeTexture(int index)
+    private void ChangeEyeTexture(int index, Nullable<int> textureIndexOverride)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        // cmp w20, #1
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+        // cmp w21, #1
         if (w8 == 0) goto B5;
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
-        goto B13;
+        if ((w0 & (1UL << 0)) == 0) goto B18;
+        goto B33;
 
-    B4:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp w20, #1
+        UnresolvedCall();
+        UnresolvedCall();
+        // cmp w21, #1
         if (w8 != 0) goto B2;
 
     B5:
         UnresolvedCall();
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B13;
+        if ((w0 & (1UL << 0)) != 0) goto B33;
 
-    B6:
-        if (w8 == 0) goto B12;
+    B18:
+        if ((w8 & (1UL << 0)) != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B24;
+        if ((w9 & (1UL << 0)) != 0) goto B25;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B26;
+        goto B27;
+
+    B24:
+        goto B28;
+
+    B25:
+        if ((w9 & (1UL << 0)) != 0) goto B27;
+
+    B26:
+        UnresolvedCall();
+
+    B27:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B28:
+        Mysekai.NPCAvatarView.ApplyEyeTextureIfNeeded(/* … */);
+        if (w8 == 0) goto B31;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B13;
+        if (w0 != 0) goto B8;
+        goto B33;
+
+    B31:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B33;
 
     B8:
         if (w8 != 0) goto B10;
@@ -527,14 +862,9 @@ class NPCAvatarView
 
     B10:
         if (x19 == 0) goto B14;
-        TailCall(UnityEngine.Material.SetTextureOffset);
+        UnityEngine.Material.SetTextureOffset(/* … */);
 
-    B12:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B8;
-
-    B13:
+    B33:
         return;
 
     B14:
@@ -674,6 +1004,83 @@ class NPCAvatarView
         return Result();
     }
 
+    private void ClearEyeTexturesFullMipmapRequest()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        Mysekai.NPCAvatarView.ClearFullMipmapRequest(/* … */);
+        Mysekai.NPCAvatarView.ClearFullMipmapRequest(/* … */);
+        if (x22 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B12;
+        goto B10;
+
+    B9:
+        Mysekai.NPCAvatarView.ClearFullMipmapRequest(/* … */);
+        Mysekai.NPCAvatarView.ClearFullMipmapRequest(/* … */);
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B12;
+
+    B10:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+        goto B9;
+
+    B12:
+        return;
+
+    B13:
+        UnresolvedCall();
+    }
+
+    private static void ClearFullMipmapRequest(Texture texture)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B4;
+        // cmp x10, x9
+
+    B4:
+        if (w8 == 0) goto B7;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+        goto B11;
+
+    B7:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B11;
+
+    B8:
+        if (x19 == 0) goto B12;
+        _ = UnityEngine.Texture2D.streamingMipmaps;
+        if (w0 == 0) goto B11;
+        TailCall(UnityEngine.Texture2D.ClearRequestedMipmapLevel);
+
+    B11:
+        return;
+
+    B12:
+        UnresolvedCall();
+    }
+
+    public void ClearLastPlayedAnimationName()
+    {
+        UnresolvedCall();
+        TailCall(Unresolved);
+    }
+
     public void ClearMovePositions()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -716,11 +1123,16 @@ class NPCAvatarView
         UnityEngine.Animator.set_speed(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B12;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B10;
+        Mysekai.NPCAvatarView.StartPoseContinuityBlend(/* … */);
+
+    B10:
         if (x0 == 0) goto B16;
         _ = System.Threading.CancellationTokenSource.Token;
         Extensions.AnimatorExtensions.PlayAsync(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        goto B19;
+        goto B22;
 
     B12:
         System.String.op_Equality(/* … */);
@@ -728,7 +1140,7 @@ class NPCAvatarView
         if (x0 == 0) goto B16;
         UnityEngine.Animator.CrossFadeInFixedTime(/* … */);
 
-    B19:
+    B22:
         UnresolvedCall();
 
     B3:
@@ -844,37 +1256,29 @@ class NPCAvatarView
     public void Dispose()
     {
         // Generated implementations: 1, 260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if (x0 == 0) goto B11;
-        _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) != 0) goto B6;
-        if (x0 == 0) goto B22;
-        System.Threading.CancellationTokenSource.Cancel(/* … */);
+    B27:
+        Mysekai.NPCAvatarView.ClearEyeTexturesFullMipmapRequest(/* … */);
+        if (w8 == 0) goto B31;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B32;
 
-    B6:
-        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B9;
-        UnresolvedCall();
-        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B22;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
-
-    B9:
-        if (x0 == 0) goto B22;
-        System.Threading.CancellationTokenSource.Dispose(/* … */);
+    B29:
+        if (x0 != 0) goto B3;
 
     B11:
-        if (x0 == 0) goto B13;
+        if (x0 == 0) goto B30;
+
+    B12:
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
-    B13:
+    B30:
         if (x0 == 0) goto B15;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
@@ -888,6 +1292,40 @@ class NPCAvatarView
         _ = UnityEngine.Component.gameObject;
         if (w9 == 0) goto B25;
         TailCall(UnityEngine.Object.Destroy);
+
+    B31:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B29;
+
+    B32:
+        if (w8 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+        UnityEngine.Object.Destroy(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B11;
+
+    B3:
+        _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if (x0 == 0) goto B22;
+        System.Threading.CancellationTokenSource.Cancel(/* … */);
+
+    B6:
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B37;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B22;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ForEach(/* … */);
+
+    B37:
+        if (x0 == 0) goto B22;
+        System.Threading.CancellationTokenSource.Dispose(/* … */);
+        if (x0 != 0) goto B12;
+        goto B30;
 
     B19:
         UnresolvedCall();
@@ -1233,6 +1671,19 @@ class NPCAvatarView
         UnresolvedCall();
     }
 
+    public bool HasAnimation(string animationName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B4;
+        TailCall(System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey);
+
+    B4:
+        UnresolvedCall();
+    }
+
     public bool HasNextCorner()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -1487,13 +1938,11 @@ class NPCAvatarView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.ExistsInstance;
         if (w0 == 0) goto B16;
-        if (x20 == 0) goto B46;
+        if (x19 == 0) goto B46;
         if (x9 == 0) goto B8;
 
     B6:
@@ -1519,29 +1968,16 @@ class NPCAvatarView
         if ((w0 & (1UL << 0)) != 0) goto B15;
         if (x21 == 0) goto B46;
         _ = Mysekai.NPCAvatarPresenter.IsTalking;
-        if ((w0 & (1UL << 0)) == 0) goto B17;
+        if ((w0 & (1UL << 0)) != 0) goto B15;
+        Mysekai.NPCAvatarView.IsPlayFixtureAction(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B24;
 
     B15:
 
     B16:
         return Result();
 
-    B17:
-        if (w8 != 0) goto B19;
-        UnresolvedCall();
-
-    B19:
-        Mysekai.MysekaiUtility.IsPhotoShotMode(/* … */);
-        if (w0 == 0) goto B23;
-        CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B15;
-        if (x0 == 0) goto B46;
-        UnityEngine.AI.NavMeshAgent.set_obstacleAvoidanceType(/* … */);
-        goto B15;
-
-    B23:
-        Mysekai.NPCAvatarView.IsPlayFixtureAction(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B15;
+    B24:
         goto B27;
 
     B48:
@@ -1745,6 +2181,17 @@ class NPCAvatarView
 
     B53:
         UnresolvedCall();
+    }
+
+    public void KillRotationTween()
+    {
+        if (x0 == 0) goto B3;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B3;
+        TailCall(DG.Tweening.TweenExtensions.Kill);
+
+    B3:
+        return;
     }
 
     private UniTask LipSync()
@@ -1964,6 +2411,28 @@ class NPCAvatarView
         return Result();
     }
 
+    private UniTask PlayEyeTextureTransitionBlink(int generation, NPCAvatarEyeData fromPattern, NPCAvatarEyeData toPattern)
+    {
+        // Async MoveNext: 1368 bytes, 74 blocks, 30 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
+        // Async call: Sekai.Mysekai.NPCAvatarView.ChangeEyeTexture x3
+        // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x2
+        // Async call: System.Threading.CancellationTokenSource.get_Token x1
+        // Generated implementations: 2, 1380 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     private UniTask PlayOneShotAnimationAsync(string animationName, float crossFadeTime, CancellationToken ct, Action onEndCallback, float animationSpeed = 1)
     {
         // Async MoveNext: 1320 bytes, 79 blocks, 31 conditional branches.
@@ -2016,6 +2485,107 @@ class NPCAvatarView
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    private UniTask PoseContinuityBlendAsync(Transform hips, float durationSeconds, bool blendHipsPosition)
+    {
+        // Async MoveNext: 2220 bytes, 158 blocks, 53 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
+        // Async call: UnityEngine.Animator.get_cullingMode x1
+        // Async call: UnityEngine.Animator.set_cullingMode x1
+        // Async call: UnityEngine.Component.GetComponentsInChildren<__Il2CppFullySharedGenericType> x1
+        // Async call: UnityEngine.Object.op_Equality x2
+        // Async call: UnityEngine.Object.op_Inequality x2
+        // Async call: UnityEngine.Quaternion.Slerp x2
+        // Async call: UnityEngine.Time.get_deltaTime x1
+        // Async call: UnityEngine.Transform.get_localRotation x2
+        // Async call: UnityEngine.Transform.get_position x2
+        // Async call: UnityEngine.Transform.get_rotation x2
+        // Async call: UnityEngine.Transform.set_localRotation x1
+        // Async call: UnityEngine.Transform.set_position x1
+        // Async call: UnityEngine.Transform.set_rotation x1
+        // Generated implementations: 2, 2232 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private void RequestEyeTexturesFullMipmap()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        Mysekai.NPCAvatarView.RequestFullMipmap(/* … */);
+        Mysekai.NPCAvatarView.RequestFullMipmap(/* … */);
+        if (x22 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B12;
+        goto B10;
+
+    B9:
+        Mysekai.NPCAvatarView.RequestFullMipmap(/* … */);
+        Mysekai.NPCAvatarView.RequestFullMipmap(/* … */);
+        // cmp x23, x8
+        if (ArmCondition.GE) goto B12;
+
+    B10:
+        if (w8 != 0) goto B9;
+        UnresolvedCall();
+        goto B9;
+
+    B12:
+        return;
+
+    B13:
+        UnresolvedCall();
+    }
+
+    private static void RequestFullMipmap(Texture texture)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B4;
+        // cmp x10, x9
+
+    B4:
+        if (w8 == 0) goto B7;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+        goto B11;
+
+    B7:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B11;
+
+    B8:
+        if (x19 == 0) goto B12;
+        _ = UnityEngine.Texture2D.streamingMipmaps;
+        if (w0 == 0) goto B11;
+        TailCall(UnityEngine.Texture2D.set_requestedMipmapLevel);
+
+    B11:
+        return;
+
+    B12:
+        UnresolvedCall();
     }
 
     public void ResetAnimatorParameters()
@@ -2244,10 +2814,10 @@ class NPCAvatarView
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         Mysekai.NPCAvatarEyeDataStore.FindBy(/* … */);
         UnresolvedCall();
         Mysekai.NPCAvatarView.ChangeEyeTexture(/* … */);
@@ -2763,7 +3333,7 @@ class NPCAvatarView
     public void SetupMaterials()
     {
         // Generated implementations: 2, 132 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2778,65 +3348,64 @@ class NPCAvatarView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B34:
+        Mysekai.NPCAvatarView.CacheFaceMaterials(/* … */);
+        if (w8 != 0) goto B36;
+
+    B35:
+        UnresolvedCall();
+
+    B36:
+        UnityEngine.Object.op_Equality(/* … */);
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B27;
         UnityEngine.GameObject.GetComponentsInChildren<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B6;
-        if (x21 != 0) goto B10;
-        goto B7;
+        if (w8 == 0) goto B38;
+        if (x20 != 0) goto B10;
+        goto B39;
 
-    B6:
+    B38:
         UnresolvedCall();
-        if (x21 != 0) goto B10;
+        if (x20 != 0) goto B10;
 
-    B7:
-        if (w9 != 0) goto B9;
+    B39:
+        if (w9 != 0) goto B40;
         UnresolvedCall();
 
-    B9:
+    B40:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B10:
         System.Linq.Enumerable.SelectMany<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B12:
-        if (x21 != 0) goto B16;
-        if (w9 != 0) goto B15;
+    B42:
+        if (x20 != 0) goto B45;
+        if (w9 != 0) goto B44;
         UnresolvedCall();
 
-    B15:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B45:
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x19 == 0) goto B27;
         UnresolvedCall();
         if (x21 == 0) goto B27;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B21;
+        if (ArmCondition.LT) goto B48;
 
-    B20:
+    B47:
         Mysekai.MysekaiMaterialExtension.ResetDither(/* … */);
-        // cmp x22, x8
-        if (ArmCondition.LT) goto B20;
+        // cmp x24, x8
+        if (ArmCondition.LT) goto B47;
 
-    B21:
-        Mysekai.NPCAvatarView.CacheFaceMaterials(/* … */);
-
-    B22:
-        if (w8 != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
-        UnityEngine.Object.op_Equality(/* … */);
+    B48:
         UnresolvedCall();
         CallConstructor<UnityEngine.GameObject>(/* … */);
         if (x21 == 0) goto B27;
@@ -2857,14 +3426,15 @@ class NPCAvatarView
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B31;
+        if (w8 != 0) goto B49;
         UnresolvedCall();
 
-    B31:
+    B49:
         UnresolvedCall();
         CP.LogUtility.LogError(/* … */);
         CP.LogUtility.LogException(/* … */);
-        goto B22;
+        if (w8 != 0) goto B36;
+        goto B35;
 
     B32:
         UnresolvedCall();
@@ -3169,6 +3739,39 @@ class NPCAvatarView
         UnresolvedCall();
     }
 
+    public void StartPoseContinuityBlend(float durationSeconds, bool blendHipsPosition)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        goto B10;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B10;
+
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
+
+    B10:
+        return;
+    }
+
     public MovePositionData StepNextPosition()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -3194,20 +3797,47 @@ class NPCAvatarView
         UnresolvedCall();
     }
 
+    public bool TryGetAnimationClipLength(string fullAnimationName, out float length)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        System.Collections.Generic.CollectionExtensions.GetValueOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+        if (x20 == 0) goto B10;
+        _ = UnityEngine.AnimationClip.length;
+
+    B9:
+        return Result();
+
+    B10:
+        UnresolvedCall();
+    }
+
     private UniTask<bool> TryPlayPrevEndAnimationAsync(bool hasExitTime, CancellationToken ct, float animationBlendTime)
     {
-        // Async MoveNext: 1624 bytes, 96 blocks, 37 conditional branches.
+        // Async MoveNext: 1616 bytes, 94 blocks, 36 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: ImprovedLinq.Any<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Mysekai.NPCAvatarView.PlaySuffixAnimationAsync x1
+        // Async call: Sekai.Mysekai.NPCAvatarView.get__ct x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Concat x2
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Animator.get_runtimeAnimatorController x1
         // Async call: UnityEngine.RuntimeAnimatorController.get_animationClips x1
-        // Generated implementations: 3, 1820 bytes total.
+        // Generated implementations: 3, 1812 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -3229,6 +3859,7 @@ class NPCAvatarView
 
     private void UpdateBlink()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         if ((w8 & (1UL << 0)) != 0) goto B8;
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();

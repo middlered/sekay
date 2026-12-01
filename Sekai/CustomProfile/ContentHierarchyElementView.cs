@@ -162,7 +162,7 @@ class ContentHierarchyElementView
         if (x0 == 0) goto B22;
         CallIndirect(x9);
         if (x0 == 0) goto B22;
-        CallIndirect(x9);
+        CustomProfile.ProfileContentViewBase.set_Visible(/* … */);
         if (x0 == 0) goto B22;
         _ = CustomProfile.ProfileContentViewBase.RectTransform;
         if (x0 == 0) goto B22;

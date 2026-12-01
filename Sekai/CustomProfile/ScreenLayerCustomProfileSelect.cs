@@ -423,12 +423,12 @@ class ScreenLayerCustomProfileSelect
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         if (x8 == 0) goto B15;
-        if (x22 == 0) goto B15;
+        if (x21 == 0) goto B15;
         if (x24 == 0) goto B16;
 
     B10:
         // cmp w9, w8
-        if (ArmCondition.GE) goto B31;
+        if (ArmCondition.GE) goto B35;
         if (x26 != 0) goto B30;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
@@ -445,12 +445,14 @@ class ScreenLayerCustomProfileSelect
 
     B16:
         // cmp w8, #1
-        if (ArmCondition.GE) goto B22;
+        if (ArmCondition.GE) goto B36;
 
-    B31:
+    B35:
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<CustomProfile.ScreenLayerCustomProfileViewer.BootArgs>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         if (w8 != 0) goto B32;
         UnresolvedCall();
 
@@ -465,8 +467,8 @@ class ScreenLayerCustomProfileSelect
         ScreenManager.PushUIScreen(/* … */);
         return;
 
-    B22:
-        if (x22 != 0) goto B33;
+    B36:
+        if (x21 != 0) goto B33;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();

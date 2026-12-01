@@ -142,6 +142,9 @@ class ScreenLayerMysekaiInventory
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x0 == 0) goto B20;
@@ -191,7 +194,29 @@ class ScreenLayerMysekaiInventory
         Mysekai.ScreenLayerMysekaiInventory.SelectContent(/* … */);
         if (x0 == 0) goto B20;
         UI.ListView.SetContentPosition(/* … */);
-        TailCall(Sekai.Mysekai.ContentList.ContentListBase.SetSelectedObjectAndIndex);
+        Mysekai.ContentList.ContentListBase.SetSelectedObjectAndIndex(/* … */);
+        _ = Mysekai.Site.SiteManager.IsExistInstance;
+        if (w0 == 0) goto B27;
+        _ = Mysekai.Site.SiteManager.Instance;
+        if (x0 == 0) goto B20;
+        Mysekai.Site.SiteManager.GetCurrentSite(/* … */);
+        if (x0 == 0) goto B27;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B27;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B28;
+
+    B27:
+        return;
+
+    B28:
+        if (x0 == 0) goto B20;
+        _ = Mysekai.MysekaiSiteModel.SiteId;
+        UnresolvedCall();
+        CallConstructor<Mysekai.RefreshBulkHarvestAvailabilityEventData>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B20;
+        TailCall(Sekai.Mysekai.EventDispatcher.Publish);
 
     B20:
         UnresolvedCall();

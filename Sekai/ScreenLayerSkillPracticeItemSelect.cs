@@ -1215,7 +1215,7 @@ class ScreenLayerSkillPracticeItemSelect
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1224,8 +1224,10 @@ class ScreenLayerSkillPracticeItemSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B16:
         ScreenLayerPracticeItemSelectBase.OnInitComponent(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B19;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B12;
@@ -1250,6 +1252,9 @@ class ScreenLayerSkillPracticeItemSelect
         if (x0 == 0) goto B12;
         UI.UIPartsTabGroup.Setup(/* … */);
         TailCall(Sekai.ScreenLayerSkillPracticeItemSelect.SetItemPage);
+
+    B19:
+        return;
 
     B12:
         UnresolvedCall();
@@ -1312,17 +1317,21 @@ class ScreenLayerSkillPracticeItemSelect
     public override void OnWillExit()
     {
         // Generated implementations: 1, 12 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
+        if ((w8 & (1UL << 0)) == 0) goto B12;
         if (x8 == 0) goto B6;
         // cmp w9, w8
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B13;
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
 
-    B4:
+    B12:
+        TailCall(Sekai.ScreenLayerPracticeItemSelectBase.OnWillExit);
+
+    B13:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.ScreenLayerSkillPracticeItemSelect.ExecuteDefaultImageAPI);
@@ -1345,6 +1354,26 @@ class ScreenLayerSkillPracticeItemSelect
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
+    }
+
+    protected override void SetDataFromBootArgs(ScreenLayer.BootArgBase bootArg)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B5;
+        // cmp w11, w10
+        if (ArmCondition.LO) goto B5;
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B6;
+
+    B5:
+        return;
+
+    B6:
+        CallConstructor<ScreenLayerPracticeItemSelectBase.DataShip>(/* … */);
+        return;
     }
 
     private void SetItemPage(ScreenLayerSkillPracticeItemSelect.ItemPage page)

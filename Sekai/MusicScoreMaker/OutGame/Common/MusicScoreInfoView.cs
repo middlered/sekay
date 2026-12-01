@@ -26,11 +26,11 @@ class MusicScoreInfoView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B12;
+        if (x0 == 0) goto B12;
+        _ = MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.IsDetailInfoMode;
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
-        // cmp w20, #2
         UnityEngine.GameObject.SetActive(/* … */);
         MusicScoreMaker.OutGame.Common.MusicScoreInfoView.RefreshMusicScoreReviewButton(/* … */);
         TailCall(Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoView.RefreshChildMusicScoreInfo);
@@ -90,8 +90,8 @@ class MusicScoreInfoView
         Extensions.ButtonExtensions.RemoveAllListeners(/* … */);
         Extensions.ButtonExtensions.RemoveAllListeners(/* … */);
         Extensions.ButtonExtensions.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B4;
-        Extensions.ButtonExtensions.RemoveAllListeners(/* … */);
+        if (x0 == 0) goto B4;
+        MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.Dispose(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B4;
         MusicScoreMaker.OutGame.MusicScoreDetailInfoView.Dispose(/* … */);
@@ -353,9 +353,10 @@ class MusicScoreInfoView
 
     public void RefreshChildMusicScoreInfo()
     {
+        if (x0 == 0) goto B12;
+        _ = MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.IsDetailInfoMode;
+        if (w0 == 0) goto B17;
         if (x8 == 0) goto B12;
-        // cmp w9, #2
-        if (ArmCondition.NE) goto B9;
         if (x0 == 0) goto B12;
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp w20, #1
@@ -367,7 +368,7 @@ class MusicScoreInfoView
         if (x0 == 0) goto B12;
         TailCall(Sekai.UI.CustomTextMesh.SetText);
 
-    B9:
+    B17:
         if (x0 == 0) goto B12;
         TailCall(UnityEngine.GameObject.SetActive);
 
@@ -416,11 +417,11 @@ class MusicScoreInfoView
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B18;
+        _ = MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.IsDetailInfoMode;
         if (x0 == 0) goto B18;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B18;
-        // cmp w20, #2
         UnityEngine.GameObject.SetActive(/* … */);
         MusicScoreMaker.OutGame.Common.MusicScoreInfoView.RefreshMusicScoreReviewButton(/* … */);
         TailCall(Sekai.MusicScoreMaker.OutGame.Common.MusicScoreInfoView.RefreshChildMusicScoreInfo);
@@ -453,11 +454,11 @@ class MusicScoreInfoView
 
     public void RefreshMusicScoreIdCopyButton()
     {
-        if (x8 == 0) goto B4;
+        if (x0 == 0) goto B4;
+        _ = MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.IsDetailInfoMode;
         if (x0 == 0) goto B4;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B4;
-        // cmp w19, #2
         TailCall(UnityEngine.GameObject.SetActive);
 
     B4:
@@ -467,43 +468,37 @@ class MusicScoreInfoView
     public void RefreshMusicScoreReviewButton()
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
+        if (x0 == 0) goto B15;
+        _ = MusicScoreMaker.OutGame.Common.MusicScoreInfoViewData.IsDetailInfoMode;
+        if (w0 == 0) goto B20;
         if (x8 == 0) goto B15;
-        // cmp w11, #2
-        if (ArmCondition.NE) goto B5;
-        goto B6;
+        goto B21;
 
-    B5:
+    B20:
+        if (x8 == 0) goto B15;
 
-    B6:
+    B21:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B15;
         MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.Setup(/* … */);
-        if ((w24 & (1UL << 0)) == 0) goto B11;
-        if (x19 == 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-        goto B14;
+        if ((w24 & (1UL << 0)) == 0) goto B25;
+        if (x0 == 0) goto B15;
+        MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.HideAsync(/* … */);
+        goto B27;
 
-    B11:
-        if (x19 == 0) goto B15;
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
+    B25:
+        if (x0 == 0) goto B15;
+        MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.ShowAsync(/* … */);
 
-    B14:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        return;
+    B27:
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
 
     B15:
         UnresolvedCall();
@@ -614,11 +609,10 @@ class MusicScoreInfoView
 
     public void ShowReviewedBalloon()
     {
-        if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(UnityEngine.GameObject.SetActive);
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Common.MusicScoreReviewButton.ShowReviewedBalloon);
 
-    B3:
+    B5:
         UnresolvedCall();
     }
 

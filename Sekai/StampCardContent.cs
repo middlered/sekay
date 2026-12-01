@@ -805,12 +805,21 @@ class StampCardContent
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (x8 == 0) goto B11;
-        StampCardContent.IsProgress(/* … */);
-        if (x20 == 0) goto B11;
-        TailCall(UnityEngine.Behaviour.set_enabled);
+        if (x8 == 0) goto B15;
+        // cmp w8, #0
+        if (x8 != 0) goto B8;
+        goto B11;
 
     B10:
         return;
+
+    B15:
+        if (x8 == 0) goto B11;
+
+    B8:
+        StampCardContent.IsProgress(/* … */);
+        if (x20 == 0) goto B11;
+        TailCall(UnityEngine.Behaviour.set_enabled);
 
     B11:
         UnresolvedCall();

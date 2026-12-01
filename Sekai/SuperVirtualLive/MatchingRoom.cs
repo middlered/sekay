@@ -13,6 +13,25 @@ class MatchingRoom
         TailCall(Unresolved);
     }
 
+    private bool CanAllowMissingBootData(MasterVirtualLive live)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B5;
+        if (w8 == 0) goto B6;
+        TailCall(Sekai.VirtualLiveUtility.IsSoloVirtualLive);
+
+    B5:
+        return Result();
+
+    B6:
+        UnresolvedCall();
+        TailCall(Sekai.VirtualLiveUtility.IsSoloVirtualLive);
+    }
+
     public void ChangeMatchingName(int id)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -50,11 +69,13 @@ class MatchingRoom
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B29;
-        if (x8 != 0) goto B34;
+        if (x8 != 0) goto B62;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (w9 != 0) goto B32;
         UnresolvedCall();
@@ -62,27 +83,45 @@ class MatchingRoom
     B32:
         if (x0 == 0) goto B29;
         UserDataManager.TryGetTemporaryCache<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B16;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w0 == 0) goto B47;
         if (x8 == 0) goto B29;
         if (x0 == 0) goto B29;
-        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x20 == 0) goto B29;
-        UnresolvedCall();
-
-    B34:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B47;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w9 != 0) goto B36;
+        if (x0 == 0) goto B29;
+        UnresolvedCall();
+        goto B62;
 
-    B35:
+    B47:
+        if ((w8 & (1UL << 0)) != 0) goto B49;
         UnresolvedCall();
 
-    B36:
-        if (x0 == 0) goto B29;
-        UserDataManager.RemoveTemporaryCache(/* … */);
-        return;
+    B49:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B54;
+        if (w8 == 0) goto B53;
+        VirtualLiveUtility.IsSoloVirtualLive(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B54;
+        goto B62;
 
-    B16:
+    B53:
+        UnresolvedCall();
+        VirtualLiveUtility.IsSoloVirtualLive(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B62;
+
+    B54:
+        if ((w20 & (1UL << 0)) == 0) goto B57;
+        if (x8 == 0) goto B29;
+        UnresolvedCall();
+        goto B59;
+
+    B57:
+        if (x8 == 0) goto B29;
+        UnresolvedCall();
+
+    B59:
+        System.String.Format(/* … */);
         if (x8 == 0) goto B25;
         if ((w8 & (1UL << 0)) == 0) goto B26;
 
@@ -96,14 +135,21 @@ class MatchingRoom
         UnresolvedCall();
 
     B21:
-        if (w8 != 0) goto B38;
+        if (w8 != 0) goto B61;
         UnresolvedCall();
 
-    B38:
+    B61:
         CP.LogUtility.LogError(/* … */);
+
+    B62:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w9 != 0) goto B36;
-        goto B35;
+        if (w9 != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        if (x0 == 0) goto B29;
+        UserDataManager.RemoveTemporaryCache(/* … */);
+        return;
 
     B25:
         UnresolvedCall();
@@ -196,7 +242,7 @@ class MatchingRoom
         if (x0 == 0) goto B138;
         if (x8 == 0) goto B39;
         UnresolvedCall();
-        CallConstructor<SuperVirtualLive.MatchingRoom.<>c__DisplayClass32_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B151;
         if (x8 == 0) goto B152;
@@ -1078,7 +1124,7 @@ class MatchingRoom
 
     B16:
         VirtualLiveUtility.GetDisplayedBeginnerSchedule(/* … */);
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B53;
 
     B17:
         UnresolvedCall();
@@ -1104,6 +1150,20 @@ class MatchingRoom
         if ((w0 & (1UL << 0)) != 0) goto B10;
 
     B27:
+        if ((w8 & (1UL << 0)) != 0) goto B49;
+        UnresolvedCall();
+
+    B49:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B53;
+        if (w8 != 0) goto B52;
+        UnresolvedCall();
+
+    B52:
+        VirtualLiveUtility.IsSoloVirtualLive(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B10;
+
+    B53:
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1116,10 +1176,6 @@ class MatchingRoom
 
     B47:
         return;
-
-    B48:
-        SuperVirtualLive.MatchingRoom.RejectAfterJoin(/* … */);
-        goto B47;
 
     B33:
         UnresolvedCall();

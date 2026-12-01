@@ -79,12 +79,11 @@ class SearchOpponentState
         RankLive.Matching.SearchOpponentState.JoinRoom(/* … */);
         if (x8 == 0) goto B37;
         if (x8 == 0) goto B37;
-        if (x8 == 0) goto B37;
-        if (x8 == 0) goto B37;
-        if (x8 == 0) goto B37;
+        if (x0 == 0) goto B37;
+        _ = RankLive.Matching.MatchingView.OnCancelSearch;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B37;
+        if (x21 == 0) goto B37;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (w8 != 0) goto B48;
         UnresolvedCall();
@@ -137,9 +136,8 @@ class SearchOpponentState
     B24:
         if (x8 == 0) goto B18;
         if (x8 == 0) goto B18;
-        if (x8 == 0) goto B18;
-        if (x8 == 0) goto B18;
-        if (x8 == 0) goto B18;
+        if (x0 == 0) goto B18;
+        _ = RankLive.Matching.MatchingView.OnCancelSearch;
         if (x0 == 0) goto B18;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         if (x0 == 0) goto B27;
@@ -171,8 +169,7 @@ class SearchOpponentState
         if (x8 == 0) goto B5;
         _ = UnityEngine.Time.deltaTime;
         if (x19 == 0) goto B5;
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.RankLive.Matching.SearchOpponentView.UpdateView);
+        TailCall(Sekai.RankLive.Matching.MatchingView.UpdateSearchTime);
 
     B5:
         UnresolvedCall();

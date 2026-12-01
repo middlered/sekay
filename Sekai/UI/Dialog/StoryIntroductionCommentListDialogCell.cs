@@ -5,18 +5,18 @@ class StoryIntroductionCommentListDialogCell
 {
     public StoryIntroductionCommentListDialogCell()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.UI.Dialog.CommentListDialogCellBase..ctor);
     }
 
     protected override void Awake()
     {
         // Generated implementations: 2, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UI.Dialog.CommentListDialogCellBase.Awake(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -100,33 +100,11 @@ class StoryIntroductionCommentListDialogCell
 
     protected override void SetCommentToggle(bool isOpen)
     {
-        if (w1 != 0) goto B5;
-        if ((w8 & (1UL << 0)) == 0) goto B10;
-
-    B9:
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B7;
-
-    B3:
-
-    B4:
-        return;
-
-    B5:
+        if (w1 == 0) goto B13;
         CallIndirect(x9);
-        if ((w8 & (1UL << 0)) != 0) goto B9;
 
-    B10:
-        UnresolvedCall();
-        // cmp w8, #1
-        if (ArmCondition.EQ) goto B3;
-
-    B7:
-        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        CallIndirect(x9);
-        if (x8 == 0) goto B4;
-        CallIndirect(x9);
-        return;
+    B13:
+        TailCall(Sekai.UI.Dialog.CommentListDialogCellBase.SetCommentToggle);
     }
 
     public void SetCommunityReportButtonText(string text)
@@ -175,10 +153,10 @@ class StoryIntroductionCommentListDialogCell
 
     protected override void SetupToggle(Nullable<bool> toggleArrowStatus)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B2;
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         return;
 
-    B2:
+    B4:
         TailCall(Sekai.UI.Dialog.CommentListDialogCellBase.SetupToggle);
     }
 

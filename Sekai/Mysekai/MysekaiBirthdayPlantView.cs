@@ -5,7 +5,15 @@ class MysekaiBirthdayPlantView
 {
     public MysekaiBirthdayPlantView()
     {
-        TailCall(Sekai.Mysekai.HarvestBaseView..ctor);
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void BoostOrEnhanceStaminaDamageEffect()
@@ -111,18 +119,22 @@ class MysekaiBirthdayPlantView
 
     public override void Setup(MysekaiUniqueID uid, bool isRareFixture, Action<ICollisionObject> onPlayerCollisionEnterFunction, Action<ICollisionObject> onPlayerCollisionExitFunction)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
+        if ((w8 & (1UL << 0)) == 0) goto B14;
         Mysekai.HarvestBaseView.Setup(/* … */);
         if (w8 == 0) goto B6;
+
+    B3:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B7;
 
     B4:
         if (x0 == 0) goto B8;
         TailCall(UnityEngine.ParticleSystem.Play);
+
+    B14:
+        UnresolvedCall();
+        Mysekai.HarvestBaseView.Setup(/* … */);
+        if (w8 != 0) goto B3;
 
     B6:
         UnresolvedCall();

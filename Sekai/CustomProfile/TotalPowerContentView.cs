@@ -220,8 +220,8 @@ class TotalPowerContentView
         if (ArmCondition.HS) goto B90;
         if (x8 == 0) goto B46;
         if (x0 == 0) goto B46;
-        MasterDataManager.GetMasterAreaItemLevel(/* … */);
-        UnresolvedCall();
+        MasterDataManager.GetMasterAreaItemLevels(/* … */);
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange(/* … */);
         if (x8 != 0) goto B40;
 
     B46:
@@ -353,7 +353,7 @@ class TotalPowerContentView
     B91:
         if (x8 == 0) goto B46;
         if (x0 == 0) goto B46;
-        MasterDataManager.GetMasterAreaItemLevel(/* … */);
+        MasterDataManager.GetMasterAreaItemLevels(/* … */);
         UnresolvedCall();
     }
 

@@ -262,7 +262,17 @@ class HonorUtility.ViewData
         return Result();
     }
 
+    public int get_HonorBackgroundId()
+    {
+        return Result();
+    }
+
     public MasterHonorGroup get_HonorGroup()
+    {
+        return Result();
+    }
+
+    public int get_HonorWordId()
     {
         return Result();
     }
@@ -298,6 +308,16 @@ class HonorUtility.ViewData
     }
 
     public void set_EquipSlot(HonorSlot value)
+    {
+        return;
+    }
+
+    public void set_HonorBackgroundId(int value)
+    {
+        return;
+    }
+
+    public void set_HonorWordId(int value)
     {
         return;
     }

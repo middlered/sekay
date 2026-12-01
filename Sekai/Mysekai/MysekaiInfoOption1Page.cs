@@ -45,6 +45,20 @@ class MysekaiInfoOption1Page
         UnresolvedCall();
     }
 
+    public void SetupBulkHarvestTargetSetting(bool isVisible, Action onClickBulkHarvestTargetSetting)
+    {
+        if (x0 == 0) goto B4;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (w21 == 0) goto B3;
+        TailCall(Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener);
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+    }
+
     public void SetupConvertFixtureNotificationToogle(Action<int> onConvertFixtureNotificationToggleGroupOnSelectedIndexChanged, int index)
     {
         if (x0 == 0) goto B4;

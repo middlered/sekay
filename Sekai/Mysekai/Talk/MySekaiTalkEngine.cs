@@ -134,7 +134,7 @@ class MySekaiTalkEngine
     public static void ChangeFixtureCharacterEye(int fixtureId, string name, float time)
     {
         // Generated implementations: 1, 216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -142,9 +142,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass85_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -165,7 +165,7 @@ class MySekaiTalkEngine
     public static void ChangeFixtureCharacterMouth(int fixtureId, string name, float time)
     {
         // Generated implementations: 1, 216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -173,9 +173,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass86_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -196,7 +196,7 @@ class MySekaiTalkEngine
     public static void ChangeFixtureTimeline(int fixtureId, string name, float time)
     {
         // Generated implementations: 1, 216 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -204,9 +204,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass84_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -375,7 +375,7 @@ class MySekaiTalkEngine
 
     public UniTask DebugInitializeAsync(IMySekaiTalkUIView view, IList<NPCAvatarPresenter> characters, string groupId, string luaName, FixtureController targetFixture)
     {
-        // Async MoveNext: 1880 bytes, 102 blocks, 36 conditional branches.
+        // Async MoveNext: 2168 bytes, 110 blocks, 40 conditional branches.
         // Async call: CP.GameObjectUtility.IsNull<object> x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -383,19 +383,17 @@ class MySekaiTalkEngine
         // Async call: Sekai.Mysekai.FixtureController.get_FixtureId x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.CreateAndSetupLuaEnv x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.DebugGetScenarioContent x1
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.InitializeEnv x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.LoadSubCharacterVoiceIfYetNotLoaded x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.LoadVoiceIfYetNotLoaded x1
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.LoopUpdate x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.OnComplete x1
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.PlayTalk x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
-        // Generated implementations: 3, 1916 bytes total.
+        // Async call: XLua.LuaEnv..ctor x1
+        // Generated implementations: 3, 2204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -544,18 +542,14 @@ class MySekaiTalkEngine
 
     public static IEnumerator Effect(long characterUnitId, string effectLabel)
     {
-        // Generated implementations: 6, 272 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 292 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<Effect>d__60>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private static void ExecuteAllDelayCommands()
@@ -1267,8 +1261,8 @@ class MySekaiTalkEngine
 
     public static void HideEmoticon(long characterUnitId, float time)
     {
-        // Generated implementations: 1, 220 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        // Generated implementations: 1, 212 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1276,9 +1270,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass76_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -1298,7 +1292,7 @@ class MySekaiTalkEngine
     public static void HideFixtureEffect(string effectName, float delay)
     {
         // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1306,9 +1300,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass81_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -1329,7 +1323,7 @@ class MySekaiTalkEngine
     public static void HideFixtureEmoticon(int fixtureId, float time)
     {
         // Generated implementations: 1, 244 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1337,9 +1331,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass88_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         if (w8 != 0) goto B5;
         UnresolvedCall();
@@ -1394,7 +1388,7 @@ class MySekaiTalkEngine
 
     private UniTask InitializeAsync(IMySekaiTalkUIView view, MasterMysekaiCharacterTalk masterMysekaiTalk, bool isOutGame)
     {
-        // Async MoveNext: 2240 bytes, 129 blocks, 48 conditional branches.
+        // Async MoveNext: 2428 bytes, 133 blocks, 50 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -1404,9 +1398,7 @@ class MySekaiTalkEngine
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.GetScenarioContent x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.LoadSubCharacterVoiceIfYetNotLoaded x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.LoadVoiceIfYetNotLoaded x1
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.LoopUpdate x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.OnComplete x2
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.PlayTalk x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.String.Format x1
@@ -1429,7 +1421,7 @@ class MySekaiTalkEngine
 
     public UniTask InitializeAsync(IMySekaiTalkUIView view, IList<NPCAvatarPresenter> characters, string assetBundleName, string lua, FixtureController fixtureController)
     {
-        // Async MoveNext: 2620 bytes, 145 blocks, 53 conditional branches.
+        // Async MoveNext: 2812 bytes, 149 blocks, 55 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -1438,9 +1430,7 @@ class MySekaiTalkEngine
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.CreateAndSetupLuaEnv x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.GetScenarioContent x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.LoadVoiceIfYetNotLoaded x1
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.LoopUpdate x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.OnComplete x2
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.PlayTalk x1
         // Async call: System.Action..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
@@ -1484,12 +1474,12 @@ class MySekaiTalkEngine
 
     public UniTask InitializeInMysekaiAsync(IMySekaiTalkUIView view, IList<NPCAvatarPresenter> characters, MasterMysekaiCharacterTalk masterMysekaiTalk, FixtureController targetFixture)
     {
-        // Async MoveNext: 1332 bytes, 75 blocks, 30 conditional branches.
+        // Async MoveNext: 1328 bytes, 75 blocks, 30 conditional branches.
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.InitializeAsync x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 3, 1368 bytes total.
+        // Generated implementations: 3, 1364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1507,11 +1497,11 @@ class MySekaiTalkEngine
 
     public UniTask InitializeInOutGameAsync(IMySekaiTalkUIView view, MasterMysekaiCharacterTalk masterMysekaiTalk, IEnumerable<int> characterUnitIds)
     {
-        // Async MoveNext: 1068 bytes, 60 blocks, 25 conditional branches.
+        // Async MoveNext: 1164 bytes, 64 blocks, 27 conditional branches.
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.InitializeAsync x1
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.InitializeEnv x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1080 bytes total.
+        // Async call: XLua.LuaEnv..ctor x1
+        // Generated implementations: 2, 1176 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1851,13 +1841,12 @@ class MySekaiTalkEngine
         UnresolvedCall();
 
     B34:
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B37;
         UnresolvedCall();
 
-    B18:
+    B37:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<NPCLookAtBodyWait>d__90>(/* … */);
-        if (x21 == 0) goto B30;
+        CallConstructor<System.Object>(/* … */);
         goto B29;
 
     B11:
@@ -1899,13 +1888,12 @@ class MySekaiTalkEngine
         UnresolvedCall();
 
     B25:
-        if ((w8 & (1UL << 0)) != 0) goto B27;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
-    B27:
+    B38:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<PlayerLookAtBodyWait>d__89>(/* … */);
-        if (x19 == 0) goto B30;
+        CallConstructor<System.Object>(/* … */);
 
     B29:
         Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask(/* … */);
@@ -1922,9 +1910,6 @@ class MySekaiTalkEngine
     B22:
         UnresolvedCall();
         goto B6;
-
-    B30:
-        UnresolvedCall();
     }
 
     public static void LookAtCenter(long characterUnitId, float time)
@@ -1940,28 +1925,26 @@ class MySekaiTalkEngine
         Mysekai.Talk.MySekaiTalkEngine.GetCenterPosition(/* … */);
         if (x19 == 0) goto B10;
         if (w8 == 0) goto B16;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
 
     B7:
         UnresolvedCall();
 
-    B8:
+    B25:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<NPCLookAtBodyWait>d__90>(/* … */);
-        if (x20 == 0) goto B20;
+        CallConstructor<System.Object>(/* … */);
         goto B24;
 
     B10:
         if (w8 == 0) goto B18;
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
 
     B12:
         UnresolvedCall();
 
-    B22:
+    B26:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<PlayerLookAtBodyWait>d__89>(/* … */);
-        if (x19 == 0) goto B20;
+        CallConstructor<System.Object>(/* … */);
 
     B24:
         Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask(/* … */);
@@ -1970,15 +1953,12 @@ class MySekaiTalkEngine
     B16:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B25;
 
     B18:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B12;
-        goto B22;
-
-    B20:
-        UnresolvedCall();
+        goto B26;
     }
 
     public static void LookAtFixture(int characterUnitId, float time)
@@ -1987,15 +1967,14 @@ class MySekaiTalkEngine
         if (w8 == 0) goto B7;
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
 
     B3:
         UnresolvedCall();
 
-    B4:
+    B10:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<WaitLookAtoFixture>d__66>(/* … */);
-        if (x20 == 0) goto B9;
+        CallConstructor<System.Object>(/* … */);
         Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask(/* … */);
         TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
 
@@ -2006,10 +1985,7 @@ class MySekaiTalkEngine
     B7:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B3;
-        goto B4;
-
-    B9:
-        UnresolvedCall();
+        goto B10;
     }
 
     public static void LookAtToNpc(int fixtureId, int unitId, float time)
@@ -2094,12 +2070,12 @@ class MySekaiTalkEngine
 
     private UniTask LoopUpdate(CancellationToken ct)
     {
-        // Async MoveNext: 1112 bytes, 65 blocks, 27 conditional branches.
+        // Async MoveNext: 1108 bytes, 65 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.ExecuteElapsedCommands x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Time.get_deltaTime x1
-        // Generated implementations: 2, 1124 bytes total.
+        // Generated implementations: 2, 1120 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -2113,34 +2089,26 @@ class MySekaiTalkEngine
 
     private static IEnumerator NPCLocalRotateBodyWait(long characterUnitId, float amount, float time)
     {
-        // Generated implementations: 6, 632 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 976 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<NPCLocalRotateBodyWait>d__92>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     private static IEnumerator NPCLookAtBodyWait(long characterUnitId, Vector3 targetPosition, float time)
     {
-        // Generated implementations: 6, 600 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 968 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<NPCLookAtBodyWait>d__90>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public void OnClick()
@@ -2236,7 +2204,7 @@ class MySekaiTalkEngine
     public static void PlayAnimation(long characterUnitId, string animationName, float delay, float animationSpeed, float animationBlendTime)
     {
         // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2244,9 +2212,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass79_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         // fcmp s10, #0.0
@@ -2303,13 +2271,12 @@ class MySekaiTalkEngine
 
     public static UniTask PlayFixtureVoice(string cueName, int fixtureId)
     {
-        // Async MoveNext: 1236 bytes, 78 blocks, 36 conditional branches.
+        // Async MoveNext: 1340 bytes, 80 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Mysekai.FixtureController.get_FixtureId x1
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.PlayFixtureVoiceInMysekai x1
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.PlayFixtureVoiceInOutGame x1
         // Async call: Sekai.SoundManager.StopVoiceAll x1
-        // Generated implementations: 2, 1248 bytes total.
+        // Generated implementations: 2, 1352 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2453,12 +2420,10 @@ class MySekaiTalkEngine
 
     public static void PlayVoice(string assetName, string cueName, int characterUnitId)
     {
-        // Async MoveNext: 1516 bytes, 96 blocks, 43 conditional branches.
+        // Async MoveNext: 1740 bytes, 100 blocks, 45 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.PlayVoiceInMysekai x1
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.PlayVoiceInOutGame x1
         // Async call: Sekai.SoundManager.StopVoiceAll x1
-        // Generated implementations: 2, 1528 bytes total.
+        // Generated implementations: 2, 1752 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2472,20 +2437,20 @@ class MySekaiTalkEngine
 
     private static UniTask PlayVoiceInMysekai(string cueName, int characterUnitId)
     {
-        // Async MoveNext: 3588 bytes, 232 blocks, 89 conditional branches.
+        // Async MoveNext: 3584 bytes, 232 blocks, 89 conditional branches.
         // Async call: CP.CRI.CriCore<object>.ExistsCueName x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
         // Async call: Sekai.Mysekai.NPCAvatarPresenter.ChangeMouthState x4
         // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.FindNPCCharacter x1
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass69_0..ctor x1
         // Async call: Sekai.SoundManager.PlayVoice x1
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
-        // Generated implementations: 8, 4516 bytes total.
+        // Generated implementations: 8, 4512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2503,12 +2468,12 @@ class MySekaiTalkEngine
         // Async call: CP.CRI.CriCore<object>.ExistsCueName x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x2
-        // Async call: Sekai.Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass68_0..ctor x1
         // Async call: Sekai.SoundManager.PlayVoice x1
         // Async call: System.Action..ctor x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove x2
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x2
         // Generated implementations: 8, 4156 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -2575,34 +2540,26 @@ class MySekaiTalkEngine
 
     private static IEnumerator PlayerLookAtBodyWait(float time, Vector3 targetPosition)
     {
-        // Generated implementations: 6, 588 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 672 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<PlayerLookAtBodyWait>d__89>(/* … */);
-        if (x19 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     private static IEnumerator PlayerWaitLocalRotateBody(float amount, float time)
     {
-        // Generated implementations: 6, 576 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 660 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<PlayerWaitLocalRotateBody>d__91>(/* … */);
-        if (x19 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public void Reset()
@@ -2677,50 +2634,61 @@ class MySekaiTalkEngine
 
     public static void Rotate(long characterUnitId, int amount, float time)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B8;
-        if (w8 == 0) goto B14;
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+    B23:
+        if (x19 == 0) goto B8;
+        if (w8 == 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
 
     B5:
         UnresolvedCall();
 
-    B6:
+    B25:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<NPCLocalRotateBodyWait>d__92>(/* … */);
-        if (x21 == 0) goto B18;
+        CallConstructor<System.Object>(/* … */);
         goto B22;
 
     B8:
-        if (w8 == 0) goto B16;
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if (w8 == 0) goto B29;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
 
     B10:
         UnresolvedCall();
 
-    B20:
+    B27:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<PlayerWaitLocalRotateBody>d__91>(/* … */);
-        if (x20 == 0) goto B18;
+        CallConstructor<System.Object>(/* … */);
 
     B22:
         Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask(/* … */);
         TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
 
-    B14:
+    B28:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B5;
-        goto B6;
+        goto B25;
 
-    B16:
+    B29:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B10;
-        goto B20;
+        goto B27;
+    }
 
-    B18:
+    private static bool ShouldSkipBodyRotation(NPCAvatarPresenter npc)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x19 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        Mysekai.Timeline.FixtureTimelineDataStore.TryGetNPCFixtureTimelineData(/* … */);
+        return Result();
+
+    B5:
         UnresolvedCall();
     }
 
@@ -2758,7 +2726,7 @@ class MySekaiTalkEngine
     public static void ShowFixtureEffect(string effectName, float delay)
     {
         // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2766,9 +2734,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass80_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -2789,7 +2757,7 @@ class MySekaiTalkEngine
     public static void ShowFixtureEmoticon(int fixtureId, string name, float time, bool noPlaySe)
     {
         // Generated implementations: 1, 264 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2797,9 +2765,9 @@ class MySekaiTalkEngine
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<>c__DisplayClass87_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -2964,110 +2932,86 @@ class MySekaiTalkEngine
 
     public static IEnumerator WaitClick()
     {
-        // Generated implementations: 6, 484 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 480 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<WaitClick>d__51>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         return Result();
     }
 
     public static IEnumerator WaitLookAtBody(long characterUnitId, long targetCharacterUnitId, float time)
     {
-        // Generated implementations: 6, 792 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 888 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<WaitLookAtBody>d__55>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public static IEnumerator WaitLookAtCenter(long characterUnitId, float time)
     {
-        // Generated implementations: 6, 424 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 512 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<WaitLookAtCenter>d__56>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public static IEnumerator WaitLookAtoFixture(int characterUnitId, float time)
     {
-        // Generated implementations: 6, 516 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 608 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<WaitLookAtoFixture>d__66>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public static IEnumerator WaitRotate(long characterUnitId, int amount, float time)
     {
-        // Generated implementations: 6, 392 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 524 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<WaitRotate>d__61>(/* … */);
-        if (x21 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public static IEnumerator WaitTime(float time, bool enableClickSkip)
     {
         // Generated implementations: 6, 844 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<WaitTime>d__62>(/* … */);
-        if (x20 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public static IEnumerator WaitTimeOnAutoMode(float time)
     {
         // Generated implementations: 6, 964 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<Mysekai.Talk.MySekaiTalkEngine.<WaitTimeOnAutoMode>d__63>(/* … */);
-        if (x19 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         return Result();
-
-    B4:
-        UnresolvedCall();
     }
 
     public IReadOnlyList<NPCAvatarPresenter> get_CharacterList()

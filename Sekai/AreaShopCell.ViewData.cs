@@ -8,6 +8,18 @@ class AreaShopCell.ViewData
         TailCall(System.Object..ctor);
     }
 
+    public bool get_HasMultiUnitEffect()
+    {
+        // cmp x8, #0
+        return Result();
+    }
+
+    public bool get_IsUnlockableAreaItem()
+    {
+        // cmp x8, #0
+        return Result();
+    }
+
     public MasterAreaItemLevel get_MasterAreaItemLevel()
     {
         return Result();
@@ -19,6 +31,11 @@ class AreaShopCell.ViewData
     }
 
     public MasterShopItem get_MasterShopItem()
+    {
+        return Result();
+    }
+
+    public MasterAreaItemLevel get_MultiUnitLevel()
     {
         return Result();
     }
@@ -44,6 +61,11 @@ class AreaShopCell.ViewData
     }
 
     public void set_MasterShopItem(MasterShopItem value)
+    {
+        TailCall(Unresolved);
+    }
+
+    public void set_MultiUnitLevel(MasterAreaItemLevel value)
     {
         TailCall(Unresolved);
     }

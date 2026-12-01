@@ -23,10 +23,10 @@ class BlockUserViewData
         UnresolvedCall();
         if (x8 == 0) goto B33;
         CP.GameObjectUtility.IsNull<object>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B9;
+        if ((w0 & (1UL << 0)) == 0) goto B41;
         goto B10;
 
-    B9:
+    B41:
         UnresolvedCall();
         CallConstructor<CardViewDataBase>(/* … */);
 

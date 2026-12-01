@@ -262,18 +262,18 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
 
     private UniTask ExecuteSubmitProcessAsync()
     {
-        // Async MoveNext: 3228 bytes, 173 blocks, 68 conditional branches.
+        // Async MoveNext: 3220 bytes, 173 blocks, 68 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
-        // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor..ctor x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.Dispose x1
         // Async call: Sekai.Mysekai.MysekaiHousingCompetition.SubmitProcessExecutor.ExecuteAsync x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x3
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: System.Action..ctor x3
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_None x1
-        // Generated implementations: 4, 3404 bytes total.
+        // Generated implementations: 4, 3396 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

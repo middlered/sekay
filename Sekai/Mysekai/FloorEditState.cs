@@ -11,16 +11,14 @@ class FloorEditState
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        TailJumpIndirect(x2);
+        TailCall(Sekai.Mysekai.LayoutEditorStateBase..ctor);
     }
 
     private GridPosition AdjustSelectTileHeight(GridPosition targetGrid, FixtureController fixtureController)
@@ -90,21 +88,16 @@ class FloorEditState
 
     private void ApplyPlacementIfNeeded(LayoutEditData editTarget, bool canPutInFloor)
     {
-        if (x1 == 0) goto B5;
-        if (w2 == 0) goto B5;
-        Mysekai.LayoutEditorStateBase.IsTutorialGuid(/* … */);
-        if (w0 == 0) goto B6;
-        Mysekai.LayoutEditorStateBase.CanFinishTutorialGuide(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B6;
-        Mysekai.LayoutEditorStateBase.IsTutorialNotAnimationNavigation(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B6;
-
-    B5:
-        return;
-
-    B6:
+        if (x1 == 0) goto B10;
+        if (w2 == 0) goto B10;
+        Mysekai.LayoutEditorStateBase.IsAllowedToApplyPlacementInTutorial(/* … */);
+        if (w0 == 0) goto B10;
+        Mysekai.LayoutEditData.SetPrePlacement(/* … */);
         Mysekai.FloorEditState.UpdateTileData(/* … */);
         TailCall(Sekai.Mysekai.LayoutEditorStateBase.RegisterLayoutCheckCallback);
+
+    B10:
+        return;
     }
 
     private GridPosition CalcSelectTile(Ray ray)
@@ -245,7 +238,7 @@ class FloorEditState
 
     private UniTask<FixtureController> CreateFixtureController(FixtureSelectorEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 3864 bytes, 262 blocks, 79 conditional branches.
+        // Async MoveNext: 3912 bytes, 268 blocks, 81 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.MasterDataManager.GetMasterCustomFixtures x1
@@ -261,7 +254,7 @@ class FloorEditState
         // Async call: Sekai.Mysekai.MysekaiSiteView.CreateFixture x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 4016 bytes total.
+        // Generated implementations: 3, 4064 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -1097,12 +1090,7 @@ class FloorEditState
         Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
         UnresolvedCall();
         Mysekai.FloorEditState.HideActionSelector(/* … */);
-        if (x1 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetFocus);
-
-    B3:
-        UnresolvedCall();
+        TailCall(Sekai.Mysekai.LayoutEditorStateBase.SetFocus);
     }
 
     private bool IsEnableDecideButton()
@@ -1331,17 +1319,15 @@ class FloorEditState
 
     public override UniTask OnClickFixtureSelectCell(FixtureSelectorEventData eventData, CancellationToken ct)
     {
-        // Async MoveNext: 1684 bytes, 113 blocks, 47 conditional branches.
+        // Async MoveNext: 1664 bytes, 113 blocks, 47 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.MasterDataManager.GetMasterSystemFixture x1
         // Async call: Sekai.Mysekai.FixtureSelectorEventData.get_FixtureId x1
         // Async call: Sekai.Mysekai.FloorEditState.ChangeFloorAppearance x1
-        // Async call: Sekai.Mysekai.FloorEditState.HideActionSelector x1
         // Async call: Sekai.Mysekai.FloorEditState.OnReceiveHouseSelectorEvent x1
         // Async call: Sekai.Mysekai.FloorEditState.PutFixture x1
-        // Async call: Sekai.Mysekai.FloorEditState.Reset x1
-        // Async call: Sekai.Mysekai.LayoutEditorStateBase.UnSelectFixture x1
-        // Generated implementations: 2, 1696 bytes total.
+        // Async call: Sekai.Mysekai.FloorEditState.ResetSelectFixture x1
+        // Generated implementations: 2, 1676 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1404,15 +1390,14 @@ class FloorEditState
         Mysekai.FloorEditState.UpdateEditTargetStackFixture(/* … */);
         if (x2 == 0) goto B26;
         if (x8 == 0) goto B26;
-        if (w9 != 0) goto B32;
+        if (w9 != 0) goto B33;
         UnresolvedCall();
 
-    B32:
+    B33:
         Mysekai.SiteLayoutUtility.CanPutFloor(/* … */);
-        if (x1 == 0) goto B26;
         if (x8 == 0) goto B26;
-        if (x0 == 0) goto B26;
-        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
+        if (x9 == 0) goto B26;
+        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
         UnresolvedCall();
         CallConstructor<Mysekai.LayoutEditEventData>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1435,19 +1420,27 @@ class FloorEditState
         if (x8 == 0) goto B11;
         // cmp w8, #1
         if (ArmCondition.NE) goto B8;
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B15:
+    B18:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B17;
+        if (ArmCondition.NE) goto B20;
         TailCall(Sekai.Mysekai.FloorEditState.OnDragEndCaseTutorial);
+
+    B20:
+        if ((w8 & (1UL << 0)) != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
 
     B8:
         return;
-
-    B17:
-        TailCall(Sekai.Mysekai.FloorEditState.OnDragEndCaseNormal);
 
     B11:
         UnresolvedCall();
@@ -1455,33 +1448,16 @@ class FloorEditState
 
     private void OnDragEndCaseNormal()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if ((w8 & (1UL << 0)) == 0) goto B5;
-
-    B2:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 != 0) goto B6;
-        goto B10;
-
-    B4:
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
 
-    B5:
-        UnresolvedCall();
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B10;
-
-    B6:
-        if (x8 == 0) goto B10;
+    B13:
+        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
     B9:
         return;
-
-    B10:
-        UnresolvedCall();
     }
 
     private void OnDragEndCaseTutorial()
@@ -1504,18 +1480,12 @@ class FloorEditState
     B6:
         if (x20 == 0) goto B25;
         Mysekai.TutorialGuideController.IsTutorialNavigation(/* … */);
-        if (w0 == 0) goto B9;
+        if (w0 == 0) goto B26;
         Mysekai.TutorialGuideController.IsNotAnimation(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B19;
 
-    B9:
-        if ((w8 & (1UL << 0)) != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B25;
-        if (x8 == 0) goto B25;
+    B26:
+        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
 
     B14:
         if (x8 == 0) goto B25;
@@ -1532,10 +1502,9 @@ class FloorEditState
         Mysekai.TutorialGuideController.CanFinishTutorialGuide(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B14;
         Mysekai.FloorEditState.Reset(/* … */);
-        if (x1 == 0) goto B25;
         if (x8 == 0) goto B25;
-        if (x0 == 0) goto B25;
-        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
+        if (x9 == 0) goto B25;
+        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
         Mysekai.FloorEditState.UpdateActionSelector(/* … */);
         goto B14;
 
@@ -1564,7 +1533,7 @@ class FloorEditState
         Mysekai.FloorEditState.GetSelectTile(/* … */);
         if (w8 == 0) goto B9;
         Mysekai.GridPosition.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B10;
+        if ((w0 & (1UL << 0)) == 0) goto B25;
         goto B23;
 
     B9:
@@ -1572,14 +1541,8 @@ class FloorEditState
         Mysekai.GridPosition.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B23;
 
-    B10:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
-        UnresolvedCall();
-
-    B12:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B24;
-        if (x8 == 0) goto B24;
+    B25:
+        Mysekai.LayoutEditorStateBase.LockCamera(/* … */);
         if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
         Mysekai.FixtureController.SetLongPressHighlight(/* … */);
@@ -1617,9 +1580,7 @@ class FloorEditState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         Mysekai.EventDispatcher.Publish(/* … */);
-        if (x1 == 0) goto B9;
-        if (x0 == 0) goto B9;
-        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
+        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B9;
         Mysekai.TreeFixtureDitherManager.SetCanUpdate(/* … */);
@@ -1640,10 +1601,10 @@ class FloorEditState
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B9;
         UnresolvedCall();
 
-    B4:
+    B9:
         Mysekai.SiteLayoutUtility.HideLongTouchGauge(/* … */);
         Mysekai.FloorEditState.Reset(/* … */);
         Mysekai.LayoutEditorStateBase.UnSelectFixture(/* … */);
@@ -1668,19 +1629,20 @@ class FloorEditState
 
     B2:
         if (x21 == 0) goto B9;
-        if (w8 != 0) goto B5;
-        if (x8 == 0) goto B6;
+        if (w8 == 0) goto B11;
 
     B5:
         return;
 
-    B6:
+    B11:
+        if (x8 != 0) goto B5;
         Mysekai.LayoutEditorStateBase.SelectFixtureIfNeeded(/* … */);
-        if (w8 != 0) goto B8;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B8:
-        TailCall(Sekai.Mysekai.SiteLayoutUtility.HideLongTouchGauge);
+    B13:
+        Mysekai.SiteLayoutUtility.HideLongTouchGauge(/* … */);
+        return;
 
     B9:
         UnresolvedCall();
@@ -1742,14 +1704,13 @@ class FloorEditState
         Mysekai.FloorEditState.RotationToRightStackedFixture(/* … */);
         if (x2 == 0) goto B25;
         if (x8 == 0) goto B25;
-        if (w9 != 0) goto B31;
+        if (w9 != 0) goto B41;
         UnresolvedCall();
 
-    B31:
+    B41:
         Mysekai.SiteLayoutUtility.CanPutFloor(/* … */);
-        if (x1 == 0) goto B25;
-        if (x0 == 0) goto B25;
-        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
+        if (x8 == 0) goto B25;
+        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
         Mysekai.LayoutEditorStateBase.RegisterLayoutCheckCallback(/* … */);
         Mysekai.FloorEditState.UpdateActionSelector(/* … */);
         if (x8 == 0) goto B25;
@@ -1812,7 +1773,7 @@ class FloorEditState
 
     private UniTask OnReceiveHouseSelectorEvent(FixtureSelectorEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 3536 bytes, 203 blocks, 82 conditional branches.
+        // Async MoveNext: 3544 bytes, 203 blocks, 82 conditional branches.
         // Async call: CP.LogUtility.LogException x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -1822,13 +1783,13 @@ class FloorEditState
         // Async call: Sekai.Mysekai.FixtureManager.GetHomeFixture x1
         // Async call: Sekai.Mysekai.FloorEditState.PutFixture x1
         // Async call: Sekai.Mysekai.FloorEditState.SwitchHouse x1
+        // Async call: Sekai.Mysekai.FloorEditState.<>c__DisplayClass37_0..ctor x1
         // Async call: Sekai.Mysekai.FocusOnLayoutEditEventData..ctor x1
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture x1
         // Async call: System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw x1
-        // Generated implementations: 4, 3572 bytes total.
+        // Generated implementations: 4, 3580 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1970,7 +1931,7 @@ class FloorEditState
 
     private UniTask PutFixture(FixtureSelectorEventData eventData, CancellationToken token)
     {
-        // Async MoveNext: 4356 bytes, 324 blocks, 108 conditional branches.
+        // Async MoveNext: 4192 bytes, 316 blocks, 102 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Sekai.Mysekai.ActionSelectorVisibility.FromFixture x1
@@ -1991,21 +1952,18 @@ class FloorEditState
         // Async call: Sekai.Mysekai.FixtureLayoutData.SetLayoutType x1
         // Async call: Sekai.Mysekai.FixtureManager.AddFixture x1
         // Async call: Sekai.Mysekai.FixtureSiteLayoutedManager.AddSiteLayoutedData x1
+        // Async call: Sekai.Mysekai.FloorEditState.ApplyPlacementIfNeeded x1
         // Async call: Sekai.Mysekai.FloorEditState.CreateFixtureController x1
         // Async call: Sekai.Mysekai.FloorEditState.GetCurrentLockAtGrid x1
         // Async call: Sekai.Mysekai.FloorEditState.GetPlaceableTile x1
-        // Async call: Sekai.Mysekai.FloorEditState.UpdateTileData x1
+        // Async call: Sekai.Mysekai.FloorEditState.ShowTutorialGuide x1
         // Async call: Sekai.Mysekai.FocusOnLayoutEditEventData..ctor x1
         // Async call: Sekai.Mysekai.GridPosition.op_Equality x1
         // Async call: Sekai.Mysekai.HUD.MysekaiGridController.SetFocus x1
         // Async call: Sekai.Mysekai.LayoutEditData..ctor x1
         // Async call: Sekai.Mysekai.LayoutEditEventData..ctor x1
         // Async call: Sekai.Mysekai.LayoutEditEventData.SetUID x1
-        // Async call: Sekai.Mysekai.LayoutEditorStateBase.CanFinishTutorialGuide x1
         // Async call: Sekai.Mysekai.LayoutEditorStateBase.CantPutFixture x1
-        // Async call: Sekai.Mysekai.LayoutEditorStateBase.IsTutorialGuid x1
-        // Async call: Sekai.Mysekai.LayoutEditorStateBase.IsTutorialNotAnimationNavigation x1
-        // Async call: Sekai.Mysekai.LayoutEditorStateBase.RegisterLayoutCheckCallback x1
         // Async call: Sekai.Mysekai.MysekaiFixtureUtility.GetPutLayoutType x1
         // Async call: Sekai.Mysekai.MysekaiFixtureUtility.IsBlock x1
         // Async call: Sekai.Mysekai.MysekaiFixtureUtility.RotationToDirection x1
@@ -2019,7 +1977,7 @@ class FloorEditState
         // Async call: Sekai.Mysekai.UpdateEditActionSelectorEventData..ctor x1
         // Async call: UnityEngine.Component.get_transform x3
         // Async call: UnityEngine.Transform.get_position x3
-        // Generated implementations: 2, 4368 bytes total.
+        // Generated implementations: 2, 4204 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2166,9 +2124,8 @@ class FloorEditState
         if (x0 == 0) goto B7;
         Mysekai.MysekaiSiteModel.GetGridData(/* … */);
         Mysekai.FloorEditState.RemoveFixtureList(/* … */);
-        if (x1 == 0) goto B7;
-        if (x0 == 0) goto B7;
-        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
+        if (x8 == 0) goto B7;
+        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
         Mysekai.FloorEditState.HideActionSelector(/* … */);
         TailCall(Sekai.Mysekai.LayoutEditorStateBase.RegisterLayoutCheckCallback);
 
@@ -2430,9 +2387,8 @@ class FloorEditState
         _ = Mysekai.FixtureController.UId;
         if (x20 == 0) goto B29;
         Mysekai.MysekaiSiteView.RemoveFixture(/* … */);
-        if (x1 == 0) goto B29;
-        if (x0 == 0) goto B29;
-        TailCall(Sekai.Mysekai.HUD.MysekaiGridController.SetFocus);
+        if (x8 == 0) goto B29;
+        TailCall(Sekai.Mysekai.LayoutEditorStateBase.SetFocus);
 
     B11:
         if (x0 == 0) goto B29;
@@ -2855,9 +2811,8 @@ class FloorEditState
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B36;
         Mysekai.EventDispatcher.Publish(/* … */);
-        if (x1 == 0) goto B36;
-        if (x0 == 0) goto B36;
-        Mysekai.HUD.MysekaiGridController.SetFocus(/* … */);
+        if (x8 == 0) goto B36;
+        Mysekai.LayoutEditorStateBase.SetFocus(/* … */);
         Mysekai.FixtureController.PlayScaleAnimation(/* … */);
         Mysekai.FixtureController.PlayPutSound(/* … */);
         if (w8 != 0) goto B31;
@@ -3117,7 +3072,7 @@ class FloorEditState
 
     private UniTask SwitchHouse(FixtureController currentHouse, FixtureSelectorEventData eventData)
     {
-        // Async MoveNext: 2932 bytes, 187 blocks, 53 conditional branches.
+        // Async MoveNext: 2948 bytes, 187 blocks, 53 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.Mysekai.ActionSelectorVisibility.FromFixture x1
         // Async call: Sekai.Mysekai.EventDispatcher.Publish x4
@@ -3142,7 +3097,7 @@ class FloorEditState
         // Async call: Sekai.Mysekai.SiteLayoutUtility.CanPutFloor x1
         // Async call: Sekai.Mysekai.UpdateEditActionSelectorEventData..ctor x1
         // Async call: Sekai.Mysekai.UpdateFixtureEventData..ctor x2
-        // Generated implementations: 2, 2944 bytes total.
+        // Generated implementations: 2, 2960 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

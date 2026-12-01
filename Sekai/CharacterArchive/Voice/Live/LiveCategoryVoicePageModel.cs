@@ -6,7 +6,7 @@ class LiveCategoryVoicePageModel
     public LiveCategoryVoicePageModel(IReadOnlyList<MasterCharacterArchiveVoiceModel> voiceModels, int pageCharacterId)
     {
         // Generated implementations: 5, 608 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B58;
+        if ((w8 & (1UL << 0)) != 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -30,9 +30,9 @@ class LiveCategoryVoicePageModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B58:
+    B59:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Voice.Live.LiveCategoryVoicePageModel.<>c__DisplayClass31_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B40;
         CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -278,7 +278,7 @@ class LiveCategoryVoicePageModel
 
     private IReadOnlyList<LiveCategoryGroupedCellViewData> CreateLiveCategoryGroupedCellViewDataList(IEnumerable<VoicePageLiveCellViewData> viewDataList)
     {
-        // Generated implementations: 2, 140 bytes total.
+        // Generated implementations: 2, 136 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -352,16 +352,14 @@ class LiveCategoryVoicePageModel
     B2:
         if (x19 == 0) goto B28;
         _ = MasterCharacterArchiveVoiceModel.AssetName;
-        if (w9 != 0) goto B31;
+        if (w9 != 0) goto B32;
         UnresolvedCall();
 
-    B31:
+    B32:
         AssetBundleNames.GetLiveCutinVoiceAssetBundleName(/* … */);
         _ = MasterCharacterArchiveVoiceModel.AssetName;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
         _ = MasterCharacterArchiveVoiceModel.Id;
         if (x22 == 0) goto B28;
         if (x9 == 0) goto B10;
@@ -503,16 +501,14 @@ class LiveCategoryVoicePageModel
         if (x23 == 0) goto B31;
         MasterDataManager.GetMasterCharacter2D(/* … */);
         if (x0 == 0) goto B31;
-        if (w9 != 0) goto B34;
+        if (w9 != 0) goto B35;
         UnresolvedCall();
 
-    B34:
+    B35:
         AssetBundleNames.GetSystemVoiceBundleName(/* … */);
         _ = MasterLiveClearVoiceModel.VoiceFileName;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = MasterGameCharacterUnitModel.GameCharacterId;
         if (x24 == 0) goto B31;
@@ -763,7 +759,7 @@ class LiveCategoryVoicePageModel
         UnresolvedCall();
         CallConstructor<MasterGameCharacterUnitModel>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x25 == 0) goto B19;
+        if (x21 == 0) goto B19;
         _ = MasterGameCharacterUnitModel.GameCharacterId;
         System.Enum.ToString(/* … */);
         if (x20 == 0) goto B19;
@@ -780,25 +776,21 @@ class LiveCategoryVoicePageModel
         _ = MasterCharacterArchiveVoiceModel.ExternalId;
         UnresolvedCall();
         CallConstructor<MasterInGameCutInCharactersModel>(/* … */);
-        if (x27 == 0) goto B19;
+        if (x20 == 0) goto B19;
         _ = MasterInGameCutInCharactersModel.AssetBundleName1;
-        if (w9 != 0) goto B22;
+        if (w9 != 0) goto B29;
         UnresolvedCall();
 
-    B22:
+    B29:
         AssetBundleNames.GetLiveCutinVoiceAssetBundleName(/* … */);
         _ = MasterInGameCutInCharactersModel.AssetBundleName1;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
         _ = MasterInGameCutInCharactersModel.AssetBundleName2;
         AssetBundleNames.GetLiveCutinVoiceAssetBundleName(/* … */);
         _ = MasterInGameCutInCharactersModel.AssetBundleName2;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.Voice.VoiceAssetInfo>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = MasterCharacterArchiveVoiceModel.GameCharacterId;
         if (x20 == 0) goto B19;
@@ -807,13 +799,13 @@ class LiveCategoryVoicePageModel
         // cmp w8, #1
         if (ArmCondition.NE) goto B16;
         _ = MasterCharacterArchiveVoiceModel.GameCharacterId;
-        if (x22 == 0) goto B19;
+        if (x27 == 0) goto B19;
         // cmp w0, w8
-        goto B17;
+        goto B32;
 
     B16:
 
-    B17:
+    B32:
         _ = MasterCharacterArchiveVoiceModel.DisplayPhrase;
         _ = MasterCharacterArchiveVoiceModel.DisplayPhrase2;
         UnresolvedCall();
@@ -821,7 +813,7 @@ class LiveCategoryVoicePageModel
         UnresolvedCall();
         CallConstructor<Character2DModel>(/* … */);
         _ = MasterCharacterArchiveVoiceModel.GroupId;
-        if (x21 == 0) goto B19;
+        if (x26 == 0) goto B19;
         UserLiveCharacterArchiveVoiceModel.IsAlreadyRead(/* … */);
         CharacterArchive.Voice.Live.LiveCategoryVoicePageModel.CreatePairCutInReleaseCondition(/* … */);
         UnresolvedCall();
@@ -987,14 +979,7 @@ class LiveCategoryVoicePageModel
 
     private SortFilterDisplayStatus CreateSortFilterDisplayStatus()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B29;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B29:
-        UnresolvedCall();
-        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
+        CallConstructor<CharacterArchive.SortFilterDisplayStatus>(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1003,10 +988,11 @@ class LiveCategoryVoicePageModel
         if (x0 == 0) goto B16;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B16;
-        if (w9 != 0) goto B30;
+        if (w9 != 0) goto B34;
         if (w9 == 0) goto B13;
 
-    B30:
+    B34:
+        CharacterArchive.SortFilterDisplayStatus.SetEnabledFiler(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B9;
 
     B8:
@@ -1018,11 +1004,13 @@ class LiveCategoryVoicePageModel
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B16;
         // cmp w8, #0
+        CharacterArchive.SortFilterDisplayStatus.SetSortOrder(/* … */);
         return Result();
 
     B13:
         if (x8 == 0) goto B16;
         // cmp w8, #0
+        CharacterArchive.SortFilterDisplayStatus.SetEnabledFiler(/* … */);
         if ((w8 & (1UL << 0)) == 0) goto B8;
         goto B9;
 
@@ -1833,7 +1821,8 @@ class LiveCategoryVoicePageModel
 
     B12:
 
-    B19:
+    B20:
+        CharacterArchive.SortFilterDisplayStatus.SetEnabledFiler(/* … */);
         CharacterArchive.Voice.Live.LiveCategoryVoicePageModel.CreateSortFilteredViewDataList(/* … */);
         UnresolvedCall();
         CharacterArchive.Voice.Live.LiveCategoryVoicePageModel.GetPageCount(/* … */);
@@ -1842,7 +1831,7 @@ class LiveCategoryVoicePageModel
     B14:
         if (x8 == 0) goto B16;
         // cmp w8, #0
-        goto B19;
+        goto B20;
 
     B16:
         UnresolvedCall();
@@ -1878,6 +1867,7 @@ class LiveCategoryVoicePageModel
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B11;
         // cmp w20, #0
+        CharacterArchive.SortFilterDisplayStatus.SetSortOrder(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 

@@ -5,7 +5,9 @@ class SiteEnvironmentEditState
 {
     public SiteEnvironmentEditState(SiteLayoutEditor controller)
     {
-        TailCall(Sekai.Mysekai.LayoutEditorStateBase..ctor);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        TailJumpIndirect(x2);
     }
 
     public override FixtureController GetTouchedFixture(Ray ray)

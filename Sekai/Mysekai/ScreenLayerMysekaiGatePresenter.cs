@@ -26,29 +26,17 @@ class ScreenLayerMysekaiGatePresenter
         // cmp w8, #1
         if (ArmCondition.LT) goto B21;
 
-    B19:
-        if (x20 == 0) goto B18;
-        // cmp w10, #1
-        if (ArmCondition.EQ) goto B22;
-        if (ArmCondition.NE) goto B19;
+    B24:
+        if (x10 == 0) goto B18;
+        // cmp w11, #1
+        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.NE) goto B24;
 
     B21:
         return Result();
 
-    B22:
-        Mysekai.MysekaiGateUtility.CreateMysekaiGateModelArray(/* … */);
-        if (x0 == 0) goto B18;
-        // cmp w9, #1
-        if (ArmCondition.LT) goto B21;
-
-    B13:
-        if (x1 == 0) goto B18;
-        // cmp w10, w11
-        if (ArmCondition.EQ) goto B17;
-        if (ArmCondition.NE) goto B13;
-        goto B21;
-
-    B17:
+    B26:
+        Mysekai.MysekaiGateUtility.CreateMysekaiGateModel(/* … */);
         UnresolvedCall();
         return Result();
 
@@ -153,6 +141,16 @@ class ScreenLayerMysekaiGatePresenter
     {
         if (x0 == 0) goto B4;
         Mysekai.MysekaiGateDetailInfoViewController.Release(/* … */);
+        // cmp w20, #1
+        if (ArmCondition.EQ) goto B8;
+        if (w20 != 0) goto B9;
+        Mysekai.ScreenLayerMysekaiGatePresenter.SelectDefaultUnitGateModel(/* … */);
+        goto B9;
+
+    B8:
+        Mysekai.ScreenLayerMysekaiGatePresenter.SelectDefaultShuffleGateModel(/* … */);
+
+    B9:
         Mysekai.ScreenLayerMysekaiGatePresenter.SetupTabList(/* … */);
         Mysekai.ScreenLayerMysekaiGatePresenter.SetupListView(/* … */);
         Mysekai.ScreenLayerMysekaiGatePresenter.SetupDetailInfoView(/* … */);
@@ -249,6 +247,14 @@ class ScreenLayerMysekaiGatePresenter
     B15:
         UnresolvedCall();
         UnresolvedCall();
+    }
+
+    private void OnSelectedShuffleListCell(int mysekaiGateId)
+    {
+        Mysekai.MysekaiGateUtility.CreateMysekaiGateModel(/* … */);
+        UnresolvedCall();
+        Mysekai.ScreenLayerMysekaiGatePresenter.SetupShuffleListView(/* … */);
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiGatePresenter.SetupShuffleDetailInfoView);
     }
 
     private void OnSelectedSkinListCell(MysekaiGateSkinModel mysekaiGateSkinModel)
@@ -396,6 +402,132 @@ class ScreenLayerMysekaiGatePresenter
         UnresolvedCall();
     }
 
+    private void SelectDefaultShuffleGateModel()
+    {
+        // Generated implementations: 1, 12 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B13;
+        MasterDataManager.GetMysekaiGates(/* … */);
+        if (w8 == 0) goto B6;
+        if (x21 != 0) goto B10;
+        goto B7;
+
+    B6:
+        UnresolvedCall();
+        if (x21 != 0) goto B10;
+
+    B7:
+        if (w9 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B12;
+        Mysekai.MysekaiGateUtility.CreateMysekaiGateModel(/* … */);
+        UnresolvedCall();
+
+    B12:
+        return;
+
+    B13:
+        UnresolvedCall();
+    }
+
+    private void SelectDefaultUnitGateModel()
+    {
+        // Generated implementations: 2, 56 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        Mysekai.MysekaiGateUtility.GetGateModelInSetting(/* … */);
+        if (x0 == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B8;
+
+    B4:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B24;
+        MasterDataManager.GetMysekaiGates(/* … */);
+        if (w8 == 0) goto B9;
+        if (x21 != 0) goto B13;
+        goto B10;
+
+    B8:
+        UnresolvedCall();
+        TailCall(Unresolved);
+
+    B9:
+        UnresolvedCall();
+        if (x21 != 0) goto B13;
+
+    B10:
+        if (w9 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B13:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B16;
+        if (x21 != 0) goto B20;
+        goto B17;
+
+    B16:
+        UnresolvedCall();
+        if (x21 != 0) goto B20;
+
+    B17:
+        if (w9 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B20:
+        System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B23;
+        Mysekai.MysekaiGateUtility.CreateMysekaiGateModel(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B24;
+
+    B22:
+        UnresolvedCall();
+        return;
+
+    B23:
+        Mysekai.MysekaiGateUtility.GetGateModelInSetting(/* … */);
+        UnresolvedCall();
+        if (x20 != 0) goto B22;
+
+    B24:
+        UnresolvedCall();
+    }
+
     public void Setup(CancellationToken destroyCancellationToken, Action onLevelUpGate, Action<MysekaiGateSkinModel> onSkinReleased)
     {
         UnresolvedCall();
@@ -403,6 +535,7 @@ class ScreenLayerMysekaiGatePresenter
         UnresolvedCall();
         if (x22 == 0) goto B4;
         UnresolvedCall();
+        if (x8 == 0) goto B4;
         Mysekai.ScreenLayerMysekaiGatePresenter.SetupTabList(/* … */);
         Mysekai.ScreenLayerMysekaiGatePresenter.SetupListView(/* … */);
         Mysekai.ScreenLayerMysekaiGatePresenter.SetupDetailInfoView(/* … */);
@@ -430,8 +563,13 @@ class ScreenLayerMysekaiGatePresenter
 
     private void SetupDetailInfoView()
     {
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B8;
         if (w8 != 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiGatePresenter.SetupUnitDetailInfoView);
+
+    B8:
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiGatePresenter.SetupShuffleDetailInfoView);
 
     B5:
         UnresolvedCall();
@@ -446,8 +584,13 @@ class ScreenLayerMysekaiGatePresenter
 
     private void SetupListView()
     {
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B8;
         if (w8 != 0) goto B5;
         TailCall(Sekai.Mysekai.ScreenLayerMysekaiGatePresenter.SetupUnitListView);
+
+    B8:
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiGatePresenter.SetupShuffleListView);
 
     B5:
         UnresolvedCall();
@@ -467,6 +610,50 @@ class ScreenLayerMysekaiGatePresenter
         TailCall(Unresolved);
 
     B2:
+        UnresolvedCall();
+    }
+
+    private void SetupShuffleDetailInfoView()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        Mysekai.MysekaiGateUtility.CreateMysekaiGateShuffleDetailInfoViewDataModel(/* … */);
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        TailJumpIndirect(x3);
+
+    B5:
+        UnresolvedCall();
+    }
+
+    private void SetupShuffleListView()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B8;
+        UnresolvedCall();
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
+        Mysekai.MysekaiGateUtility.CreateShuffleListCellViewDataArray(/* … */);
+        if (x19 == 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.Mysekai.MysekaiGateListViewBase<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Setup);
+
+    B8:
         UnresolvedCall();
     }
 
@@ -608,7 +795,9 @@ class ScreenLayerMysekaiGatePresenter
     private void ShowChangeGateConfirmDialog(MysekaiGateModel mysekaiGateModel)
     {
         // Generated implementations: 1, 208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -620,12 +809,60 @@ class ScreenLayerMysekaiGatePresenter
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B11;
+        if (x19 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
+        if (x8 == 0) goto B7;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B24;
+        UnresolvedCall();
+        Mysekai.MysekaiGateUtility.GetGateChangeIntervalDay(/* … */);
+        UnresolvedCall();
+        if (x20 == 0) goto B7;
+        if (x0 == 0) goto B20;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+
+    B20:
+        if (w8 == 0) goto B11;
+        UnresolvedCall();
+        if (w8 != 0) goto B23;
+        UnresolvedCall();
+
+    B23:
+        goto B35;
+
+    B24:
+        UnresolvedCall();
+        if (x8 == 0) goto B7;
+        if (x0 == 0) goto B7;
+        if (x21 == 0) goto B28;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+
+    B28:
+        if (w8 == 0) goto B11;
+        UnresolvedCall();
+        Mysekai.MysekaiGateUtility.GetGateChangeIntervalDay(/* … */);
+        UnresolvedCall();
+        if (x0 == 0) goto B31;
+        UnresolvedCall();
+        if (x0 == 0) goto B38;
+
+    B31:
+        // tst w8, #0xfffffffe
+        if (ArmCondition.EQ) goto B11;
+        UnresolvedCall();
+        if (w8 != 0) goto B34;
+        UnresolvedCall();
+
+    B34:
+
+    B35:
+        WordingManager.GetFormat(/* … */);
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
@@ -633,22 +870,20 @@ class ScreenLayerMysekaiGatePresenter
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B11;
+        if (x22 == 0) goto B7;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
-        if (w8 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        WordingManager.Get(/* … */);
-        if (x8 == 0) goto B11;
-        Mysekai.MysekaiGateUtility.GetGateChangeIntervalDay(/* … */);
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x19 == 0) goto B11;
+        if (x0 == 0) goto B7;
         Common2ButtonDialog.SetMessageBodyText(/* … */);
         return;
 
+    B7:
+        UnresolvedCall();
+
     B11:
+        UnresolvedCall();
+
+    B38:
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -665,6 +900,7 @@ class ScreenLayerMysekaiGatePresenter
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -681,17 +917,32 @@ class ScreenLayerMysekaiGatePresenter
         CallConstructor<System.Action>(/* … */);
         if (x22 == 0) goto B11;
         ScreenManager.Show2ButtonDialog<object>(/* … */);
-        if (w8 != 0) goto B8;
+        UnresolvedCall();
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        if (x20 == 0) goto B18;
+        UnresolvedCall();
+        if (x0 == 0) goto B22;
+
+    B18:
+        if (w8 == 0) goto B21;
+        UnresolvedCall();
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B8:
-        WordingManager.Get(/* … */);
-        if (x8 == 0) goto B11;
-        System.String.Format(/* … */);
-        if (x20 == 0) goto B11;
+    B20:
+        WordingManager.GetFormat(/* … */);
+        if (x19 == 0) goto B11;
         TailCall(Sekai.Common2ButtonDialog.SetMessageBodyText);
 
     B11:
+        UnresolvedCall();
+
+    B21:
+        UnresolvedCall();
+
+    B22:
+        UnresolvedCall();
         UnresolvedCall();
     }
 
@@ -714,6 +965,20 @@ class ScreenLayerMysekaiGatePresenter
     B2:
         if (x0 == 0) goto B4;
         TailCall(Sekai.Mysekai.MysekaiGateSkinModel.SetupUserData);
+
+    B4:
+        return;
+    }
+
+    private void UpdateSelectedModelForViewType(MysekaiGateViewType viewType)
+    {
+        // cmp w1, #1
+        if (ArmCondition.EQ) goto B3;
+        if (w1 != 0) goto B4;
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiGatePresenter.SelectDefaultUnitGateModel);
+
+    B3:
+        TailCall(Sekai.Mysekai.ScreenLayerMysekaiGatePresenter.SelectDefaultShuffleGateModel);
 
     B4:
         return;

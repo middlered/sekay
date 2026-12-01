@@ -17,6 +17,55 @@ class HonorUtility
         TailCall(System.Object..ctor);
     }
 
+    public static bool CanSelectHonorBackgroundAndWord(HonorUtility.HonorGroupData groupData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B9;
+        _ = HonorUtility.HonorGroupData.MainViewData;
+        if (x0 == 0) goto B9;
+        if (x20 == 0) goto B10;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B20;
+        MasterDataManager.GetMasterHonorGroup(/* … */);
+        if (x0 == 0) goto B9;
+        System.String.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+
+    B9:
+        return Result();
+
+    B10:
+        return Result();
+
+    B11:
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        HonorUtility.FindMasterHonorBackgrounds(/* … */);
+        if (x0 == 0) goto B20;
+        if (x8 == 0) goto B16;
+        return Result();
+
+    B16:
+        if (w9 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        HonorUtility.FindMasterHonorWords(/* … */);
+        if (x0 == 0) goto B20;
+        // cmp w8, #0
+        return Result();
+
+    B20:
+        UnresolvedCall();
+    }
+
     public static UIPartsBondsHonorWordImage CreateBondsHonorWordImage(MasterBondsHonorWord master, int rarity, HonorSlot slot, Transform transform, UIPartsHonorImage.Size size = (UIPartsHonorImage.Size)2, bool emitEffect = true)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -37,21 +86,214 @@ class HonorUtility
         UnresolvedCall();
 
     B2:
-        if (w8 != 0) goto B4;
+        if (w8 != 0) goto B10;
         UnresolvedCall();
 
-    B4:
+    B10:
         HonorUtility.Instantiate(/* … */);
-        if (x0 == 0) goto B8;
+        if (x0 == 0) goto B11;
         // cmp w11, w10
         if (ArmCondition.HS) goto B7;
-        goto B8;
+        goto B11;
 
     B7:
         // cmp x9, x8
 
+    B11:
+        return Result();
+    }
+
+    public static UserProfileHonor FindEquippedProfileHonor(int honorGroupId)
+    {
+        // Generated implementations: 1, 204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B9;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        MasterDataManager.GetMasterHonorMap(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B8;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B9;
+        if (x20 == 0) goto B8;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+
     B8:
         return Result();
+
+    B9:
+        UnresolvedCall();
+    }
+
+    public static MasterHonorBackground[] FindMasterHonorBackgrounds(int honorGroupId)
+    {
+        // Generated implementations: 2, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B22;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B22;
+        _ = MasterDataManager.HonorBackgrounds;
+        if (x0 == 0) goto B12;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        if (x20 != 0) goto B11;
+        if (w9 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B11:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
+
+    B12:
+        if (x8 == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+
+    B14:
+        if (w8 == 0) goto B20;
+
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B16:
+        UnresolvedCall();
+
+    B17:
+        return Result();
+
+    B18:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+
+    B19:
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+
+    B20:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        goto B17;
+
+    B22:
+        UnresolvedCall();
+    }
+
+    public static MasterHonorWord[] FindMasterHonorWords(int honorGroupId)
+    {
+        // Generated implementations: 2, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B22;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B22;
+        _ = MasterDataManager.HonorWords;
+        if (x0 == 0) goto B12;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Values;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        if (x20 != 0) goto B11;
+        if (w9 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B11:
+        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
+
+    B12:
+        if (x8 == 0) goto B18;
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+
+    B14:
+        if (w8 == 0) goto B20;
+
+    B15:
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B16:
+        UnresolvedCall();
+
+    B17:
+        return Result();
+
+    B18:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+
+    B19:
+        UnresolvedCall();
+        if (w8 != 0) goto B15;
+
+    B20:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        goto B17;
+
+    B22:
+        UnresolvedCall();
     }
 
     public static int GetBondsHonorLevel(int id, int level)
@@ -1126,7 +1368,7 @@ class HonorUtility
         UnresolvedCall();
     }
 
-    public static IUIPartsHonor Instantiate(MasterHonor master, int level, int missionProgress, HonorSlot slot, Transform transform, UIPartsHonorImage.Size size = (UIPartsHonorImage.Size)2, bool emitEffect = true)
+    public static IUIPartsHonor Instantiate(MasterHonor master, int level, int missionProgress, HonorSlot slot, Transform transform, UIPartsHonorImage.Size size = (UIPartsHonorImage.Size)2, bool emitEffect = true, HonorCustomize customize)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -1151,7 +1393,7 @@ class HonorUtility
         UnityEngine.Resources.Load<object>(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
         RankMatchUtility.GetMasterRankMatchTier(/* … */);
-        if (x23 == 0) goto B23;
+        if (x25 == 0) goto B23;
         RankLive.UIPartsRankLiveHonorImage.Refresh(/* … */);
         goto B18;
 
@@ -1221,11 +1463,13 @@ class HonorUtility
         if (x0 == 0) goto B20;
         MasterDataManager.GetMasterHonor(/* … */);
         if (x0 == 0) goto B17;
-        if (w9 != 0) goto B23;
+        HonorCustomize.FromProfileHonor(/* … */);
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B23:
-        TailCall(Sekai.HonorUtility.Instantiate);
+    B26:
+        HonorUtility.Instantiate(/* … */);
+        goto B28;
 
     B11:
         // cmp w8, #1
@@ -1235,11 +1479,13 @@ class HonorUtility
         MasterDataManager.GetMasterBondsHonor(/* … */);
         if (x0 == 0) goto B17;
         _ = UserProfileHonor.BondsViewType;
-        if (w8 != 0) goto B16;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B16:
+    B27:
         HonorUtility.Instantiate(/* … */);
+
+    B28:
         return Result();
 
     B17:
@@ -1269,25 +1515,29 @@ class HonorUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
         MasterDataManager.GetMasterHonor(/* … */);
-        if (x23 == 0) goto B20;
+        if (x23 == 0) goto B24;
 
-    B20:
-        if (w9 != 0) goto B22;
+    B24:
+        HonorCustomize.FromProfileHonor(/* … */);
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B22:
-        TailCall(Sekai.HonorUtility.Instantiate);
+    B26:
+        HonorUtility.Instantiate(/* … */);
+        goto B28;
 
     B11:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B18;
         MasterDataManager.GetMasterBondsHonor(/* … */);
         _ = UserProfileHonor.BondsViewType;
-        if (w8 != 0) goto B14;
+        if (w8 != 0) goto B27;
         UnresolvedCall();
 
-    B14:
+    B27:
         HonorUtility.Instantiate(/* … */);
+
+    B28:
         return Result();
 
     B15:
@@ -1302,6 +1552,118 @@ class HonorUtility
     }
 
     public static UIPartsBondsHonorWordImage Instantiate(MasterBondsHonorWord master, int level, HonorSlot slot, Transform transform, UIPartsHonorImage.Size size = (UIPartsHonorImage.Size)2, bool emitEffect = true)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x21 == 0) goto B5;
+        UnityEngine.Resources.Load<object>(/* … */);
+        CP.GameObjectUtility.Instantiate<object>(/* … */);
+        if (x0 == 0) goto B17;
+        UIPartsBondsHonorWordImage.Setup(/* … */);
+        return Result();
+
+    B5:
+        if (x8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+
+    B7:
+        if (w8 == 0) goto B15;
+
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B13:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+
+    B14:
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+
+    B15:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B17:
+        UnresolvedCall();
+    }
+
+    public static UIPartsBondsHonorWordImage Instantiate(MasterHonorBackground master, HonorSlot slot, Transform transform)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B5;
+        UnityEngine.Resources.Load<object>(/* … */);
+        CP.GameObjectUtility.Instantiate<object>(/* … */);
+        if (x0 == 0) goto B17;
+        UIPartsBondsHonorWordImage.Setup(/* … */);
+        return Result();
+
+    B5:
+        if (x8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+
+    B7:
+        if (w8 == 0) goto B15;
+
+    B8:
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        if (w8 != 0) goto B12;
+        UnresolvedCall();
+
+    B12:
+        CP.LogUtility.LogError(/* … */);
+        return Result();
+
+    B13:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+
+    B14:
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+
+    B15:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        goto B10;
+
+    B17:
+        UnresolvedCall();
+    }
+
+    public static UIPartsBondsHonorWordImage Instantiate(MasterHonorWord master, int rarity, HonorSlot slot, Transform transform)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
