@@ -69,9 +69,16 @@ class LobbyController
         if (ArmCondition.LO) goto B68;
         // cmp x10, x9
         if (ArmCondition.NE) goto B68;
-        if (x0 == 0) goto B80;
-        _ = StreamingLive.NoticeGroup.IsStageOpen;
-        if (w0 == 0) goto B80;
+        if (x21 == 0) goto B80;
+        if ((w8 & (1UL << 0)) != 0) goto B94;
+        UnresolvedCall();
+
+    B94:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B68;
+        if ((w8 & (1UL << 0)) == 0) goto B96;
+
+    B83:
         _ = StreamingLive.LobbyController.MultiplayController;
         if (x0 == 0) goto B68;
         _ = StreamingLive.LobbyMultiplayController.Room;
@@ -150,6 +157,16 @@ class LobbyController
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B47;
         goto B48;
+
+    B96:
+        // cmp w8, #1
+        if (ArmCondition.HI) goto B80;
+        if (w8 == 0) goto B83;
+        // cmp w8, #0x63
+        if (ArmCondition.EQ) goto B83;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B80;
+        goto B83;
 
     B64:
         UnresolvedCall();
@@ -232,9 +249,16 @@ class LobbyController
         if (ArmCondition.LO) goto B67;
         // cmp x10, x9
         if (ArmCondition.NE) goto B67;
-        if (x0 == 0) goto B11;
-        _ = StreamingLive.NoticeGroup.IsStageOpen;
-        if (w0 == 0) goto B11;
+        if (x21 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B101;
+        UnresolvedCall();
+
+    B101:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B67;
+        if ((w8 & (1UL << 0)) == 0) goto B104;
+
+    B22:
         _ = StreamingLive.LobbyController.MultiplayController;
         if (x0 == 0) goto B67;
         _ = StreamingLive.LobbyMultiplayController.Room;
@@ -311,6 +335,16 @@ class LobbyController
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B37;
         goto B38;
+
+    B104:
+        // cmp w8, #1
+        if (ArmCondition.HI) goto B11;
+        if (w8 == 0) goto B22;
+        // cmp w8, #0x63
+        if (ArmCondition.EQ) goto B22;
+        // cmp w8, #3
+        if (ArmCondition.NE) goto B11;
+        goto B22;
 
     B79:
         UnresolvedCall();
@@ -478,19 +512,21 @@ class LobbyController
         UnresolvedCall();
 
     B4:
-        if (x8 == 0) goto B43;
+        if (x8 == 0) goto B109;
         // cmp w12, w11
-        if (ArmCondition.LO) goto B43;
+        if (ArmCondition.LO) goto B109;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B43;
-        if (x0 == 0) goto B43;
-        _ = StreamingLive.NoticeGroup.IsEntranceLimitOfTicket;
-        if (w0 == 0) goto B12;
-        if (w8 != 0) goto B76;
+        if (ArmCondition.NE) goto B109;
+        if (x21 == 0) goto B109;
+        if ((w8 & (1UL << 0)) != 0) goto B97;
         UnresolvedCall();
 
-    B76:
-        TailCall(Sekai.StreamingLive.Utility.StreamingLiveUtility.ShowRecommendTicketDialog);
+    B97:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B12;
+        if (w9 == 0) goto B106;
+        StreamingLive.Utility.StreamingLiveUtility.HasLiveTicket(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B107;
 
     B12:
         StreamingLive.LobbyController.DisableInput(/* … */);
@@ -498,24 +534,24 @@ class LobbyController
         UnresolvedCall();
 
     B62:
-        if (x21 == 0) goto B43;
+        if (x21 == 0) goto B109;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B43;
+        if (ArmCondition.LO) goto B109;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B43;
+        if (ArmCondition.NE) goto B109;
         if ((w8 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
 
     B79:
-        if (x8 == 0) goto B43;
+        if (x8 == 0) goto B109;
         // cmp w12, w11
-        if (ArmCondition.LO) goto B43;
+        if (ArmCondition.LO) goto B109;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B43;
-        if (x20 == 0) goto B43;
+        if (ArmCondition.NE) goto B109;
+        if (x20 == 0) goto B109;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B43;
+        if (x0 == 0) goto B109;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
@@ -523,44 +559,55 @@ class LobbyController
         UnresolvedCall();
 
     B82:
-        if (x21 == 0) goto B43;
+        if (x21 == 0) goto B109;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B43;
+        if (ArmCondition.LO) goto B109;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B43;
-        if ((w8 & (1UL << 0)) != 0) goto B85;
+        if (ArmCondition.NE) goto B109;
+        if ((w8 & (1UL << 0)) != 0) goto B100;
         UnresolvedCall();
 
-    B85:
-        if (x8 == 0) goto B87;
-        // cmp w12, w11
-        if (ArmCondition.HS) goto B88;
+    B100:
+        if (x9 == 0) goto B87;
+        // cmp w13, w12
+        if (ArmCondition.HS) goto B102;
 
     B87:
-        goto B89;
+        goto B103;
 
-    B88:
-        // cmp x10, x9
+    B102:
+        // cmp x11, x10
 
-    B89:
+    B103:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B43;
+        if (x21 == 0) goto B109;
         StreamingLive.LobbyRoom.MoveLobbyToLive(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
 
     B38:
-        if (x8 == 0) goto B43;
+        if (x8 == 0) goto B109;
         // cmp w12, w11
-        if (ArmCondition.LO) goto B43;
+        if (ArmCondition.LO) goto B109;
         // cmp x10, x9
-        if (ArmCondition.NE) goto B43;
-        if (x0 == 0) goto B43;
-        StreamingLive.NoticeGroup.StopSync(/* … */);
+        if (ArmCondition.NE) goto B109;
+        if (x8 == 0) goto B109;
         TailCall(Sekai.SuperVirtualLive.LobbyControllerBase.OpenWaitingDialog);
 
-    B43:
+    B106:
+        UnresolvedCall();
+        StreamingLive.Utility.StreamingLiveUtility.HasLiveTicket(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B12;
+
+    B107:
+        if (w8 != 0) goto B108;
+        UnresolvedCall();
+
+    B108:
+        TailCall(Sekai.StreamingLive.Utility.StreamingLiveUtility.ShowRecommendTicketDialog);
+
+    B109:
         UnresolvedCall();
     }
 
@@ -592,8 +639,8 @@ class LobbyController
         if (ArmCondition.LO) goto B30;
         // cmp x10, x9
         if (ArmCondition.NE) goto B30;
-        if (x0 == 0) goto B30;
-        StreamingLive.NoticeGroup.StartSync(/* … */);
+        if (x19 == 0) goto B30;
+        _ = UnityEngine.Time.realtimeSinceStartup;
         if (w8 != 0) goto B12;
         UnresolvedCall();
 
@@ -652,14 +699,14 @@ class LobbyController
 
     private UniTask OnGotoLiveFinished(bool isSuccess)
     {
-        // Async MoveNext: 1512 bytes, 94 blocks, 39 conditional branches.
+        // Async MoveNext: 1508 bytes, 94 blocks, 39 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.APIManager.WaitAllAPIFinished x1
         // Async call: Sekai.StreamingLive.NoticeGroup.Exit x1
         // Async call: Sekai.SuperVirtualLive.LobbyControllerBase.RequestScene x1
         // Async call: Sekai.VirtualLiveBootData.SetUpColorfulPassItemMaster x1
         // Async call: System.Action..ctor x1
-        // Generated implementations: 3, 1532 bytes total.
+        // Generated implementations: 3, 1528 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -936,7 +983,7 @@ class LobbyController
 
     public override UniTask StartLobby()
     {
-        // Async MoveNext: 4868 bytes, 320 blocks, 119 conditional branches.
+        // Async MoveNext: 4992 bytes, 320 blocks, 119 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.ScreenManager.FadeIn x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
@@ -948,9 +995,7 @@ class LobbyController
         // Async call: Sekai.StreamingLive.LobbyCutscenePlayer.Setup x1
         // Async call: Sekai.StreamingLive.LobbyMultiplayController.CreateInstance x1
         // Async call: Sekai.StreamingLive.LobbyMultiplayController.get_InNoiceGroup x1
-        // Async call: Sekai.StreamingLive.NoticeGroup.ClearMessageListener x1
         // Async call: Sekai.StreamingLive.NoticeGroup.RequestSync x1
-        // Async call: Sekai.StreamingLive.NoticeGroup.StartSync x1
         // Async call: Sekai.StreamingLive.Utility.StreamingLiveUtility.ShowKickoutMessage x1
         // Async call: Sekai.SuperVirtualLive.LobbyControllerBase.Initialize x1
         // Async call: Sekai.SuperVirtualLive.LobbyControllerBase.PreSetupMultiplayController x1
@@ -967,9 +1012,10 @@ class LobbyController
         // Async call: UnityEngine.GameObject.get_transform x3
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Object.op_Inequality x3
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
         // Async call: UnityEngine.Transform.set_localPosition x1
         // Async call: UnityEngine.Transform.set_parent x1
-        // Generated implementations: 2, 4880 bytes total.
+        // Generated implementations: 2, 5004 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

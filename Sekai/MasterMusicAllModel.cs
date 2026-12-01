@@ -251,7 +251,7 @@ class MasterMusicAllModel
 
     public MasterMusicVocalModel GetMusicVocalModel(int vocalId)
     {
-        // Generated implementations: 1, 48 bytes total.
+        // Generated implementations: 1, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -599,7 +599,7 @@ class MasterMusicAllModel
 
     public IReadOnlyList<MasterMusicVocalModel> get_MusicVocals()
     {
-        // Generated implementations: 1, 100 bytes total.
+        // Generated implementations: 1, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();

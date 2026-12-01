@@ -87,17 +87,17 @@ class ApprovalPendingFriendList.ViewData
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B30;
         UnresolvedCall();
-        goto B48;
+        CallConstructor<PlayerFrameModel>(/* … */);
+        goto B52;
 
     B30:
         if (x8 == 0) goto B25;
         if (x8 == 0) goto B25;
         if (w9 == 0) goto B36;
-        if (x8 == 0) goto B25;
         UnresolvedCall();
-
-    B48:
         CallConstructor<PlayerFrameModel>(/* … */);
+
+    B52:
 
     B49:
         TailCall(Unresolved);

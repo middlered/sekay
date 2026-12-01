@@ -54,14 +54,18 @@ class MusicVideoController
     protected override IEnumerator MusicReady()
     {
         // Generated implementations: 6, 648 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Core.Live.MusicVideoController.<MusicReady>d__5>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     protected override void OnAwake()

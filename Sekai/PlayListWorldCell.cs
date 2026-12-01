@@ -585,7 +585,7 @@ class PlayListWorldCell
         if (ArmCondition.GE) goto B11;
         if (x9 == 0) goto B64;
         if (x0 == 0) goto B64;
-        _ = MasterAreaModel.Name;
+        _ = MasterAreaModel.DisplayName;
         if (x20 == 0) goto B64;
         CallIndirect(x9);
         if (x8 != 0) goto B5;

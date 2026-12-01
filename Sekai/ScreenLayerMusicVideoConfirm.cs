@@ -262,6 +262,25 @@ class ScreenLayerMusicVideoConfirm
         UnresolvedCall();
     }
 
+    private bool IsWatchableMvVocal(MasterMusicVocalModel vocal)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B7;
+        if (x19 == 0) goto B7;
+        _ = MasterMusicVocalModel.Id;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        TailCall(Sekai.MusicUtility.HasAnyWatchableMv);
+
+    B7:
+        UnresolvedCall();
+    }
+
     private void OnApplyOption()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -329,7 +348,9 @@ class ScreenLayerMusicVideoConfirm
         MusicSettingDataList.GetOrCreateSettingData(/* … */);
         if (x0 == 0) goto B9;
         MusicSettingDataList.SaveToStorage(/* … */);
-        TailJumpIndirect(x2);
+        CallIndirect(x9);
+        if (x0 == 0) goto B9;
+        TailCall(Sekai.MusicVideoConfirmContent.RefreshLiveMode);
 
     B9:
         UnresolvedCall();
@@ -338,6 +359,8 @@ class ScreenLayerMusicVideoConfirm
     private void OnClickChangeVocal()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -357,7 +380,9 @@ class ScreenLayerMusicVideoConfirm
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         _ = MasterMusicVocalModel.Id;
-        if (x19 == 0) goto B9;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B9;
         TailCall(Sekai.ChangeVocalSubWindowDialog.Setup);
 
     B9:
@@ -539,7 +564,7 @@ class ScreenLayerMusicVideoConfirm
         CallConstructor<System.Object>(/* … */);
         if (w8 == 0) goto B9;
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B10;
+        if (w0 != 0) goto B11;
 
     B4:
         if (w8 == 0) goto B13;
@@ -561,10 +586,9 @@ class ScreenLayerMusicVideoConfirm
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B4;
 
-    B10:
-        if (x8 == 0) goto B29;
+    B11:
         if (x0 == 0) goto B29;
-        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
+        ScreenLayerMusicVideoCellPhone.StopAllEffect(/* … */);
         if (w8 != 0) goto B5;
 
     B13:
@@ -732,17 +756,14 @@ class ScreenLayerMusicVideoConfirm
         ScreenLayerMusicVideoCellPhone.SetupFinalConfirm(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B67;
-        if (x0 == 0) goto B67;
-        UnresolvedCall();
+        if (x21 == 0) goto B67;
+        ScreenLayerMusicVideoCellPhone.set_OnClickChangeVocal(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B67;
+        if (x21 == 0) goto B67;
+        ScreenLayerMusicVideoCellPhone.set_OnClickStart(/* … */);
         if (x0 == 0) goto B67;
-        UnresolvedCall();
-        if (x8 == 0) goto B67;
-        if (x0 == 0) goto B67;
-        SoloLiveTransitionEffectContent.PlayButtonEffect(/* … */);
+        ScreenLayerMusicVideoCellPhone.PlayButtonEffect(/* … */);
         if (x8 == 0) goto B67;
         if (x0 == 0) goto B67;
         _ = MasterMusicVocalModel.AssetBundleName;
@@ -1162,7 +1183,7 @@ class ScreenLayerMusicVideoConfirm
 
     private void StartLive()
     {
-        // Async MoveNext: 1628 bytes, 99 blocks, 35 conditional branches.
+        // Async MoveNext: 1500 bytes, 97 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.DeckView.DeckData.GetConvertedDeckId x1
         // Async call: Sekai.MusicVideoConfirmContent.StartLive x1
@@ -1170,10 +1191,11 @@ class ScreenLayerMusicVideoConfirm
         // Async call: Sekai.ScreenLayerDeckEditBase.get_CurrentDeckData x1
         // Async call: Sekai.ScreenLayerDeckEditBase.get_DeckListView x1
         // Async call: Sekai.ScreenLayerMusicVideoCellPhone.PlayTapEffect x1
+        // Async call: Sekai.ScreenLayerMusicVideoCellPhone.PlayTransitionEffect x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 1640 bytes total.
+        // Generated implementations: 2, 1512 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1187,7 +1209,7 @@ class ScreenLayerMusicVideoConfirm
 
     private void StartLiveForMVOnlyDeck()
     {
-        // Async MoveNext: 1284 bytes, 85 blocks, 31 conditional branches.
+        // Async MoveNext: 1156 bytes, 83 blocks, 30 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.DeckListEditController.get_CurrentDeckData x1
         // Async call: Sekai.DeckView.DeckData.ConvertMVOnlyDeckCharacterLocalData x1
@@ -1195,10 +1217,11 @@ class ScreenLayerMusicVideoConfirm
         // Async call: Sekai.MVOnlyDeckCacheData.SaveToStorage x1
         // Async call: Sekai.MusicVideoConfirmContent.StartLiveForMVOnlyDeck x1
         // Async call: Sekai.ScreenLayerMusicVideoCellPhone.PlayTapEffect x1
+        // Async call: Sekai.ScreenLayerMusicVideoCellPhone.PlayTransitionEffect x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 1296 bytes total.
+        // Generated implementations: 2, 1168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

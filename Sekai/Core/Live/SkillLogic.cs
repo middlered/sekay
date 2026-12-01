@@ -5,25 +5,36 @@ class SkillLogic
 {
     public SkillLogic()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         TailCall(System.Object..ctor);
     }
 
-    protected virtual void ActivateSkill(BaseSkillEffect skillEffect, float time)
+    protected virtual void ActivateSkill(BaseSkillEffect skillEffect, float time, int skillGroupId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         if (x20 == 0) goto B10;
         CallIndirect(x9);
         CallIndirect(x9);
-        if (w0 == 0) goto B5;
+        if (w0 == 0) goto B13;
         CallIndirect(x9);
         if (w0 == 0) goto B7;
 
-    B5:
+    B13:
         UnresolvedCall();
         if (x0 == 0) goto B10;
         UnresolvedCall();
@@ -56,12 +67,12 @@ class SkillLogic
         if (x0 == 0) goto B28;
         if (w8 == 0) goto B29;
         System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>.Dequeue(/* … */);
-        if (x22 == 0) goto B29;
+        if (x21 == 0) goto B29;
         if (x8 == 0) goto B28;
         if (w8 == 0) goto B30;
 
-    B7:
-        if (x19 != 0) goto B24;
+    B36:
+        if (x20 != 0) goto B24;
         goto B28;
 
     B30:
@@ -75,12 +86,12 @@ class SkillLogic
     B16:
         if (x9 == 0) goto B28;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B36;
 
     B19:
         if (x10 == 0) goto B28;
         if (ArmCondition.NE) goto B19;
-        goto B23;
+        goto B37;
 
     B33:
         UnresolvedCall();
@@ -99,21 +110,25 @@ class SkillLogic
 
     B22:
 
-    B23:
-        if (x19 == 0) goto B28;
+    B37:
+        if (x20 == 0) goto B28;
 
     B24:
         Core.Live.LiveViewExt.UpdateSkill(/* … */);
         if (x8 == 0) goto B28;
 
-    B26:
-        // cmp x21, x9
-        if (ArmCondition.GE) goto B29;
-        CallIndirect(x9);
-        if (x8 != 0) goto B26;
+    B39:
+        // cmp w24, w9
+        if (ArmCondition.GE) goto B42;
+        if (x22 == 0) goto B28;
+        CallIndirect(x10);
+        // cmp w23, w9
+        if (x8 != 0) goto B39;
 
     B28:
         UnresolvedCall();
+
+    B42:
 
     B29:
         return;
@@ -140,6 +155,34 @@ class SkillLogic
         UnresolvedCall();
 
     B8:
+        return Result();
+    }
+
+    private bool ContainsScoreUpSkill()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B8;
+
+    B4:
+        // cmp w20, w24
+        if (ArmCondition.GE) goto B9;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B8;
+        CallIndirect(x9);
+        // cmp w0, #8
+        // ccmp w8, #0, #4, ls
+        if (ArmCondition.NE) goto B9;
+        if (x0 != 0) goto B4;
+
+    B8:
+        UnresolvedCall();
+
+    B9:
+        // cmp w20, w24
         return Result();
     }
 
@@ -195,84 +238,56 @@ class SkillLogic
         return;
     }
 
-    private bool IsScoreUpSkill()
-    {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B2:
-        if (x0 == 0) goto B27;
-        goto B5;
-
-    B4:
-        if (x0 == 0) goto B27;
-
-    B5:
-        // cmp w20, w22
-        if (ArmCondition.GE) goto B26;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B27;
-        CallIndirect(x9);
-        // cmp w0, #1
-        if (ArmCondition.EQ) goto B4;
-        if (x0 == 0) goto B27;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B27;
-        CallIndirect(x9);
-        // cmp w0, #3
-        if (ArmCondition.EQ) goto B4;
-        if (x0 == 0) goto B27;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B27;
-        CallIndirect(x9);
-        // cmp w0, #4
-        if (ArmCondition.EQ) goto B4;
-        if (x0 == 0) goto B27;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B27;
-        CallIndirect(x9);
-        // cmp w0, #5
-        if (ArmCondition.EQ) goto B4;
-        if (x0 == 0) goto B27;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B27;
-        CallIndirect(x9);
-        // cmp w0, #6
-        if (ArmCondition.EQ) goto B4;
-        if (x0 == 0) goto B27;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B27;
-        CallIndirect(x9);
-        // cmp w0, #7
-        if (ArmCondition.EQ) goto B4;
-        if (x0 == 0) goto B27;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B27;
-        CallIndirect(x9);
-        // cmp w0, #8
-        if (ArmCondition.EQ) goto B4;
-
-    B26:
-        // cmp w20, w22
-        return Result();
-
-    B27:
-        UnresolvedCall();
-    }
-
     public virtual float ScoreFactor(INote note, LiveScore score)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B14:
+        Core.Live.SkillLogic.ContainsScoreUpSkill(/* … */);
+        if (w0 == 0) goto B26;
+        if (x8 == 0) goto B26;
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        if (x0 == 0) goto B7;
+
+    B18:
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B28;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w0, #0
+        if (x23 == 0) goto B7;
+        CallIndirect(x9);
+        if (x24 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        if (x0 != 0) goto B18;
+        goto B7;
+
+    B26:
         if (x0 == 0) goto B7;
 
     B4:
         // cmp w22, w8
-        if (ArmCondition.GE) goto B8;
+        if (ArmCondition.GE) goto B49;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B7;
         CallIndirect(x9);
@@ -281,21 +296,92 @@ class SkillLogic
     B7:
         UnresolvedCall();
 
-    B8:
-        Core.Live.SkillLogic.IsScoreUpSkill(/* … */);
-        if (w0 == 0) goto B11;
-        if (x8 == 0) goto B11;
-        // fcmp s8, s0
-        // fcmp s8, s1
+    B28:
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
 
-    B11:
+    B30:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B48;
+        if ((w9 & (1UL << 0)) != 0) goto B34;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B35;
+        goto B36;
+
+    B34:
+        if ((w9 & (1UL << 0)) != 0) goto B36;
+
+    B35:
+        UnresolvedCall();
+
+    B36:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) != 0) goto B39;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B40;
+        goto B41;
+
+    B39:
+        if ((w9 & (1UL << 0)) != 0) goto B41;
+
+    B40:
+        UnresolvedCall();
+
+    B41:
+        UnresolvedCall();
+        UnresolvedCall();
+        // fcmp s0, s9
+        if ((w9 & (1UL << 0)) != 0) goto B44;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B45;
+        goto B46;
+
+    B44:
+        if ((w9 & (1UL << 0)) != 0) goto B46;
+
+    B45:
+        UnresolvedCall();
+
+    B46:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B50;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
+        goto B30;
+
+    B48:
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+
+    B49:
         return Result();
+
+    B50:
+        UnresolvedCall();
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+
+    B55:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B58;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x19 == 0) goto B49;
+        UnresolvedCall();
+
+    B58:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     public virtual void Setup(LiveBootDataBase bootData, LiveViewBase[] liveViews, EventBase[] eventArray)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -307,9 +393,10 @@ class SkillLogic
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B24:
         UnresolvedCall();
-        if (x20 == 0) goto B21;
+        UnresolvedCall();
+        if (x19 == 0) goto B21;
         if (x8 == 0) goto B5;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>>(/* … */);
@@ -322,46 +409,69 @@ class SkillLogic
     B6:
         UnresolvedCall();
         if (x8 == 0) goto B21;
-        if (w22 == 0) goto B17;
-        if (w8 == 0) goto B11;
-        // cmp w22, w8
+        if (w23 == 0) goto B29;
+        if (w8 == 0) goto B27;
+        // cmp w23, w8
         if (ArmCondition.LT) goto B12;
-        goto B17;
+        goto B29;
 
-    B11:
+    B27:
         UnresolvedCall();
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B17;
+        // cmp w23, w8
+        if (ArmCondition.GE) goto B29;
 
     B12:
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B21;
-        if (w9 != 0) goto B15;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
         if (x8 == 0) goto B21;
 
-    B15:
+    B28:
         UnresolvedCall();
-        if (x22 == 0) goto B21;
+        if (x23 == 0) goto B21;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.InsertRange(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B17:
+    B29:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (w8 == 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        if (w19 == 0) goto B33;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B21;
         MasterDataManager.GetMasterEventSkillScoreUpLimit(/* … */);
         TailCall(Unresolved);
 
-    B20:
+    B33:
         return;
 
     B21:
+        UnresolvedCall();
+    }
+
+    protected void SetupEventSkillScoreUpLimit(int playEventId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w20 == 0) goto B5;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B6;
+        MasterDataManager.GetMasterEventSkillScoreUpLimit(/* … */);
+        TailCall(Unresolved);
+
+    B5:
+        return;
+
+    B6:
         UnresolvedCall();
     }
 
@@ -383,8 +493,8 @@ class SkillLogic
         // cmp w21, w8
         if (ArmCondition.GE) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        // fcmp s1, s0
-        if (ArmCondition.LT) goto B4;
+        // fcmp s0, s1
+        if (ArmCondition.HI) goto B4;
         if (x0 == 0) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.RemoveAt(/* … */);
         goto B4;

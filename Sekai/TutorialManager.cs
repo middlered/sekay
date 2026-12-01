@@ -25,16 +25,16 @@ class TutorialManager
     public void ChangeStatus(TutorialManager.Status status, bool executeAPI = true, Action onSuccess)
     {
         // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<TutorialManager.<>c__DisplayClass60_0>(/* … */);
         if (x23 == 0) goto B13;
         UnresolvedCall();
         if (w21 == 0) goto B14;
@@ -67,7 +67,7 @@ class TutorialManager
 
     public UniTask CreateBootScreen()
     {
-        // Async MoveNext: 3368 bytes, 205 blocks, 78 conditional branches.
+        // Async MoveNext: 3404 bytes, 205 blocks, 78 conditional branches.
         // Async call: AdjustManager.TrackEvent x2
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x7
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -85,7 +85,7 @@ class TutorialManager
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 7, 4008 bytes total.
+        // Generated implementations: 7, 4060 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -256,16 +256,16 @@ class TutorialManager
     public void ExecuteTurorialAPI(TutorialManager.Status status, Action<bool> onFinish)
     {
         // Generated implementations: 1, 296 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<TutorialManager.<>c__DisplayClass52_0>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B11;
@@ -351,9 +351,7 @@ class TutorialManager
         if (x0 == 0) goto B15;
         _ = UnityEngine.Transform.parent;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<TutorialManager.HighlightContent>(/* … */);
         if (x21 == 0) goto B15;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         _ = UnityEngine.GameObject.transform;
@@ -1018,7 +1016,7 @@ class TutorialManager
     public static void SkipTutorial(TutorialManager.Status targetStatus, int seq)
     {
         // Generated implementations: 1, 176 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1026,9 +1024,9 @@ class TutorialManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B29:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<TutorialManager.<>c__DisplayClass49_0>(/* … */);
         if (x19 == 0) goto B18;
         // cmp w8, #1
         if (ArmCondition.NE) goto B27;

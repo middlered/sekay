@@ -96,7 +96,7 @@ class LobbyMonitor
 
     public void Setup(LobbyMonitorData monitorData, LobbyCamera camera)
     {
-        // Async MoveNext: 5904 bytes, 371 blocks, 127 conditional branches.
+        // Async MoveNext: 5716 bytes, 350 blocks, 116 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x12
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
@@ -137,11 +137,11 @@ class LobbyMonitor
         // Async call: UnityEngine.Resources.Load<object> x1
         // Async call: UnityEngine.Shader.Find x1
         // Async call: UnityEngine.Transform.get_position x1
-        // Generated implementations: 3, 5944 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 3, 5756 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         System.Runtime.CompilerServices.AsyncVoidMethodBuilder.Create(/* … */);
         UnresolvedCall();
         UnresolvedCall();

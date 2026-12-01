@@ -60,12 +60,11 @@ class ScreenLayerEventRanking
 
     private UniTask GetRewardCondition()
     {
-        // Async MoveNext: 1020 bytes, 64 blocks, 26 conditional branches.
+        // Async MoveNext: 1024 bytes, 66 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Sekai.EventRanking.Data.EventRankingRewardData.GetRewardConditionAsync x1
-        // Async call: Sekai.WorldBloomChapterUtility.IsFinalChapterEvent x1
         // Async call: UnityEngine.Component.get_gameObject x1
-        // Generated implementations: 2, 1032 bytes total.
+        // Generated implementations: 2, 1036 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -106,18 +105,17 @@ class ScreenLayerEventRanking
 
     protected override void OnInitComponent()
     {
-        // Async MoveNext: 1928 bytes, 112 blocks, 42 conditional branches.
+        // Async MoveNext: 2036 bytes, 114 blocks, 43 conditional branches.
         // Async call: Sekai.EventRanking.Data.EventRankingRewardData..ctor x1
         // Async call: Sekai.EventRanking.EventRankingContent.Initialize x1
         // Async call: Sekai.EventRanking.EventRankingContent.Refresh x1
         // Async call: Sekai.EventUtility.GetMasterEventStandbyScreenDisplayInSession x1
         // Async call: Sekai.EventUtility.GetUserEventPoint x1
-        // Async call: Sekai.ScreenLayerEventRanking.GetRewardCondition x1
         // Async call: Sekai.Service.EventRankingDataService..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1940 bytes total.
+        // Generated implementations: 2, 2048 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

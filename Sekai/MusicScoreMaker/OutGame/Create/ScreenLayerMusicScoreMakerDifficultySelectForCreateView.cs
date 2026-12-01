@@ -224,6 +224,8 @@ class ScreenLayerMusicScoreMakerDifficultySelectForCreateView
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
+        if (x24 == 0) goto B28;
+        _ = MasterMusicDifficultyModel.PlayLevel;
         MusicScoreMaker.OutGame.Create.DifficultySelectButton.Setup(/* … */);
         if (x8 != 0) goto B6;
 

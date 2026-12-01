@@ -47,7 +47,7 @@ class LiveTutorialDialog
 
     private UniTask Load()
     {
-        // Async MoveNext: 1900 bytes, 124 blocks, 45 conditional branches.
+        // Async MoveNext: 1688 bytes, 102 blocks, 34 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Sekai.AssetBundleNames.GetTutorialMovieName x1
         // Async call: Sekai.Common2ButtonDialog.Open x1
@@ -58,7 +58,7 @@ class LiveTutorialDialog
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: UnityEngine.Component.get_transform x2
         // Async call: UnityEngine.Transform.set_localScale x1
-        // Generated implementations: 2, 1912 bytes total.
+        // Generated implementations: 2, 1700 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

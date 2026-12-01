@@ -8,6 +8,19 @@ class ScreenLayerMultiLiveCountDown
         TailCall(Sekai.ScreenLayer..ctor);
     }
 
+    private IEnumerator ExecuteFallbackCountDown(float limitSec)
+    {
+        // Generated implementations: 6, 392 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        return Result();
+    }
+
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
@@ -15,6 +28,11 @@ class ScreenLayerMultiLiveCountDown
 
     protected override void OnExitScene()
     {
+        if (x1 == 0) goto B3;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+        TailCall(Unresolved);
+
+    B3:
         return;
     }
 
@@ -60,6 +78,11 @@ class ScreenLayerMultiLiveCountDown
 
     protected override void OnExited()
     {
+        if (x1 == 0) goto B3;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+        TailCall(Unresolved);
+
+    B3:
         return;
     }
 
@@ -234,6 +257,16 @@ class ScreenLayerMultiLiveCountDown
         CP.MathUtility.ClampMin(/* … */);
         DG.Tweening.ShortcutExtensions46.DOFillAmount(/* … */);
         TailCall(DG.Tweening.TweenSettingsExtensions.SetEase<object>);
+    }
+
+    private void StopFallbackCountDown()
+    {
+        if (x1 == 0) goto B2;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+        TailCall(Unresolved);
+
+    B2:
+        return;
     }
 
     public bool get_FinishedCountDown()

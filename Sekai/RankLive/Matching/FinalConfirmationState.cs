@@ -285,7 +285,14 @@ class FinalConfirmationState
         if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         ScreenLayerRankLiveCellPhone.UpdateMusicJacket(/* … */);
-        TailCall(Sekai.RankLive.Matching.FinalConfirmationState.OnChangeBackGround);
+        RankLive.Matching.FinalConfirmationState.OnChangeBackGround(/* … */);
+        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (x9 == 0) goto B12;
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.LiveModeButton.SetupLiveMode);
 
     B12:
         UnresolvedCall();
@@ -307,7 +314,11 @@ class FinalConfirmationState
         if (x8 == 0) goto B15;
         System.Int64.ToString(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.UpdatePlayerStatusRequest>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x19 == 0) goto B15;
         if (x9 == 0) goto B12;
 
@@ -318,12 +329,13 @@ class FinalConfirmationState
 
     B12:
         UnresolvedCall();
-        goto B25;
+        goto B31;
 
     B13:
 
-    B25:
-        TailJumpIndirect(x4);
+    B31:
+        CallIndirect(x8);
+        return;
 
     B15:
         UnresolvedCall();
@@ -360,7 +372,7 @@ class FinalConfirmationState
 
     public void OnDisconnected(MatchMakeDefine.DisconnectReason reason)
     {
-        // Generated implementations: 4, 860 bytes total.
+        // Generated implementations: 4, 808 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -466,7 +478,7 @@ class FinalConfirmationState
 
     public void OnDissolution()
     {
-        // Generated implementations: 1, 300 bytes total.
+        // Generated implementations: 1, 240 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
 
@@ -628,7 +640,11 @@ class FinalConfirmationState
         if (x8 == 0) goto B26;
         System.Int64.ToString(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.UpdatePlayerStatusRequest>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B48;
+        UnresolvedCall();
+
+    B48:
+        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x20 == 0) goto B26;
         if (x9 == 0) goto B18;
 
@@ -645,19 +661,17 @@ class FinalConfirmationState
 
     B20:
         CallIndirect(x8);
-        if (x0 == 0) goto B42;
+        if (x0 == 0) goto B51;
         _ = System.Threading.CancellationTokenSource.IsCancellationRequested;
-        if ((w0 & (1UL << 0)) == 0) goto B23;
-
-    B42:
-        return;
-
-    B23:
+        if ((w0 & (1UL << 0)) != 0) goto B51;
         if (x0 == 0) goto B26;
         System.Threading.CancellationTokenSource.Cancel(/* … */);
         if (x0 == 0) goto B26;
         System.Threading.CancellationTokenSource.Dispose(/* … */);
-        TailCall(Unresolved);
+        UnresolvedCall();
+
+    B51:
+        return;
 
     B26:
         UnresolvedCall();
@@ -1141,7 +1155,8 @@ class FinalConfirmationState
         if (x8 == 0) goto B50;
         if (x0 == 0) goto B50;
         // cmp w8, #3
-        TailCall(Sekai.RankLive.Matching.FinalConfirmationView.UpdatePlayerStatus);
+        RankLive.Matching.FinalConfirmationView.UpdatePlayerStatus(/* … */);
+        return;
 
     B50:
         UnresolvedCall();

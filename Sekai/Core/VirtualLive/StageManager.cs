@@ -2475,12 +2475,12 @@ class StageManager
         UnresolvedCall();
         CallConstructor<Core.CharacterAdjuster.CharacterAdjustData>(/* … */);
         if (x24 == 0) goto B217;
-        if (x26 == 0) goto B282;
+        if (x26 == 0) goto B307;
         UnresolvedCall();
         if (x0 == 0) goto B222;
 
-    B282:
-        // cmp w23, w8
+    B307:
+        // cmp w19, w8
         if (ArmCondition.HS) goto B221;
         UnresolvedCall();
         if (x26 != 0) goto B21;
@@ -2512,15 +2512,8 @@ class StageManager
     B247:
         if (x26 != 0) goto B225;
         // cmp w19, #5
-        if (ArmCondition.EQ) goto B283;
+        if (ArmCondition.EQ) goto B59;
         if (w19 != 0) goto B216;
-
-    B283:
-        if (x22 == 0) goto B59;
-        if ((w8 & (1UL << 0)) == 0) goto B59;
-        UnresolvedCall();
-        if (w8 != 0) goto B71;
-        goto B85;
 
     B59:
         if (x0 == 0) goto B172;
@@ -2549,9 +2542,7 @@ class StageManager
         if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
         Core.CharacterAdjuster.AdjustGameObjects(/* … */);
-        if (w8 == 0) goto B85;
-
-    B71:
+        if ((w8 & (1UL << 0)) == 0) goto B85;
         if (x0 == 0) goto B172;
         CallIndirect(x9);
         if (x21 == 0) goto B172;
@@ -2618,25 +2609,12 @@ class StageManager
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B172;
         CP.PlayableAnimator.Initialize(/* … */);
-        if (w8 == 0) goto B292;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B293;
-        goto B295;
-
-    B292:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B295;
-
-    B293:
         if (x0 == 0) goto B172;
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B172;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B172;
         CP.PlayableAnimator.FinalizeSetup(/* … */);
-
-    B295:
         if (x21 == 0) goto B172;
         if ((w8 & (1UL << 0)) != 0) goto B261;
         UnresolvedCall();
@@ -2676,7 +2654,7 @@ class StageManager
         UnresolvedCall();
         if (x8 == 0) goto B172;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B302;
+        if (ArmCondition.LT) goto B318;
         if (x0 == 0) goto B172;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B172;
@@ -2706,7 +2684,7 @@ class StageManager
         CP.PlayableAnimator.FinalizeSetup(/* … */);
         if (x8 == 0) goto B172;
         // cmp w9, #2
-        if (ArmCondition.LT) goto B302;
+        if (ArmCondition.LT) goto B318;
         if (x0 == 0) goto B172;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B172;
@@ -2739,20 +2717,20 @@ class StageManager
         CP.PlayableAnimator.FinalizeSetup(/* … */);
         if (x8 == 0) goto B172;
 
-    B298:
-        // cmp w22, w9
-        if (ArmCondition.GE) goto B302;
+    B314:
+        // cmp w26, w9
+        if (ArmCondition.GE) goto B318;
         if (x0 == 0) goto B172;
         _ = UnityEngine.GameObject.transform;
         if (x0 == 0) goto B172;
         UnityEngine.Transform.SetParent(/* … */);
         if (x8 == 0) goto B172;
-        // cmp w22, w9
+        // cmp w26, w9
         if (ArmCondition.HS) goto B224;
         if (x0 == 0) goto B172;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B172;
-        // cmp w22, w9
+        // cmp w26, w9
         if (ArmCondition.HS) goto B224;
         Core.CharacterAdjuster.AdjustGameObjects(/* … */);
         if (x0 == 0) goto B172;
@@ -2764,7 +2742,7 @@ class StageManager
         if (x0 == 0) goto B172;
         CP.PlayableAnimator.Initialize(/* … */);
         if (x8 == 0) goto B172;
-        // cmp w22, w9
+        // cmp w26, w9
         if (ArmCondition.HS) goto B224;
         if (x0 == 0) goto B172;
         UnityEngine.GameObject.GetComponentInChildren<__Il2CppFullySharedGenericType>(/* … */);
@@ -2772,12 +2750,12 @@ class StageManager
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B172;
         CP.PlayableAnimator.FinalizeSetup(/* … */);
-        if (x8 != 0) goto B298;
+        if (x8 != 0) goto B314;
 
     B172:
         UnresolvedCall();
 
-    B302:
+    B318:
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         Core.VirtualLive.StageManager.SetupMCStage(/* … */);
         if (w8 != 0) goto B174;
@@ -2805,19 +2783,19 @@ class StageManager
 
     B270:
         UnresolvedCall();
-        goto B303;
+        goto B319;
 
     B271:
 
-    B303:
+    B319:
         CallIndirect(x9);
         UnresolvedCall();
-        if (w9 == 0) goto B305;
+        if (w8 == 0) goto B321;
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B191;
         goto B202;
 
-    B305:
+    B321:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B202;

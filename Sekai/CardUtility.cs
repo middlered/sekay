@@ -3111,6 +3111,20 @@ class CardUtility
         UnresolvedCall();
     }
 
+    private static int GetEffectValueWithMaxEnhance(MasterSkillEffectDetail detail, MasterSkillEffect effect)
+    {
+        if (x0 == 0) goto B5;
+        if (x1 == 0) goto B5;
+        if (x0 == 0) goto B4;
+        Core.Live.SkillEnhance.GetMaxEnhanceValue(/* … */);
+
+    B4:
+        return Result();
+
+    B5:
+        UnresolvedCall();
+    }
+
     public static int GetEpisodeReadBonus(MasterCardEpisode userCardEpisode)
     {
         if (x0 == 0) goto B5;
@@ -4619,6 +4633,312 @@ class CardUtility
         UnresolvedCall();
     }
 
+    public static int GetScoreUpEffectValue(MasterSkill skill, int skillLv, int characterId)
+    {
+        // Generated implementations: 5, 396 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x22 == 0) goto B86;
+        if (x19 == 0) goto B38;
+        if (x8 == 0) goto B38;
+        if (x8 == 0) goto B38;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x25 == 0) goto B86;
+        if (x21 == 0) goto B17;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B26;
+        goto B11;
+
+    B10:
+        // cmp w27, w8
+        if (ArmCondition.GE) goto B26;
+
+    B11:
+        if (x21 == 0) goto B86;
+        if (x23 == 0) goto B10;
+        if (x24 != 0) goto B15;
+        UnresolvedCall();
+        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B15:
+        System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
+        if (x2 == 0) goto B10;
+        CallConstructor<System.Collections.Generic.KeyValuePair<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        goto B10;
+
+    B17:
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B86;
+        goto B22;
+
+    B19:
+        System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
+        if (x2 != 0) goto B87;
+
+    B21:
+        // cmp w19, w8
+        if (ArmCondition.GE) goto B26;
+
+    B22:
+        if (x20 == 0) goto B86;
+        if (x23 == 0) goto B21;
+        if (x24 != 0) goto B19;
+        UnresolvedCall();
+        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        goto B19;
+
+    B26:
+        if (x28 == 0) goto B86;
+        if (w8 == 0) goto B38;
+        if (w8 != 0) goto B30;
+        UnresolvedCall();
+
+    B30:
+        if (x24 != 0) goto B34;
+        if (w9 != 0) goto B33;
+        UnresolvedCall();
+
+    B33:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B34:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B40;
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+        CardUtility.GetCurrentSumByMaxOtherMemberReferenceRateSkill(/* … */);
+        goto B39;
+
+    B38:
+
+    B39:
+        return Result();
+
+    B40:
+        if (w8 == 0) goto B46;
+        if (x1 == 0) goto B47;
+
+    B42:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B50;
+
+    B43:
+        if (w8 != 0) goto B45;
+        UnresolvedCall();
+
+    B45:
+        CardUtility.GetCurrentSumByUnitCountSkill(/* … */);
+        goto B39;
+
+    B46:
+        UnresolvedCall();
+        if (x1 != 0) goto B42;
+
+    B47:
+        if (w9 != 0) goto B49;
+        UnresolvedCall();
+
+    B49:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 != 0) goto B43;
+
+    B50:
+        if (w8 == 0) goto B56;
+        if (x24 == 0) goto B57;
+
+    B52:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 == 0) goto B60;
+
+    B53:
+        if (w8 != 0) goto B55;
+        UnresolvedCall();
+
+    B55:
+        CardUtility.GetCurrentSumByCharacterRankSkill(/* … */);
+        goto B39;
+
+    B56:
+        UnresolvedCall();
+        if (x24 != 0) goto B52;
+
+    B57:
+        if (w9 != 0) goto B59;
+        UnresolvedCall();
+
+    B59:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if (w0 != 0) goto B53;
+
+    B60:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B61:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B111;
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if ((w9 & (1UL << 0)) != 0) goto B65;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B66;
+        goto B67;
+
+    B65:
+        if ((w9 & (1UL << 0)) != 0) goto B67;
+
+    B66:
+        UnresolvedCall();
+
+    B67:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 == 0) goto B88;
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
+        System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
+        if (x21 == 0) goto B61;
+        _ = MasterSkillEffect.SkillEffectType;
+        if (w0 == 0) goto B79;
+        // cmp w0, #3
+        if (ArmCondition.EQ) goto B84;
+        // cmp w0, #4
+        if (ArmCondition.EQ) goto B82;
+        _ = MasterSkillEffect.SkillEffectType;
+        if (w8 != 0) goto B74;
+        UnresolvedCall();
+
+    B74:
+        // cmp w21, #9
+        if (ArmCondition.HI) goto B61;
+        // tst w8, w9
+        if (ArmCondition.EQ) goto B61;
+        UnresolvedCall();
+        if (x0 == 0) goto B89;
+
+    B78:
+        goto B61;
+
+    B79:
+        UnresolvedCall();
+        if (w8 != 0) goto B81;
+        UnresolvedCall();
+
+    B81:
+        CardUtility.GetEffectValueWithMaxEnhance(/* … */);
+        goto B78;
+
+    B82:
+        UnresolvedCall();
+        if (x0 == 0) goto B90;
+        // cmp w9, w8
+        goto B61;
+
+    B84:
+        UnresolvedCall();
+        if (x0 == 0) goto B91;
+        // cmp w9, w8
+        goto B61;
+
+    B86:
+        UnresolvedCall();
+
+    B87:
+        CallConstructor<System.Collections.Generic.KeyValuePair<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B88:
+        UnresolvedCall();
+        goto B92;
+
+    B89:
+        UnresolvedCall();
+        goto B92;
+
+    B90:
+        UnresolvedCall();
+        goto B92;
+
+    B91:
+        UnresolvedCall();
+
+    B92:
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+        goto B109;
+
+    B109:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B113;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B111:
+        UnresolvedCall();
+        goto B39;
+
+    B113:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     public static int GetSkillLvFromExp(CardRarityType rarity, int exp)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -5444,8 +5764,7 @@ class CardUtility
         if (ArmCondition.LT) goto B106;
         goto B29;
 
-    B113:
-        Core.Live.SkillEnhance.GetMaxEnhanceValue(/* … */);
+    B124:
 
     B28:
         // cmp w8, w9
@@ -5466,20 +5785,26 @@ class CardUtility
         if ((w9 & (1UL << 0)) != 0) goto B116;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B37;
-        goto B38;
+        goto B126;
 
     B116:
-        if ((w9 & (1UL << 0)) != 0) goto B38;
+        if ((w9 & (1UL << 0)) != 0) goto B126;
 
     B37:
         UnresolvedCall();
 
-    B38:
+    B126:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B109;
-        if (x9 != 0) goto B113;
-        goto B109;
+        if (w8 != 0) goto B128;
+        UnresolvedCall();
+
+    B128:
+        if (x23 == 0) goto B109;
+        if (x22 == 0) goto B109;
+        if (x0 == 0) goto B124;
+        Core.Live.SkillEnhance.GetMaxEnhanceValue(/* … */);
+        goto B124;
 
     B41:
         // cmp w0, w8
@@ -6111,6 +6436,13 @@ class CardUtility
         UnresolvedCall();
     }
 
+    private static bool IsScoreUpEffectType(SkillEffectType type)
+    {
+        // cmp w0, #0
+        // ccmp w8, #7, #0, ne
+        return Result();
+    }
+
     public static bool IsSkillLvMax(CardRarityType rarity, UserCard userCard)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -6197,25 +6529,17 @@ class CardUtility
 
     public static bool IsUnitFilteringTarget(MasterCard masterCard, CardList.FilterUnit filterUnit)
     {
-        if (w1 == 0) goto B7;
+        if (w1 == 0) goto B13;
         CharacterUtility.FilterTypeToUnitType(/* … */);
         if (x19 == 0) goto B9;
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B9;
-        MasterDataManager.GetMasterGameCharacterUnit(/* … */);
-        if (x0 == 0) goto B9;
-        _ = MasterGameCharacterUnit.UnitType;
+        CharacterUtility.GetCharacterUnitType(/* … */);
         // cmp w20, w0
-        if (ArmCondition.NE) goto B8;
+        if (ArmCondition.NE) goto B14;
 
-    B7:
+    B13:
         return Result();
 
-    B8:
+    B14:
         // cmp w20, w8
         return Result();
 

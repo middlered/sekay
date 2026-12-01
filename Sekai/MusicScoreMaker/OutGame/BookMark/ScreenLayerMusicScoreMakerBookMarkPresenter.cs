@@ -10,14 +10,13 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public UniTask ApplyCategoryWithMusicScoreAsync(string musicScoreId, CancellationToken ct)
     {
-        // Async MoveNext: 1872 bytes, 121 blocks, 48 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.get_Category x2
+        // Async MoveNext: 1912 bytes, 124 blocks, 49 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkView.SetupCategoryTab x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.OnEnterAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.SetupForCustomInitialContentAsync x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.ContentNavigationData..ctor x2
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.MusicScoreInfoBootData..ctor x1
-        // Generated implementations: 2, 1884 bytes total.
+        // Async call: System.Object..ctor x2
+        // Generated implementations: 2, 1924 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -64,8 +63,18 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         CallIndirect(x9);
+        if (x19 == 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
         if (x0 == 0) goto B9;
-        TailCall(Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkView.Dispose);
+        MusicScoreMaker.OutGame.Common.ScreenBackground.Dispose(/* … */);
+        if (x0 == 0) goto B19;
+        TailCall(Sekai.UI.GenericTabList<object, object>.Dispose);
+
+    B19:
+        return;
 
     B9:
         UnresolvedCall();
@@ -73,13 +82,13 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     private UniTask ExecuteBackProcessAsync()
     {
-        // Async MoveNext: 1120 bytes, 65 blocks, 29 conditional branches.
+        // Async MoveNext: 1112 bytes, 65 blocks, 29 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.ClearBackUIScreenOverride x1
         // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.OnBackBeforeContentAsync x1
         // Async call: Sekai.ScreenManager.BackUIScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 1132 bytes total.
+        // Generated implementations: 2, 1124 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -119,12 +128,11 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public UniTask<bool> OnBackBeforeContentAsync()
     {
-        // Async MoveNext: 1004 bytes, 62 blocks, 23 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.get_Category x2
+        // Async MoveNext: 1008 bytes, 65 blocks, 25 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.RequestBackAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.get_IsEnableBackContent x1
         // Async call: System.Threading.CancellationToken.get_None x1
-        // Generated implementations: 2, 1096 bytes total.
+        // Generated implementations: 2, 1100 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -180,12 +188,11 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public UniTask PauseAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1216 bytes, 79 blocks, 36 conditional branches.
+        // Async MoveNext: 1224 bytes, 81 blocks, 37 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.ClearBackUIScreenOverride x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.get_Category x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.OnExitAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.ScreenBackground.Dispose x1
-        // Generated implementations: 2, 1228 bytes total.
+        // Generated implementations: 2, 1236 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -216,13 +223,12 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public UniTask ResumeAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1188 bytes, 74 blocks, 30 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.get_Category x1
+        // Async MoveNext: 1196 bytes, 76 blocks, 31 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.OnEnterAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.ScreenBackground.Initialize x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1200 bytes total.
+        // Generated implementations: 2, 1208 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -237,17 +243,18 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public void Setup(ScreenLayerMusicScoreMakerBookMarkView view)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B15:
         UnresolvedCall();
+        if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkView.Setup(/* … */);
-        if (x0 == 0) goto B10;
-        MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkView.ShowHeaderImmediate(/* … */);
+        MusicScoreMaker.OutGame.Common.ScreenBackground.Initialize(/* … */);
+        if (x8 == 0) goto B10;
+        Extensions.CanvasGroupExtensions.ShowImmediate(/* … */);
         if (w8 != 0) goto B7;
         UnresolvedCall();
 
@@ -266,12 +273,11 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public UniTask SetupCategoryAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1584 bytes, 106 blocks, 43 conditional branches.
-        // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.get_Category x2
+        // Async MoveNext: 1600 bytes, 110 blocks, 45 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkView.SetupCategoryTab x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.OnEnterAsync x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.Category.CategoryPresenterBase.SetupAsync x1
-        // Generated implementations: 2, 1596 bytes total.
+        // Generated implementations: 2, 1612 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -302,8 +308,8 @@ class ScreenLayerMusicScoreMakerBookMarkPresenter
 
     public void ShowHeaderImmediate()
     {
-        if (x0 == 0) goto B2;
-        TailCall(Sekai.MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkView.ShowHeaderImmediate);
+        if (x8 == 0) goto B2;
+        TailCall(Sekai.Extensions.CanvasGroupExtensions.ShowImmediate);
 
     B2:
         UnresolvedCall();

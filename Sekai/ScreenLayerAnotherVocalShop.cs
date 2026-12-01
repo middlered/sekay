@@ -46,9 +46,60 @@ class ScreenLayerAnotherVocalShop
         TailCall(Sekai.MusicShopUtility.IsFilteredByMusicTag);
     }
 
+    protected override bool IsFilteredByMusicVideo(AnotherVocalShopCellViewData data, MusicVideoFilterKey musicVideoFilterKey)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        // cmp w2, #2
+        if (ArmCondition.NE) goto B9;
+        if (x19 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        _ = MasterMusicAllModel.Id;
+        if (x0 == 0) goto B10;
+        _ = MasterMusicVocalModel.Id;
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        TailCall(Sekai.MusicUtility.HasWatchable2DMv);
+
+    B9:
+        TailCall(Sekai.ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>.IsFilteredByMusicVideo);
+
+    B10:
+        UnresolvedCall();
+    }
+
     protected override bool IsFilteredByVocalType(AnotherVocalShopCellViewData data, VocalTypeFilteredData vocalTypeFilteredData)
     {
         TailCall(Sekai.MusicShopUtility.IsFilteredByVocalType);
+    }
+
+    protected override bool IsTargetViewData(AnotherVocalShopCellViewData data)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>.IsTargetViewData(/* … */);
+        if (w0 == 0) goto B7;
+        if (w8 == 0) goto B8;
+        if (x20 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        _ = MasterMusicVocalModel.Id;
+        // cmp w0, w8
+
+    B7:
+        return Result();
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
     }
 
     protected override void OnExitScene()

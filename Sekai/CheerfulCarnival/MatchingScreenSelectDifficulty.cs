@@ -335,30 +335,30 @@ class MatchingScreenSelectDifficulty
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         MusicSettingDataList.LoadFromStorage(/* … */);
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B76;
         _ = MasterMusicAllModel.Id;
-        if (x21 == 0) goto B22;
+        if (x22 == 0) goto B77;
         MusicSettingDataList.GetOrCreateSettingData(/* … */);
-        if (x20 == 0) goto B23;
+        if (x21 == 0) goto B78;
         UnresolvedCall();
-        if (x0 == 0) goto B24;
+        if (x0 == 0) goto B21;
         _ = ChangeVocalSubWindowDialog.SelectVocalId;
-        if (x23 == 0) goto B25;
-        if (x0 == 0) goto B26;
+        if (x23 == 0) goto B22;
+        if (x0 == 0) goto B23;
         _ = MasterMusicAllModel.Id;
-        if (x23 == 0) goto B27;
+        if (x23 == 0) goto B24;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
         MusicSettingDataList.SaveToStorage(/* … */);
-        if (x8 == 0) goto B28;
+        if (x8 == 0) goto B25;
         Multiplay.MultiLiveUtility.GetLiveTypeEnum(/* … */);
-        if (x21 == 0) goto B29;
+        if (x22 == 0) goto B26;
         ScreenLayerCheerfulLiveCellPhone.SetupMusicContent(/* … */);
-        if (x0 == 0) goto B30;
+        if (x0 == 0) goto B27;
         _ = MasterMusicAllModel.MusicVocals;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B20;
+        if (x0 == 0) goto B71;
         _ = MasterMusicVocalModel.AssetBundleName;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B15;
@@ -366,17 +366,35 @@ class MatchingScreenSelectDifficulty
 
     B15:
         if (x8 == 0) goto B31;
-        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B70;
         UnresolvedCall();
 
-    B18:
+    B70:
         AssetBundleNames.GetMusicShortName(/* … */);
         AssetBundleNames.GetMusicShortFileName(/* … */);
-        if (x20 == 0) goto B32;
+        if (x22 == 0) goto B32;
         OutGameBGMController.LoadAndPlayAsync(/* … */);
 
-    B20:
+    B71:
+        if (x8 == 0) goto B28;
+        if (x9 == 0) goto B29;
+        if (x0 == 0) goto B30;
+        LiveModeButton.SetupLiveMode(/* … */);
+
+    B75:
         return;
+
+    B76:
+        UnresolvedCall();
+        goto B60;
+
+    B77:
+        UnresolvedCall();
+        goto B60;
+
+    B78:
+        UnresolvedCall();
+        goto B60;
 
     B21:
         UnresolvedCall();
@@ -446,6 +464,9 @@ class MatchingScreenSelectDifficulty
         goto B54;
         goto B54;
         goto B54;
+        goto B54;
+        goto B54;
+        goto B54;
 
     B54:
         // cmp w1, #1
@@ -456,12 +477,12 @@ class MatchingScreenSelectDifficulty
         if (w0 == 0) goto B59;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B58;
+        if (w8 != 0) goto B82;
         UnresolvedCall();
 
-    B58:
+    B82:
         CP.LogUtility.LogException(/* … */);
-        return;
+        goto B75;
 
     B59:
         UnresolvedCall();
@@ -511,7 +532,7 @@ class MatchingScreenSelectDifficulty
 
     private void OnClickLiveSettingsButton()
     {
-        // Generated implementations: 1, 76 bytes total.
+        // Generated implementations: 1, 164 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -993,14 +1014,19 @@ class MatchingScreenSelectDifficulty
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B143;
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B47;
+        if (w0 == 0) goto B145;
         if (x21 == 0) goto B143;
         if (x0 == 0) goto B143;
         OriginalMemberButton.set_IsCheckOn(/* … */);
 
-    B47:
-        if (x8 == 0) goto B143;
-        if (x0 == 0) goto B143;
+    B145:
+        if (x22 == 0) goto B143;
+        if (w8 != 0) goto B148;
+        UnresolvedCall();
+
+    B148:
+        MusicUtility.GetCurrentVocalId(/* … */);
+        if (x20 == 0) goto B143;
         LiveModeButton.SetupLiveMode(/* … */);
         if (x8 == 0) goto B143;
         if (x20 == 0) goto B143;

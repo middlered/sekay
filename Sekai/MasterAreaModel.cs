@@ -12,6 +12,7 @@ class MasterAreaModel
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         CallConstructor<System.Object>(/* … */);
@@ -22,6 +23,10 @@ class MasterAreaModel
         if (x8 == 0) goto B21;
         // cmp w9, #1
         if (ArmCondition.NE) goto B8;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
         AreaUtility.GetGroupAreas(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x20 == 0) goto B8;
@@ -105,6 +110,23 @@ class MasterAreaModel
         UnresolvedCall();
     }
 
+    public string get_DisplayName()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        TailCall(Sekai.AreaUtility.GetAreaName);
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        TailCall(Sekai.AreaUtility.GetAreaName);
+    }
+
     public DisplayTimelineType get_DisplayTimelineType()
     {
         if (x0 == 0) goto B7;
@@ -120,6 +142,24 @@ class MasterAreaModel
         return Result();
 
     B5:
+        UnresolvedCall();
+    }
+
+    public int get_EvolveReleaseConditionId1()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
+    }
+
+    public int get_EvolveReleaseConditionId2()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
         UnresolvedCall();
     }
 
@@ -145,6 +185,23 @@ class MasterAreaModel
 
     B5:
         UnresolvedCall();
+    }
+
+    public bool get_IsAreaEvolved()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (w8 == 0) goto B4;
+
+    B2:
+        TailCall(Sekai.AreaUtility.IsAreaEvolved);
+
+    B3:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        TailCall(Sekai.AreaUtility.IsAreaEvolved);
     }
 
     public bool get_IsBaseArea()
@@ -248,6 +305,15 @@ class MasterAreaModel
         return Result();
 
     B5:
+        UnresolvedCall();
+    }
+
+    public string get_Name2()
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
         UnresolvedCall();
     }
 

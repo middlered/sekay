@@ -231,11 +231,11 @@ class SkillData
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.First<__Il2CppFullySharedGenericType>(/* … */);
         if (x10 == 0) goto B59;
-        if (x8 == 0) goto B59;
-        // cmp w9, w11
+        if (x9 == 0) goto B59;
+        // cmp w8, w11
         if (ArmCondition.HS) goto B50;
         if (x10 == 0) goto B59;
-        // cmp w9, w11
+        // cmp w8, w11
         if (ArmCondition.HS) goto B50;
         SkillData.Create(/* … */);
         if (x23 == 0) goto B59;
@@ -255,10 +255,14 @@ class SkillData
         UnresolvedCall();
     }
 
-    private List<BaseSkillEffect> Create(MasterSkill skill, int cardId, int level, LiveDeckData deck, int characterRank, bool isOthers, bool isAuto, bool isSubCard = false)
+    private List<BaseSkillEffect> Create(MasterSkill skill, int cardId, int level, LiveDeckData deck, int characterRank, bool isOthers, bool isAuto, bool isSubCard = false, int scoreGroupIndex = 0)
     {
         // Generated implementations: 2, 60 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B73;
+        if ((w8 & (1UL << 0)) != 0) goto B103;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -291,35 +295,35 @@ class SkillData
         UnresolvedCall();
         UnresolvedCall();
 
-    B73:
+    B103:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         if (x27 == 0) goto B72;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x22 == 0) goto B72;
+        if (x23 == 0) goto B72;
         SkillData.GetExcludeSpecifiedTypeUnitCount(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        // cmp w23, #0
-        if (x19 == 0) goto B72;
-        if (x21 == 0) goto B72;
+        // cmp w22, #0
+        if (x20 == 0) goto B72;
+        if (x22 == 0) goto B72;
         // cmp w8, #1
         if (ArmCondition.LT) goto B50;
-        goto B11;
+        goto B109;
 
     B8:
-        if (x0 == 0) goto B45;
+        if (x0 == 0) goto B123;
 
     B9:
         Live.CharacterRankScoreUpSkillEffect.AddCondition(/* … */);
 
-    B10:
-        // cmp w23, w8
+    B108:
+        // cmp w24, w8
         if (ArmCondition.GE) goto B55;
 
-    B11:
-        if (x19 == 0) goto B72;
+    B109:
+        if (x20 == 0) goto B72;
         UnresolvedCall();
         CallConstructor<Core.Live.SkillEnhance>(/* … */);
         _ = MasterSkillEffect.SkillEffectType;
@@ -332,15 +336,15 @@ class SkillData
         // cmp w0, #3
         if (ArmCondition.EQ) goto B92;
         // cmp w0, #4
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.NE) goto B108;
         if (x0 != 0) goto B25;
         UnresolvedCall();
         CallConstructor<Live.LifeConditionScoreSkillEffect>(/* … */);
-        if (x24 == 0) goto B72;
+        if (x25 == 0) goto B72;
 
     B25:
         Live.LifeConditionScoreSkillEffect.AddCondition(/* … */);
-        goto B10;
+        goto B108;
 
     B81:
         // cmp w0, #6
@@ -350,62 +354,63 @@ class SkillData
         // cmp w0, #8
         if (ArmCondition.EQ) goto B32;
         // cmp w0, #9
-        if (ArmCondition.NE) goto B10;
+        if (ArmCondition.NE) goto B108;
         SkillData.IsMatchUnitCountSkillCondition(/* … */);
-        if (w0 == 0) goto B10;
+        if (w0 == 0) goto B108;
         UnresolvedCall();
         CallConstructor<Live.ScoreSkillEffect>(/* … */);
         if (x0 == 0) goto B72;
-        goto B31;
+        goto B118;
 
     B86:
-        if (w0 == 0) goto B29;
+        if (w0 == 0) goto B116;
         // cmp w0, #1
-        if (ArmCondition.NE) goto B10;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if (ArmCondition.NE) goto B108;
+        if ((w8 & (1UL << 0)) != 0) goto B108;
         UnresolvedCall();
         CallConstructor<Live.JudgmentSkillEffect>(/* … */);
-        goto B18;
+        if (x21 != 0) goto B115;
+        goto B72;
 
     B88:
         // cmp w0, #5
         if (ArmCondition.EQ) goto B8;
         // cmp w0, #6
-        if (ArmCondition.NE) goto B10;
-        if (w8 == 0) goto B10;
-        goto B29;
+        if (ArmCondition.NE) goto B108;
+        if (w8 == 0) goto B108;
+        goto B116;
 
     B16:
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B108;
         UnresolvedCall();
         CallConstructor<Live.LifeSkillEffect>(/* … */);
+        if (x21 == 0) goto B72;
 
-    B18:
-        if (x0 == 0) goto B72;
+    B115:
         UnresolvedCall();
-        goto B10;
+        goto B108;
 
     B28:
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B108;
 
-    B29:
+    B116:
         UnresolvedCall();
         CallConstructor<Live.ScoreSkillEffect>(/* … */);
-        if (x0 == 0) goto B72;
+        if (x21 == 0) goto B72;
 
-    B31:
+    B118:
         UnresolvedCall();
-        goto B10;
+        goto B108;
 
     B92:
         if (x0 != 0) goto B22;
         UnresolvedCall();
         CallConstructor<Live.KeepScoreSkillEffect>(/* … */);
-        if (x24 == 0) goto B72;
+        if (x25 == 0) goto B72;
 
     B22:
         Live.KeepScoreSkillEffect.AddCondition(/* … */);
-        goto B10;
+        goto B108;
 
     B32:
         if (x26 != 0) goto B34;
@@ -418,14 +423,14 @@ class SkillData
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B72;
         // cmp w8, #2
-        if (ArmCondition.LT) goto B10;
+        if (ArmCondition.LT) goto B108;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (x0 == 0) goto B72;
         CallIndirect(x9);
         UnresolvedCall();
         CallConstructor<System.Random>(/* … */);
-        if (x24 == 0) goto B72;
+        if (x25 == 0) goto B72;
         if (x26 == 0) goto B72;
         CallIndirect(x9);
         CallIndirect(x9);
@@ -433,75 +438,129 @@ class SkillData
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<Live.OtherMemberScoreUpReferenceRateSkillEffect>(/* … */);
-        if (x0 == 0) goto B72;
+        if (x21 == 0) goto B72;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B47;
-        goto B10;
+        goto B108;
 
-    B45:
+    B123:
         UnresolvedCall();
         CallConstructor<Live.CharacterRankScoreUpSkillEffect>(/* … */);
-        if (x24 != 0) goto B9;
+        if (x25 != 0) goto B9;
         goto B72;
 
     B47:
         if (x26 == 0) goto B72;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        if (x24 == 0) goto B72;
+        if (x25 == 0) goto B72;
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
-        goto B10;
+        goto B108;
 
     B50:
 
     B55:
-        if (x1 == 0) goto B98;
-        if (x0 == 0) goto B72;
+        if (x1 == 0) goto B127;
+        if (x21 == 0) goto B72;
         UnresolvedCall();
-        if (x20 != 0) goto B99;
-        goto B100;
+        if (x19 != 0) goto B99;
+        goto B129;
 
-    B98:
-        if (x20 == 0) goto B100;
-        if (x8 == 0) goto B72;
+    B127:
+        if (x19 == 0) goto B129;
+        if (x21 == 0) goto B72;
 
     B99:
         UnresolvedCall();
 
-    B100:
-        if (x19 == 0) goto B61;
-        if (x0 == 0) goto B72;
+    B129:
+        if (x20 == 0) goto B133;
+        if (x21 == 0) goto B72;
         UnresolvedCall();
-
-    B61:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B71;
-        if (w8 == 0) goto B65;
-        if (x19 != 0) goto B69;
+        if (w0 != 0) goto B62;
+        goto B141;
+
+    B133:
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B135;
+
+    B62:
+        if (w8 == 0) goto B137;
+        if (x1 != 0) goto B139;
         goto B66;
 
-    B65:
+    B135:
+        if (x21 != 0) goto B141;
+        goto B72;
+
+    B137:
         UnresolvedCall();
-        if (x19 != 0) goto B69;
+        if (x1 != 0) goto B139;
 
     B66:
-        if (w9 != 0) goto B68;
+        if (w9 != 0) goto B138;
         UnresolvedCall();
 
-    B68:
+    B138:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B69:
+    B139:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B72;
+        if (x21 == 0) goto B72;
         UnresolvedCall();
+
+    B141:
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator(/* … */);
+
+    B142:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B150;
+        if ((w9 & (1UL << 0)) != 0) goto B146;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B147;
+        goto B148;
+
+    B146:
+        if ((w9 & (1UL << 0)) != 0) goto B148;
+
+    B147:
+        UnresolvedCall();
+
+    B148:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x8 == 0) goto B151;
+        goto B142;
+
+    B150:
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B71:
         return Result();
 
     B72:
+        UnresolvedCall();
+
+    B151:
+        UnresolvedCall();
+        goto B153;
+        goto B153;
+
+    B153:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B156;
+        UnresolvedCall();
+        UnresolvedCall();
+        System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
+        if (x20 == 0) goto B71;
+        UnresolvedCall();
+
+    B156:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 

@@ -8,31 +8,112 @@ class PlayerFrameListCell
         TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
-    public void Dispose()
+    private void ClearAllSprites()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B7;
+        if (w8 == 0) goto B8;
 
     B2:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B10;
-        AssetManager.Dispose(/* … */);
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B9;
+
+    B3:
+        if (w8 == 0) goto B11;
+
+    B4:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B12;
+
+    B5:
+        if (x0 == 0) goto B13;
+        PlayerFrameCombination6PartsView.GetAllImages(/* … */);
+        TailCall(Sekai.PlayerFrameUtility.ClearImages);
+
+    B7:
         UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B8:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B3;
+
+    B9:
+        if (x0 == 0) goto B13;
+        PlayerFrameSinglePartsView.ClearSprites(/* … */);
+        if (w8 != 0) goto B4;
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B5;
+
+    B12:
+        return;
+
+    B13:
+        UnresolvedCall();
+    }
+
+    public void Dispose()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+        if (w8 == 0) goto B21;
+
+    B13:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B22;
+
+    B14:
+        if (w8 == 0) goto B24;
+
+    B15:
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B25;
+
+    B16:
+        if (x19 == 0) goto B10;
+        if (x0 == 0) goto B19;
+        PlayerFrameCombinationLoader.Dispose(/* … */);
+
+    B19:
+        PlayerFrameCombination6PartsView.GetAllImages(/* … */);
+        TailCall(Sekai.PlayerFrameUtility.ClearImages);
+
+    B20:
+        UnresolvedCall();
+        if (w8 != 0) goto B13;
+
+    B21:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B14;
+
+    B22:
         if (x0 == 0) goto B10;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B10;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B10;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B10;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B10;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B10;
-        TailCall(UnityEngine.UI.Image.set_sprite);
+        PlayerFrameSinglePartsView.Dispose(/* … */);
+        if (w8 != 0) goto B15;
+
+    B24:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B16;
+
+    B25:
+        return;
 
     B10:
         UnresolvedCall();
+    }
+
+    private PlayerFrameCombination6PartsView GetCombinationPartsView(int partsCount)
+    {
+        // cmp w1, #6
+        if (ArmCondition.NE) goto B2;
+        return Result();
+
+    B2:
+        return Result();
     }
 
     public void Hide()
@@ -52,144 +133,80 @@ class PlayerFrameListCell
 
     public void Setup(PlayerFrameModel model, PlayerFrameListCell.PlayerFrameListCellType type)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B70;
         UnresolvedCall();
 
-    B2:
-        if (x21 == 0) goto B12;
-        if (x8 == 0) goto B12;
-        if (x8 == 0) goto B12;
-        if (x8 == 0) goto B12;
+    B70:
+        if (x0 == 0) goto B96;
+        PlayerFrameSinglePartsView.Hide(/* … */);
+        if (x0 == 0) goto B96;
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B54;
+        if (x0 == 0) goto B96;
         UnityEngine.GameObject.SetActive(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B62;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B62:
-        if (x9 == 0) goto B65;
-        if (x8 == 0) goto B66;
-
-    B64:
-        System.Int32.ToString(/* … */);
-        goto B67;
-
-    B12:
-        if (x0 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
+        PlayerFrameListCell.ClearAllSprites(/* … */);
         _ = UnityEngine.Component.gameObject;
-        if (x0 == 0) goto B54;
-        TailCall(UnityEngine.GameObject.SetActive);
+        if (x0 == 0) goto B96;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x19 == 0) goto B91;
+        if (x8 == 0) goto B91;
+        if (x8 == 0) goto B91;
+        if (x8 == 0) goto B91;
+        _ = PlayerFrameModel.IsCombination;
+        if (w0 == 0) goto B81;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
+        UnresolvedCall();
 
-    B65:
-        if (x8 != 0) goto B64;
+    B78:
+        if (x8 == 0) goto B91;
+        if (x8 == 0) goto B91;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B91;
+
+    B81:
+        // cmp w21, #0
+        _ = PlayerFrameModel.IsCombination;
+        if (w0 == 0) goto B6;
+        if (x8 == 0) goto B66;
+        // cmp w8, #6
+        if (ArmCondition.NE) goto B66;
+        goto B89;
+
+    B6:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B96;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B96;
+        PlayerFrameSinglePartsView.Show(/* … */);
+        if (x0 == 0) goto B96;
+        PlayerFrameSinglePartsView.Setup(/* … */);
+        if (x0 == 0) goto B96;
+        TailCall(Sekai.PlayerFrameSinglePartsView.SetTopCenterImageX);
 
     B66:
 
-    B67:
-        UnresolvedCall();
-        System.String.Format(/* … */);
-        if (x8 == 0) goto B26;
-        System.String.op_Inequality(/* … */);
-        if (w0 == 0) goto B29;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B54;
-        AssetManager.Dispose(/* … */);
-        goto B27;
-
-    B26:
-
-    B27:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B54;
-        AssetManager.LoadAssetBundle(/* … */);
+    B89:
+        if (w8 != 0) goto B90;
         UnresolvedCall();
 
-    B29:
-        if (x0 == 0) goto B54;
-        UnityEngine.UI.Image.set_type(/* … */);
-        if (x22 == 0) goto B54;
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x21 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x22 == 0) goto B54;
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x21 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x22 == 0) goto B54;
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x21 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x22 == 0) goto B54;
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x21 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x22 == 0) goto B54;
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x21 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x22 == 0) goto B54;
-        UnresolvedCall();
-        CallIndirect(x8);
-        if (x21 == 0) goto B54;
-        UnityEngine.UI.Image.set_sprite(/* … */);
-        if (x0 == 0) goto B54;
-        CallIndirect(x9);
-        if (x0 == 0) goto B54;
-        CallIndirect(x9);
-        if (x0 == 0) goto B54;
-        CallIndirect(x9);
-        if (x0 == 0) goto B54;
-        CallIndirect(x9);
-        if (x0 == 0) goto B54;
-        CallIndirect(x9);
-        if (x0 == 0) goto B54;
-        UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B51;
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B52;
+    B90:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B92;
 
-    B50:
+    B91:
         return;
 
-    B51:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B50;
+    B92:
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B96;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x21 == 0) goto B96;
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B96;
+        UnityEngine.GameObject.SetActive(/* … */);
+        PlayerFrameCombination6PartsView.Setup(/* … */);
+        TailCall(Sekai.PlayerFrameCombination6PartsView.SetTopCenterImageX);
 
-    B52:
-        if (x21 == 0) goto B54;
-        _ = UnityEngine.RectTransform.anchoredPosition;
-        // cmp w20, #0
-        UnityEngine.RectTransform.set_anchoredPosition(/* … */);
-        return;
-
-    B54:
+    B96:
         UnresolvedCall();
     }
 

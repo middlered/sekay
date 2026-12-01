@@ -44,10 +44,9 @@ class MusicScoreMakerPublishConfirmDialog
 
     private void OnDerivativeAllowedChanged(int index)
     {
-        if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
         // cmp w1, #1
-        MusicScoreMaker.OutGame.MusicScorePublishRequestData.ApplyIsDerivativeAllowed(/* … */);
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplyDerivativeAllowed(/* … */);
         if (x8 == 0) goto B6;
         if (x8 == 0) goto B6;
         if (x9 == 0) goto B6;
@@ -83,14 +82,13 @@ class MusicScoreMakerPublishConfirmDialog
     private void OnEndEditDescriptionSuccess(string description)
     {
         NGWordChecker.CheckNGWords(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B2;
         NGWordChecker.ShowNGWordSubWindow(/* … */);
         goto B4;
 
-    B12:
-        if (x8 == 0) goto B11;
+    B2:
         if (x0 == 0) goto B11;
-        MusicScoreMaker.OutGame.MusicScorePublishRequestData.ApplyDescription(/* … */);
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplyDescription(/* … */);
 
     B4:
         if (x8 == 0) goto B11;
@@ -122,14 +120,13 @@ class MusicScoreMakerPublishConfirmDialog
     private void OnEndEditTitleSuccess(string title)
     {
         NGWordChecker.CheckNGWords(/* … */);
-        if (w0 == 0) goto B12;
+        if (w0 == 0) goto B2;
         NGWordChecker.ShowNGWordSubWindow(/* … */);
         goto B4;
 
-    B12:
-        if (x8 == 0) goto B11;
+    B2:
         if (x0 == 0) goto B11;
-        MusicScoreMaker.OutGame.MusicScorePublishRequestData.ApplyTitle(/* … */);
+        MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel.ApplyTitle(/* … */);
 
     B4:
         if (x8 == 0) goto B11;
@@ -326,7 +323,7 @@ class MusicScoreMakerPublishConfirmDialog
 
     private void Setup(MusicScoreMakerData musicScoreData, bool hasBaseMusicScore, MusicDifficulty recommendedDifficulty, Action<MusicScorePublishRequestData> onRequestSubmitCallback)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -342,7 +339,7 @@ class MusicScoreMakerPublishConfirmDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B28:
+    B30:
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.Publish.MusicScorePublishConfirmModel>(/* … */);
         UnresolvedCall();
@@ -406,7 +403,7 @@ class MusicScoreMakerPublishConfirmDialog
 
     public static UniTask<MusicScorePublishRequestData> ShowAsync(MusicScoreMakerData musicScoreData, bool hasBaseMusicScore, MusicDifficulty recommendedDifficulty, CancellationToken ct)
     {
-        // Async MoveNext: 1752 bytes, 75 blocks, 26 conditional branches.
+        // Async MoveNext: 1748 bytes, 75 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Publish.MusicScoreMakerPublishConfirmDialog.Setup x1
         // Async call: Sekai.ScreenManager.Show2ButtonDialog<object> x1
@@ -415,7 +412,7 @@ class MusicScoreMakerPublishConfirmDialog
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 6, 1884 bytes total.
+        // Generated implementations: 6, 1880 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

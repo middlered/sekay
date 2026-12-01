@@ -5,7 +5,7 @@ class ScreenLayerBonds
 {
     public ScreenLayerBonds()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
@@ -19,15 +19,16 @@ class ScreenLayerBonds
 
     B3:
         ScreenManager.GetBootData<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B18:
+    B19:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+        ScreenLayer.ScreenBootDone(/* … */);
         return;
 
     B6:
@@ -219,7 +220,7 @@ class ScreenLayerBonds
 
     public override void OnWillExit()
     {
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
     private void SetBackUnitGround(CustomRawImage image, int characterId)

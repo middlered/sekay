@@ -12,7 +12,7 @@ class BGMPlayer
         System.Type.GetTypeFromHandle(/* … */);
         if (x0 == 0) goto B6;
 
-    B7:
+    B8:
         CallIndirect(x9);
         CallConstructor<CriPlayer>(/* … */);
         TailJumpIndirect(x2);
@@ -25,7 +25,7 @@ class BGMPlayer
     B5:
         UnresolvedCall();
         System.Type.GetTypeFromHandle(/* … */);
-        if (x0 != 0) goto B7;
+        if (x0 != 0) goto B8;
 
     B6:
         UnresolvedCall();
@@ -34,18 +34,14 @@ class BGMPlayer
     private IEnumerator BpmEventCoroutine(int channnelIndex)
     {
         // Generated implementations: 6, 724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<BGMPlayer.<BpmEventCoroutine>d__87>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public void Cleanup3DPlayer()
@@ -204,13 +200,12 @@ class BGMPlayer
 
     public override void Initialize()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B60;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B55:
-        CriPlayer.Initialize(/* … */);
+    B60:
         UnresolvedCall();
         CallConstructor<CriWare.CriAtomExOutputAnalyzer>(/* … */);
         UnresolvedCall();
@@ -366,7 +361,7 @@ class BGMPlayer
 
     B2:
         // cmp w19, #2
-        if (ArmCondition.LT) goto B27;
+        if (ArmCondition.LT) goto B28;
         if (x8 == 0) goto B22;
         if ((w8 & (1UL << 0)) == 0) goto B23;
 
@@ -384,7 +379,7 @@ class BGMPlayer
     B10:
         CP.LogUtility.LogError(/* … */);
 
-    B27:
+    B28:
         CP.SystemUtility.StopCoroutine(/* … */);
         CP.SystemUtility.StopCoroutine(/* … */);
         CriPlayer.GetPlaybackIndex(/* … */);
@@ -718,14 +713,14 @@ class BGMPlayer
         if (ArmCondition.LS) goto B77;
         if (x10 == 0) goto B76;
         // cmp w9, #1
-        if (ArmCondition.LT) goto B82;
+        if (ArmCondition.LT) goto B83;
 
     B19:
         // cmp w12, w11
         if (ArmCondition.EQ) goto B34;
         // cmp w9, w26
         if (ArmCondition.NE) goto B19;
-        goto B82;
+        goto B83;
 
     B22:
         if (x8 == 0) goto B30;
@@ -814,7 +809,7 @@ class BGMPlayer
 
     B59:
 
-    B82:
+    B83:
         CriPlayer.GetPlaybackIndex(/* … */);
         if (x8 == 0) goto B76;
         // cmp w9, w19
@@ -969,13 +964,12 @@ class BGMPlayer
         if (x8 == 0) goto B6;
         // cmp w9, w1
         if (ArmCondition.LS) goto B7;
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 
-    B8:
+    B10:
         UnresolvedCall();
-        CallConstructor<BGMPlayer.<BpmEventCoroutine>d__87>(/* … */);
-        if (x21 == 0) goto B6;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B6;
@@ -991,13 +985,12 @@ class BGMPlayer
     public void StartFadeLoop(int channelIndex, float fadeTime)
     {
         CP.SystemUtility.StopCoroutine(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
-    B5:
+    B7:
         UnresolvedCall();
-        CallConstructor<BGMPlayer.<StartFadeLoopCore>d__71>(/* … */);
-        if (x22 == 0) goto B4;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         if (x0 == 0) goto B4;
@@ -1009,19 +1002,15 @@ class BGMPlayer
 
     private IEnumerator StartFadeLoopCore(int channelIndex, float fadeTime)
     {
-        // Generated implementations: 6, 884 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 848 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<BGMPlayer.<StartFadeLoopCore>d__71>(/* … */);
-        if (x21 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public void StopBgmFadeOut(int channnelIndex, float fadeTime)

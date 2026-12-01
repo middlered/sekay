@@ -35,7 +35,7 @@ class MusicMyListLayer
         WordingManager.Get(/* … */);
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         UnresolvedCall();
-        CallConstructor<BaseMusicSelectLayer>(/* … */);
+        CallConstructor<UnityEngine.MonoBehaviour>(/* … */);
         return Result();
 
     B6:
@@ -756,11 +756,11 @@ class MusicMyListLayer
 
     protected override void OnSelectCellTabList(UIPartsTabListCellBase.ViewData data)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
 
-    B22:
+    B23:
         BaseMusicSelectLayer.OnSelectCellTabList(/* … */);
         if (x8 == 0) goto B17;
         if (x9 == 0) goto B17;

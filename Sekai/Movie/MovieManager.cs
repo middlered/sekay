@@ -5,36 +5,51 @@ class MovieManager
 {
     public MovieManager()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         TailCall(CP.CRI.CriCore<object>..ctor);
     }
 
-    private UniTask<MovieData> Copy(string key, MovieBundleBuildData buildData)
+    private UniTask<MovieData> Copy(string key, MovieBundleBuildData buildData, AssetBundleLoader loader)
     {
-        // Async MoveNext: 1072 bytes, 54 blocks, 18 conditional branches.
-        // Async call: Sekai.Extensions.CollectionExtensions.ForEach<__Il2CppFullySharedGenericType> x1
+        // Async MoveNext: 1816 bytes, 115 blocks, 40 conditional branches.
         // Async call: Sekai.Movie.MovieData..ctor x1
-        // Async call: System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: Sekai.Movie.MovieManager.Save x1
+        // Async call: Sekai.Movie.MovieManager.get_movie_data_storage_path x1
+        // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
+        // Async call: System.IO.Directory.CreateDirectory x1
+        // Async call: System.IO.Directory.Exists x1
+        // Async call: System.IO.Path.GetDirectoryName x2
+        // Async call: System.String.Concat x1
+        // Generated implementations: 2, 1908 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
-    B5:
+    B8:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -48,24 +63,25 @@ class MovieManager
     private IEnumerator DelayInitialize()
     {
         // Generated implementations: 6, 236 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
-        CallConstructor<Movie.MovieManager.<DelayInitialize>d__6>(/* … */);
+        CallConstructor<Movie.MovieManager.<DelayInitialize>d__8>(/* … */);
         return Result();
     }
 
     private UniTask Dispose()
     {
-        // Async MoveNext: 1752 bytes, 106 blocks, 43 conditional branches.
+        // Async MoveNext: 1436 bytes, 82 blocks, 31 conditional branches.
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.Movie.Player.MoviePlayer.Stop x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1764 bytes total.
+        // Generated implementations: 2, 1448 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -77,18 +93,54 @@ class MovieManager
         return Result();
     }
 
-    public UniTask Free(string key)
+    public UniTask ForceFree(string key)
     {
-        // Async MoveNext: 1724 bytes, 131 blocks, 50 conditional branches.
+        // Async MoveNext: 1204 bytes, 74 blocks, 26 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Sekai.AssetManager.Dispose x1
+        // Async call: Sekai.Movie.MovieController.TryMarkAssetBundleRefReturned x1
+        // Async call: Sekai.Movie.MovieManager.Free x1
         // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey x1
+        // Async call: Sekai.Movie.MovieManager.IsSameController x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x6
-        // Generated implementations: 2, 1736 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 1216 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
-    B4:
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask<bool> Free(string key, GameObject owner, MovieController expectedController)
+    {
+        // Async MoveNext: 1604 bytes, 96 blocks, 36 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
+        // Async call: Sekai.Movie.Player.MoviePlayer.Stop x1
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x2
+        // Async call: System.String.Format x1
+        // Async call: UnityEngine.Object.op_Inequality x1
+        // Generated implementations: 2, 1696 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -99,12 +151,12 @@ class MovieManager
 
     public void FreeAll()
     {
-        // Async MoveNext: 1216 bytes, 69 blocks, 26 conditional branches.
+        // Async MoveNext: 1020 bytes, 48 blocks, 15 conditional branches.
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.Movie.MovieManager.Free x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1228 bytes total.
+        // Generated implementations: 2, 1032 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -215,6 +267,62 @@ class MovieManager
         UnresolvedCall();
     }
 
+    private bool IsSameController(string key, MovieController controller)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B7;
+        if (x0 == 0) goto B8;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B6;
+        // cmp x8, x19
+
+    B6:
+        return Result();
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+    }
+
+    private UniTask<AssetBundleLoader> LoadReadyAssetBundle(string assetBundleName)
+    {
+        // Async MoveNext: 2676 bytes, 171 blocks, 66 conditional branches.
+        // Async call: CP.LogUtility.LogError x1
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
+        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
+        // Async call: Sekai.AssetManager.DownloadAssetBundle x1
+        // Async call: Sekai.AssetManager.LoadAssetBundle x1
+        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Enum.ToString x2
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
+        // Async call: System.String.Format x1
+        // Generated implementations: 4, 2908 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if ((w8 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public MoviePlayerState MoviePlayerState(string key)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -250,28 +358,23 @@ class MovieManager
         UnresolvedCall();
     }
 
-    private UniTask<bool> NextPreLoad(string assetBundleName, GameObject gameObject, Shader shader)
+    private UniTask<MovieLoadResult> NextPreLoad(string assetBundleName, GameObject gameObject, Shader shader)
     {
-        // Async MoveNext: 2484 bytes, 142 blocks, 47 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
-        // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
-        // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
-        // Async call: Sekai.AssetBundleManager.CheckNeedsDownload x1
-        // Async call: Sekai.AssetManager.DownloadAssetBundle x1
-        // Async call: Sekai.AssetManager.LoadAssetBundle x1
+        // Async MoveNext: 1992 bytes, 98 blocks, 29 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
+        // Async call: Sekai.AssetManager.Dispose x5
         // Async call: Sekai.Movie.MovieController..ctor x1
         // Async call: Sekai.Movie.MovieManager.Copy x1
-        // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: Sekai.Movie.MovieManager.LoadReadyAssetBundle x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add x1
-        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 2724 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Async call: UnityEngine.Object.op_Equality x3
+        // Generated implementations: 2, 2084 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -287,13 +390,14 @@ class MovieManager
         return Result();
     }
 
-    private UniTask<bool> NextPreLoadFromBuildData(string assetBundleName, AssetBundleLoader loader, MovieBundleBuildData buildData, GameObject gameObject, Shader shader)
+    private UniTask<MovieLoadResult> NextPreLoadFromBuildData(string assetBundleName, AssetBundleLoader loader, MovieBundleBuildData buildData, GameObject gameObject, Shader shader)
     {
-        // Async MoveNext: 852 bytes, 32 blocks, 10 conditional branches.
+        // Async MoveNext: 980 bytes, 45 blocks, 14 conditional branches.
         // Async call: Sekai.Movie.MovieController..ctor x1
         // Async call: Sekai.Movie.MovieManager.Copy x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add x1
-        // Generated implementations: 2, 944 bytes total.
+        // Async call: UnityEngine.Object.op_Equality x2
+        // Generated implementations: 2, 1072 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -427,18 +531,15 @@ class MovieManager
         UnresolvedCall();
     }
 
-    public UniTask<bool> PreLoad(string key, GameObject gameObject, Shader shader)
+    public UniTask<MovieLoadResult> PreLoad(string key, GameObject gameObject, Shader shader)
     {
-        // Async MoveNext: 2296 bytes, 143 blocks, 53 conditional branches.
-        // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
+        // Async MoveNext: 1716 bytes, 92 blocks, 33 conditional branches.
+        // Async call: Sekai.Movie.MovieManager.Free x1
         // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
         // Async call: Sekai.Movie.MovieManager.NextPreLoad x1
-        // Async call: Sekai.Movie.MovieManager.Stop x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
+        // Async call: Sekai.Movie.MovieManager.WaitUnloadingOrForceRemove x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
-        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2600 bytes total.
+        // Generated implementations: 2, 1808 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -460,24 +561,21 @@ class MovieManager
         return Result();
     }
 
-    public UniTask<bool> PreLoadFromBuildData(string key, AssetBundleLoader loader, MovieBundleBuildData buildData, GameObject gameObject, Shader shader)
+    public UniTask<MovieLoadResult> PreLoadFromBuildData(string key, AssetBundleLoader loader, MovieBundleBuildData buildData, GameObject gameObject, Shader shader)
     {
-        // Async MoveNext: 2300 bytes, 143 blocks, 53 conditional branches.
-        // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
+        // Async MoveNext: 1720 bytes, 92 blocks, 33 conditional branches.
+        // Async call: Sekai.Movie.MovieManager.Free x1
         // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
         // Async call: Sekai.Movie.MovieManager.NextPreLoadFromBuildData x1
-        // Async call: Sekai.Movie.MovieManager.Stop x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
+        // Async call: Sekai.Movie.MovieManager.WaitUnloadingOrForceRemove x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
-        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2604 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1812 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -495,16 +593,28 @@ class MovieManager
         return Result();
     }
 
-    public UniTask Prepare(string key)
+    public UniTask<bool> Prefetch(string assetBundleName)
     {
-        // Async MoveNext: 1176 bytes, 70 blocks, 29 conditional branches.
+        // Async MoveNext: 980 bytes, 52 blocks, 16 conditional branches.
+        // Async call: Cysharp.Threading.Tasks.UniTask<__Il2CppFullySharedGenericType>.Preserve x1
         // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 2, 1188 bytes total.
+        // Async call: Sekai.Movie.MovieManager.PrefetchInternal x1
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue x1
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item x1
+        // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains x1
+        // Generated implementations: 2, 1072 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -513,16 +623,79 @@ class MovieManager
         return Result();
     }
 
-    public UniTask PrepareForRendering(string key)
+    private UniTask<bool> PrefetchInternal(string assetBundleName)
     {
-        // Async MoveNext: 1176 bytes, 70 blocks, 29 conditional branches.
-        // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 2, 1188 bytes total.
+        // Async MoveNext: 2036 bytes, 108 blocks, 49 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
+        // Async call: Sekai.AssetManager.Dispose x4
+        // Async call: Sekai.Movie.MovieManager.Copy x1
+        // Async call: Sekai.Movie.MovieManager.LoadReadyAssetBundle x1
+        // Async call: System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add x1
+        // Async call: UnityEngine.Object.op_Equality x1
+        // Generated implementations: 2, 2128 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
     B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask<bool> Prepare(string key)
+    {
+        // Async MoveNext: 772 bytes, 38 blocks, 12 conditional branches.
+        // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
+        // Async call: Sekai.Movie.Player.MoviePlayer.Prepare x1
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
+        // Generated implementations: 2, 864 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    public UniTask<bool> PrepareForRendering(string key)
+    {
+        // Async MoveNext: 772 bytes, 38 blocks, 12 conditional branches.
+        // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
+        // Async call: Sekai.Movie.Player.MoviePlayer.PrepareForRendering x1
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x1
+        // Generated implementations: 2, 864 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -567,16 +740,19 @@ class MovieManager
         UnresolvedCall();
     }
 
-    private UniTask Save(int index, long totalbyte, string usmFileName, string outputFilePath)
+    private UniTask Save(int index, long totalbyte, string usmFileName, string outputFilePath, AssetBundleLoader loader)
     {
-        // Async MoveNext: 1332 bytes, 80 blocks, 32 conditional branches.
+        // Async MoveNext: 1516 bytes, 85 blocks, 33 conditional branches.
         // Async call: System.IO.File.Delete x1
         // Async call: System.IO.File.Exists x1
         // Async call: System.IO.FileInfo..ctor x1
         // Async call: System.IO.FileInfo.get_Length x1
         // Async call: System.IO.FileStream..ctor x1
+        // Async call: System.IO.InvalidDataException..ctor x1
+        // Async call: System.String.Concat x1
+        // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.TextAsset.get_bytes x1
-        // Generated implementations: 2, 1344 bytes total.
+        // Generated implementations: 2, 1528 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -665,15 +841,15 @@ class MovieManager
 
     public UniTask Stop(string key)
     {
-        // Async MoveNext: 1420 bytes, 98 blocks, 39 conditional branches.
+        // Async MoveNext: 1012 bytes, 64 blocks, 23 conditional branches.
         // Async call: Sekai.Movie.MovieManager.IsMoviePreloaded x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey x1
-        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x3
-        // Generated implementations: 2, 1432 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Async call: Sekai.Movie.Player.MoviePlayer.Stop x1
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x2
+        // Generated implementations: 2, 1024 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -684,10 +860,10 @@ class MovieManager
 
     public UniTask StopFree(string key)
     {
-        // Async MoveNext: 1496 bytes, 95 blocks, 40 conditional branches.
+        // Async MoveNext: 1336 bytes, 74 blocks, 29 conditional branches.
         // Async call: Sekai.Movie.MovieManager.Free x1
         // Async call: Sekai.Movie.MovieManager.Stop x1
-        // Generated implementations: 2, 1508 bytes total.
+        // Generated implementations: 2, 1348 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -718,6 +894,32 @@ class MovieManager
         return Result();
     }
 
+    private UniTask WaitUnloadingOrForceRemove(string key)
+    {
+        // Async MoveNext: 1668 bytes, 115 blocks, 43 conditional branches.
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
+        // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
+        // Async call: Sekai.AssetManager.Dispose x1
+        // Async call: Sekai.Movie.MovieController.TryMarkAssetBundleRefReturned x1
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey x1
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Remove x1
+        // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item x2
+        // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
+        // Generated implementations: 3, 1912 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     private string get_movie_data_storage_path()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -733,5 +935,4 @@ class MovieManager
         TailCall(System.String.Concat);
     }
 
-    // Generated implementations without a unique parent method: 2.
 }

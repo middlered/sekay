@@ -404,7 +404,8 @@ class ScreenLayerWorldmap
     B31:
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
 
-    B79:
+    B83:
+        ScreenLayerWorldmap.SortAreasByMapDepth(/* … */);
         return Result();
 
     B33:
@@ -487,7 +488,7 @@ class ScreenLayerWorldmap
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B79;
+        if (x20 == 0) goto B83;
         UnresolvedCall();
 
     B82:
@@ -720,6 +721,47 @@ class ScreenLayerWorldmap
         return;
 
     B14:
+        UnresolvedCall();
+    }
+
+    private static float GetAreaMapDepthY(WorldMapArea area)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B15;
+        if (w8 == 0) goto B6;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        goto B10;
+
+    B6:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B10;
+
+    B7:
+        if (x8 == 0) goto B15;
+        if (w8 == 0) goto B11;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B12;
+
+    B10:
+        return Result();
+
+    B11:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B10;
+
+    B12:
+        if (x8 == 0) goto B15;
+        if (x0 == 0) goto B15;
+        _ = UnityEngine.Transform.position;
+        return Result();
+
+    B15:
         UnresolvedCall();
     }
 
@@ -1203,6 +1245,7 @@ class ScreenLayerWorldmap
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x20 == 0) goto B82;
@@ -1228,7 +1271,7 @@ class ScreenLayerWorldmap
         if (x0 == 0) goto B82;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         if (x0 == 0) goto B82;
-        _ = MasterAreaModel.Name;
+        _ = MasterAreaModel.DisplayName;
         if (x8 == 0) goto B82;
         if (x19 == 0) goto B82;
         TailCall(Sekai.ReleaseConditionsDialog.Setup);
@@ -1240,8 +1283,17 @@ class ScreenLayerWorldmap
         _ = MasterAreaModel.Id;
         // cmp w21, w0
         if (ArmCondition.EQ) goto B25;
+        if (w9 == 0) goto B99;
+        AreaUtility.IsLimitedArea(/* … */);
+        if (w0 != 0) goto B21;
+        goto B25;
+
+    B99:
+        UnresolvedCall();
         AreaUtility.IsLimitedArea(/* … */);
         if (w0 == 0) goto B25;
+
+    B21:
         if (x0 == 0) goto B82;
         _ = MasterAreaModel.StartAt;
         if (x0 == 0) goto B82;
@@ -2629,11 +2681,11 @@ class ScreenLayerWorldmap
 
     private UniTask SelectWorld(PlayListWorldCell cell)
     {
-        // Async MoveNext: 2736 bytes, 246 blocks, 86 conditional branches.
+        // Async MoveNext: 2828 bytes, 252 blocks, 88 conditional branches.
         // Async call: Sekai.AreaUtility.IsExistAvailableGroupArea x2
+        // Async call: Sekai.MasterAreaModel.get_DisplayName x1
         // Async call: Sekai.MasterAreaModel.get_GroupId x2
         // Async call: Sekai.MasterAreaModel.get_Id x1
-        // Async call: Sekai.MasterAreaModel.get_Name x1
         // Async call: Sekai.PlayListWorldCell.Data.get_IsAreaReleased x2
         // Async call: Sekai.PlayListWorldCell.Data.get_IsOnRing x1
         // Async call: Sekai.PlayListWorldCell.Data.get_IsOutOfRing x1
@@ -2644,7 +2696,7 @@ class ScreenLayerWorldmap
         // Async call: Sekai.ScreenManager.BackUIScreen x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x2
-        // Generated implementations: 2, 2748 bytes total.
+        // Generated implementations: 2, 2840 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -3015,6 +3067,99 @@ class ScreenLayerWorldmap
         UnresolvedCall();
     }
 
+    private void SortAreasByMapDepth(Dictionary<int, WorldMapArea> areas)
+    {
+        // Generated implementations: 3, 600 bytes total.
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        if (x20 != 0) goto B9;
+        goto B6;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x20 != 0) goto B9;
+
+    B6:
+        if (w9 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B9:
+        System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B12;
+        if (x20 != 0) goto B16;
+        goto B13;
+
+    B12:
+        UnresolvedCall();
+        if (x20 != 0) goto B16;
+
+    B13:
+        if (w9 != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B16:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        if (x20 != 0) goto B22;
+        if (w9 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B22:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B29;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B28;
+
+    B25:
+        if (x0 == 0) goto B29;
+        _ = UnityEngine.Component.transform;
+        if (x0 == 0) goto B29;
+        UnityEngine.Transform.SetSiblingIndex(/* … */);
+        // cmp w20, w8
+        if (ArmCondition.LT) goto B25;
+
+    B28:
+        return;
+
+    B29:
+        UnresolvedCall();
+    }
+
     private UniTask TransitionAreaImmediatelyAsync(int areaId, CancellationToken cancellationToken)
     {
         // Async MoveNext: 1528 bytes, 89 blocks, 33 conditional branches.
@@ -3317,6 +3462,7 @@ class ScreenLayerWorldmap
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -3438,6 +3584,10 @@ class ScreenLayerWorldmap
         PlayListWorldCell.ChangeActiveHereIcon(/* … */);
         if (x8 == 0) goto B84;
         if (x8 == 0) goto B82;
+        if (w8 != 0) goto B54;
+        UnresolvedCall();
+
+    B54:
         AreaUtility.IsValidPeriod(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B23;
         _ = UnityEngine.Component.gameObject;
@@ -3566,6 +3716,7 @@ class ScreenLayerWorldmap
     B89:
         UnresolvedCall();
         goto B157;
+        goto B153;
         goto B153;
         goto B153;
         goto B153;

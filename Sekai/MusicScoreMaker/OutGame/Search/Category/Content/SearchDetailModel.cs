@@ -5,13 +5,13 @@ class SearchDetailModel
 {
     public SearchDetailModel()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterModel>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(Sekai.MusicScoreMaker.OutGame.Common.Content.ContentModelBase<object>..ctor);
     }
@@ -30,7 +30,9 @@ class SearchDetailModel
         if (x9 == 0) goto B9;
         _ = MasterMusicAll.ArtistName;
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.FilteredMusicElementData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         if (x19 == 0) goto B9;
         TailCall(Unresolved);
 
@@ -82,7 +84,7 @@ class SearchDetailModel
         if (x8 == 0) goto B34;
         if (x9 == 0) goto B34;
         if (x0 == 0) goto B34;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterViewData.ApplyFilteredTagName(/* … */);
+        UnresolvedCall();
         return;
 
     B18:
@@ -140,17 +142,19 @@ class SearchDetailModel
 
     public void ApplyMusicFilterFreeWord(string word)
     {
-        // Generated implementations: 1, 144 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        // Generated implementations: 1, 168 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
-        if (x0 == 0) goto B15;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterModel.ApplyFreeWord(/* … */);
+    B18:
+        if (x21 == 0) goto B15;
+        UnresolvedCall();
+        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterModel.GetMusicAllArray(/* … */);
+        UnresolvedCall();
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         UnresolvedCall();
@@ -264,8 +268,12 @@ class SearchDetailModel
     public void ClearFilteredTag()
     {
         if (x8 == 0) goto B5;
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterViewData.Clear);
+        if (x19 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
+        TailCall(Unresolved);
 
     B5:
         UnresolvedCall();
@@ -367,10 +375,14 @@ class SearchDetailModel
     public void Setup()
     {
         if (x0 == 0) goto B6;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterModel.Setup(/* … */);
+        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterModel.Clear(/* … */);
         if (x8 == 0) goto B6;
-        if (x0 == 0) goto B6;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterViewData.Clear);
+        if (x19 == 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
+        UnresolvedCall();
+
+    B16:
+        TailCall(Unresolved);
 
     B6:
         UnresolvedCall();

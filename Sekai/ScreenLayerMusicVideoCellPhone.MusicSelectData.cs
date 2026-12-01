@@ -36,25 +36,32 @@ class ScreenLayerMusicVideoCellPhone.MusicSelectData
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B15;
+        if (x0 == 0) goto B23;
         _ = MasterMusicAllModel.Id;
-        if (w9 == 0) goto B14;
-        MusicUtility.HasSpecifiedMusic(/* … */);
-        if (w0 == 0) goto B15;
-
-    B5:
-        if (x0 == 0) goto B9;
-        TailCall(Sekai.MasterMusicAllModel.get_ExistsMultipleMusicVocals);
-
-    B14:
-        UnresolvedCall();
+        if (w9 == 0) goto B19;
         MusicUtility.HasSpecifiedMusic(/* … */);
         if (w0 != 0) goto B5;
+        goto B23;
 
-    B15:
+    B19:
+        UnresolvedCall();
+        MusicUtility.HasSpecifiedMusic(/* … */);
+        if (w0 == 0) goto B23;
+
+    B5:
+        if (x0 == 0) goto B24;
+        _ = MasterMusicAllModel.ExistsMultipleMusicVocals;
+        if (w0 == 0) goto B23;
+        if (w8 != 0) goto B22;
+        UnresolvedCall();
+
+    B22:
+        TailCall(Sekai.MusicUtility.CanSwitchToWatchableMvVocal);
+
+    B23:
         return Result();
 
-    B9:
+    B24:
         UnresolvedCall();
     }
 

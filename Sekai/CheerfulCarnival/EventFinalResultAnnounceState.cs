@@ -60,8 +60,8 @@ class EventFinalResultAnnounceState
 
     public override void OnEnterd(object[] args)
     {
-        // Generated implementations: 2, 1148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 1136 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B55;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -69,9 +69,9 @@ class EventFinalResultAnnounceState
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B55:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.EventFinalResultAnnounceState.<>c__DisplayClass2_0>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
         CheerfulCarnival.EventTopBase.OnEnterd(/* … */);

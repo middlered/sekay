@@ -24,7 +24,7 @@ class RankMatchRoomMatchingController
     private void CreateIConnections()
     {
         // Generated implementations: 3, 324 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35,13 +35,15 @@ class RankMatchRoomMatchingController
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.MatchingPlayerStatusHandler>(/* … */);
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType>>(/* … */);
@@ -247,12 +249,12 @@ class RankMatchRoomMatchingController
         // cmp w11, w10
         if (ArmCondition.LO) goto B15;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B19;
 
     B15:
         return;
 
-    B18:
+    B19:
         TailCall(Sekai.RankLive.Realtime.MatchingMatchMaker.RegisterCoreCallbacks);
 
     B17:

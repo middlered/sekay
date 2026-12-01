@@ -1112,6 +1112,9 @@ class ScreenLayerMultiLiveMusicShuffle
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         if (x8 == 0) goto B9;
+        if (x0 == 0) goto B9;
+        MultiLive.MultiLiveRoomBase.StopCountDownTimer(/* … */);
+        if (x8 == 0) goto B9;
         if (x8 == 0) goto B9;
         UnresolvedCall();
         if (x8 == 0) goto B9;

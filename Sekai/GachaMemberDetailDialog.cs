@@ -26,6 +26,34 @@ class GachaMemberDetailDialog
         UnresolvedCall();
     }
 
+    private static bool HasBonusDetailContents(MasterCard card, List<MasterCardCostume3D> cardCostume3DList)
+    {
+        // Generated implementations: 1, 48 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x21 == 0) goto B7;
+        UnresolvedCall();
+        if (x8 == 0) goto B7;
+        // cmp w8, #4
+        if (ArmCondition.NE) goto B6;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
+
+    B6:
+        return Result();
+
+    B7:
+        UnresolvedCall();
+    }
+
     protected override void OnClickOK()
     {
         if (x0 == 0) goto B3;
@@ -218,8 +246,11 @@ class GachaMemberDetailDialog
 
     private bool ShouldHideBonusDetailContents(MasterGacha master)
     {
-        // Generated implementations: 2, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 152 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B21;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -228,45 +259,41 @@ class GachaMemberDetailDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B21:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B18;
+        MasterDataManager.GetMasterCardCostume3DList(/* … */);
         if (x19 == 0) goto B18;
-        if (w8 == 0) goto B6;
-        if (x20 != 0) goto B10;
+        UnresolvedCall();
+        Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B25;
+        return Result();
+
+    B25:
+        if (x20 == 0) goto B18;
+        if (w8 == 0) goto B27;
+        if (x1 != 0) goto B29;
         goto B7;
 
-    B6:
+    B27:
         UnresolvedCall();
-        if (x20 != 0) goto B10;
+        if (x1 != 0) goto B29;
 
     B7:
-        if (w9 != 0) goto B9;
+        if (w9 != 0) goto B28;
         UnresolvedCall();
 
-    B9:
+    B28:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B10:
+    B29:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B13;
-        if (x20 != 0) goto B17;
-        goto B14;
-
-    B13:
-        UnresolvedCall();
-        if (x20 != 0) goto B17;
-
-    B14:
-        if (w9 != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B17:
         TailCall(System.Linq.Enumerable.All<__Il2CppFullySharedGenericType>);
 
     B18:

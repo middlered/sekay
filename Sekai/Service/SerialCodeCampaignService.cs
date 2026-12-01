@@ -300,6 +300,7 @@ class SerialCodeCampaignService
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B103:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -356,7 +357,7 @@ class SerialCodeCampaignService
         if ((w0 & (1UL << 0)) == 0) goto B58;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B74;
+        if (x22 == 0) goto B75;
         if (x9 == 0) goto B27;
 
     B25:
@@ -373,7 +374,7 @@ class SerialCodeCampaignService
     B29:
         CallIndirect(x8);
         if (x21 == 0) goto B73;
-        if (x20 == 0) goto B75;
+        if (x20 == 0) goto B74;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
@@ -381,6 +382,10 @@ class SerialCodeCampaignService
         // cmp w8, #1
         if (ArmCondition.NE) goto B34;
         _ = MasterSerialCodeCampaignRewardModel.ExternalId;
+        if (w8 != 0) goto B110;
+        UnresolvedCall();
+
+    B110:
         AreaUtility.IsValidPeriod(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B39;
 

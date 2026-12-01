@@ -229,6 +229,33 @@ class AssetBundleNames
         TailCall(System.String.Concat);
     }
 
+    public static string Get2DModeSekaiMVAssetBundleName(int musicId, MasterMusicAssetVariant variant)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B8;
+        if (w8 != 0) goto B5;
+
+    B4:
+        UnresolvedCall();
+
+    B5:
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
+        System.String.Concat(/* … */);
+        return Result();
+
+    B8:
+        System.Int32.ToString(/* … */);
+        if (w8 != 0) goto B5;
+        goto B4;
+    }
+
     public static string Get2DModeSekaiMVAssetBundleName(string bundleName)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -240,28 +267,34 @@ class AssetBundleNames
 
     public static string Get2DModeSekaiMVAssetBundleNameByMusicData(LiveMusicData musicData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
+
+    B13:
+        if (x19 == 0) goto B22;
+        if (x8 == 0) goto B16;
+        if (x8 != 0) goto B17;
+        goto B22;
+
+    B16:
+        if (x8 == 0) goto B22;
+
+    B17:
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B2:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B10;
-        if (x8 == 0) goto B10;
-        if (x0 == 0) goto B10;
-        MasterDataManager.GetMasterMusicAssetVariant(/* … */);
-        if (x0 == 0) goto B7;
-        goto B9;
+    B18:
+        MusicUtility.ResolveMv2dVariant(/* … */);
+        if (x8 == 0) goto B22;
+        if (w9 == 0) goto B21;
+        TailCall(Sekai.AssetBundleNames.Get2DModeSekaiMVAssetBundleName);
 
-    B7:
-        if (x8 == 0) goto B10;
-        System.Int32.ToString(/* … */);
+    B21:
+        UnresolvedCall();
+        TailCall(Sekai.AssetBundleNames.Get2DModeSekaiMVAssetBundleName);
 
-    B9:
-        TailCall(System.String.Concat);
-
-    B10:
+    B22:
         UnresolvedCall();
     }
 
@@ -512,6 +545,15 @@ class AssetBundleNames
     }
 
     public static string GetAreaBGMName(string bundleName)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        TailCall(System.String.Format);
+    }
+
+    public static string GetAreaDecorationName(string bundleName)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();

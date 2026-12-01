@@ -33,6 +33,7 @@ class SekaiAreaTransitionPlayMark
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B4;
@@ -48,6 +49,10 @@ class SekaiAreaTransitionPlayMark
         ScreenManager.GetLayerComponent<object>(/* … */);
         if (x0 == 0) goto B16;
         if (x8 == 0) goto B16;
+        if (w9 != 0) goto B21;
+        UnresolvedCall();
+
+    B21:
         AreaUtility.IsLimitedArea(/* … */);
         // cmp w0, #0
         SekaiAreaTransitionPlayMark.Play(/* … */);

@@ -3,10 +3,9 @@ namespace Sekai;
 
 class ScreenLayerPlayerFramePreviewModel
 {
-    public ScreenLayerPlayerFramePreviewModel(int playerFrameId)
+    public ScreenLayerPlayerFramePreviewModel(int playerFrameId, List<PlayerFramePartsLayoutItem> partsLayoutOverride, bool useMainUnitColorLayout = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B51;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,10 +23,9 @@ class ScreenLayerPlayerFramePreviewModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B51:
         CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        CallConstructor<PlayerFrameModel>(/* … */);
+        ScreenLayerPlayerFramePreviewModel.CreateDisplayPlayerFrameModel(/* … */);
         if (w8 != 0) goto B4;
         UnresolvedCall();
 
@@ -91,7 +89,7 @@ class ScreenLayerPlayerFramePreviewModel
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
         if (x8 == 0) goto B35;
-        if (x19 == 0) goto B35;
+        if (x21 == 0) goto B35;
         _ = PlayerFrameModel.PlayerFrameId;
         if (x23 == 0) goto B35;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
@@ -100,6 +98,8 @@ class ScreenLayerPlayerFramePreviewModel
         UnresolvedCall();
         Multiplay.MultiLiveUtility.CreateMyBasicInfo(/* … */);
         if (x0 == 0) goto B35;
+        _ = PlayerFrameModel.PartsLayout;
+        UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B35;
@@ -138,6 +138,40 @@ class ScreenLayerPlayerFramePreviewModel
     B48:
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private PlayerFrameModel CreateDisplayPlayerFrameModel(int playerFrameId, List<PlayerFramePartsLayoutItem> partsLayoutOverride, bool useMainUnitColorLayout)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B4;
+        UnresolvedCall();
+        CallConstructor<PlayerFrameModel>(/* … */);
+        return Result();
+
+    B4:
+        if (w21 == 0) goto B6;
+        UnresolvedCall();
+        goto B9;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B10;
+        UserDataManager.GetUserPlayerFrame(/* … */);
+        UnresolvedCall();
+        if (x21 == 0) goto B9;
+        CallConstructor<PlayerFrameModel>(/* … */);
+        TailCall(Sekai.PlayerFrameUtility.CreateDisplayModel);
+
+    B9:
+        CallConstructor<PlayerFrameModel>(/* … */);
+        TailCall(Sekai.PlayerFrameUtility.CreateDisplayModel);
+
+    B10:
         UnresolvedCall();
     }
 

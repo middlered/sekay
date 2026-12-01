@@ -63,7 +63,7 @@ class ScreenLayerMusicScoreMakerMusicSelectForCreatePresenter
         // cmp w8, #1
         if (ArmCondition.NE) goto B11;
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerDifficultySelectForCreate.BootArg>(/* … */);
+        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
         if (w8 != 0) goto B9;
         UnresolvedCall();
 

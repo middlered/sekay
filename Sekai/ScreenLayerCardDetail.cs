@@ -5,7 +5,7 @@ class ScreenLayerCardDetail
 {
     public ScreenLayerCardDetail()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     private void CheckAndExecuteDefaultImageAPI(Action onFinished)
@@ -188,7 +188,8 @@ class ScreenLayerCardDetail
     B2:
         if (x8 == 0) goto B4;
         UnresolvedCall();
-        CallConstructor<ScreenLayerCardDetail.DataShip>(/* … */);
+        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
+        UnresolvedCall();
         return Result();
 
     B4:
@@ -536,22 +537,22 @@ class ScreenLayerCardDetail
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B18;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B18:
-        if (x20 == 0) goto B19;
+    B23:
+        if (x19 == 0) goto B24;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B19;
+        if (ArmCondition.LO) goto B24;
         // cmp x9, x8
-        if (ArmCondition.EQ) goto B20;
+        if (ArmCondition.EQ) goto B25;
 
-    B19:
-        return;
+    B24:
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
-    B20:
+    B25:
         UnresolvedCall();
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
     }
 
     private void OnClickAnother3dmvCutInDetailButton()
@@ -813,15 +814,15 @@ class ScreenLayerCardDetail
 
     private void OnClickOKEpisodeUnlockConfirmDialog(string releaseType)
     {
-        // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        // Generated implementations: 1, 32 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScreenLayerCardDetail.<>c__DisplayClass96_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -1026,7 +1027,7 @@ class ScreenLayerCardDetail
 
     private UniTaskVoid OnExitStartScenarioCore()
     {
-        // Async MoveNext: 2440 bytes, 160 blocks, 59 conditional branches.
+        // Async MoveNext: 2424 bytes, 160 blocks, 59 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.CardThumbnailViewDataBase..ctor x1
@@ -1049,7 +1050,7 @@ class ScreenLayerCardDetail
         // Async call: Sekai.ScreenManager.get_Instance x4
         // Async call: System.Action..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x2
-        // Generated implementations: 4, 2588 bytes total.
+        // Generated implementations: 4, 2572 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1481,7 +1482,7 @@ class ScreenLayerCardDetail
 
     public override void OnWillExit()
     {
-        // Generated implementations: 1, 68 bytes total.
+        // Generated implementations: 1, 72 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2154,7 +2155,7 @@ class ScreenLayerCardDetail
 
     private void ShowEpisodeReadConfirmDialogCore(bool justUnlock)
     {
-        // Async MoveNext: 1332 bytes, 75 blocks, 24 conditional branches.
+        // Async MoveNext: 1324 bytes, 75 blocks, 24 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AssetBundleNames.GetCardStoryScenarioBundleName x1
         // Async call: Sekai.AssetBundleNames.GetCardStoryVoiceBundleName x1
@@ -2166,7 +2167,7 @@ class ScreenLayerCardDetail
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.SoundManager.PlaySEOneShot x1
         // Async call: Sekai.StoryReadConfirmDialog.SetupAsync x1
-        // Generated implementations: 2, 1344 bytes total.
+        // Generated implementations: 2, 1336 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -2226,7 +2227,7 @@ class ScreenLayerCardDetail
     private void TweenZoom(bool isZoomIn, TweenCallback onComplete)
     {
         // Generated implementations: 2, 104 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2239,9 +2240,9 @@ class ScreenLayerCardDetail
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<ScreenLayerCardDetail.<>c__DisplayClass92_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B24;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -2364,7 +2365,7 @@ class ScreenLayerCardDetail
     private bool UnloadNextScreen()
     {
         // Generated implementations: 1, 92 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B42;
+        if ((w8 & (1UL << 0)) != 0) goto B43;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -2372,9 +2373,9 @@ class ScreenLayerCardDetail
         UnresolvedCall();
         UnresolvedCall();
 
-    B42:
+    B43:
         UnresolvedCall();
-        CallConstructor<ScreenLayerCardDetail.<>c__DisplayClass86_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B16;
         UnresolvedCall();
         if (w8 != 0) goto B5;

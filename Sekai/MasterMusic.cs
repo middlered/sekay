@@ -10,59 +10,67 @@ class MasterMusic
 
     public MusicCategory[] get_Categories()
     {
-        // Generated implementations: 2, 124 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 == 0) goto B22;
 
-    B2:
-        if (x20 != 0) goto B9;
-        goto B6;
+    B20:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B23;
+        goto B28;
 
-    B4:
+    B21:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B20;
 
-    B5:
+    B22:
         UnresolvedCall();
-        if (x20 != 0) goto B9;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B28;
 
-    B6:
-        if (w9 != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B9:
-        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 != 0) goto B11;
-        UnresolvedCall();
-
-    B11:
-        if (x20 != 0) goto B15;
-        if (w9 != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B15:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
+    B23:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B17;
+        MasterDataManager.IsMusicCategoriesMasterAvailable(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B28;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B17;
+        MasterDataManager.GetPublishedMusicCategoryNames(/* … */);
         if (x0 == 0) goto B17;
         TailCall(System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray);
+
+    B28:
+        if (x8 == 0) goto B33;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
+
+    B30:
+        if (w8 == 0) goto B35;
+
+    B31:
+        if ((w8 & (1UL << 0)) == 0) goto B36;
+
+    B32:
+        return Result();
+
+    B33:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B30;
+
+    B34:
+        UnresolvedCall();
+        if (w8 != 0) goto B31;
+
+    B35:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B32;
+
+    B36:
+        UnresolvedCall();
+        return Result();
 
     B17:
         UnresolvedCall();

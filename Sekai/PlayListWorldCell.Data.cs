@@ -31,6 +31,10 @@ class PlayListWorldCell.Data
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -104,7 +108,7 @@ class PlayListWorldCell.Data
         goto B49;
 
     B25:
-        goto B50;
+        goto B86;
 
     B76:
         _ = MasterAreaModel.StartAt;
@@ -179,36 +183,45 @@ class PlayListWorldCell.Data
         UnresolvedCall();
         System.String.Format(/* … */);
 
-    B50:
+    B86:
         UnresolvedCall();
-        AreaUtility.GetAssetBundleName(/* … */);
-        UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B52;
+        if (w9 != 0) goto B88;
         UnresolvedCall();
 
-    B52:
+    B88:
+        AreaUtility.GetAssetBundleName(/* … */);
+        UnresolvedCall();
+        _ = MasterAreaModel.Id;
+        System.Int32.ToString(/* … */);
+        _ = MasterAreaModel.IsAreaEvolved;
+        if ((w8 & (1UL << 0)) != 0) goto B89;
+        UnresolvedCall();
+
+    B89:
         if (x9 == 0) goto B55;
         if (x9 == 0) goto B55;
-        goto B79;
+        goto B90;
 
     B55:
 
-    B79:
+    B90:
         System.String.op_Equality(/* … */);
-        _ = MasterAreaModel.Id;
-        System.Int32.ToString(/* … */);
-        if (w21 == 0) goto B58;
+        if (w0 == 0) goto B93;
+        if (w23 == 0) goto B94;
         System.String.Format(/* … */);
         UnresolvedCall();
-        _ = MasterAreaModel.Id;
-        System.Int32.ToString(/* … */);
-        System.String.Format(/* … */);
-        goto B59;
+        goto B95;
 
-    B58:
-        System.String.Format(/* … */);
+    B93:
+        // cmp w23, #0
+        goto B95;
 
-    B59:
+    B94:
+        System.String.Format(/* … */);
+        UnresolvedCall();
+
+    B95:
+        System.String.Format(/* … */);
         UnresolvedCall();
         _ = MasterAreaModel.IsLimitedArea;
         PlayListWorldCell.Data.SetupBalloonData(/* … */);
@@ -308,6 +321,7 @@ class PlayListWorldCell.Data
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x8 == 0) goto B44;
@@ -383,8 +397,17 @@ class PlayListWorldCell.Data
     B35:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B25;
+        if (w8 == 0) goto B54;
         AreaUtility.IsMatchAreaTimeType(/* … */);
         if (w0 == 0) goto B25;
+        goto B49;
+
+    B54:
+        UnresolvedCall();
+        AreaUtility.IsMatchAreaTimeType(/* … */);
+        if (w0 == 0) goto B25;
+
+    B49:
         System.String.op_Equality(/* … */);
         UnresolvedCall();
         if (x22 != 0) goto B48;

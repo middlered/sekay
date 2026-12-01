@@ -3,37 +3,35 @@ namespace Sekai.Utility;
 
 class ScreenUtility
 {
-    public static void ToAnotherVocalShop()
+    public static void ToAnotherVocalShop(int targetMusicId = 0, int targetMusicVocalId = 0)
     {
         // Generated implementations: 2, 288 bytes total.
-        if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B49;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B2:
-        _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
-        goto B32;
+    B49:
+        if (w20 == 0) goto B54;
+        UnresolvedCall();
+        CallConstructor<ScreenLayerAnotherVocalShop.BootArg>(/* … */);
+        if (w8 != 0) goto B52;
 
-    B4:
+    B51:
         UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        if (w8 != 0) goto B2;
 
-    B5:
-        UnresolvedCall();
+    B52:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B32;
-
-    B6:
         ScreenManager.PushUIScreen(/* … */);
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B32;
@@ -44,6 +42,10 @@ class ScreenUtility
 
     B9:
         return;
+
+    B54:
+        if (w8 != 0) goto B52;
+        goto B51;
 
     B10:
         UnresolvedCall();

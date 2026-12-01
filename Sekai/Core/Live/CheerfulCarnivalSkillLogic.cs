@@ -45,14 +45,22 @@ class CheerfulCarnivalSkillLogic
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
         if (w0 == 0) goto B55;
         if (x21 == 0) goto B42;
-        if (w8 == 0) goto B57;
-        if (x1 == 0) goto B13;
+        if (w8 != 0) goto B71;
+        UnresolvedCall();
 
-    B53:
+    B71:
+        if (x23 != 0) goto B73;
+        if (w9 != 0) goto B72;
+        UnresolvedCall();
+
+    B72:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B73:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B59;
-
-    B17:
         if (x9 == 0) goto B42;
         // cmp w8, #1
         if (ArmCondition.LT) goto B67;
@@ -65,21 +73,6 @@ class CheerfulCarnivalSkillLogic
     B55:
         if (x23 != 0) goto B61;
         goto B65;
-
-    B57:
-        UnresolvedCall();
-        if (x1 != 0) goto B53;
-
-    B13:
-        if (w9 != 0) goto B58;
-        UnresolvedCall();
-
-    B58:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 != 0) goto B17;
 
     B59:
 
@@ -100,16 +93,18 @@ class CheerfulCarnivalSkillLogic
         if (x21 == 0) goto B42;
         if (x8 == 0) goto B42;
 
-    B34:
-        // cmp x22, x9
-        if (ArmCondition.GE) goto B37;
-        CallIndirect(x9);
-        if (x8 != 0) goto B34;
+    B75:
+        // cmp w24, w9
+        if (ArmCondition.GE) goto B78;
+        if (x22 == 0) goto B42;
+        CallIndirect(x10);
+        // cmp w23, w9
+        if (x8 != 0) goto B75;
 
     B42:
         UnresolvedCall();
 
-    B37:
+    B78:
         if (x0 == 0) goto B42;
         UnresolvedCall();
 
@@ -220,13 +215,14 @@ class CheerfulCarnivalSkillLogic
         UnresolvedCall();
         if (w0 == 0) goto B6;
         // cmp w2, #1
-        if (ArmCondition.LT) goto B7;
+        if (ArmCondition.LT) goto B52;
         System.Array.Clear(/* … */);
-        goto B7;
+        goto B52;
 
     B6:
 
-    B7:
+    B52:
+        UnresolvedCall();
         UnresolvedCall();
         if (w8 == 0) goto B11;
         if (x22 == 0) goto B12;
@@ -269,7 +265,7 @@ class CheerfulCarnivalSkillLogic
 
     B22:
         if (x8 == 0) goto B27;
-        // cmp w26, w9
+        // cmp w24, w9
         if (ArmCondition.GE) goto B50;
         if (x23 == 0) goto B27;
         UnresolvedCall();
@@ -283,13 +279,13 @@ class CheerfulCarnivalSkillLogic
 
     B50:
         Core.Live.SkillLogic.ConvertUserLiveIdToSkillSeed(/* … */);
-        if (w8 == 0) goto B31;
-        if (x22 != 0) goto B51;
+        if (w8 == 0) goto B55;
+        if (x23 != 0) goto B56;
         goto B32;
 
-    B31:
+    B55:
         UnresolvedCall();
-        if (x22 != 0) goto B51;
+        if (x23 != 0) goto B56;
 
     B32:
         if (w9 != 0) goto B34;
@@ -300,36 +296,37 @@ class CheerfulCarnivalSkillLogic
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B51:
+    B56:
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         CP.ArrayUtility.Shuffle<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.Queue<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x28 == 0) goto B27;
+        if (x26 == 0) goto B27;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B27;
+        if (x21 == 0) goto B27;
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
         // cmp w0, #1
-        if (ArmCondition.LT) goto B43;
+        if (ArmCondition.LT) goto B60;
 
     B39:
         if (x8 == 0) goto B27;
-        // cmp x22, x9
+        // cmp x23, x9
         if (ArmCondition.HS) goto B44;
         if (x0 == 0) goto B27;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
         _ = Multiplay.MultiLivePartyInfo.MemberCount;
-        // cmp x22, w0, sxtw
+        // cmp x23, w0, sxtw
         if (ArmCondition.LT) goto B39;
 
-    B43:
+    B60:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+        Core.Live.SkillLogic.SetupEventSkillScoreUpLimit(/* … */);
         return;
 
     B44:

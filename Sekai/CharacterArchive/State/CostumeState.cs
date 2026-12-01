@@ -162,7 +162,7 @@ class CostumeState
     private List<CharacterArchiveCostumeColorCell.ViewData> CreateColorViewDataList(MasterCostume3DDataModel master)
     {
         // Generated implementations: 3, 368 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B68;
+        if ((w8 & (1UL << 0)) != 0) goto B79;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -184,9 +184,9 @@ class CostumeState
         UnresolvedCall();
         UnresolvedCall();
 
-    B68:
+    B79:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.State.CostumeState.<>c__DisplayClass40_0>(/* … */);
         if (x21 == 0) goto B42;
         UnresolvedCall();
         if (x20 == 0) goto B42;
@@ -359,7 +359,7 @@ class CostumeState
     private List<CharacterArchiveCostumeCell.ViewData> CreateShowCostumeViewData(CharacterArchiveSortFilterData setting)
     {
         // Generated implementations: 6, 272 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B45;
+        if ((w8 & (1UL << 0)) != 0) goto B61;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -379,9 +379,9 @@ class CostumeState
         UnresolvedCall();
         UnresolvedCall();
 
-    B45:
+    B61:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.State.CostumeState.<>c__DisplayClass39_0>(/* … */);
         if (x21 == 0) goto B30;
         UnresolvedCall();
         UnresolvedCall();
@@ -984,7 +984,7 @@ class CostumeState
 
     private void OnSelectedItem(int pageIndex, int dataIndex)
     {
-        // Async MoveNext: 1864 bytes, 110 blocks, 37 conditional branches.
+        // Async MoveNext: 1868 bytes, 110 blocks, 37 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.CharacterArchive.CharacterArchiveTabController.Hide x1
         // Async call: Sekai.CharacterArchive.PageController.RefreshPage x1
@@ -1004,7 +1004,7 @@ class CostumeState
         // Async call: System.Array.Clear x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 4, 3476 bytes total.
+        // Generated implementations: 4, 3484 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1036,8 +1036,8 @@ class CostumeState
 
     public override void OpenFilerDialog(Action<SortFilterDisplayStatus> onUpdateSortFilter)
     {
-        // Generated implementations: 1, 196 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 1, 124 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1045,9 +1045,9 @@ class CostumeState
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterArchive.State.CostumeState.<>c__DisplayClass27_0>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();

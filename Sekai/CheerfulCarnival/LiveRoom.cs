@@ -66,7 +66,7 @@ class LiveRoom
 
     private void InvokeMasterStartLive()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -77,7 +77,8 @@ class LiveRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         if (x0 == 0) goto B11;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         MultiLive.MultiLiveRoomBase.GetTimestamp(/* … */);
@@ -100,11 +101,13 @@ class LiveRoom
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
 
     B8:
-        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B14;
         CallIndirect(x9);
 
-    B10:
+    B14:
         MultiLive.MultiLiveRoomBase.SendPlayerProperty(/* … */);
+
+    B15:
         return;
 
     B11:
@@ -204,25 +207,47 @@ class LiveRoom
     protected override void OnSwitchMasterClient(Player masterClient)
     {
         CheerfulCarnival.LiveRoom.CheckAllLiveReday(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B10;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B10:
+        if (x0 == 0) goto B14;
+        CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
+        // cmp w8, #5
+        if (ArmCondition.NE) goto B13;
+        CheerfulCarnival.LiveRoom.StartLive(/* … */);
+
+    B13:
         CheerfulCarnival.LiveRoom.UpdateMyTeamOwner(/* … */);
         return;
+
+    B14:
+        UnresolvedCall();
+        goto B18;
+        goto B1;
+
+    B1:
         // cmp w1, #1
         if (ArmCondition.NE) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w0 == 0) goto B6;
+        if (w0 == 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B5;
+        if (w8 != 0) goto B16;
         UnresolvedCall();
 
-    B5:
-        TailCall(CP.LogUtility.LogException);
+    B16:
+        CP.LogUtility.LogException(/* … */);
+        return;
 
-    B6:
+    B17:
         UnresolvedCall();
         UnresolvedCall();
+
+    B18:
         UnresolvedCall();
 
     B7:
@@ -276,6 +301,12 @@ class LiveRoom
         if (x0 == 0) goto B14;
         // cmp w8, #1
         if (ArmCondition.NE) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B17;
+
+    B13:
+        return;
+
+    B17:
         if (x0 == 0) goto B14;
         CP.Realtime.SyncProperty.ClearSendData(/* … */);
         if (x0 == 0) goto B14;
@@ -286,9 +317,6 @@ class LiveRoom
         if (x0 == 0) goto B14;
         CP.Realtime.SyncProperty.AddSendData(/* … */);
         TailJumpIndirect(x4);
-
-    B13:
-        return;
 
     B14:
         UnresolvedCall();

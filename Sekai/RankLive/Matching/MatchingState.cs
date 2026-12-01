@@ -25,7 +25,7 @@ class MatchingState
 
     private void ExecuteMasterLiveStartApi()
     {
-        // Generated implementations: 2, 356 bytes total.
+        // Generated implementations: 2, 360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -72,7 +72,7 @@ class MatchingState
 
     private void ExecuteSlaveLiveStartApi(string liveId)
     {
-        // Generated implementations: 2, 304 bytes total.
+        // Generated implementations: 2, 308 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -184,7 +184,12 @@ class MatchingState
         MasterDataManager.GetMasterConfigToInt(/* … */);
         RankMatchUtility.GetMatchingScaleLimit(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.MatchingJoinRequest>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
+        UnresolvedCall();
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B28;
         if (x20 == 0) goto B28;
@@ -220,7 +225,12 @@ class MatchingState
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B11;
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.LeaveMatchingRoomRequest>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B29:
+        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x19 == 0) goto B11;
         if (x9 == 0) goto B8;
 
@@ -231,12 +241,13 @@ class MatchingState
 
     B8:
         UnresolvedCall();
-        goto B24;
+        goto B30;
 
     B9:
 
-    B24:
-        TailJumpIndirect(x4);
+    B30:
+        CallIndirect(x8);
+        return;
 
     B11:
         UnresolvedCall();
@@ -730,7 +741,7 @@ class MatchingState
 
     private void OnInterruptionAPI(MatchMakeDefine.DisconnectReason disconnectReason = (MatchMakeDefine.DisconnectReason)1)
     {
-        // Generated implementations: 1, 392 bytes total.
+        // Generated implementations: 1, 364 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -818,11 +829,11 @@ class MatchingState
 
     private void OnInvalidTermAPI()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
         CallConstructor<RankLive.Realtime.DisconnectRequest>(/* … */);
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
@@ -1076,17 +1087,21 @@ class MatchingState
 
     private void OnSuccessMasterLiveStartApi(MasterRankLiveStartResponse response)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B37;
+        if ((w8 & (1UL << 0)) != 0) goto B40;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B37:
+    B40:
         System.Int64.ToString(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.UpdatePlayerStatusRequest>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B42;
+        UnresolvedCall();
+
+    B42:
+        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B22;
         if (x22 == 0) goto B22;
@@ -1108,7 +1123,13 @@ class MatchingState
         RankMatchUtility.UpdateLocalCachePenaltyReport(/* … */);
         if (x20 == 0) goto B22;
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.SendLiveIdRequest>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B45;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B45:
+        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
+        UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
         if (x0 == 0) goto B22;
@@ -1125,11 +1146,11 @@ class MatchingState
 
     B19:
         UnresolvedCall();
-        goto B36;
+        goto B46;
 
     B20:
 
-    B36:
+    B46:
         CallIndirect(x8);
         return;
 
@@ -1139,14 +1160,18 @@ class MatchingState
 
     private void OnSuccessSlaveLiveStartApi(SlaveRankLiveStartResponse response)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B20;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
 
-    B20:
+    B22:
         System.Int64.ToString(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.UpdatePlayerStatusRequest>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B11;
         if (x20 == 0) goto B11;
@@ -1159,12 +1184,13 @@ class MatchingState
 
     B8:
         UnresolvedCall();
-        goto B19;
+        goto B25;
 
     B9:
 
-    B19:
-        TailJumpIndirect(x4);
+    B25:
+        CallIndirect(x8);
+        return;
 
     B11:
         UnresolvedCall();

@@ -116,171 +116,205 @@ class MusicSelectListCellContentsBase
 
     public virtual void Setup(MusicSelectCellBase.ViewData data, MusicDifficulty difficulty, MusicSelect.CellViewMode cellViewMode = (MusicSelect.CellViewMode)0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B77;
+        if ((w8 & (1UL << 0)) != 0) goto B109;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B77:
+    B109:
         UnresolvedCall();
-        // cmp w23, #1
-        if (ArmCondition.GT) goto B81;
-        if (w23 == 0) goto B11;
-        // cmp w23, #1
+        // cmp w21, #1
+        if (ArmCondition.GT) goto B112;
+        if (w21 == 0) goto B11;
+        // cmp w21, #1
         if (ArmCondition.NE) goto B24;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UIPartsGroupMusicDifficultyClearStatus.Hide(/* … */);
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         CallIndirect(x9);
         goto B22;
 
-    B81:
-        // cmp w23, #2
+    B112:
+        // cmp w21, #2
         if (ArmCondition.EQ) goto B16;
-        // cmp w23, #3
+        // cmp w21, #3
         if (ArmCondition.NE) goto B24;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UIPartsGroupMusicDifficultyClearStatus.Show(/* … */);
-        if (x8 == 0) goto B76;
-        if (x9 == 0) goto B76;
-        if (x0 == 0) goto B76;
+        if (x8 == 0) goto B140;
+        if (x9 == 0) goto B140;
+        if (x0 == 0) goto B140;
         UIPartsGroupMusicDifficultyClearStatus.Setup(/* … */);
         UI.MusicSelectListCellContentsBase.SetupPlayLevel(/* … */);
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         goto B21;
 
     B11:
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UIPartsGroupMusicDifficultyClearStatus.Show(/* … */);
-        if (x8 == 0) goto B76;
-        if (x9 == 0) goto B76;
-        if (x0 == 0) goto B76;
+        if (x8 == 0) goto B140;
+        if (x9 == 0) goto B140;
+        if (x0 == 0) goto B140;
         UIPartsGroupMusicDifficultyClearStatus.Setup(/* … */);
         UI.MusicSelectListCellContentsBase.SetupPlayLevel(/* … */);
         UI.MusicSelectListCellContentsBase.SetupPreliminaryTournamentBadgeObj(/* … */);
         goto B24;
 
     B16:
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UIPartsGroupMusicDifficultyClearStatus.Show(/* … */);
-        if (x8 == 0) goto B76;
-        if (x9 == 0) goto B76;
-        if (x0 == 0) goto B76;
+        if (x8 == 0) goto B140;
+        if (x9 == 0) goto B140;
+        if (x0 == 0) goto B140;
         UIPartsGroupMusicDifficultyClearStatus.Setup(/* … */);
         UI.MusicSelectListCellContentsBase.SetupPlayLevel(/* … */);
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
 
     B21:
         UnityEngine.RectTransform.set_offsetMax(/* … */);
 
     B22:
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UnityEngine.GameObject.SetActive(/* … */);
 
     B24:
-        if (x19 == 0) goto B76;
-        if (x23 == 0) goto B27;
+        if (x19 == 0) goto B140;
+        if (x24 == 0) goto B27;
         // cmp x9, x8
         if (ArmCondition.EQ) goto B51;
 
     B27:
-        if (x8 == 0) goto B76;
-        if (x0 == 0) goto B76;
+        if (x8 == 0) goto B140;
+        if (x0 == 0) goto B140;
         MusicViewDataBase.IsReleased(/* … */);
-        if (x8 == 0) goto B76;
-        if (x8 == 0) goto B76;
-        if (w8 != 0) goto B106;
+        if (x8 == 0) goto B140;
+        if (x8 == 0) goto B140;
+        if (w8 != 0) goto B116;
         UnresolvedCall();
 
-    B106:
+    B116:
+        MusicUtility.HasAny2DMV(/* … */);
+        if (x8 == 0) goto B140;
+        if (x8 == 0) goto B140;
         MusicUtility.HasMusicCategoryOf(/* … */);
-        if (x8 == 0) goto B76;
-        if (x8 == 0) goto B76;
+        if (x8 == 0) goto B140;
+        if (x8 == 0) goto B140;
         MusicUtility.HasMusicCategoryOf(/* … */);
-        if (x8 == 0) goto B76;
-        if (x8 == 0) goto B76;
-        MusicUtility.HasMusicCategoryOf(/* … */);
-        if (x8 == 0) goto B76;
-        if (x8 == 0) goto B76;
-        if (x0 == 0) goto B76;
+        if (x8 == 0) goto B140;
+        if (x8 == 0) goto B140;
+        if (x0 == 0) goto B140;
         _ = MasterMusicAllModel.Music;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         _ = MasterMusicModel.IsFullLength;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 != 0) goto B60;
-        goto B76;
+        goto B140;
 
     B51:
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         _ = UnityEngine.GameObject.gameObject;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B76;
+        if (x8 == 0) goto B140;
 
     B60:
-        if (x8 == 0) goto B76;
-        if (x0 == 0) goto B66;
+        if (x8 == 0) goto B140;
+        if (x0 == 0) goto B119;
         _ = MasterMusicAllModel.Music;
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
         _ = MasterMusicModel.Title;
-        if (x21 == 0) goto B76;
-        CallIndirect(x9);
-        UI.MusicSelectListCellContentsBase.SetupCheckBox(/* … */);
-        if (x0 != 0) goto B75;
-        goto B76;
+        if (x23 == 0) goto B140;
+        goto B122;
 
-    B66:
+    B119:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w22 != 0) goto B76;
-        if (x0 == 0) goto B76;
+        if (w23 != 0) goto B140;
+        if (x0 == 0) goto B140;
         MasterDataManager.GetMasterMysekaiMusicRecord(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B76;
-        if (x0 == 0) goto B76;
+        if (x23 == 0) goto B140;
+        if (x0 == 0) goto B140;
         MasterDataManager.GetMasterMusicSoundTrack(/* … */);
         if (x8 == 0) goto B73;
-        if (x0 != 0) goto B74;
-        goto B76;
+        if (x0 != 0) goto B121;
+        goto B140;
 
     B73:
-        if (x0 == 0) goto B76;
+        if (x0 == 0) goto B140;
 
-    B74:
+    B121:
+
+    B122:
         CallIndirect(x9);
-        UI.MusicSelectListCellContentsBase.SetupCheckBox(/* … */);
-        if (x0 == 0) goto B76;
+        if (w9 == 0) goto B125;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B126;
+        goto B138;
 
-    B75:
+    B125:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B138;
+
+    B126:
+        if ((w8 & (1UL << 0)) != 0) goto B128;
+        UnresolvedCall();
+
+    B128:
+        // cmp w21, #1
+        if (ArmCondition.NE) goto B135;
+        if (x8 == 0) goto B140;
+        if (x8 == 0) goto B140;
+        if (x21 == 0) goto B135;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B135;
+        if (w8 != 0) goto B134;
+        UnresolvedCall();
+
+    B134:
+        MusicUtility.RequiresAnotherVocalPurchaseForMv(/* … */);
+        goto B136;
+
+    B135:
+
+    B136:
+        if (x23 == 0) goto B140;
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B138:
+        UI.MusicSelectListCellContentsBase.SetupCheckBox(/* … */);
+        if (x0 == 0) goto B140;
         TailCall(Sekai.UIPartsCheckBox.set_CheckDefaultValue);
 
-    B76:
+    B140:
         UnresolvedCall();
     }
 
@@ -521,6 +555,33 @@ class MusicSelectListCellContentsBase
         TailCall(UnityEngine.GameObject.SetActive);
 
     B9:
+        UnresolvedCall();
+    }
+
+    protected bool ShouldShowVocalLockObject(MusicSelect.CellViewMode cellViewMode)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B9;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x20 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
+        if (w8 == 0) goto B10;
+        TailCall(Sekai.MusicUtility.RequiresAnotherVocalPurchaseForMv);
+
+    B9:
+        return Result();
+
+    B10:
+        UnresolvedCall();
+        TailCall(Sekai.MusicUtility.RequiresAnotherVocalPurchaseForMv);
+
+    B11:
         UnresolvedCall();
     }
 

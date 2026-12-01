@@ -22,8 +22,7 @@ class MasterMusicModel
         UnresolvedCall();
         _ = MasterMusic.PublishedTime;
         _ = MasterMusic.ReleasedTime;
-        if (x8 == 0) goto B29;
-        MasterMusicModel.ConvertMusicCategories(/* … */);
+        MasterMusicModel.BuildCategories(/* … */);
         UnresolvedCall();
         if (w8 == 0) goto B10;
         if (x21 != 0) goto B14;
@@ -90,105 +89,48 @@ class MasterMusicModel
     B28:
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
-
-    B29:
-        UnresolvedCall();
     }
 
-    private List<MusicCategory> ConvertMusicCategories(string[] categories)
+    private List<MusicCategory> BuildCategories(MasterMusic masterMusic)
     {
-        // Generated implementations: 1, 8 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 == 0) goto B5;
 
     B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B11;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B11;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B12;
+        MasterDataManager.IsMusicCategoriesMasterAvailable(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x19 == 0) goto B12;
+        if (x0 == 0) goto B12;
+        TailCall(Sekai.MasterDataManager.GetPublishedMusicCategoryNames);
+
+    B11:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x19 == 0) goto B30;
-        // cmp w8, #1
-        if (x20 == 0) goto B15;
-        if (ArmCondition.LT) goto B23;
-        goto B7;
-
-    B33:
-        UnresolvedCall();
-        // cmp x23, x8
-        if (ArmCondition.GE) goto B23;
-
-    B7:
-        if (w8 == 0) goto B10;
-        System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B33;
-        goto B34;
-
-    B10:
-        UnresolvedCall();
-        System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B33;
-
-    B34:
-        System.String.Concat(/* … */);
-        if (w9 != 0) goto B36;
-        UnresolvedCall();
-
-    B36:
-        UnityEngine.Debug.LogError(/* … */);
-        // cmp x23, x8
-        if (ArmCondition.LT) goto B7;
-        goto B23;
-
-    B15:
-        if (ArmCondition.LT) goto B23;
-        goto B18;
-
-    B38:
-        UnityEngine.Debug.LogError(/* … */);
-        // cmp x23, x8
-        if (ArmCondition.GE) goto B23;
-
-    B18:
-        if (w8 != 0) goto B20;
-        UnresolvedCall();
-
-    B20:
-        System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B30;
-        System.String.Concat(/* … */);
-        if (w9 != 0) goto B38;
-        UnresolvedCall();
-        goto B38;
-
-    B23:
-        if (w8 != 0) goto B41;
-        UnresolvedCall();
-
-    B41:
-        if (x1 != 0) goto B43;
-        if (w9 != 0) goto B42;
-        UnresolvedCall();
-
-    B42:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B43:
-        System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         return Result();
 
-    B30:
+    B12:
         UnresolvedCall();
     }
 

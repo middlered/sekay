@@ -61,8 +61,8 @@ class FinalConfirmationView
 
     public void SetupLiveMode()
     {
+        if (x9 == 0) goto B3;
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
         TailCall(Sekai.LiveModeButton.SetupLiveMode);
 
     B3:
@@ -84,7 +84,7 @@ class FinalConfirmationView
 
     public UniTask ShowAsync(MasterMusicDifficulty masterMusicDifficulty, MasterMusicAll masterMusicAll, MasterMusicVocal masterMusicVocal, RankLivePlayerInfoPayload myInfo, RankLivePlayerInfoPayload opponentInfo, CancellationToken ctx)
     {
-        // Async MoveNext: 1984 bytes, 114 blocks, 35 conditional branches.
+        // Async MoveNext: 1988 bytes, 114 blocks, 35 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ApplicationLocalSettings.LoadFromStorage x1
         // Async call: Sekai.ApplicationLocalSettings.get_DefaultMusicType x1
@@ -104,7 +104,7 @@ class FinalConfirmationView
         // Async call: System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x2
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x3
-        // Generated implementations: 2, 1996 bytes total.
+        // Generated implementations: 2, 2000 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

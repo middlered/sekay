@@ -190,7 +190,7 @@ class AreaFocusSelector
 
     public UniTask<int> GetBootArea(Dictionary<int, UserArea> userAreaMap, AreaTimeType areaTimeType)
     {
-        // Async MoveNext: 5240 bytes, 363 blocks, 112 conditional branches.
+        // Async MoveNext: 5344 bytes, 373 blocks, 115 conditional branches.
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x13
         // Async call: Sekai.AdRewardManager.IsExistsAdReward x1
@@ -228,7 +228,7 @@ class AreaFocusSelector
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: System.String.op_Equality x3
         // Async call: UnityEngine.Random.Range x7
-        // Generated implementations: 2, 5332 bytes total.
+        // Generated implementations: 2, 5436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -250,6 +250,7 @@ class AreaFocusSelector
     public List<Transform> GetForcusCandidate(ActionSetController actionSetController, AreaTimeType areaTimeType)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -314,13 +315,17 @@ class AreaFocusSelector
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x19 == 0) goto B142;
+        if (x19 == 0) goto B143;
         if (x8 == 0) goto B140;
-        if (x0 == 0) goto B143;
+        if (x0 == 0) goto B142;
         MasterDataManager.GetMasterActionSet(/* … */);
         if (x0 == 0) goto B141;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B9;
+        if (w8 != 0) goto B20;
+        UnresolvedCall();
+
+    B20:
         AreaUtility.IsMatchAreaTimeType(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B40;
         if (x8 == 0) goto B146;
@@ -689,6 +694,7 @@ class AreaFocusSelector
 
     B175:
         goto B203;
+        goto B198;
         goto B198;
         goto B198;
         goto B198;

@@ -35,7 +35,7 @@ class ActionSetReleaseSubWindowDialog
         // Async MoveNext: 2424 bytes, 141 blocks, 58 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ActionSetReleaseSubWindowDialog.Setup x1
-        // Async call: Sekai.MasterAreaModel.get_Name x1
+        // Async call: Sekai.MasterAreaModel.get_DisplayName x1
         // Async call: Sekai.ScreenManager.ShowSubWindowDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: System.Action..ctor x1

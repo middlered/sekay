@@ -96,7 +96,7 @@ class ScreenLayerArea
 
     private IEnumerator OnBootProcess()
     {
-        // Generated implementations: 6, 1020 bytes total.
+        // Generated implementations: 6, 1056 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -144,6 +144,7 @@ class ScreenLayerArea
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = UnityEngine.Component.transform;
@@ -156,6 +157,10 @@ class ScreenLayerArea
     B5:
         if (x0 == 0) goto B18;
         AreaController.InitComponent(/* … */);
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
         AreaUtility.GetCurrentAreaTimeType(/* … */);
         if (x21 == 0) goto B18;
         if ((w8 & (1UL << 0)) != 0) goto B20;

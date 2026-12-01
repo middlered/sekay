@@ -539,15 +539,15 @@ class ScreenLayerRateChoiceGachaCardSelectView
     private void SetCandidateCellSelectableInternal(int gachaDetailId, bool isSelected)
     {
         // Generated implementations: 1, 208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScreenLayerRateChoiceGachaCardSelectView.<>c__DisplayClass36_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
@@ -574,15 +574,15 @@ class ScreenLayerRateChoiceGachaCardSelectView
     public void SetCandidateCellsDisplayMode(ScreenLayerRateChoiceGachaCardSelectView.CandidateCellsDisplayMode mode)
     {
         // Generated implementations: 1, 224 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScreenLayerRateChoiceGachaCardSelectView.<>c__DisplayClass33_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
@@ -609,16 +609,16 @@ class ScreenLayerRateChoiceGachaCardSelectView
     public void Setup(RateChoiceWishModel[] rateChoiceWishes, IReadOnlyList<GachaColorfulWishListViewData> selectionCandidates, ScreenLayerRateChoiceGachaCardSelectModel.OperationMode operationMode, bool isFiltered, Action<MasterRateChoiceGachaWishModel, int, MasterGachaDetail> onClickSelectedCardCell, Action<MasterRateChoiceGachaWishModel, int, MasterGachaDetail> onLongPressSelectedCardCell, Action<MasterGachaDetail> onClickCandidateCardCell, Action<MasterGachaDetail> onLongPressCandidateCardCell, Action<bool> onChangeOperationMode, Action onClickFilterButton, Action onClickConfirmButton, Action onClickResetButton, Action onClickRandomPickButton)
     {
         // Generated implementations: 3, 84 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B6:
+    B7:
         UnresolvedCall();
-        CallConstructor<ScreenLayerRateChoiceGachaCardSelectView.<>c__DisplayClass16_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
@@ -650,14 +650,14 @@ class ScreenLayerRateChoiceGachaCardSelectView
     private void SetupCardSwitchCheckbox(ScreenLayerRateChoiceGachaCardSelectModel.OperationMode operationMode, Action<bool> onChangeOperationMode)
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B8:
         UnresolvedCall();
-        CallConstructor<ScreenLayerRateChoiceGachaCardSelectView.<>c__DisplayClass24_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B6;
         UnresolvedCall();
         if (x0 == 0) goto B6;

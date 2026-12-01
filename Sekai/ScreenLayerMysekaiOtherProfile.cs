@@ -5,7 +5,7 @@ class ScreenLayerMysekaiOtherProfile
 {
     public ScreenLayerMysekaiOtherProfile()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(Sekai.ScreenLayerOtherProfileBase..ctor);
     }
 
     protected override void OnWillExitProcess()

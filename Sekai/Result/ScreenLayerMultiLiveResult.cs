@@ -110,7 +110,7 @@ class ScreenLayerMultiLiveResult
         // cmp x26, x8
         if (ArmCondition.GE) goto B69;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Result.ScreenLayerMultiLiveResult.<>c__DisplayClass67_0>(/* … */);
         if (x8 == 0) goto B71;
         // cmp x26, x9
         if (ArmCondition.HS) goto B72;
@@ -155,7 +155,7 @@ class ScreenLayerMultiLiveResult
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         System.Array.Find<__Il2CppFullySharedGenericType>(/* … */);
         if (x8 == 0) goto B54;
-        goto B55;
+        goto B81;
 
     B32:
         if (x8 == 0) goto B71;
@@ -214,7 +214,7 @@ class ScreenLayerMultiLiveResult
 
     B54:
 
-    B55:
+    B81:
 
     B56:
         UnresolvedCall();
@@ -461,19 +461,18 @@ class ScreenLayerMultiLiveResult
 
     private UniTaskVoid ExecuteCustomScoreReviewAsync()
     {
-        // Async MoveNext: 2556 bytes, 157 blocks, 72 conditional branches.
+        // Async MoveNext: 2484 bytes, 155 blocks, 70 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.LogUtility.LogException x1
-        // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.ToUniTask x2
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.AttachExternalCancellation<__Il2CppFullySharedGenericType> x1
-        // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x2
+        // Async call: Sekai.Result.ResultCharacter3D.DestroyModel x2
         // Async call: Sekai.ScreenLayer.ScreenWillExitDone x2
         // Async call: Sekai.Service.CustomMusicScoreReviewService..ctor x1
         // Async call: Sekai.Service.CustomMusicScoreReviewService.ExecuteAsync x1
         // Async call: System.String.IsNullOrEmpty x1
         // Async call: UnityEngine.Object.op_Inequality x2
-        // Generated implementations: 2, 2568 bytes total.
+        // Generated implementations: 2, 2496 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -573,7 +572,7 @@ class ScreenLayerMultiLiveResult
     private UserMultiLiveClearScoreRequest GetSelfUserScoreRequest()
     {
         // Generated implementations: 1, 64 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B79;
+        if ((w8 & (1UL << 0)) != 0) goto B102;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -591,9 +590,9 @@ class ScreenLayerMultiLiveResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B79:
+    B102:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Result.ScreenLayerMultiLiveResult.<>c__DisplayClass69_0>(/* … */);
         if (x8 == 0) goto B75;
         if (x0 == 0) goto B75;
         _ = CP.Realtime.Room.MyPlayer;

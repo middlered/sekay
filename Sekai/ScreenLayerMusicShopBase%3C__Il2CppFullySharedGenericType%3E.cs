@@ -137,7 +137,6 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
 
     protected virtual void CreateViewData()
     {
-        // Generated implementations: 2, 584 bytes total.
         if ((w9 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         goto B80;
@@ -183,10 +182,16 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
     B14:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B87;
+        if ((w8 & (1UL << 0)) != 0) goto B132;
         UnresolvedCall();
 
-    B87:
+    B132:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B134;
+        UnresolvedCall();
+
+    B134:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         MusicShopUtility.GetViewDataListByFilteredData<__Il2CppFullySharedGenericType>(/* … */);
@@ -254,10 +259,10 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
     B92:
         // cmp w8, #1
         if (ArmCondition.LT) goto B42;
-        if ((w8 & (1UL << 0)) != 0) goto B95;
+        if ((w8 & (1UL << 0)) != 0) goto B136;
         UnresolvedCall();
 
-    B95:
+    B136:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B122;
@@ -265,7 +270,7 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if ((w0 & (1UL << 0)) == 0) goto B104;
+        if ((w0 & (1UL << 0)) == 0) goto B137;
         UnresolvedCall();
         if (x22 == 0) goto B123;
         if ((w9 & (1UL << 31)) != 0) goto B100;
@@ -280,11 +285,11 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Insert(/* … */);
         goto B42;
 
-    B104:
-        if ((w8 & (1UL << 0)) != 0) goto B106;
+    B137:
+        if ((w8 & (1UL << 0)) != 0) goto B138;
         UnresolvedCall();
 
-    B106:
+    B138:
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x22 == 0) goto B125;
@@ -455,6 +460,73 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
         return Result();
     }
 
+    protected virtual bool IsFilteredByMusicVideo(T data, MusicVideoFilterKey musicVideoFilterKey)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if ((w10 & (1UL << 0)) != 0) goto B4;
+        UnresolvedCall();
+        goto B5;
+
+    B4:
+
+    B5:
+        if ((w10 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        goto B8;
+
+    B7:
+
+    B8:
+        // cmp w8, #0
+        UnresolvedCall();
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        MusicUtility.IsTargetMusicItem(/* … */);
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B12;
+        return Result();
+
+    B12:
+        UnresolvedCall();
+    }
+
+    protected virtual bool IsTargetViewData(T data)
+    {
+        if ((w10 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        goto B3;
+
+    B2:
+
+    B3:
+        if ((w10 & (1UL << 0)) != 0) goto B5;
+        UnresolvedCall();
+        goto B6;
+
+    B5:
+
+    B6:
+        // cmp w8, #0
+        UnresolvedCall();
+        if (x0 == 0) goto B9;
+        _ = MasterMusicAllModel.Id;
+        // cmp w0, w8
+        // cmp x9, x8
+        if (ArmCondition.NE) goto B10;
+        return Result();
+
+    B9:
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+    }
+
     private void LoadReadHistory()
     {
         ReadHistoryData.LoadFromStorage(/* … */);
@@ -473,13 +545,13 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
         UnresolvedCall();
 
     B13:
-        if (x20 == 0) goto B16;
+        if (x20 == 0) goto B19;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B16;
+        if (ArmCondition.LO) goto B19;
         // cmp x9, x0
-        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.EQ) goto B20;
 
-    B16:
+    B19:
 
     B17:
         UnresolvedCall();
@@ -490,7 +562,7 @@ class ScreenLayerMusicShopBase<__Il2CppFullySharedGenericType>
         MusicShop.MusicShopSortFilterData.Setup(/* … */);
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
-    B18:
+    B20:
         goto B17;
 
     B5:

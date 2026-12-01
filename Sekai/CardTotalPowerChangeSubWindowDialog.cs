@@ -19,8 +19,8 @@ class CardTotalPowerChangeSubWindowDialog
 
     public void Setup(CardThumbnailViewDataBase viewData, int beforeTotalPower, int afterTotalPower)
     {
-        // Generated implementations: 2, 420 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 2, 408 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -31,9 +31,9 @@ class CardTotalPowerChangeSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B31:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CardTotalPowerChangeSubWindowDialog.<>c__DisplayClass3_0>(/* … */);
         if (x22 == 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();

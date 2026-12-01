@@ -44,14 +44,14 @@ class ScreenLayerPlayerFramePreviewPresenter
         UnresolvedCall();
     }
 
-    public void Setup(ScreenLayerPlayerFramePreviewView view, int playerFrameId, PlayerFrameModel.PlayerFrameCellType type)
+    public void Setup(ScreenLayerPlayerFramePreviewView view, int playerFrameId, PlayerFrameModel.PlayerFrameCellType type, List<PlayerFramePartsLayoutItem> partsLayout, bool useMainUnitColorLayout = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B6:
         UnresolvedCall();
         CallConstructor<ScreenLayerPlayerFramePreviewModel>(/* … */);
         UnresolvedCall();

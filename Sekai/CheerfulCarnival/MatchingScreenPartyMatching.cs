@@ -507,10 +507,10 @@ class MatchingScreenPartyMatching
 
     private void PublishRoom(int lobbyId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
@@ -574,15 +574,22 @@ class MatchingScreenPartyMatching
         if (x8 == 0) goto B20;
         if (x0 == 0) goto B20;
         _ = MultiLive.MultiLiveRoomBase.IsPrivateRoomPublished;
-        if (x20 == 0) goto B20;
-        UnityEngine.Behaviour.set_enabled(/* … */);
-        return;
+        if ((w0 & (1UL << 0)) == 0) goto B23;
+        goto B24;
 
     B16:
         if (x0 == 0) goto B20;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B18:
+        if (x20 == 0) goto B20;
+        UnityEngine.Behaviour.set_enabled(/* … */);
+        return;
+
+    B23:
+        // cmp w8, #0
+
+    B24:
         if (x20 == 0) goto B20;
         UnityEngine.Behaviour.set_enabled(/* … */);
         return;
@@ -650,23 +657,22 @@ class MatchingScreenPartyMatching
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         _ = MultiLive.MultiLiveRoomBase.MyPlayerIsPurePrivateRoomMember;
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B18;
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         _ = MultiLive.MultiLiveRoomBase.IsPrivateRoomPublished;
-        if ((w0 & (1UL << 0)) == 0) goto B10;
-
-    B8:
-        if (x0 != 0) goto B13;
-        goto B14;
-
-    B10:
+        if ((w0 & (1UL << 0)) != 0) goto B18;
         if (x8 == 0) goto B14;
         if (x0 == 0) goto B14;
         _ = CheerfulCarnival.CarnivalRoomBase.IsTeamOwner;
-        if (x0 == 0) goto B14;
+        if (w0 == 0) goto B18;
+        // cmp w8, #0
+        goto B19;
 
-    B13:
+    B18:
+
+    B19:
+        if (x0 == 0) goto B14;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
     B14:

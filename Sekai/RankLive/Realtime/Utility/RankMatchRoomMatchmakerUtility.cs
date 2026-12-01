@@ -29,7 +29,6 @@ class RankMatchRoomMatchmakerUtility
 
     public static RankConditionPayload CreateRankConditionPayload(int myRank, int scaleUpLimit, int scaleDownLimit)
     {
-        CallConstructor<RankLive.Payload.RankConditionPayload>(/* … */);
         return Result();
     }
 

@@ -26,6 +26,35 @@ class ScreenLayerMusicVideoCellPhone
         UnresolvedCall();
     }
 
+    private void DisableDecideButtonIfNoWatchableMv(int musicId, int currentVocalId)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        MusicUtility.HasAnyWatchableMv(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        MusicUtility.HasAnyWatchableMv(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.MainButtonContent.ChangeEnableDecideButton);
+
+    B8:
+        UnresolvedCall();
+    }
+
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
@@ -170,11 +199,11 @@ class ScreenLayerMusicVideoCellPhone
 
     public void SetMusicData(ScreenLayerMusicVideoCellPhone.MusicSelectData musicSelectData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B10;
+    B12:
+        if (x20 == 0) goto B10;
         if (x0 == 0) goto B10;
         JacketContent.SetMusicData(/* … */);
         if (x8 == 0) goto B10;
@@ -187,7 +216,31 @@ class ScreenLayerMusicVideoCellPhone
         CommonButtonContent.Setup(/* … */);
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
-        TailCall(Sekai.MainButtonContent.SetMusicData);
+        MainButtonContent.SetMusicData(/* … */);
+        if (x0 == 0) goto B10;
+        _ = MasterMusicAllModel.Id;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if (w8 == 0) goto B19;
+
+    B16:
+        MusicUtility.HasAnyWatchableMv(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B20;
+
+    B17:
+        return;
+
+    B18:
+        UnresolvedCall();
+        if (w8 != 0) goto B16;
+
+    B19:
+        UnresolvedCall();
+        MusicUtility.HasAnyWatchableMv(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B17;
+
+    B20:
+        if (x0 == 0) goto B10;
+        TailCall(Sekai.MainButtonContent.ChangeEnableDecideButton);
 
     B10:
         UnresolvedCall();
@@ -211,6 +264,7 @@ class ScreenLayerMusicVideoCellPhone
     public void SetupFinalConfirm(int musicId, int vocalId, MusicDifficulty difficulty, LiveType liveType)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -253,6 +307,17 @@ class ScreenLayerMusicVideoCellPhone
         if (x0 == 0) goto B20;
         SoloLiveFinalConfirmContent.Setup(/* … */);
         _ = MasterMusicAllModel.ExistsMultipleMusicVocals;
+        if (w0 == 0) goto B26;
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
+        MusicUtility.CanSwitchToWatchableMvVocal(/* … */);
+        goto B27;
+
+    B26:
+
+    B27:
         UnresolvedCall();
         CallConstructor<CommonButtonContent.EnableButtonInfo>(/* … */);
         if (x0 == 0) goto B20;
@@ -298,11 +363,15 @@ class ScreenLayerMusicVideoCellPhone
         if (x8 == 0) goto B23;
         if (x0 == 0) goto B23;
         MainButtonContent.Setup(/* … */);
-        ScreenLayerMusicVideoCellPhone.MusicSelectData.EnabledChangeVocal(/* … */);
-        UnresolvedCall();
-        CallConstructor<CommonButtonContent.EnableButtonInfo>(/* … */);
         if (x0 == 0) goto B23;
-        TailCall(Sekai.CommonButtonContent.Setup);
+        _ = MasterMusicAllModel.Id;
+        if ((w8 & (1UL << 0)) == 0) goto B31;
+        if (w8 == 0) goto B32;
+
+    B28:
+        MusicUtility.HasAnyWatchableMv(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B33;
+        goto B35;
 
     B20:
         ScreenLayerMusicVideoCellPhone.SetupEmpty(/* … */);
@@ -312,6 +381,26 @@ class ScreenLayerMusicVideoCellPhone
         CommonButtonContent.Setup(/* … */);
         if (x0 == 0) goto B23;
         TailCall(Sekai.MainButtonContent.Setup);
+
+    B31:
+        UnresolvedCall();
+        if (w8 != 0) goto B28;
+
+    B32:
+        UnresolvedCall();
+        MusicUtility.HasAnyWatchableMv(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B35;
+
+    B33:
+        if (x0 == 0) goto B23;
+        MainButtonContent.ChangeEnableDecideButton(/* … */);
+
+    B35:
+        ScreenLayerMusicVideoCellPhone.MusicSelectData.EnabledChangeVocal(/* … */);
+        UnresolvedCall();
+        CallConstructor<CommonButtonContent.EnableButtonInfo>(/* … */);
+        if (x0 == 0) goto B23;
+        TailCall(Sekai.CommonButtonContent.Setup);
 
     B23:
         UnresolvedCall();

@@ -197,8 +197,8 @@ class UIPartsGachaMovieContent
 
     public UniTask Load()
     {
-        // Async MoveNext: 964 bytes, 60 blocks, 25 conditional branches.
-        // Generated implementations: 2, 976 bytes total.
+        // Async MoveNext: 756 bytes, 38 blocks, 14 conditional branches.
+        // Generated implementations: 2, 768 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

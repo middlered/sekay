@@ -872,7 +872,7 @@ class MysekaiActionButtonsPresenter
 
     private UniTask OnClickBirthdayCutScene()
     {
-        // Async MoveNext: 2168 bytes, 131 blocks, 53 conditional branches.
+        // Async MoveNext: 2172 bytes, 131 blocks, 53 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.BirthdayPartyPresenter..ctor x1
         // Async call: Sekai.BirthdayPartyPresenter.ExecuteAsync x1
@@ -888,7 +888,7 @@ class MysekaiActionButtonsPresenter
         // Async call: Sekai.Mysekai.MysekaiBirthdayPartyUtility.IsWithinBirthdayStartTime x1
         // Async call: Sekai.WordingManager.Get x1
         // Async call: UnityEngine.Time.get_time x2
-        // Generated implementations: 2, 2180 bytes total.
+        // Generated implementations: 2, 2184 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

@@ -20,7 +20,7 @@ class SelectPlayerFrameCell
 
     public void Setup(PlayerFrameModel model, bool isSelect, Action<int> onTap, Action<int> onLongPress)
     {
-        // Generated implementations: 2, 160 bytes total.
+        // Generated implementations: 2, 168 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -34,30 +34,49 @@ class SelectPlayerFrameCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B23;
-        if (x9 == 0) goto B6;
-        if (w9 == 0) goto B21;
+        if (x0 == 0) goto B23;
+        _ = PlayerFrameModel.IsSetting;
+        if (w0 == 0) goto B29;
+        if (x0 == 0) goto B23;
+        _ = PlayerFrameModel.ExistPlayerFrame;
+        goto B30;
 
-    B6:
-        if (x0 == 0) goto B23;
+    B29:
 
-    B7:
+    B30:
+        if (x23 == 0) goto B23;
+        UnityEngine.GameObject.SetActive(/* … */);
+        if (x0 == 0) goto B23;
+        _ = PlayerFrameModel.ExistPlayerFrame;
+        if (w0 == 0) goto B37;
+        if (x0 == 0) goto B23;
+        _ = PlayerFrameModel.IsCombination;
+        if (w0 == 0) goto B37;
+        if (x0 == 0) goto B23;
+        _ = PlayerFrameModel.IsColorSettingCompleted;
+        if (x23 != 0) goto B13;
+        goto B23;
+
+    B37:
+        if (x23 == 0) goto B23;
+
+    B13:
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B23;
-        if (x9 == 0) goto B16;
-        if (x9 == 0) goto B16;
-        if (x8 == 0) goto B16;
+        if (x0 == 0) goto B23;
+        _ = PlayerFrameModel.ExistPlayerFrame;
+        if (w8 == 0) goto B43;
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x0 == 0) goto B23;
+        PlayerFrameUtility.CreateDisplayModel(/* … */);
+        if (x21 == 0) goto B23;
         PlayerFrameCell.Setup(/* … */);
         goto B19;
 
-    B16:
+    B43:
         if (x0 == 0) goto B23;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B23;
@@ -71,11 +90,6 @@ class SelectPlayerFrameCell
         CallConstructor<System.Action>(/* … */);
         if (x21 == 0) goto B23;
         TailCall(Unresolved);
-
-    B21:
-        if (x9 == 0) goto B6;
-        // cmp x8, #0
-        if (x0 != 0) goto B7;
 
     B23:
         UnresolvedCall();

@@ -188,7 +188,7 @@ class ScreenLayerFreeLiveMusicSelect
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B32;
         UnresolvedCall();
-        CallConstructor<ScreenLayerFreeLiveMusicSelect.<>c__DisplayClass49_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B21;
@@ -583,7 +583,7 @@ class ScreenLayerFreeLiveMusicSelect
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B7;
 
     B3:
         return;
@@ -597,12 +597,9 @@ class ScreenLayerFreeLiveMusicSelect
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B12:
-        if (x19 == 0) goto B10;
+    B7:
         if (x0 == 0) goto B10;
-        ScoreRankContent.Show(/* … */);
-        if (x0 == 0) goto B10;
-        TailCall(Sekai.CellPhoneTournamentContentView.SetActive);
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.HideTournamentHighScore);
 
     B10:
         UnresolvedCall();
@@ -720,7 +717,7 @@ class ScreenLayerFreeLiveMusicSelect
         if (ArmCondition.LO) goto B12;
         // cmp x9, x8
         if (ArmCondition.NE) goto B12;
-        if (w8 == 0) goto B66;
+        if (w8 == 0) goto B70;
 
     B12:
         if (w8 != 0) goto B14;
@@ -824,9 +821,9 @@ class ScreenLayerFreeLiveMusicSelect
         UnresolvedCall();
         TailCall(Sekai.ScreenLayerSoloLiveMusicSelectBase.OnBoot);
 
-    B66:
+    B70:
         UnresolvedCall();
-        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
+        CallConstructor<ScreenLayerFreeLiveCellPhone.BootArg>(/* … */);
         if (x21 == 0) goto B69;
         UnresolvedCall();
         if (w8 != 0) goto B67;
@@ -854,8 +851,8 @@ class ScreenLayerFreeLiveMusicSelect
 
     private void OnClickChangeMusicScore(MusicDifficulty difficulty)
     {
-        // Generated implementations: 1, 44 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 40 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B35;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -873,9 +870,9 @@ class ScreenLayerFreeLiveMusicSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B35:
         UnresolvedCall();
-        CallConstructor<ScreenLayerFreeLiveMusicSelect.<>c__DisplayClass54_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B30;
         UnresolvedCall();
         if (x0 == 0) goto B20;
@@ -1042,7 +1039,20 @@ class ScreenLayerFreeLiveMusicSelect
 
     private void OnClickGoToMusicShop()
     {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
         ScreenLayerSoloLiveMusicSelectBase.ForceStopShuffle(/* … */);
+        if (w8 == 0) goto B5;
+
+    B3:
+        TailCall(Sekai.AreaUtility.TransitionMusicShop);
+
+    B4:
+        UnresolvedCall();
+        ScreenLayerSoloLiveMusicSelectBase.ForceStopShuffle(/* … */);
+        if (w8 != 0) goto B3;
+
+    B5:
+        UnresolvedCall();
         TailCall(Sekai.AreaUtility.TransitionMusicShop);
     }
 
@@ -1087,15 +1097,15 @@ class ScreenLayerFreeLiveMusicSelect
     private void OnCloseChangeMusicScoreDialog(ChangeFreeLiveMusicScoreSubWindowDialog dialog, int musicId, MusicDifficulty difficulty, List<UserCustomMusicScorePublishedResponse> selectableList)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScreenLayerFreeLiveMusicSelect.<>c__DisplayClass55_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B10;
         _ = Dialog.ChangeFreeLiveMusicScoreSubWindowDialog.SelectMusicScoreId;
         if (x24 == 0) goto B10;
@@ -1254,9 +1264,8 @@ class ScreenLayerFreeLiveMusicSelect
         PreliminaryTournamentUtility.SetCurrentTournamentModeEnable(/* … */);
         ScreenLayerFreeLiveMusicSelect.SwitchViewMode(/* … */);
         CallIndirect(x9);
-        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        TailCall(Sekai.DifficultySelectContent.SelectDifficulty);
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.SelectDifficulty);
 
     B4:
         UnresolvedCall();
@@ -1518,34 +1527,28 @@ class ScreenLayerFreeLiveMusicSelect
         ScreenLayerFreeLiveCellPhone.Setup(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B21;
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B21;
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
+        if (x20 == 0) goto B21;
+        ScreenLayerFreeLiveCellPhone.set_OnClickRandom(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x22 == 0) goto B21;
-        if (x0 == 0) goto B21;
+        if (x20 == 0) goto B21;
+        ScreenLayerFreeLiveCellPhone.set_OnClickRank(/* … */);
         UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B21;
+        ScreenLayerFreeLiveCellPhone.set_OnClickDecide(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x23 == 0) goto B21;
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
+        if (x20 == 0) goto B21;
+        ScreenLayerFreeLiveCellPhone.set_OnClickDifficulty(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x23 == 0) goto B21;
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
+        if (x20 == 0) goto B21;
+        ScreenLayerFreeLiveCellPhone.set_OnClickChangeVocal(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 == 0) goto B21;
-        if (x0 == 0) goto B21;
-        UnresolvedCall();
+        if (x20 == 0) goto B21;
+        ScreenLayerFreeLiveCellPhone.set_OnClickChangeMusicScore(/* … */);
         return;
 
     B51:
@@ -1642,7 +1645,7 @@ class ScreenLayerFreeLiveMusicSelect
 
     B2:
         UnityEngine.Object.op_Equality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if ((w0 & (1UL << 0)) == 0) goto B7;
 
     B3:
         return;
@@ -1656,12 +1659,9 @@ class ScreenLayerFreeLiveMusicSelect
         UnityEngine.Object.op_Equality(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B3;
 
-    B12:
-        if (x19 == 0) goto B10;
+    B7:
         if (x0 == 0) goto B10;
-        ScoreRankContent.Hide(/* … */);
-        if (x0 == 0) goto B10;
-        TailCall(Sekai.CellPhoneTournamentContentView.SetActive);
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.ShowTournamentHighScore);
 
     B10:
         UnresolvedCall();
@@ -1680,13 +1680,17 @@ class ScreenLayerFreeLiveMusicSelect
         if (x0 == 0) goto B8;
         MusicSelectSortFilterData.SetEnableExistCustomMusicScore(/* … */);
         ScreenLayerMusicSelectBase.UpdateDifficulty(/* … */);
-        if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
-        DifficultySelectContent.Refresh(/* … */);
-        if (x8 == 0) goto B8;
+        ScreenLayerFreeLiveCellPhone.RefreshDifficultyView(/* … */);
         if (x0 == 0) goto B8;
-        DifficultySelectContent.ConfirmDifficulty(/* … */);
-        TailCall(Sekai.ScreenLayerFreeLiveMusicSelect.ShowTournamentHighScore);
+        ScreenLayerFreeLiveCellPhone.ConfirmDifficulty(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B54;
+        if (w9 == 0) goto B55;
+
+    B44:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B56;
+        goto B57;
 
     B37:
         if (x0 == 0) goto B8;
@@ -1694,7 +1698,42 @@ class ScreenLayerFreeLiveMusicSelect
         if (x0 == 0) goto B8;
         MusicSelectSortFilterData.SetEnableExistCustomMusicScore(/* … */);
         ScreenLayerMusicSelectBase.UpdateDifficulty(/* … */);
-        TailCall(Sekai.ScreenLayerFreeLiveMusicSelect.HideTournamentHighScore);
+        if ((w8 & (1UL << 0)) == 0) goto B50;
+        if (w9 == 0) goto B51;
+
+    B48:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B52;
+        goto B56;
+
+    B50:
+        UnresolvedCall();
+        if (w9 != 0) goto B48;
+
+    B51:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B56;
+
+    B52:
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.HideTournamentHighScore);
+
+    B54:
+        UnresolvedCall();
+        if (w9 != 0) goto B44;
+
+    B55:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B57;
+
+    B56:
+        return;
+
+    B57:
+        if (x0 == 0) goto B8;
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.ShowTournamentHighScore);
 
     B8:
         UnresolvedCall();
@@ -1736,7 +1775,7 @@ class ScreenLayerFreeLiveMusicSelect
 
     B9:
         if (x8 == 0) goto B32;
-        goto B45;
+        goto B17;
 
     B40:
         if (x8 == 0) goto B42;
@@ -1745,10 +1784,9 @@ class ScreenLayerFreeLiveMusicSelect
     B15:
         if ((w11 & (1UL << 0)) == 0) goto B20;
 
-    B45:
-        if (x8 == 0) goto B32;
+    B17:
         if (x0 == 0) goto B32;
-        DifficultySelectContent.SelectDifficulty(/* … */);
+        ScreenLayerFreeLiveCellPhone.SelectDifficulty(/* … */);
         ScreenLayerFreeLiveMusicSelect.SwitchViewMode(/* … */);
         if (x0 == 0) goto B32;
         TailCall(Sekai.TournamentModeToggle.SetActive);
@@ -1764,9 +1802,8 @@ class ScreenLayerFreeLiveMusicSelect
         ScreenLayerFreeLiveMusicSelect.SwitchViewMode(/* … */);
         if (w1 == 0) goto B31;
         ScreenLayerMusicSelectBase.UpdateDifficulty(/* … */);
-        if (x8 == 0) goto B32;
         if (x0 == 0) goto B32;
-        TailCall(Sekai.DifficultySelectContent.SelectDifficulty);
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.SelectDifficulty);
 
     B27:
         TournamentModeToggle.IsTournamentMode(/* … */);

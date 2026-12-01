@@ -5,7 +5,7 @@ class CostumeShopColorSelectView
 {
     public CostumeShopColorSelectView()
     {
-        TailCall(Sekai.UI.CostumeShopViewBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     public void CancelCheckTapSource()
@@ -140,7 +140,7 @@ class CostumeShopColorSelectView
     public override void OnInit(MasterGameCharacter masterCharacter, UnitType selectUnitType, CostumeSelectSortDropdown.CostumeSortKey sortKey, SortOrderBy sortOrderBy, ScreenLayerCostumeShop.FilterType filterType, Action<int> onFinishCreateViewList)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -148,8 +148,8 @@ class CostumeShopColorSelectView
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
-        UI.CostumeShopViewBase.OnInit(/* … */);
+    B27:
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B18;
@@ -172,7 +172,7 @@ class CostumeShopColorSelectView
         UnityEngine.Transform.set_localScale(/* … */);
         if (x22 == 0) goto B18;
         // cmp w8, #1
-        if (ArmCondition.LT) goto B25;
+        if (ArmCondition.LT) goto B28;
 
     B13:
         if (x20 == 0) goto B18;
@@ -185,7 +185,7 @@ class CostumeShopColorSelectView
         // cmp w23, w8
         if (ArmCondition.LT) goto B13;
 
-    B25:
+    B28:
         return;
 
     B18:

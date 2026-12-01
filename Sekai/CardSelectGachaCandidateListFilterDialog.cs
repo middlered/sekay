@@ -117,7 +117,7 @@ class CardSelectGachaCandidateListFilterDialog
         // cmp w26, w8
         if (ArmCondition.GE) goto B18;
         UnresolvedCall();
-        CallConstructor<CardSelectGachaCandidateListFilterDialog.<>c__DisplayClass15_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B19;
         UnresolvedCall();
         if (x8 == 0) goto B19;
@@ -157,7 +157,7 @@ class CardSelectGachaCandidateListFilterDialog
     private void InitializeFilterCostumeCheckBoxes(CardList.FilterCostumeType[] filterCostumes)
     {
         // Generated implementations: 2, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -165,9 +165,9 @@ class CardSelectGachaCandidateListFilterDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<CardSelectGachaCandidateListFilterDialog.<>c__DisplayClass14_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B10;
         if (x8 == 0) goto B10;
         if (x21 == 0) goto B14;

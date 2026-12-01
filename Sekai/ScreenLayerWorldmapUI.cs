@@ -71,13 +71,12 @@ class ScreenLayerWorldmapUI
     B22:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B29;
-        if ((w8 & (1UL << 0)) != 0) goto B32;
+        if ((w8 & (1UL << 0)) != 0) goto B34;
         UnresolvedCall();
 
-    B32:
+    B34:
         UnresolvedCall();
-        CallConstructor<ScreenManager.<AddScreenCore>d__139>(/* … */);
-        if (x20 == 0) goto B29;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         if (w8 != 0) goto B27;

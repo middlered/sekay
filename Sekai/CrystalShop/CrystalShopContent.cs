@@ -1743,8 +1743,9 @@ class CrystalShopContent
 
     private UniTask OnFinishedCompletedReward()
     {
-        // Async MoveNext: 1068 bytes, 59 blocks, 25 conditional branches.
-        // Generated implementations: 2, 1080 bytes total.
+        // Async MoveNext: 940 bytes, 57 blocks, 24 conditional branches.
+        // Async call: Sekai.CrystalShop.CrystalShopContent.ForceLoad x1
+        // Generated implementations: 2, 952 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

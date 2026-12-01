@@ -1061,8 +1061,9 @@ class DeckUtility
 
     public static float GetDeckEventBonus(MasterEvent masterEvent, DeckView.DeckData deckData)
     {
-        // Generated implementations: 4, 480 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 5, 504 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1082,10 +1083,10 @@ class DeckUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B50:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x19 == 0) goto B37;
+        if (x21 == 0) goto B37;
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -1093,7 +1094,7 @@ class DeckUtility
         if (x0 == 0) goto B37;
         MasterDataManager.GetMasterEventCardBonusLimit(/* … */);
         if (x0 == 0) goto B8;
-        if (x8 != 0) goto B11;
+        if (x8 != 0) goto B51;
         goto B37;
 
     B8:
@@ -1101,9 +1102,12 @@ class DeckUtility
         if (x8 == 0) goto B37;
         if (x8 == 0) goto B37;
 
-    B11:
+    B51:
         if (x8 == 0) goto B37;
-        if (w8 != 0) goto B38;
+        if (w8 == 0) goto B54;
+        goto B38;
+
+    B54:
         UnresolvedCall();
 
     B38:
@@ -1144,14 +1148,14 @@ class DeckUtility
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B37;
         MasterEvent.IsWorldBloomEvent(/* … */);
-        if (w0 == 0) goto B36;
+        if (w0 == 0) goto B63;
         if (w8 == 0) goto B45;
-        if (x1 != 0) goto B47;
+        if (x1 != 0) goto B55;
         goto B32;
 
     B45:
         UnresolvedCall();
-        if (x1 != 0) goto B47;
+        if (x1 != 0) goto B55;
 
     B32:
         if (w9 != 0) goto B46;
@@ -1162,12 +1166,32 @@ class DeckUtility
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B47:
+    B55:
         System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
         WorldBloomChapterUtility.GetDifferentTypeBonusRateByTypeCount(/* … */);
+        if (w8 == 0) goto B58;
+        if (x1 != 0) goto B62;
+        goto B59;
 
-    B36:
+    B58:
+        UnresolvedCall();
+        if (x1 != 0) goto B62;
+
+    B59:
+        if (w9 != 0) goto B61;
+        UnresolvedCall();
+
+    B61:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B62:
+        System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        EventLiveResult.EventResultScoreBonusCalculator.CalcShuffleUnitBonusRate(/* … */);
+
+    B63:
         return Result();
 
     B37:

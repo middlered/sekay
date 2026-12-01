@@ -200,6 +200,8 @@ class UIPartsDeckEventBonus
         if (x0 == 0) goto B6;
         UnresolvedCall();
         if (x0 == 0) goto B6;
+        UnresolvedCall();
+        if (x0 == 0) goto B6;
         TailCall(Unresolved);
 
     B5:
@@ -223,6 +225,8 @@ class UIPartsDeckEventBonus
         UI.UIPartsWorldBloomSupportBonusTargetGroup.SetActive(/* … */);
         if (x0 == 0) goto B16;
         UI.UIPartsWorldBloomTypeBonusTargetSwitchGroup.SetActive(/* … */);
+        if (x0 == 0) goto B16;
+        UI.UIPartsWorldBloomEventBonusTargetSwitchGroup.SetActive(/* … */);
         if (x0 == 0) goto B16;
         UI.UIPartsCommonEventBonusValue.Hide(/* … */);
         if (x0 == 0) goto B16;
@@ -434,6 +438,7 @@ class UIPartsDeckEventBonus
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B31:
         UIPartsDeckEventBonus.GetBonusRates(/* … */);
@@ -474,6 +479,21 @@ class UIPartsDeckEventBonus
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
         if (x0 == 0) goto B27;
         if (x8 == 0) goto B52;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B27;
+        MasterDataManager.GetMasterEventShuffleUnitBonusList(/* … */);
+        if (x0 == 0) goto B39;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B39;
+        if (x0 == 0) goto B27;
+        UI.UIPartsWorldBloomEventBonusTargetSwitchGroup.SetActive(/* … */);
+        if (x0 == 0) goto B27;
+        UI.UIPartsWorldBloomEventBonusTargetSwitchGroup.Setup(/* … */);
+        // cmp x9, x8
+        if (ArmCondition.EQ) goto B25;
+        goto B26;
+
+    B39:
         WorldBloomChapterUtility.IsFinalChapterEvent(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B42;
         if (x0 != 0) goto B23;

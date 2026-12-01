@@ -271,15 +271,16 @@ class GachaMemberRateTopCell
 
     public UniTask Setup(MasterGacha master, List<MasterGachaDetail> allList, float rate, int selectedCount)
     {
-        // Async MoveNext: 1960 bytes, 127 blocks, 48 conditional branches.
+        // Async MoveNext: 1956 bytes, 126 blocks, 47 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
+        // Async call: Sekai.GachaMemberRateCell.SetLineActive x1
         // Async call: Sekai.GachaMemberRateTopCell.SetupCell x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetRange x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x4
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.Sum x1
-        // Async call: UnityEngine.GameObject.SetActive x3
+        // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.GameObject.get_gameObject x1
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
@@ -296,8 +297,9 @@ class GachaMemberRateTopCell
 
     public UniTask Setup(MasterGacha master, List<MasterGachaDetail> wishList, CardRarityType rarity)
     {
-        // Async MoveNext: 1824 bytes, 122 blocks, 46 conditional branches.
+        // Async MoveNext: 1824 bytes, 121 blocks, 45 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
+        // Async call: Sekai.GachaMemberRateCell.SetLineActive x1
         // Async call: Sekai.GachaMemberRateCell.Setup x1
         // Async call: Sekai.GachaMemberRateTopCell.SetupCell x1
         // Async call: Sekai.GachaUtility.TryGetRarityRateOf x1
@@ -305,7 +307,7 @@ class GachaMemberRateTopCell
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x3
         // Async call: System.Int32.ToString x1
         // Async call: System.String.Concat x1
-        // Async call: UnityEngine.GameObject.SetActive x3
+        // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.GameObject.get_gameObject x1
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();

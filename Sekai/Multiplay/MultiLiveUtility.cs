@@ -1368,12 +1368,13 @@ class MultiLiveUtility
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B409;
         UserDataManager.GetUserPlayerFrame(/* … */);
-        if (x0 == 0) goto B122;
-        goto B123;
+        if (x0 == 0) goto B416;
+        goto B417;
 
-    B122:
+    B416:
 
-    B123:
+    B417:
+        UnresolvedCall();
 
     B124:
         return Result();
@@ -1726,6 +1727,7 @@ class MultiLiveUtility
     B211:
         UnresolvedCall();
         goto B360;
+        goto B354;
         goto B354;
         goto B354;
         goto B354;
@@ -3617,7 +3619,7 @@ class MultiLiveUtility
         if ((w0 & (1UL << 0)) == 0) goto B29;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B33;
-        if (x21 == 0) goto B9;
+        if (x22 == 0) goto B9;
         // cmp w11, w10
         if (ArmCondition.LO) goto B8;
         // cmp x9, x8
@@ -3658,15 +3660,19 @@ class MultiLiveUtility
     B22:
         UnityEngine.Object.op_Inequality(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B27;
-        if ((w23 & (1UL << 0)) != 0) goto B25;
+        if ((w24 & (1UL << 0)) != 0) goto B63;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         MultiLive.MultiLiveRoomBase.StartCountDownTimer(/* … */);
 
-    B25:
-        if (x22 == 0) goto B37;
+    B63:
+        if (x21 == 0) goto B37;
         ScreenLayerMultiLiveCountDown.StartCountdown(/* … */);
+        if ((w24 & (1UL << 0)) != 0) goto B27;
+        MultiLive.MultiLiveRoomBase.ConsumeMissedCountDownEnd(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B27;
+        ScreenLayerMultiLiveCountDown.OnUpdateCountDownTimer(/* … */);
 
     B27:
         return Result();
@@ -3706,6 +3712,8 @@ class MultiLiveUtility
         UnresolvedCall();
         goto B59;
         goto B52;
+        goto B44;
+        goto B44;
         goto B44;
         goto B44;
         goto B44;

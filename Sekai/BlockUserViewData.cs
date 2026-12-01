@@ -61,17 +61,17 @@ class BlockUserViewData
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if (w0 == 0) goto B24;
         UnresolvedCall();
-        goto B37;
+        CallConstructor<PlayerFrameModel>(/* … */);
+        goto B40;
 
     B24:
         if (x8 == 0) goto B33;
         if (x8 == 0) goto B33;
         if (w9 == 0) goto B34;
-        if (x8 == 0) goto B33;
         UnresolvedCall();
-
-    B37:
         CallConstructor<PlayerFrameModel>(/* … */);
+
+    B40:
         TailCall(Unresolved);
 
     B29:

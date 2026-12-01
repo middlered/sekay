@@ -5,13 +5,13 @@ class ScreenLayerMusicScoreMakerDifficultySelectForCreateModel
 {
     public ScreenLayerMusicScoreMakerDifficultySelectForCreateModel(int musicId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.Create.ScreenLayerMusicScoreMakerDifficultySelectForCreateViewData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
     }
 

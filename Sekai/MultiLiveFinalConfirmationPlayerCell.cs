@@ -147,17 +147,17 @@ class MultiLiveFinalConfirmationPlayerCell
     B39:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B43;
         goto B31;
 
-    B11:
+    B43:
 
     B31:
         MultiLivePlayerCellBase.SetupFrame(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if (w0 == 0) goto B15;
         CardDeckCutOutViewDataBase.CreateEmptyCardData(/* … */);
-        if ((w21 & (1UL << 0)) != 0) goto B32;
+        if ((w21 & (1UL << 0)) != 0) goto B16;
 
     B41:
         MultiLiveFinalConfirmationPlayerCell.SetupSelectDifficulty(/* … */);
@@ -168,10 +168,9 @@ class MultiLiveFinalConfirmationPlayerCell
         CallConstructor<CardDeckCutOutViewDataBase>(/* … */);
         if ((w21 & (1UL << 0)) == 0) goto B41;
 
-    B32:
-        if (x8 == 0) goto B21;
+    B16:
         if (x0 == 0) goto B21;
-        UI.CustomImage.SetActive(/* … */);
+        UIPartsDifficultyReadyInfo.Hide(/* … */);
         if (x0 == 0) goto B21;
         UIPartsMultiLiveDifficulty.Hide(/* … */);
 
@@ -186,17 +185,15 @@ class MultiLiveFinalConfirmationPlayerCell
 
     public override void SetupReady(bool isReady)
     {
-        if ((w1 & (1UL << 0)) == 0) goto B12;
-        if (x8 == 0) goto B6;
+        if ((w1 & (1UL << 0)) == 0) goto B19;
         if (x0 == 0) goto B6;
-        UI.CustomImage.SetActive(/* … */);
+        UIPartsDifficultyReadyInfo.Show(/* … */);
         if (x0 == 0) goto B6;
         TailCall(Sekai.UIPartsDifficultyReadyInfo.Setup);
 
-    B12:
-        if (x8 == 0) goto B6;
+    B19:
         if (x0 == 0) goto B6;
-        TailCall(Sekai.UI.CustomImage.SetActive);
+        TailCall(Sekai.UIPartsDifficultyReadyInfo.Hide);
 
     B6:
         UnresolvedCall();
@@ -204,19 +201,18 @@ class MultiLiveFinalConfirmationPlayerCell
 
     public void SetupSelectDifficulty(bool isSelected, string difficulty, string customScoreId = "", ScoreSelectType scoreSelectType = (ScoreSelectType)0, bool isMasterClient = true, PlayerStatus masterClientStatus = (PlayerStatus)0)
     {
-        if (w1 == 0) goto B20;
+        if (w1 == 0) goto B10;
         // cmp w4, #1
-        if (ArmCondition.NE) goto B24;
-        if ((w5 & (1UL << 0)) != 0) goto B24;
+        if (ArmCondition.NE) goto B25;
+        if ((w5 & (1UL << 0)) != 0) goto B25;
         // cmp w6, #6
-        if (ArmCondition.NE) goto B12;
-        if (x8 != 0) goto B25;
+        if (ArmCondition.NE) goto B34;
+        if (x0 != 0) goto B33;
         goto B8;
 
-    B20:
-        if (x8 == 0) goto B8;
+    B10:
         if (x0 == 0) goto B8;
-        UI.CustomImage.SetActive(/* … */);
+        UIPartsDifficultyReadyInfo.Show(/* … */);
         if (x0 == 0) goto B8;
         UIPartsDifficultyReadyInfo.Setup(/* … */);
         if (x0 == 0) goto B8;
@@ -224,22 +220,20 @@ class MultiLiveFinalConfirmationPlayerCell
     B23:
         TailCall(Sekai.UIPartsMultiLiveDifficulty.Hide);
 
-    B24:
-        if (x8 == 0) goto B8;
-
     B25:
         if (x0 == 0) goto B8;
-        UI.CustomImage.SetActive(/* … */);
+
+    B33:
+        UIPartsDifficultyReadyInfo.Hide(/* … */);
         if (x0 == 0) goto B8;
         UIPartsMultiLiveDifficulty.Show(/* … */);
         System.String.IsNullOrEmpty(/* … */);
         if (x19 == 0) goto B8;
         TailCall(Sekai.UIPartsMultiLiveDifficulty.SetViewDifficulty);
 
-    B12:
-        if (x8 == 0) goto B8;
+    B34:
         if (x0 == 0) goto B8;
-        UI.CustomImage.SetActive(/* … */);
+        UIPartsDifficultyReadyInfo.Show(/* … */);
         if (x0 == 0) goto B8;
         UIPartsDifficultyReadyInfo.Setup(/* … */);
         if (x0 != 0) goto B23;
@@ -250,22 +244,20 @@ class MultiLiveFinalConfirmationPlayerCell
 
     public override void ShowReady()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B9:
+    B17:
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
-        if (x8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         if (x0 == 0) goto B8;
-        UI.CustomImage.SetActive(/* … */);
+        UIPartsDifficultyReadyInfo.Show(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.UIPartsDifficultyReadyInfo.Setup);
 
-    B14:
-        if (x8 == 0) goto B8;
+    B21:
         if (x0 == 0) goto B8;
-        TailCall(Sekai.UI.CustomImage.SetActive);
+        TailCall(Sekai.UIPartsDifficultyReadyInfo.Hide);
 
     B8:
         UnresolvedCall();

@@ -79,12 +79,12 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         return Result();
     }
 
-    protected void SetUpFrame(int playerFrameId)
+    protected void SetUpFrame(int playerFrameId, List<PlayerFramePartsLayoutItem> partsLayout)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
 
-    B2:
+    B9:
         UnresolvedCall();
         CallConstructor<PlayerFrameModel>(/* … */);
         if (x0 == 0) goto B7;
@@ -118,7 +118,7 @@ class MultiLiveResultMemberScoreDetailPlayerCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x24 == 0) goto B81;
+        if (x23 == 0) goto B81;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B6;
         goto B7;

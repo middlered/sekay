@@ -5,7 +5,55 @@ class ScreenLayerMusicVideoSelect
 {
     public ScreenLayerMusicVideoSelect()
     {
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B3:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         TailCall(Sekai.ScreenLayer..ctor);
+    }
+
+    private void ApplyAutoSwitchedVocal(MusicItemData itemData)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B16;
+        if (x0 == 0) goto B17;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if (w0 == 0) goto B16;
+        if (x8 == 0) goto B17;
+        if (x0 == 0) goto B17;
+        _ = MasterMusicVocalModel.Id;
+        MusicSettingDataList.LoadFromStorage(/* … */);
+        if (x0 == 0) goto B17;
+        MusicSettingDataList.GetOrCreateSettingData(/* … */);
+        if (x0 == 0) goto B17;
+        // cmp w8, w22
+        if (ArmCondition.NE) goto B12;
+        if (x0 == 0) goto B17;
+        goto B15;
+
+    B12:
+        MusicSettingDataList.SaveToStorage(/* … */);
+        if (x20 == 0) goto B17;
+        MusicItemData.ChangeMusicVocal(/* … */);
+        MusicItemData.UpdateVocalName(/* … */);
+        if (x0 == 0) goto B17;
+
+    B15:
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Remove(/* … */);
+
+    B16:
+        return;
+
+    B17:
+        UnresolvedCall();
     }
 
     private bool CheckChangedDefaultMusic()
@@ -22,7 +70,7 @@ class ScreenLayerMusicVideoSelect
 
     private Dictionary<int, MusicViewDataBase> CreateAllMusicViewDataBases()
     {
-        // Generated implementations: 3, 632 bytes total.
+        // Generated implementations: 3, 656 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B39;
         if ((w8 & (1UL << 0)) == 0) goto B40;
 
@@ -236,11 +284,11 @@ class ScreenLayerMusicVideoSelect
 
     protected virtual void CreateTabData()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B10:
         CallIndirect(x9);
         UnresolvedCall();
         System.Linq.Enumerable.Contains<__Il2CppFullySharedGenericType>(/* … */);
@@ -410,6 +458,25 @@ class ScreenLayerMusicVideoSelect
         UnresolvedCall();
     }
 
+    private bool IsWatchableMvVocal(MasterMusicVocalModel vocal)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B7;
+        if (x19 == 0) goto B7;
+        _ = MasterMusicVocalModel.Id;
+        if (w8 != 0) goto B6;
+        UnresolvedCall();
+
+    B6:
+        TailCall(Sekai.MusicUtility.HasAnyWatchableMv);
+
+    B7:
+        UnresolvedCall();
+    }
+
     private void LoadSettingFromSaveData()
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -480,7 +547,7 @@ class ScreenLayerMusicVideoSelect
         if (ArmCondition.LO) goto B6;
         // cmp x9, x8
         if (ArmCondition.NE) goto B6;
-        if (w8 == 0) goto B34;
+        if (w8 == 0) goto B35;
 
     B6:
         if (w8 != 0) goto B8;
@@ -528,9 +595,9 @@ class ScreenLayerMusicVideoSelect
         CallIndirect(x9);
         TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
-    B34:
+    B35:
         UnresolvedCall();
-        CallConstructor<ScreenLayer.BootArgBase>(/* … */);
+        CallConstructor<ScreenLayerMusicVideoCellPhone.BootArg>(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
         if (w8 != 0) goto B8;
@@ -601,6 +668,8 @@ class ScreenLayerMusicVideoSelect
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (w8 != 0) goto B11;
@@ -616,7 +685,9 @@ class ScreenLayerMusicVideoSelect
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
         _ = MasterMusicVocalModel.Id;
-        if (x19 == 0) goto B9;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x20 == 0) goto B9;
         TailCall(Sekai.ChangeVocalSubWindowDialog.Setup);
 
     B9:
@@ -652,6 +723,7 @@ class ScreenLayerMusicVideoSelect
         if (x8 == 0) goto B10;
         UnresolvedCall();
         CallConstructor<MusicItemData>(/* … */);
+        ScreenLayerMusicVideoSelect.ApplyAutoSwitchedVocal(/* … */);
         if (x20 == 0) goto B10;
         UnresolvedCall();
         return;
@@ -1154,35 +1226,34 @@ class ScreenLayerMusicVideoSelect
 
     private void SetupCellPhone()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
+        ScreenLayerMusicVideoSelect.SwitchToWatchableVocalIfNeeded(/* … */);
         if (x8 == 0) goto B5;
         if (x0 == 0) goto B12;
         _ = MasterMusicVocalModel.Id;
-        goto B6;
+        goto B14;
 
     B5:
 
-    B6:
+    B14:
         UnresolvedCall();
         CallConstructor<ScreenLayerMusicVideoCellPhone.MusicSelectData>(/* … */);
         if (x0 == 0) goto B12;
         ScreenLayerMusicVideoCellPhone.SetupMusicSelect(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B12;
-        if (x0 == 0) goto B12;
-        UnresolvedCall();
+        if (x20 == 0) goto B12;
+        ScreenLayerMusicVideoCellPhone.set_OnClickDecide(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B12;
-        if (x0 == 0) goto B12;
-        TailCall(Unresolved);
+        if (x20 == 0) goto B12;
+        TailCall(Sekai.ScreenLayerMusicVideoCellPhone.set_OnClickChangeVocal);
 
     B12:
         UnresolvedCall();
@@ -1218,8 +1289,13 @@ class ScreenLayerMusicVideoSelect
 
     protected MusicViewDataBase[] SortDisplayDataList(MusicViewDataBase[] cellDatas, MusicVideoSortKey musicSelectSortType)
     {
-        // Generated implementations: 9, 340 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 9, 1756 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B97;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1240,191 +1316,233 @@ class ScreenLayerMusicVideoSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        // cmp w20, #2
-        if (ArmCondition.EQ) goto B11;
-        // cmp w20, #1
-        if (ArmCondition.EQ) goto B8;
-        if (w20 != 0) goto B72;
-        if (w8 == 0) goto B28;
-        if (x20 != 0) goto B32;
-        goto B29;
-
-    B8:
-        if (w8 == 0) goto B14;
-        if (x20 != 0) goto B18;
-        goto B15;
-
-    B11:
-        if (w8 == 0) goto B79;
-        if (x20 != 0) goto B25;
-        goto B80;
-
-    B14:
+    B97:
         UnresolvedCall();
-        if (x20 != 0) goto B18;
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B154;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B154;
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B113;
+        goto B102;
 
-    B15:
-        if (w9 != 0) goto B17;
+    B101:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        // cmp w25, w8
+        if (ArmCondition.GE) goto B113;
+
+    B102:
+        if (x24 == 0) goto B154;
+        if (x8 == 0) goto B108;
+        MusicViewDataBase.IsReleased(/* … */);
+        if (w0 == 0) goto B110;
+        if (w8 != 0) goto B107;
         UnresolvedCall();
 
-    B17:
+    B107:
+        MusicUtility.RequiresAnotherVocalPurchaseForMv(/* … */);
+        goto B111;
+
+    B108:
+        if (x23 == 0) goto B154;
+        goto B101;
+
+    B110:
+
+    B111:
+        if (x23 == 0) goto B154;
+        goto B101;
+
+    B113:
+        // cmp w8, #2
+        if (ArmCondition.EQ) goto B120;
+        // cmp w8, #1
+        if (ArmCondition.EQ) goto B118;
+        if (w8 != 0) goto B122;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B18:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B21;
-        if (x20 != 0) goto B73;
-        goto B22;
+        if (w9 == 0) goto B143;
+        if (x1 != 0) goto B147;
+        goto B144;
 
-    B21:
-        UnresolvedCall();
-        if (x20 != 0) goto B73;
-
-    B22:
-        if (w9 != 0) goto B24;
-        UnresolvedCall();
-
-    B24:
+    B118:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B73:
-        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B76;
-        if (x20 != 0) goto B93;
-        goto B77;
-
-    B76:
-        UnresolvedCall();
-        if (x20 != 0) goto B93;
-
-    B77:
-        if (w9 != 0) goto B64;
-        UnresolvedCall();
-
-    B64:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        goto B69;
-
-    B79:
-        UnresolvedCall();
-        if (x20 != 0) goto B25;
-
-    B80:
-        if (w9 != 0) goto B82;
-        UnresolvedCall();
-
-    B82:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        UnresolvedCall();
-
-    B25:
         System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B83;
-        if (x20 != 0) goto B87;
-        goto B84;
+        if (w9 == 0) goto B123;
+        if (x19 != 0) goto B127;
+        goto B124;
 
-    B83:
+    B120:
         UnresolvedCall();
-        if (x20 != 0) goto B87;
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w9 == 0) goto B134;
+        if (x1 != 0) goto B138;
+        goto B135;
 
-    B84:
-        if (w9 != 0) goto B86;
+    B122:
+        goto B153;
+
+    B123:
+        UnresolvedCall();
+        if (x19 != 0) goto B127;
+
+    B124:
+        if (w10 != 0) goto B126;
         UnresolvedCall();
 
-    B86:
+    B126:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B87:
+    B127:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B90;
-        if (x20 != 0) goto B93;
-        goto B91;
+        if (w8 == 0) goto B130;
+        if (x19 != 0) goto B133;
+        goto B131;
 
-    B90:
+    B130:
         UnresolvedCall();
-        if (x20 != 0) goto B93;
+        if (x19 != 0) goto B133;
 
-    B91:
-        if (w9 != 0) goto B68;
+    B131:
+        if (w9 != 0) goto B132;
         UnresolvedCall();
 
-    B68:
+    B132:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
 
-    B69:
+    B133:
+        goto B71;
+
+    B134:
+        UnresolvedCall();
+        if (x1 != 0) goto B138;
+
+    B135:
+        if (w10 != 0) goto B137;
+        UnresolvedCall();
+
+    B137:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B138:
+        System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
+        if (w8 == 0) goto B140;
+        if (x1 != 0) goto B93;
+        goto B141;
+
+    B140:
+        UnresolvedCall();
+        if (x1 != 0) goto B93;
+
+    B141:
+        if (w9 != 0) goto B142;
+        UnresolvedCall();
+
+    B142:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
     B93:
-        goto B71;
+        goto B94;
 
-    B28:
+    B143:
         UnresolvedCall();
-        if (x20 != 0) goto B32;
+        if (x1 != 0) goto B147;
 
-    B29:
-        if (w9 != 0) goto B31;
-        UnresolvedCall();
-
-    B31:
-        UnresolvedCall();
-        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+    B144:
+        if (w10 != 0) goto B146;
         UnresolvedCall();
 
-    B32:
-        System.Linq.Enumerable.OrderByDescending<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B35;
-        if (x20 != 0) goto B39;
-        goto B36;
-
-    B35:
-        UnresolvedCall();
-        if (x20 != 0) goto B39;
-
-    B36:
-        if (w9 != 0) goto B38;
-        UnresolvedCall();
-
-    B38:
+    B146:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B39:
+    B147:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B42;
-        if (x20 != 0) goto B94;
-        goto B43;
+        if (w8 == 0) goto B149;
+        if (x1 != 0) goto B152;
+        goto B150;
 
-    B42:
+    B149:
         UnresolvedCall();
-        if (x20 != 0) goto B94;
+        if (x1 != 0) goto B152;
 
-    B43:
-        if (w9 != 0) goto B45;
+    B150:
+        if (w9 != 0) goto B151;
         UnresolvedCall();
 
-    B45:
+    B151:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
+
+    B152:
 
     B94:
 
     B71:
         System.Linq.Enumerable.ThenBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
 
-    B72:
-        TailCall(System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>);
+    B153:
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        return Result();
+
+    B154:
+        UnresolvedCall();
+    }
+
+    private void SwitchToWatchableVocalIfNeeded()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x8 == 0) goto B6;
+        if (x0 == 0) goto B15;
+        _ = MasterMusicVocalModel.Id;
+        if (w8 == 0) goto B7;
+        MusicUtility.HasAnyWatchableMv(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+
+    B6:
+        return;
+
+    B7:
+        UnresolvedCall();
+        MusicUtility.HasAnyWatchableMv(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+
+    B8:
+        if (x8 == 0) goto B15;
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        MusicUtility.FindFirstWatchableMvVocalId(/* … */);
+        // cmp w0, #1
+        if (ArmCondition.LT) goto B6;
+        if (x0 == 0) goto B15;
+        MusicViewDataBase.SetMasterMusicVocal(/* … */);
+        if (x0 == 0) goto B15;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        return;
+
+    B15:
+        UnresolvedCall();
     }
 
     private void UnloadMusicAssetBundleAll()
@@ -1508,6 +1626,8 @@ class ScreenLayerMusicVideoSelect
 
     B6:
         if (x8 == 0) goto B10;
+        ScreenLayerMusicVideoSelect.SwitchToWatchableVocalIfNeeded(/* … */);
+        if (x8 == 0) goto B12;
         if (x0 == 0) goto B12;
         _ = MasterMusicVocalModel.Id;
         UnresolvedCall();

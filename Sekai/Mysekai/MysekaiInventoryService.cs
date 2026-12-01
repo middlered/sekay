@@ -63,15 +63,15 @@ class MysekaiInventoryService
 
     private static void UpdateUserData<A, B>(APICore<A, B> apiCore, ContentListType contentListType, Action onCallback)
     {
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B23;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 != 0) goto B3;
+        if (x8 != 0) goto B23;
         UnresolvedCall();
 
-    B3:
-        if (x19 == 0) goto B16;
+    B23:
+        if (x20 == 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -88,16 +88,16 @@ class MysekaiInventoryService
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B14;
+        if (x0 == 0) goto B24;
         // cmp w11, w10
-        if (ArmCondition.LO) goto B14;
+        if (ArmCondition.LO) goto B24;
         // cmp x9, x8
-        if (ArmCondition.NE) goto B14;
+        if (ArmCondition.NE) goto B24;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
         UserDataManager.UpdateAll(/* … */);
 
-    B14:
+    B24:
         Mysekai.MysekaiInventoryUtility.OpenCreateResponseDialog<object, __Il2CppFullySharedGenericType>(/* … */);
         // cmp x9, x8
         if (ArmCondition.NE) goto B17;

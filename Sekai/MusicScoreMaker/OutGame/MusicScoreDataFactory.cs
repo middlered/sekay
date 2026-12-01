@@ -14,26 +14,32 @@ class MusicScoreDataFactory
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B27;
+        if (x19 == 0) goto B35;
         if ((w8 & (1UL << 0)) == 0) goto B22;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B35;
         MasterDataManager.GetMasterCustomMusicScoreOfficialCreatorByScoreId(/* … */);
         if (x0 == 0) goto B14;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B35;
         MasterDataManager.GetMasterCustomMusicScoreOfficialCreatorProfile(/* … */);
         if (x0 == 0) goto B9;
-        if (x9 != 0) goto B10;
+        if (x24 != 0) goto B10;
 
     B9:
 
     B10:
-        if (x8 == 0) goto B27;
-        if (x20 == 0) goto B27;
+        if (x8 == 0) goto B35;
+        if (x20 == 0) goto B35;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        ApiData.UserCustomMusicScorePublishedResponse.GetClearStatus(/* … */);
-        if (x8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B33;
+        if (w9 == 0) goto B34;
+
+    B31:
+        MusicUtility.GetClearStatusFromPlayResult(/* … */);
+        if (x8 == 0) goto B35;
+
+    B32:
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.MusicScoreData>(/* … */);
         return Result();
@@ -62,6 +68,18 @@ class MusicScoreDataFactory
     B22:
         TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreDataFactory.CreateMusicScoreDataFromResponse);
 
+    B33:
+        UnresolvedCall();
+        if (w9 != 0) goto B31;
+
+    B34:
+        UnresolvedCall();
+        MusicUtility.GetClearStatusFromPlayResult(/* … */);
+        if (x8 != 0) goto B32;
+
+    B35:
+        UnresolvedCall();
+
     B23:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B16;
@@ -74,9 +92,6 @@ class MusicScoreDataFactory
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B18;
         goto B19;
-
-    B27:
-        UnresolvedCall();
     }
 
     public static HashSet<string> CreateBookmarkedIdSet()
@@ -248,14 +263,29 @@ class MusicScoreDataFactory
         if (x8 == 0) goto B10;
         if (x0 == 0) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray(/* … */);
-        if (x25 == 0) goto B10;
+        if (x26 == 0) goto B10;
         System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        ApiData.UserCustomMusicScorePublishedResponse.GetClearStatus(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if (w9 == 0) goto B19;
+
+    B16:
+        MusicUtility.GetClearStatusFromPlayResult(/* … */);
         if (x8 == 0) goto B10;
+
+    B17:
         // cmp w28, #0
         UnresolvedCall();
         CallConstructor<MusicScoreMaker.OutGame.MusicScoreData>(/* … */);
         return Result();
+
+    B18:
+        UnresolvedCall();
+        if (w9 != 0) goto B16;
+
+    B19:
+        UnresolvedCall();
+        MusicUtility.GetClearStatusFromPlayResult(/* … */);
+        if (x8 != 0) goto B17;
 
     B10:
         UnresolvedCall();

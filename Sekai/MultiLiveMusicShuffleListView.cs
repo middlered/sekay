@@ -89,7 +89,7 @@ class MultiLiveMusicShuffleListView
     private void CheckSelectedMusic()
     {
         // Generated implementations: 1, 140 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B62;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -100,9 +100,9 @@ class MultiLiveMusicShuffleListView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B62:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MultiLiveMusicShuffleListView.<>c__DisplayClass23_0>(/* … */);
         if (x20 == 0) goto B46;
         if (x21 != 0) goto B5;
         UnresolvedCall();
@@ -360,22 +360,26 @@ class MultiLiveMusicShuffleListView
 
     private IEnumerator SnapSelectedCell(MultiLiveMusicShuffleListCell cell)
     {
-        // Generated implementations: 6, 1400 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 1408 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MultiLiveMusicShuffleListView.<SnapSelectedCell>d__20>(/* … */);
+        if (x21 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void StartHighlightListViewItem(int targetDataIndex, bool skipTween, bool init = true)
     {
-        // Generated implementations: 3, 168 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 3, 148 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B64;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -397,9 +401,9 @@ class MultiLiveMusicShuffleListView
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B64:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MultiLiveMusicShuffleListView.<>c__DisplayClass24_0>(/* … */);
         if (x21 == 0) goto B59;
         UnresolvedCall();
         MultiLiveMusicShuffleListView.InitHighlightListViewItem(/* … */);
@@ -517,12 +521,12 @@ class MultiLiveMusicShuffleListView
         UnresolvedCall();
         // cmp w8, #1
         if (ArmCondition.EQ) goto B43;
-        goto B52;
+        goto B65;
 
     B62:
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.NE) goto B52;
+        if (ArmCondition.NE) goto B65;
 
     B43:
         MultiLiveMusicShuffleListView.UpdateHighlightTween(/* … */);
@@ -548,9 +552,9 @@ class MultiLiveMusicShuffleListView
         // cmp w8, #1
         if (ArmCondition.EQ) goto B43;
 
-    B52:
+    B65:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<MultiLiveMusicShuffleListView.<>c__DisplayClass24_1>(/* … */);
         if (x25 == 0) goto B59;
         UnresolvedCall();
         if (x8 == 0) goto B59;

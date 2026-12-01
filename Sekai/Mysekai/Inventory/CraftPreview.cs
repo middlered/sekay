@@ -372,7 +372,7 @@ class CraftPreview
         UnresolvedCall();
 
     B28:
-        if (x2 != 0) goto B31;
+        if (x2 != 0) goto B32;
         if (w8 != 0) goto B30;
         UnresolvedCall();
 
@@ -381,7 +381,7 @@ class CraftPreview
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
 
-    B31:
+    B32:
         TailCall(Sekai.DialogUtility.ShowCommon1ButtonDialog);
 
     B24:
@@ -703,7 +703,7 @@ class CraftPreview
 
     private UniTask SendCraftApiAsync()
     {
-        // Async MoveNext: 3308 bytes, 201 blocks, 76 conditional branches.
+        // Async MoveNext: 3312 bytes, 201 blocks, 76 conditional branches.
         // Async call: CP.LogUtility.LogError x2
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
@@ -728,7 +728,7 @@ class CraftPreview
         // Async call: System.Object..ctor x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.Behaviour.set_enabled x2
-        // Generated implementations: 4, 3684 bytes total.
+        // Generated implementations: 4, 3688 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

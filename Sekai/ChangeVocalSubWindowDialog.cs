@@ -94,6 +94,32 @@ class ChangeVocalSubWindowDialog
         UnresolvedCall();
     }
 
+    private int FindFirstOwnedVocalIndex()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B8;
+
+    B4:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B9;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B8;
+        if (x8 != 0) goto B10;
+        if (x0 != 0) goto B4;
+
+    B8:
+        UnresolvedCall();
+
+    B9:
+
+    B10:
+        return Result();
+    }
+
     private void OnCellCharacterUpdate(ListViewItem item, int listIndex)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -229,24 +255,29 @@ class ChangeVocalSubWindowDialog
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B14;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B16;
 
     B12:
         return;
 
-    B13:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
+        CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailCall(Unresolved);
 
     B14:
         UnresolvedCall();
     }
 
-    private void OnTransition()
+    private void OnTransition(int musicVocalId)
     {
+        if (x8 == 0) goto B4;
+        if (x8 == 0) goto B4;
         Utility.ScreenUtility.ToAnotherVocalShop(/* … */);
         TailJumpIndirect(x2);
+
+    B4:
+        UnresolvedCall();
     }
 
     public override void Open()
@@ -263,10 +294,13 @@ class ChangeVocalSubWindowDialog
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
     }
 
-    public void Setup(int musicId, int vocalId, bool isSelectOnly = false, Action onApplyVocal)
+    public void Setup(int musicId, int vocalId, bool isSelectOnly = false, Action onApplyVocal, Func<MasterMusicVocalModel, bool> vocalFilter)
     {
-        // Generated implementations: 3, 108 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 260 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B145;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -300,25 +334,35 @@ class ChangeVocalSubWindowDialog
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B145:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x24 == 0) goto B95;
+        if (x26 == 0) goto B174;
+        UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B95;
+        if (x0 == 0) goto B174;
         MasterDataManager.GetMasterMusicAll(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B95;
-        if (x8 == 0) goto B95;
+        if (x0 == 0) goto B174;
+        if (x8 == 0) goto B174;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B95;
+        if (x0 == 0) goto B174;
         UserDataManager.GetUserMusicVocals(/* … */);
+        if (x8 == 0) goto B151;
+        if (x8 == 0) goto B174;
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B151;
+        UnresolvedCall();
+
+    B151:
         if (w8 == 0) goto B11;
         SpecialSeasonUtility.GetCurrentSpecialSeason(/* … */);
         if (x0 == 0) goto B12;
@@ -326,7 +370,7 @@ class ChangeVocalSubWindowDialog
     B9:
         CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x8 != 0) goto B13;
-        goto B95;
+        goto B174;
 
     B11:
         UnresolvedCall();
@@ -334,20 +378,20 @@ class ChangeVocalSubWindowDialog
         if (x0 != 0) goto B9;
 
     B12:
-        if (x8 == 0) goto B95;
+        if (x8 == 0) goto B174;
 
     B13:
-        if (w8 == 0) goto B17;
-        if (x23 == 0) goto B18;
+        if (w8 == 0) goto B153;
+        if (x24 == 0) goto B18;
 
     B15:
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         if (x0 != 0) goto B133;
-        goto B95;
+        goto B174;
 
-    B17:
+    B153:
         UnresolvedCall();
-        if (x23 != 0) goto B15;
+        if (x24 != 0) goto B15;
 
     B18:
         if (w9 != 0) goto B20;
@@ -358,7 +402,7 @@ class ChangeVocalSubWindowDialog
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
         System.Linq.Enumerable.OrderBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
-        if (x0 == 0) goto B95;
+        if (x0 == 0) goto B174;
 
     B133:
         if (x9 == 0) goto B134;
@@ -371,18 +415,18 @@ class ChangeVocalSubWindowDialog
     B134:
         UnresolvedCall();
         CallIndirect(x9);
-        if (x0 != 0) goto B28;
+        if (x0 != 0) goto B154;
         goto B96;
 
     B136:
         CallIndirect(x9);
         if (x0 == 0) goto B96;
 
-    B28:
+    B154:
         goto B30;
 
-    B29:
-        if (x22 == 0) goto B96;
+    B155:
+        if (x23 == 0) goto B96;
 
     B30:
         if (x9 == 0) goto B34;
@@ -403,7 +447,7 @@ class ChangeVocalSubWindowDialog
         if ((w0 & (1UL << 0)) == 0) goto B70;
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B97;
+        if (x23 == 0) goto B97;
         if (x9 == 0) goto B42;
 
     B40:
@@ -413,33 +457,38 @@ class ChangeVocalSubWindowDialog
 
     B42:
         UnresolvedCall();
-        goto B44;
+        goto B157;
 
     B43:
 
-    B44:
+    B157:
         CallIndirect(x8);
-        if (x24 == 0) goto B98;
+        if (x25 == 0) goto B98;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         CallConstructor<MasterMusicVocalModel>(/* … */);
-        if (x22 == 0) goto B99;
+        if (x23 == 0) goto B99;
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B48;
+        if (x8 == 0) goto B160;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
+
+    B160:
+        if (x8 == 0) goto B48;
+        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) == 0) goto B155;
 
     B48:
         if (x0 == 0) goto B100;
         _ = MasterMusicVocal.MusicVocalType;
         // cmp w0, #6
         if (ArmCondition.NE) goto B51;
-        if (x8 == 0) goto B29;
+        if (x8 == 0) goto B155;
 
     B51:
         if (x8 == 0) goto B101;
@@ -450,7 +499,7 @@ class ChangeVocalSubWindowDialog
 
     B137:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) == 0) goto B29;
+        if ((w8 & (1UL << 0)) == 0) goto B155;
         if (x8 == 0) goto B103;
         if ((w9 & (1UL << 0)) != 0) goto B138;
         UnresolvedCall();
@@ -460,7 +509,7 @@ class ChangeVocalSubWindowDialog
     B60:
         if (x0 == 0) goto B102;
         UnresolvedCall();
-        goto B29;
+        goto B155;
 
     B138:
         if ((w9 & (1UL << 0)) != 0) goto B64;
@@ -471,17 +520,17 @@ class ChangeVocalSubWindowDialog
     B64:
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B66;
+        if ((w8 & (1UL << 0)) != 0) goto B162;
         UnresolvedCall();
 
-    B66:
+    B162:
         UnresolvedCall();
-        // cmp w23, w24
-        if (ArmCondition.NE) goto B29;
-        if ((w8 & (1UL << 0)) == 0) goto B29;
+        // cmp w24, w25
+        if (ArmCondition.NE) goto B155;
+        if ((w8 & (1UL << 0)) == 0) goto B155;
         if (x0 == 0) goto B104;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Insert(/* … */);
-        goto B29;
+        goto B155;
 
     B70:
         if (x21 == 0) goto B78;
@@ -505,46 +554,67 @@ class ChangeVocalSubWindowDialog
 
     B78:
         if (x20 != 0) goto B106;
-        // cmp w22, #0xa
+        // cmp w22, #0xc
         if (ArmCondition.EQ) goto B81;
         if (w22 != 0) goto B94;
 
     B81:
-        if (x0 == 0) goto B95;
+        if (x0 == 0) goto B174;
         goto B84;
 
     B83:
-        if (x0 == 0) goto B95;
+        if (x0 == 0) goto B174;
 
     B84:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B89;
+        if (ArmCondition.GE) goto B166;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B95;
-        if (x0 == 0) goto B95;
+        if (x8 == 0) goto B174;
+        if (x0 == 0) goto B174;
         _ = MasterMusicVocalModel.Id;
         // cmp w0, w8
         if (ArmCondition.NE) goto B83;
         goto B83;
 
+    B166:
+        if ((w26 & (1UL << 0)) != 0) goto B89;
+        if ((w8 & (1UL << 0)) != 0) goto B169;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 == 0) goto B174;
+
+    B169:
+
+    B170:
+        // cmp w20, w8
+        if (ArmCondition.GE) goto B175;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B174;
+        if (x8 != 0) goto B176;
+        if (x0 != 0) goto B170;
+
+    B174:
+        UnresolvedCall();
+
+    B175:
+
+    B176:
+
     B89:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B95;
+        if (x20 == 0) goto B174;
         UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x20 == 0) goto B95;
+        if (x20 == 0) goto B174;
         UnresolvedCall();
-        if (x8 == 0) goto B95;
-        if (x0 == 0) goto B95;
+        if (x8 == 0) goto B174;
+        if (x0 == 0) goto B174;
         UI.ListView.CreateViewItem(/* … */);
 
     B94:
         return;
-
-    B95:
-        UnresolvedCall();
 
     B96:
         UnresolvedCall();
@@ -585,6 +655,7 @@ class ChangeVocalSubWindowDialog
 
     B106:
         UnresolvedCall();
+        goto B140;
         goto B140;
         goto B140;
         goto B140;

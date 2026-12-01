@@ -370,22 +370,7 @@ class UIPartsEventBreakTimeGauge
     B13:
         WordingManager.GetFormat(/* … */);
         if (x19 == 0) goto B15;
-        if (x0 == 0) goto B15;
-        UI.CustomTextMesh.SetText(/* … */);
-        // cmp w8, #1
-        if (ArmCondition.NE) goto B23;
-        CallIndirect(x9);
-
-    B23:
-        UI.UIPartsCommonBalloon.SetCanvas(/* … */);
-        if (x0 == 0) goto B15;
-        UnityEngine.CanvasGroup.set_blocksRaycasts(/* … */);
-        if (x0 == 0) goto B26;
-        DG.Tweening.TweenExtensions.Kill(/* … */);
-
-    B26:
-        DG.Tweening.ShortcutExtensions46.DOFade(/* … */);
-        UnresolvedCall();
+        UI.UIPartsCommonBalloon.Setup(/* … */);
         return;
 
     B15:
@@ -401,8 +386,8 @@ class UIPartsEventBreakTimeGauge
 
     private void UpdateBreakRatioText(EventBreakTimeViewData viewData)
     {
-        // Generated implementations: 2, 380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 2, 368 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -411,9 +396,9 @@ class UIPartsEventBreakTimeGauge
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<UI.UIPartsEventBreakTimeGauge.<>c__DisplayClass32_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B6;
@@ -443,14 +428,13 @@ class UIPartsEventBreakTimeGauge
     public void UpdateView(EventBreakTimeViewData viewData)
     {
         UI.UIPartsEventBreakTimeGauge.UpdateBreakRatioText(/* … */);
-        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        _ = UnityEngine.CanvasGroup.blocksRaycasts;
-        if (w0 == 0) goto B2;
-        TailCall(Sekai.UI.UIPartsEventBreakTimeGauge.UpdateBalloonMassage);
-
-    B2:
+        _ = UI.UIPartsCommonBalloon.IsHide;
+        if ((w0 & (1UL << 0)) == 0) goto B3;
         return;
+
+    B3:
+        TailCall(Sekai.UI.UIPartsEventBreakTimeGauge.UpdateBalloonMassage);
 
     B4:
         UnresolvedCall();

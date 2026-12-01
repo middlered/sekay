@@ -72,10 +72,10 @@ class MultiLivePartyInfo
     B13:
         goto B15;
 
-    B26:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
-        // cmp x23, #0x390
+        // cmp x23, #0x3b8
         if (ArmCondition.EQ) goto B11;
 
     B15:
@@ -85,9 +85,9 @@ class MultiLivePartyInfo
         if (x26 == 0) goto B21;
         // cmp x22, x8
         if (ArmCondition.HS) goto B22;
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
-        goto B26;
+        goto B29;
 
     B21:
         UnresolvedCall();

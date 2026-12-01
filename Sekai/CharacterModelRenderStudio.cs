@@ -113,48 +113,48 @@ class CharacterModelRenderStudio
         UnresolvedCall();
 
     B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
-    B4:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterModelRenderStudio.<PlayMotionCore>d__19>(/* … */);
+        if (x25 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
+
+    B7:
+        UnresolvedCall();
     }
 
     private IEnumerator PlayMotionCore(MasterGameCharacterUnit character, Model3dMotionType motionType, bool resetSpringBone = false, bool forceUpdate = true)
     {
         // Generated implementations: 7, 728 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterModelRenderStudio.<PlayMotionCore>d__19>(/* … */);
+        if (x24 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public void PlaySystemVoice(string voiceFileName, Action onFinished)
     {
-        if (x1 == 0) goto B2;
+        if (x8 == 0) goto B7;
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
         UnresolvedCall();
 
-    B2:
-        if ((w8 & (1UL << 0)) != 0) goto B4;
-        UnresolvedCall();
-
-    B4:
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+    B7:
+        CharacterModelRenderStudio.PlaySystemVoiceCore(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
     }
@@ -162,29 +162,37 @@ class CharacterModelRenderStudio
     private IEnumerator PlaySystemVoiceCore(string voiceFileName, Action onFinished)
     {
         // Generated implementations: 7, 460 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterModelRenderStudio.<PlaySystemVoiceCore>d__22>(/* … */);
+        if (x22 == 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     protected override IEnumerator UnloadModel()
     {
-        // Generated implementations: 6, 424 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 428 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CharacterModelRenderStudio.<UnloadModel>d__17>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     public float get_CameraOffsetPosition()

@@ -18,27 +18,27 @@ class ApprovalPendingFriendListState
     private void OnCommunityReport(int dataIndex)
     {
         // Generated implementations: 2, 520 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<ApprovalPendingFriendListState.<>c__DisplayClass12_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B12;
         UnresolvedCall();
         if (x0 == 0) goto B12;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B12;
-        if (x8 == 0) goto B11;
-        if (x8 == 0) goto B11;
-        if (w8 != 0) goto B9;
+        if (x0 == 0) goto B12;
+        _ = ApprovalPendingFriendList.ViewData.UserId;
+        if (x0 == 0) goto B11;
+        if (w8 != 0) goto B18;
         UnresolvedCall();
 
-    B9:
+    B18:
         CommunityReportUtility.ShowCommunityReportDialog(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -131,16 +131,16 @@ class ApprovalPendingFriendListState
 
     private void OnSelectReject(int dataIndex)
     {
-        // Generated implementations: 2, 72 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 2, 224 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<ApprovalPendingFriendListState.<>c__DisplayClass7_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
@@ -203,14 +203,14 @@ class ApprovalPendingFriendListState
         // cmp w8, #1
         if (ArmCondition.LT) goto B14;
 
-    B10:
+    B55:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
         CallConstructor<ApprovalPendingFriendList.ViewData>(/* … */);
         if (x23 == 0) goto B53;
         UnresolvedCall();
         // cmp w22, w8
-        if (ArmCondition.LT) goto B10;
+        if (ArmCondition.LT) goto B55;
         goto B14;
 
     B13:
@@ -274,24 +274,24 @@ class ApprovalPendingFriendListState
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B38;
+        if (x0 == 0) goto B57;
         UnresolvedCall();
         if (x0 == 0) goto B54;
         UnresolvedCall();
         if (x0 == 0) goto B54;
         UnresolvedCall();
-        if (x8 != 0) goto B39;
+        if (x0 != 0) goto B58;
         goto B53;
 
-    B38:
+    B57:
         UnresolvedCall();
-        if (x8 == 0) goto B53;
+        if (x0 == 0) goto B53;
 
-    B39:
-        if (x8 == 0) goto B53;
+    B58:
+        _ = ApprovalPendingFriendList.OnStartSearchId;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x20 == 0) goto B53;
+        if (x21 == 0) goto B53;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
         if (w8 == 0) goto B45;
         if (x21 == 0) goto B46;
@@ -397,21 +397,21 @@ class ApprovalPendingFriendListState
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         System.Delegate.Remove(/* … */);
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B37;
         UnresolvedCall();
         if (x0 == 0) goto B34;
         UnresolvedCall();
         if (x0 == 0) goto B34;
         UnresolvedCall();
-        if (x8 != 0) goto B28;
+        if (x0 != 0) goto B38;
         goto B33;
 
-    B27:
+    B37:
         UnresolvedCall();
-        if (x8 == 0) goto B33;
+        if (x0 == 0) goto B33;
 
-    B28:
-        if (x8 == 0) goto B33;
+    B38:
+        _ = ApprovalPendingFriendList.OnStartSearchId;
         if (x0 == 0) goto B33;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
         UnresolvedCall();

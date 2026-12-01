@@ -658,20 +658,21 @@ class OutGameController
 
     public void PlayAreaBGM(int areaId, MasterAreaPlaylist playlist)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B6;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         if (w8 == 0) goto B7;
 
     B2:
         SpecialSeasonUtility.ExistsSpecialSeasonArea(/* … */);
-        if (w0 == 0) goto B8;
+        if (w0 == 0) goto B22;
 
     B3:
         if (w8 == 0) goto B12;
         SpecialSeasonUtility.GetSpecialSeasonArea(/* … */);
-        if (x0 != 0) goto B13;
+        if (x0 != 0) goto B26;
         goto B19;
 
-    B6:
+    B21:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -684,32 +685,52 @@ class OutGameController
         SpecialSeasonUtility.ExistsSpecialSeasonArea(/* … */);
         if (w0 != 0) goto B3;
 
-    B8:
-        if (x21 != 0) goto B14;
+    B22:
+        if (w8 != 0) goto B24;
+        UnresolvedCall();
+
+    B24:
+        AreaUtility.GetAreaBgmInfo(/* … */);
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B9;
+        System.String.IsNullOrEmpty(/* … */);
+        if (w0 == 0) goto B30;
+
+    B9:
         if (w8 != 0) goto B11;
         UnresolvedCall();
 
     B11:
         AssetBundleNames.GetAreaBGMName(/* … */);
-        goto B17;
+        goto B33;
 
     B12:
         UnresolvedCall();
         SpecialSeasonUtility.GetSpecialSeasonArea(/* … */);
         if (x0 == 0) goto B19;
 
-    B13:
-
-    B14:
-        if (w8 != 0) goto B16;
+    B26:
+        if (w8 != 0) goto B28;
         UnresolvedCall();
 
-    B16:
+    B28:
         AssetBundleNames.GetAreaBGMName(/* … */);
-
-    B17:
         UnresolvedCall();
         if (x0 == 0) goto B20;
+        goto B34;
+
+    B30:
+        if (w8 != 0) goto B32;
+        UnresolvedCall();
+
+    B32:
+        AssetBundleNames.GetAreaBGMName(/* … */);
+
+    B33:
+        UnresolvedCall();
+        if (x0 == 0) goto B20;
+
+    B34:
         OutGameBGMController.LoadAndPlay(/* … */);
 
     B19:

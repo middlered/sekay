@@ -148,7 +148,7 @@ class LiveMultiplayController
 
     public void ReturnToLobby(Action<MoveRoomResult> onFinish)
     {
-        // Generated implementations: 1, 108 bytes total.
+        // Generated implementations: 1, 124 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -189,8 +189,7 @@ class LiveMultiplayController
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B16;
         StreamingLive.LiveRoom.MoveLiveToLobby(/* … */);
-        if (x0 == 0) goto B16;
-        StreamingLive.NoticeGroup.StopSync(/* … */);
+        if (x8 == 0) goto B16;
         return;
 
     B16:
@@ -287,14 +286,14 @@ class LiveMultiplayController
         CallIndirect(x9);
         if (x0 == 0) goto B114;
         CP.Realtime.MultiplayCore<object>.GetGroup(/* … */);
-        if (x0 == 0) goto B144;
+        if (x0 == 0) goto B153;
         // cmp w11, w10
         if (ArmCondition.HS) goto B35;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B25;
         goto B24;
 
-    B144:
+    B153:
         UnresolvedCall();
         CallConstructor<StreamingLive.NoticeGroup>(/* … */);
         UnresolvedCall();

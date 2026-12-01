@@ -11,7 +11,7 @@ class ScoreSkillEffect
         if (x8 == 0) goto B34;
         goto B6;
 
-    B36:
+    B39:
 
     B4:
 
@@ -31,7 +31,7 @@ class ScoreSkillEffect
         if (x8 == 0) goto B34;
         // cmp w22, w9
         if (ArmCondition.HS) goto B35;
-        if (x8 != 0) goto B36;
+        if (x8 != 0) goto B39;
         goto B34;
 
     B15:
@@ -81,6 +81,61 @@ class ScoreSkillEffect
     }
 
     public override float CalculateAdditiveScore(INote note, LiveScore score)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B19;
+        if (x9 == 0) goto B7;
+
+    B5:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.NE) goto B5;
+
+    B7:
+        UnresolvedCall();
+        CallIndirect(x8);
+        // cmp w22, w0
+        if (ArmCondition.GT) goto B10;
+        goto B15;
+
+    B9:
+        CallIndirect(x8);
+        // cmp w22, w0
+        if (ArmCondition.LE) goto B15;
+
+    B10:
+        if (x9 == 0) goto B14;
+
+    B12:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.NE) goto B12;
+
+    B14:
+        UnresolvedCall();
+        CallIndirect(x8);
+        // cmp w0, #4
+        if (ArmCondition.NE) goto B16;
+
+    B15:
+
+    B16:
+        return Result();
+
+    B17:
+        CallIndirect(x8);
+        // cmp w0, #4
+        if (ArmCondition.EQ) goto B15;
+        goto B16;
+
+    B19:
+        UnresolvedCall();
+    }
+
+    public override float CalculateRawScoreFactor(INote note, LiveScore score)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -188,6 +243,11 @@ class ScoreSkillEffect
 
     B19:
         UnresolvedCall();
+    }
+
+    public override float GetRawScoreFactor(LiveScore score)
+    {
+        return Result();
     }
 
     public override float GetScoreFactor(LiveScore score)

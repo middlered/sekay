@@ -26,16 +26,16 @@ class ChallengeLiveDeckCardThumbnail
     B13:
         DeckCardViewBase.Setup(/* … */);
         if (x20 == 0) goto B10;
+        CardViewDataBase.ExistsCard(/* … */);
         if (x0 == 0) goto B10;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B10;
-        // cmp w21, #0
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B10;
         UI.UIPartsCommonBalloon.Initialize(/* … */);
         if (w21 == 0) goto B9;
         UnresolvedCall();
-        CallConstructor<CardViewDataBase>(/* … */);
+        CallConstructor<CardThumbnailViewDataBase>(/* … */);
         if (x0 == 0) goto B10;
         TailJumpIndirect(x5);
 

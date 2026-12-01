@@ -10,12 +10,14 @@ class RankLiveScoreResult
 
     public UniTask PlayCountUp(CancellationToken token)
     {
-        // Async MoveNext: 1280 bytes, 55 blocks, 19 conditional branches.
+        // Async MoveNext: 1000 bytes, 51 blocks, 17 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.SuppressCancellationThrow x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.RankLive.Result.RankLiveScoreResultSoundController.PlayResultCountUpLoopSe x1
         // Async call: Sekai.RankLive.Result.RankLiveScoreResultSoundController.PlayResultCountUpStopSe x1
-        // Generated implementations: 2, 1292 bytes total.
+        // Async call: Sekai.Result.RankLiveScoreResult.PlayCountUpPlayerScore x1
+        // Async call: Sekai.Result.RankLiveScoreResult.PlayCountUpRivalScore x1
+        // Generated implementations: 2, 1012 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

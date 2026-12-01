@@ -55,8 +55,8 @@ class FixtureTalkCategoryMysekaiPageModel
 
     private FixtureTalkCategoryMysekaiPageCellData[] CreateCellDataArray(IEnumerable<CharacterArchiveMysekaiCharacterTalkData> characterTalks, IReadOnlyDictionary<int, Character2DModel> character2DModels)
     {
-        // Generated implementations: 2, 148 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        // Generated implementations: 2, 144 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -67,9 +67,9 @@ class FixtureTalkCategoryMysekaiPageModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.<>c__DisplayClass35_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B10;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -162,7 +162,7 @@ class FixtureTalkCategoryMysekaiPageModel
 
     private IReadOnlyList<FixtureTalkCategoryMysekaiPageCellData> CreateSortedViewDataList(IEnumerable<FixtureTalkCategoryMysekaiPageCellData> filteredCellDataList)
     {
-        // Generated implementations: 4, 112 bytes total.
+        // Generated implementations: 4, 272 bytes total.
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if ((w8 & (1UL << 0)) == 0) goto B5;
 
@@ -492,7 +492,7 @@ class FixtureTalkCategoryMysekaiPageModel
     private bool IsMatchCharacterFilter(FixtureTalkCategoryMysekaiPageCellData cellData)
     {
         // Generated implementations: 4, 304 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B28;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -506,9 +506,9 @@ class FixtureTalkCategoryMysekaiPageModel
         UnresolvedCall();
         UnresolvedCall();
 
-    B28:
+    B29:
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageModel.<>c__DisplayClass42_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B24;
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B5;
@@ -654,7 +654,20 @@ class FixtureTalkCategoryMysekaiPageModel
 
     public void SaveSortFilterData()
     {
-        TailCall(Sekai.CharacterArchive.Mysekai.FixtureTalkCategoryMysekaiPageSortFilterData.SaveToStorage);
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if (w8 == 0) goto B10;
+
+    B8:
+        TailCall(Sekai.PersistentDataUtility.Save<__Il2CppFullySharedGenericType>);
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B8;
+
+    B10:
+        UnresolvedCall();
+        TailCall(Sekai.PersistentDataUtility.Save<__Il2CppFullySharedGenericType>);
     }
 
     public void SetFilterData(CharacterArchiveMysekaiSortFilterData.ReadStatus readStatus, int[] unCheckedCharacterIds)

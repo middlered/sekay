@@ -412,16 +412,16 @@ class SEPlayer
     public ValueTuple<CriAtomExPlayback, Action> PlayForMysekai3D(string cueName, Vector3 position, CriAtomEx3dListener listener, float volume = 1, float startTime = 0)
     {
         // Generated implementations: 1, 100 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<SEPlayer.<>c__DisplayClass28_0>(/* … */);
         SEPlayer.GetPlayer3D(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();

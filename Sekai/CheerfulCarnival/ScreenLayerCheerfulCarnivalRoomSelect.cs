@@ -10,8 +10,8 @@ class ScreenLayerCheerfulCarnivalRoomSelect
 
     protected override void ChangeContent(ScreenLayerMultiRoomSelectBase.ContentType type, bool isAnim = true)
     {
-        // Generated implementations: 4, 564 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 568 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -24,9 +24,9 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass44_0>(/* … */);
         if (x20 == 0) goto B29;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -212,7 +212,6 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         // Async call: Sekai.AssetBundleManager.StartBundleListDownload x1
         // Async call: Sekai.AssetBundleManager.DownloadEventHandler..ctor x3
         // Async call: Sekai.CheerfulCarnival.PartyMatchingOrganizer..ctor x1
-        // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass27_0..ctor x1
         // Async call: Sekai.EventUtility.GetMasterEventInSession x1
         // Async call: Sekai.ScreenLayer.ScreenBootDone x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
@@ -224,6 +223,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         // Async call: Sekai.StorySelectableEventStory..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
+        // Async call: System.Object..ctor x1
         // Generated implementations: 6, 2116 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
@@ -239,7 +239,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
     public void OnClickFreeMatch()
     {
         // Generated implementations: 3, 1404 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B42;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -253,9 +253,9 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B42:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass45_0>(/* … */);
         if (x20 == 0) goto B38;
         UnresolvedCall();
         EventUtility.TryGetCheerfulCarnivalOwnTeamInSession(/* … */);
@@ -909,7 +909,7 @@ class ScreenLayerCheerfulCarnivalRoomSelect
     private void PlayStateAnimation(string stateName, Action callback)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B22;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -917,9 +917,9 @@ class ScreenLayerCheerfulCarnivalRoomSelect
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B22:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<CheerfulCarnival.ScreenLayerCheerfulCarnivalRoomSelect.<>c__DisplayClass41_0>(/* … */);
         if (x20 == 0) goto B21;
         UnresolvedCall();
         UnityEngine.Animator.StringToHash(/* … */);

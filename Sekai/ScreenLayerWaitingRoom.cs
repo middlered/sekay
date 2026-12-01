@@ -497,10 +497,10 @@ class ScreenLayerWaitingRoom
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
     B22:
-        if (w8 != 0) goto B41;
+        if (w8 != 0) goto B42;
         UnresolvedCall();
 
-    B41:
+    B42:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -546,9 +546,9 @@ class ScreenLayerWaitingRoom
     private void OnClickWaitingRoomExchangeResultDialogOK()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B10;
+        if (w8 == 0) goto B12;
 
-    B9:
+    B11:
         _ = ScreenManager.Instance;
         if (x0 != 0) goto B6;
         goto B8;
@@ -556,9 +556,9 @@ class ScreenLayerWaitingRoom
     B4:
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B9;
+        if (w8 != 0) goto B11;
 
-    B10:
+    B12:
         UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B8;
@@ -794,10 +794,10 @@ class ScreenLayerWaitingRoom
         if (x20 == 0) goto B10;
         // cmp w8, #0x12
         if (ArmCondition.NE) goto B9;
-        if (w8 != 0) goto B12;
+        if (w8 != 0) goto B13;
         UnresolvedCall();
 
-    B12:
+    B13:
         _ = ScreenManager.Instance;
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
@@ -861,13 +861,13 @@ class ScreenLayerWaitingRoom
         if (x0 == 0) goto B14;
         UnityEngine.Behaviour.set_enabled(/* … */);
         if (x8 == 0) goto B12;
-        if (w8 == 0) goto B17;
+        if (w8 == 0) goto B20;
 
-    B15:
+    B18:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B14;
 
-    B16:
+    B19:
         ScreenManager.ShowBackground(/* … */);
         TailCall(Sekai.ScreenLayerWaitingRoom.Init);
 
@@ -875,12 +875,12 @@ class ScreenLayerWaitingRoom
         UnresolvedCall();
         CallConstructor<CardWaitingRoomSortFilterConfig>(/* … */);
         UnresolvedCall();
-        if (w8 != 0) goto B15;
+        if (w8 != 0) goto B18;
 
-    B17:
+    B20:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B16;
+        if (x0 != 0) goto B19;
 
     B14:
         UnresolvedCall();

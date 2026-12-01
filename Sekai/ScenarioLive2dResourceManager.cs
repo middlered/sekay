@@ -211,15 +211,15 @@ class ScenarioLive2dResourceManager
     public bool IsLoadedAndInstantiateCharacter(int characterId)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<ScenarioLive2dResourceManager.<>c__DisplayClass32_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -246,7 +246,7 @@ class ScenarioLive2dResourceManager
     public ScenarioModelView LoadCharacter(int characterId)
     {
         // Generated implementations: 2, 72 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B46;
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -266,9 +266,9 @@ class ScenarioLive2dResourceManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B46:
+    B48:
         UnresolvedCall();
-        CallConstructor<ScenarioLive2dResourceManager.<>c__DisplayClass19_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B35;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
@@ -384,7 +384,7 @@ class ScenarioLive2dResourceManager
     private string LoadModelBundleName(int characterId, string resourceKey)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B30;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -393,9 +393,9 @@ class ScenarioLive2dResourceManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B30:
+    B31:
         UnresolvedCall();
-        CallConstructor<ScenarioLive2dResourceManager.<>c__DisplayClass25_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B24;
         // cmp w8, #1
         if (ArmCondition.NE) goto B14;
@@ -920,7 +920,7 @@ class ScenarioLive2dResourceManager
     public void Unload(int characterId)
     {
         // Generated implementations: 4, 256 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B38;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -939,9 +939,9 @@ class ScenarioLive2dResourceManager
         UnresolvedCall();
         UnresolvedCall();
 
-    B22:
+    B38:
         UnresolvedCall();
-        CallConstructor<ScenarioLive2dResourceManager.<>c__DisplayClass34_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();

@@ -24,11 +24,11 @@ class OtherMemberScoreUpReferenceRateSkillEffect
         if (x8 == 0) goto B8;
         if (x22 == 0) goto B8;
         Live.OtherMemberScoreUpReferenceRateSkillEffect.GetReferenceTargetSkillEffect(/* … */);
-        // fcmp s0, s3
+        // fcmp s0, s2
         // fcmp s0, #0.0
         if (x21 == 0) goto B8;
         Live.OtherMemberScoreUpReferenceRateSkillEffect.GetReferenceTargetSkillEffect(/* … */);
-        // fcmp s0, s3
+        // fcmp s0, s2
         // fcmp s0, #0.0
         return Result();
 
@@ -36,12 +36,19 @@ class OtherMemberScoreUpReferenceRateSkillEffect
         UnresolvedCall();
     }
 
+    private float CalcReferenceEffectValue(float rawValue)
+    {
+        // fcmp s0, s2
+        // fcmp s0, #0.0
+        return Result();
+    }
+
     public override float CalculateAdditiveScore(INote note, LiveScore score)
     {
         return Result();
     }
 
-    public override float CalculateScoreFactor(INote note, LiveScore score)
+    public override float CalculateRawScoreFactor(INote note, LiveScore score)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -77,7 +84,19 @@ class OtherMemberScoreUpReferenceRateSkillEffect
         UnresolvedCall();
     }
 
+    public override float CalculateScoreFactor(INote note, LiveScore score)
+    {
+        CallIndirect(x9);
+        return Result();
+    }
+
     private float GetEffectValue()
+    {
+        // cmp w8, #0
+        return Result();
+    }
+
+    public override float GetRawScoreFactor(LiveScore score)
     {
         // cmp w8, #0
         return Result();
@@ -611,7 +630,7 @@ class OtherMemberScoreUpReferenceRateSkillEffect
 
     public override float GetScoreFactor(LiveScore score)
     {
-        // cmp w8, #0
+        CallIndirect(x9);
         return Result();
     }
 

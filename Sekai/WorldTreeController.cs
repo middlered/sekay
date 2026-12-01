@@ -241,7 +241,7 @@ class WorldTreeController
 
     public IEnumerator LoadWorldTreeOneAsync(int treeId, Action onError)
     {
-        // Generated implementations: 8, 764 bytes total.
+        // Generated implementations: 8, 948 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

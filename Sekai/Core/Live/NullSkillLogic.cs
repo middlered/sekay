@@ -5,10 +5,10 @@ class NullSkillLogic
 {
     public NullSkillLogic()
     {
-        TailCall(System.Object..ctor);
+        TailCall(Sekai.Core.Live.SkillLogic..ctor);
     }
 
-    protected override void ActivateSkill(BaseSkillEffect skillEffect, float time)
+    protected override void ActivateSkill(BaseSkillEffect skillEffect, float time, int skillGroupId)
     {
         return;
     }

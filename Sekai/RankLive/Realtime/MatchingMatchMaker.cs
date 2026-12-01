@@ -5,25 +5,15 @@ class MatchingMatchMaker
 {
     public MatchingMatchMaker(IConnection<MatchingRoomStatusDefine.MessageId> roomHandler)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B20:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B16;
-        UnresolvedCall();
-
-    B16:
-        if (w8 != 0) goto B18;
-        UnresolvedCall();
-
-    B18:
-        CallConstructor<CP.Realtime.Room>(/* … */);
-        UnresolvedCall();
-        UnresolvedCall();
+        CallConstructor<RankLive.Room.RankMatchMatchingRoom>(/* … */);
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
@@ -189,7 +179,7 @@ class MatchingMatchMaker
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B30;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
-        if (x0 != 0) goto B36;
+        if (x0 != 0) goto B38;
 
     B16:
         goto B27;
@@ -197,7 +187,7 @@ class MatchingMatchMaker
     B17:
         if (x0 == 0) goto B16;
 
-    B36:
+    B38:
         _ = RankLive.Room.RankMatchMatchingRoom.OpponentPlayer;
         // cmp x0, #0
         if (x0 == 0) goto B26;
@@ -831,9 +821,8 @@ class MatchingMatchMaker
 
     private UniTask SendMatchingJoinRequest(MatchingJoinRequest request)
     {
-        // Async MoveNext: 1600 bytes, 89 blocks, 31 conditional branches.
+        // Async MoveNext: 1516 bytes, 85 blocks, 29 conditional branches.
         // Async call: CP.Realtime.MultiplayCore<object>.AttachRoomModule x1
-        // Async call: CP.Realtime.Room..ctor x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x1
         // Async call: Sekai.MultiplayCore.Connect x1
@@ -841,9 +830,10 @@ class MatchingMatchMaker
         // Async call: Sekai.RankLive.Realtime.MatchingMatchMaker.InitializeMultiPlayCore x1
         // Async call: Sekai.RankLive.Realtime.MatchingMatchMaker.MatchingRequestCancelCheck x1
         // Async call: Sekai.RankLive.Realtime.MatchingMatchMaker.ReadyConnectionAsync x1
+        // Async call: Sekai.RankLive.Room.RankMatchMatchingRoom..ctor x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1844 bytes total.
+        // Generated implementations: 3, 1760 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

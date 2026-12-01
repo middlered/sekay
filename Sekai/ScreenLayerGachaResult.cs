@@ -757,7 +757,7 @@ class ScreenLayerGachaResult
     private List<UserResource> GetCardExtraReward()
     {
         // Generated implementations: 4, 1064 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -768,9 +768,9 @@ class ScreenLayerGachaResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B13:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerGachaResult.<>c__DisplayClass46_0>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B10;
         MasterDataManager.GetMasterResourceBoxes(/* … */);
@@ -1745,18 +1745,19 @@ class ScreenLayerGachaResult
 
     private UniTaskVoid PlayCharacterBonusAnimationsAsync()
     {
-        // Async MoveNext: 1972 bytes, 121 blocks, 48 conditional branches.
+        // Async MoveNext: 1848 bytes, 119 blocks, 47 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x2
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x2
         // Async call: Sekai.Extensions.ButtonExtensions.RemoveAllAndAddListener x1
         // Async call: Sekai.Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.ScreenLayerGachaResult.CreatePrizeItem x1
         // Async call: Sekai.UIPartsCardThumbnailXL.PlayAnimation x1
         // Async call: System.Action..ctor x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1984 bytes total.
+        // Generated implementations: 2, 1860 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -1770,7 +1771,7 @@ class ScreenLayerGachaResult
     private void SetActiveButtons(bool active, bool fade = true)
     {
         // Generated implementations: 3, 88 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1782,25 +1783,25 @@ class ScreenLayerGachaResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B16:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerGachaResult.<>c__DisplayClass31_0>(/* … */);
         if (x19 == 0) goto B14;
         // cmp w22, #0
         if (w21 == 0) goto B12;
         if (x20 == 0) goto B14;
         // cmp w8, #1
         if (ArmCondition.LT) goto B13;
-        goto B8;
+        goto B17;
 
     B7:
         DG.Tweening.DOTween.To(/* … */);
         // cmp x24, x8
         if (ArmCondition.GE) goto B13;
 
-    B8:
+    B17:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerGachaResult.<>c__DisplayClass31_1>(/* … */);
         // cmp x24, x8
         if (ArmCondition.HS) goto B15;
         if (x21 == 0) goto B14;
@@ -1837,15 +1838,15 @@ class ScreenLayerGachaResult
     private void SetEnableButtons(bool enable)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B5:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerGachaResult.<>c__DisplayClass32_0>(/* … */);
         if (x21 == 0) goto B4;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1858,7 +1859,7 @@ class ScreenLayerGachaResult
     private void SetupCardCharacterBonus(UIPartsCardThumbnailXL thumbnail, int cardId, bool newFlg)
     {
         // Generated implementations: 3, 152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1878,9 +1879,9 @@ class ScreenLayerGachaResult
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B32:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerGachaResult.<>c__DisplayClass27_0>(/* … */);
         if (x23 == 0) goto B31;
         if (w8 == 0) goto B6;
         UnityEngine.Object.op_Equality(/* … */);
@@ -1907,7 +1908,7 @@ class ScreenLayerGachaResult
         ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
         if (x23 == 0) goto B15;
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B18;
+        if ((w0 & (1UL << 0)) == 0) goto B33;
 
     B15:
         if (x19 == 0) goto B31;
@@ -1916,9 +1917,9 @@ class ScreenLayerGachaResult
     B17:
         return;
 
-    B18:
+    B33:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerGachaResult.<>c__DisplayClass27_1>(/* … */);
         if (x0 == 0) goto B31;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x22 == 0) goto B31;
@@ -2091,11 +2092,8 @@ class ScreenLayerGachaResult
 
     B6:
         if (x0 == 0) goto B48;
-        if (x8 == 0) goto B56;
-        CallIndirect(x10);
+        ScreenLayerHeader.InitializeExtension(/* … */);
         if (x0 == 0) goto B48;
-
-    B56:
         ScreenLayerHeader.HideScreen(/* … */);
 
     B10:

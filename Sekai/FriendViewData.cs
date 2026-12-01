@@ -97,17 +97,17 @@ class FriendViewData
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B34;
         UnresolvedCall();
-        goto B52;
+        CallConstructor<PlayerFrameModel>(/* … */);
+        goto B56;
 
     B34:
         if (x8 == 0) goto B29;
         if (x8 == 0) goto B29;
         if (w9 == 0) goto B40;
-        if (x8 == 0) goto B29;
         UnresolvedCall();
-
-    B52:
         CallConstructor<PlayerFrameModel>(/* … */);
+
+    B56:
 
     B53:
         TailCall(Unresolved);
@@ -120,19 +120,26 @@ class FriendViewData
         UnresolvedCall();
     }
 
-    public FriendViewData(string name, string comment, bool isFavorite, LoginStatus status, long registerDate, int playerFrameId = 0, CardThumbnailViewDataBase leaderCardInfo, HonorInfo[] honorInfoes)
+    public FriendViewData(string name, string comment, bool isFavorite, LoginStatus status, long registerDate, int playerFrameId = 0, CardThumbnailViewDataBase leaderCardInfo, HonorInfo[] honorInfoes, PlayerFrameModel playerFrameModel)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (x21 != 0) goto B9;
+        if (x22 == 0) goto B3;
+        UnresolvedCall();
+        if (x21 == 0) goto B19;
+
+    B17:
+        TailCall(Unresolved);
+
+    B3:
         if (x8 == 0) goto B10;
         if ((w8 & (1UL << 0)) == 0) goto B11;
 
@@ -140,18 +147,19 @@ class FriendViewData
         if (w8 == 0) goto B12;
 
     B6:
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
 
     B7:
         UnresolvedCall();
 
-    B8:
-
-    B9:
+    B18:
         UnresolvedCall();
+        if (x21 != 0) goto B17;
+
+    B19:
         UnresolvedCall();
         CallConstructor<PlayerFrameModel>(/* … */);
-        TailCall(Unresolved);
+        goto B17;
 
     B10:
         UnresolvedCall();
@@ -164,7 +172,7 @@ class FriendViewData
     B12:
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B7;
-        goto B8;
+        goto B18;
     }
 
     private void SetupLoginStatus(UserLoginStatus userLoginStatus)

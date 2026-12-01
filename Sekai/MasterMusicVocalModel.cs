@@ -5,7 +5,7 @@ class MasterMusicVocalModel
 {
     public MasterMusicVocalModel(MasterMusicVocal masterMusicVocal)
     {
-        // Generated implementations: 1, 100 bytes total.
+        // Generated implementations: 1, 104 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -153,7 +153,7 @@ class MasterMusicVocalModel
 
     public bool ExistsCharacterByUnitType(UnitType unitType)
     {
-        // Generated implementations: 1, 156 bytes total.
+        // Generated implementations: 1, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -174,7 +174,7 @@ class MasterMusicVocalModel
 
     private string GetVocalInfoStr()
     {
-        // Generated implementations: 1, 36 bytes total.
+        // Generated implementations: 1, 28 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -232,21 +232,21 @@ class MasterMusicVocalModel
     B128:
         UnresolvedCall();
         CallIndirect(x9);
-        if (x0 != 0) goto B117;
-        goto B83;
+        if (x0 != 0) goto B133;
+        goto B85;
 
     B130:
         CallIndirect(x9);
-        if (x0 == 0) goto B83;
+        if (x0 == 0) goto B85;
 
-    B117:
+    B133:
         goto B20;
 
     B18:
         UnityEngine.Debug.LogError(/* … */);
 
-    B118:
-        if (x20 == 0) goto B83;
+    B134:
+        if (x21 == 0) goto B85;
 
     B20:
         if (x9 == 0) goto B24;
@@ -265,7 +265,7 @@ class MasterMusicVocalModel
     B26:
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B55;
-        if (x20 == 0) goto B85;
+        if (x21 == 0) goto B87;
         if (x9 == 0) goto B32;
 
     B30:
@@ -281,45 +281,47 @@ class MasterMusicVocalModel
 
     B34:
         CallIndirect(x8);
-        if (x0 == 0) goto B84;
-        if (w8 == 0) goto B40;
+        if (x0 == 0) goto B86;
+        if (w8 == 0) goto B137;
         // cmp w8, #1
         if (ArmCondition.NE) goto B45;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp x8, #0
-        // ccmp x0, #0, #4, ne
-        if (ArmCondition.EQ) goto B88;
+        _ = MasterMusicVocalCharacterModel.CharacterId;
+        if (x22 == 0) goto B90;
         MasterDataManager.GetMasterOutsideCharacter(/* … */);
-        if (x0 == 0) goto B48;
+        if (x0 == 0) goto B142;
         goto B46;
 
-    B40:
+    B137:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        // cmp x8, #0
-        // ccmp x0, #0, #4, ne
-        if (ArmCondition.EQ) goto B87;
+        _ = MasterMusicVocalCharacterModel.CharacterId;
+        if (x22 == 0) goto B89;
         MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (x0 == 0) goto B51;
-        _ = MasterGameCharacter.FullName;
+        if (x0 == 0) goto B143;
+        if ((w8 & (1UL << 0)) != 0) goto B141;
+        UnresolvedCall();
+
+    B141:
+        System.String.Format(/* … */);
         goto B46;
 
     B45:
 
     B46:
-        if (x19 == 0) goto B86;
+        if (x19 == 0) goto B88;
         System.Text.StringBuilder.AppendFormat(/* … */);
-        goto B118;
+        goto B134;
 
-    B48:
-        if (x8 == 0) goto B90;
+    B142:
+        _ = MasterMusicVocalCharacterModel.CharacterId;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (w8 != 0) goto B18;
         UnresolvedCall();
         goto B18;
 
-    B51:
-        if (x8 == 0) goto B89;
+    B143:
+        _ = MasterMusicVocalCharacterModel.CharacterId;
         UnresolvedCall();
         System.String.Format(/* … */);
         if (w8 != 0) goto B54;
@@ -327,7 +329,7 @@ class MasterMusicVocalModel
 
     B54:
         UnityEngine.Debug.LogError(/* … */);
-        goto B118;
+        goto B134;
 
     B55:
         if (x21 == 0) goto B63;
@@ -373,10 +375,10 @@ class MasterMusicVocalModel
         UnresolvedCall();
 
     B73:
-        if (w8 != 0) goto B132;
+        if (w8 != 0) goto B145;
         UnresolvedCall();
 
-    B132:
+    B145:
         CP.LogUtility.LogError(/* … */);
         goto B78;
 
@@ -399,14 +401,6 @@ class MasterMusicVocalModel
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B72;
         goto B73;
-
-    B83:
-        UnresolvedCall();
-        goto B91;
-
-    B84:
-        UnresolvedCall();
-        goto B91;
 
     B85:
         UnresolvedCall();
@@ -438,6 +432,8 @@ class MasterMusicVocalModel
 
     B93:
         UnresolvedCall();
+        goto B124;
+        goto B124;
         goto B124;
         goto B124;
         goto B124;

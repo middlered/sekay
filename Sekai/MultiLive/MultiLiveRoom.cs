@@ -562,7 +562,9 @@ class MultiLiveRoom
         CP.Realtime.Room.set_RoomId(/* … */);
         _ = MultiLive.MultiLiveRoomBase.TotalPowerLowerLimit;
         _ = MultiLive.MultiLiveRoomBase.TotalPowerUpperLimit;
-        TailCall(Unresolved);
+        UnresolvedCall();
+        _ = MultiLive.MultiLiveRoomBase.IsPrivateRoomPublished;
+        return;
 
     B6:
         UnresolvedCall();

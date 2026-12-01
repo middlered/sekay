@@ -69,8 +69,7 @@ class ScreenLayerMusicScoreDetailPresenter
         if (ArmCondition.NE) goto B10;
         _ = UnityEngine.Time.deltaTime;
         if (x8 == 0) goto B11;
-        if (x0 == 0) goto B11;
-        MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.AddCurrentMusicTime(/* … */);
+        if (x8 == 0) goto B11;
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.SyncWithMusicPlayback);

@@ -125,7 +125,7 @@ class CharacterRankScoreUpSkillEffect
         UnresolvedCall();
     }
 
-    public override float CalculateScoreFactor(INote note, LiveScore score)
+    public override float CalculateRawScoreFactor(INote note, LiveScore score)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -145,14 +145,12 @@ class CharacterRankScoreUpSkillEffect
         CallIndirect(x8);
         // cmp w0, #4
         if (ArmCondition.GE) goto B10;
-
-    B8:
-        return Result();
+        goto B14;
 
     B9:
         CallIndirect(x8);
         // cmp w0, #4
-        if (ArmCondition.LT) goto B8;
+        if (ArmCondition.LT) goto B14;
 
     B10:
         if (x0 == 0) goto B15;
@@ -167,7 +165,13 @@ class CharacterRankScoreUpSkillEffect
         UnresolvedCall();
     }
 
-    public override float GetScoreFactor(LiveScore score)
+    public override float CalculateScoreFactor(INote note, LiveScore score)
+    {
+        CallIndirect(x9);
+        return Result();
+    }
+
+    public override float GetRawScoreFactor(LiveScore score)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -183,6 +187,12 @@ class CharacterRankScoreUpSkillEffect
 
     B7:
         UnresolvedCall();
+    }
+
+    public override float GetScoreFactor(LiveScore score)
+    {
+        CallIndirect(x9);
+        return Result();
     }
 
     private void UpdateSkillConditions(CharacterRankScoreUpSkillEffect.SkillCondition skillCondition)

@@ -259,7 +259,7 @@ class MusicScoreListSelectModel
 
     private UniTask CreateMusicScoreDataArrayAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1572 bytes, 82 blocks, 28 conditional branches.
+        // Async MoveNext: 1564 bytes, 82 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Sekai.MasterDataManager.GetMasterConfigToInt x5
         // Async call: Sekai.MusicPlayHistory.MusicPlayHistoryService..ctor x1
@@ -270,7 +270,7 @@ class MusicScoreListSelectModel
         // Async call: Sekai.Service.CustomMusicScorePublishedRecommendService..ctor x1
         // Async call: Sekai.Service.CustomMusicScorePublishedRecommendService.ExecuteAsync x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1584 bytes total.
+        // Generated implementations: 2, 1576 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -603,16 +603,16 @@ class MusicScoreListSelectModel
     public void RemoveMusicScore(string id)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.Search.Category.Content.MusicScoreListSelectModel.<>c__DisplayClass24_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
@@ -637,12 +637,13 @@ class MusicScoreListSelectModel
 
     public UniTask SetupAsync(Nullable<int> specifiedMusicId, CancellationToken ct)
     {
-        // Async MoveNext: 1012 bytes, 62 blocks, 25 conditional branches.
+        // Async MoveNext: 1200 bytes, 67 blocks, 28 conditional branches.
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreDataFactory.CreateDefaultFilterData x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.MusicScoreListSelectModel.ApplyMusicScoreCellDataArray x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.MusicScoreListSelectModel.CreateMusicScoreDataArrayAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.MusicScoreFilterEvaluator.Filter x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.MusicScoreListSelectModel.ApplySortOrderToCellDataArray x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.MusicScoreListSelectModel.SetupSelectedMusicScore x1
-        // Generated implementations: 2, 1024 bytes total.
+        // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
+        // Generated implementations: 2, 1212 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

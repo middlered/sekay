@@ -37,20 +37,19 @@ class SoloSkillTextViewGroup
         if ((w9 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B26;
+        goto B29;
 
     B23:
-        if ((w9 & (1UL << 0)) != 0) goto B26;
+        if ((w9 & (1UL << 0)) != 0) goto B29;
 
     B10:
         UnresolvedCall();
 
-    B26:
+    B29:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B16;
         if (x0 == 0) goto B16;
-        Core.Live.SkillTextViewAnimation.Clear(/* … */);
+        Core.Live.SkillTextView.Clear(/* … */);
         goto B5;
 
     B14:
@@ -166,37 +165,36 @@ class SoloSkillTextViewGroup
         if ((w9 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B10;
-        goto B125;
+        goto B143;
 
     B109:
-        if ((w9 & (1UL << 0)) != 0) goto B125;
+        if ((w9 & (1UL << 0)) != 0) goto B143;
 
     B10:
         UnresolvedCall();
 
-    B125:
+    B143:
         UnresolvedCall();
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x27 == 0) goto B40;
-        if (x0 == 0) goto B41;
+        if (x19 == 0) goto B42;
+        if (x0 == 0) goto B43;
         MasterDataManager.GetMasterCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B126;
+        if (w8 != 0) goto B144;
         UnresolvedCall();
 
-    B126:
+    B144:
         AssetBundleNames.GetCharacterThumbnailName(/* … */);
-        if (x19 == 0) goto B140;
+        if (x20 == 0) goto B40;
         AssetBundleNames.GetCardAssetBundleName(/* … */);
-        if (x20 == 0) goto B39;
+        if (x21 == 0) goto B41;
         AssetManager.LoadAssetBundle<object>(/* … */);
-        if (x0 == 0) goto B139;
+        if (x0 == 0) goto B39;
         CallIndirect(x9);
         CallIndirect(x9);
         UnityEngine.Sprite.Create(/* … */);
-        if (x0 == 0) goto B42;
-        Core.Live.SkillTextViewThumbnail.Initialize(/* … */);
+        Core.Live.SkillTextView.SetThumbnail(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B115;
         UnresolvedCall();
 
@@ -205,42 +203,39 @@ class SoloSkillTextViewGroup
         if ((w8 & (1UL << 0)) == 0) goto B108;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x19 == 0) goto B46;
+        if (x20 == 0) goto B47;
         MasterDataManager.GetMasterCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (w8 != 0) goto B131;
+        if (w8 != 0) goto B148;
         UnresolvedCall();
 
-    B131:
+    B148:
         AssetBundleNames.GetCharacterThumbnailName(/* … */);
-        if (x19 == 0) goto B47;
+        if (x20 == 0) goto B44;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         AssetBundleNames.GetCardAssetBundleName(/* … */);
-        if (x20 == 0) goto B45;
+        if (x21 == 0) goto B45;
         AssetManager.LoadAssetBundle<object>(/* … */);
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B46;
         CallIndirect(x9);
         CallIndirect(x9);
         UnityEngine.Sprite.Create(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        if (x21 == 0) goto B49;
+        if (x22 == 0) goto B50;
         MasterDataManager.GetMasterCard(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         AssetBundleNames.GetCharacterThumbnailName(/* … */);
-        if (x23 == 0) goto B50;
+        if (x24 == 0) goto B49;
         _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
         AssetBundleNames.GetCardAssetBundleName(/* … */);
-        if (x21 == 0) goto B51;
+        if (x22 == 0) goto B51;
         AssetManager.LoadAssetBundle<object>(/* … */);
         if (x0 == 0) goto B48;
         CallIndirect(x9);
         CallIndirect(x9);
         UnityEngine.Sprite.Create(/* … */);
-        if (x0 == 0) goto B43;
-        Core.Live.SkillTextViewThumbnail.Initialize(/* … */);
-        if (x0 == 0) goto B43;
-        Core.Live.SkillTextViewThumbnail.Initialize(/* … */);
+        Core.Live.SkillTextView.SetReferenceThumbnail(/* … */);
         goto B108;
 
     B35:
@@ -248,14 +243,6 @@ class SoloSkillTextViewGroup
 
     B36:
         return;
-
-    B139:
-        UnresolvedCall();
-        goto B52;
-
-    B140:
-        UnresolvedCall();
-        goto B52;
 
     B39:
         UnresolvedCall();
@@ -360,8 +347,6 @@ class SoloSkillTextViewGroup
         goto B103;
         goto B103;
         goto B103;
-        goto B103;
-        goto B103;
 
     B103:
         // cmp w1, #1
@@ -395,7 +380,7 @@ class SoloSkillTextViewGroup
         if (x9 == 0) goto B19;
         // cmp w8, #1
         if (ArmCondition.LT) goto B24;
-        goto B34;
+        goto B37;
 
     B6:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
@@ -404,9 +389,9 @@ class SoloSkillTextViewGroup
         // cmp x20, x8
         if (ArmCondition.GE) goto B24;
 
-    B34:
+    B37:
         UnresolvedCall();
-        CallConstructor<Core.Live.SoloSkillTextViewGroup.<>c__DisplayClass3_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         // cmp x20, x8
         if (ArmCondition.HS) goto B25;
         if (x24 == 0) goto B18;
@@ -436,15 +421,15 @@ class SoloSkillTextViewGroup
         // cmp w8, #1
         if (ArmCondition.LT) goto B24;
 
-    B36:
+    B39:
         UnresolvedCall();
-        CallConstructor<Core.Live.SoloSkillTextViewGroup.<>c__DisplayClass3_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         // cmp x22, x8
         if (ArmCondition.HS) goto B25;
         if (x20 == 0) goto B18;
         UnresolvedCall();
         // cmp x22, x8
-        if (ArmCondition.LT) goto B36;
+        if (ArmCondition.LT) goto B39;
 
     B24:
         return;

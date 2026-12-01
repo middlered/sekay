@@ -178,7 +178,7 @@ class DialogUtility
         return Result();
     }
 
-    public static void ShowCommon1ButtonDialog(string messageBodyKey, string okButtonLabelKey = "WORD_OK", Action onClickOK)
+    public static void ShowCommon1ButtonDialog(string messageBodyKey, string okButtonLabelKey = "WORD_OK", Action onClickOK, DialogSize dialogSize = (DialogSize)3)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
@@ -187,7 +187,8 @@ class DialogUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B6;
 
-    B3:
+    B8:
+        // cmp w22, #1
         ScreenManager.Show1ButtonDialog<object>(/* … */);
         return;
 
@@ -199,13 +200,13 @@ class DialogUtility
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B8;
 
     B6:
         UnresolvedCall();
     }
 
-    public static void ShowCommon2ButtonDialog(string messageBodyKey, string okButtonLabelKey = "WORD_OK", string cancelButtonLabelKey = "WORD_CANCEL", Action onClickOk, Action onClickCancel)
+    public static void ShowCommon2ButtonDialog(string messageBodyKey, string okButtonLabelKey = "WORD_OK", string cancelButtonLabelKey = "WORD_CANCEL", Action onClickOk, Action onClickCancel, DialogSize dialogSize = (DialogSize)3)
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
         if (w8 == 0) goto B5;
@@ -214,7 +215,8 @@ class DialogUtility
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B6;
 
-    B3:
+    B8:
+        // cmp w24, #1
         ScreenManager.Show2ButtonDialog<object>(/* … */);
         return;
 
@@ -226,7 +228,7 @@ class DialogUtility
     B5:
         UnresolvedCall();
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B3;
+        if (x0 != 0) goto B8;
 
     B6:
         UnresolvedCall();

@@ -192,7 +192,7 @@ class MusicShopUtility
         UnresolvedCall();
     }
 
-    public static List<T> GetViewDataListByFilteredData<T>(List<T> viewDataList, FilteredData filteredData, Func<T, MusicTag, bool> musicTagFilterPredicate, Func<T, VocalTypeFilteredData, bool> vocalTypeFilterPredicate)
+    public static List<T> GetViewDataListByFilteredData<T>(List<T> viewDataList, FilteredData filteredData, Func<T, MusicTag, bool> musicTagFilterPredicate, Func<T, MusicVideoFilterKey, bool> musicVideoFilterPredicate, Func<T, VocalTypeFilteredData, bool> vocalTypeFilterPredicate)
     {
         if (x8 == 0) goto B4;
         if ((w8 & (1UL << 0)) == 0) goto B5;
@@ -200,7 +200,7 @@ class MusicShopUtility
     B2:
         UnresolvedCall();
         CallConstructor<MusicShopUtility.<>c__DisplayClass2_0<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x21 != 0) goto B6;
+        if (x21 != 0) goto B34;
         goto B32;
 
     B4:
@@ -213,14 +213,15 @@ class MusicShopUtility
         CallConstructor<MusicShopUtility.<>c__DisplayClass2_0<__Il2CppFullySharedGenericType>>(/* … */);
         if (x21 == 0) goto B32;
 
-    B6:
+    B34:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B8;
 
-    B7:
+    B35:
         return Result();
 
     B8:
@@ -248,7 +249,7 @@ class MusicShopUtility
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B35;
 
     B18:
         if (x8 == 0) goto B32;
@@ -262,7 +263,7 @@ class MusicShopUtility
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B35;
         if (x8 == 0) goto B32;
 
     B24:
@@ -278,13 +279,13 @@ class MusicShopUtility
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>(/* … */);
         ImprovedLinq.Any<__Il2CppFullySharedGenericType>(/* … */);
-        if (w0 == 0) goto B7;
+        if (w0 == 0) goto B35;
 
     B29:
-        if ((w8 & (1UL << 0)) != 0) goto B31;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
 
-    B31:
+    B36:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);

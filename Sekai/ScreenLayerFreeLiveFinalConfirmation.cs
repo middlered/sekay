@@ -27,12 +27,10 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private void CancelLive()
     {
-        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
-        if (x8 == 0) goto B5;
+        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
         if (x0 == 0) goto B5;
-        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
 
     B5:
         UnresolvedCall();
@@ -93,12 +91,10 @@ class ScreenLayerFreeLiveFinalConfirmation
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B35;
         ScreenManager.Show1ButtonDialog<object>(/* … */);
-        if (x8 == 0) goto B35;
         if (x0 == 0) goto B35;
-        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
-        if (x8 == 0) goto B35;
+        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
         if (x0 == 0) goto B35;
-        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
 
     B27:
         if (w8 != 0) goto B29;
@@ -513,7 +509,7 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     B3:
         AutoLiveUtility.IsCreatedConsecutiveAutoLiveData(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B23;
+        if ((w0 & (1UL << 0)) == 0) goto B32;
 
     B4:
         return;
@@ -557,16 +553,17 @@ class ScreenLayerFreeLiveFinalConfirmation
         ScreenLayerFreeLiveCellPhone.MusicSelectData.Update(/* … */);
         if (x0 == 0) goto B27;
         ScreenLayerFreeLiveCellPhone.Setup(/* … */);
-        if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
-        SoloLiveTransitionEffectContent.PlayButtonEffect(/* … */);
+        ScreenLayerFreeLiveCellPhone.PlayButtonEffect(/* … */);
         AutoLiveUtility.IsCreatedConsecutiveAutoLiveData(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B4;
 
-    B23:
-        if (x8 == 0) goto B27;
+    B32:
+        if (x9 == 0) goto B27;
         if (x8 == 0) goto B27;
         if (x0 == 0) goto B27;
+        _ = MasterMusicVocalModel.Id;
+        if (x19 == 0) goto B27;
         TailCall(Sekai.LiveModeButton.SetupLiveMode);
 
     B27:
@@ -663,7 +660,18 @@ class ScreenLayerFreeLiveFinalConfirmation
         MusicSettingDataList.GetOrCreateSettingData(/* … */);
         if (x0 == 0) goto B11;
         MusicSettingDataList.SaveToStorage(/* … */);
-        TailJumpIndirect(x2);
+        CallIndirect(x9);
+        AutoLiveUtility.IsCreatedConsecutiveAutoLiveData(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B16;
+        return;
+
+    B16:
+        if (x9 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x0 == 0) goto B11;
+        _ = MasterMusicVocalModel.Id;
+        if (x19 == 0) goto B11;
+        TailCall(Sekai.LiveModeButton.SetupLiveMode);
 
     B11:
         UnresolvedCall();
@@ -678,12 +686,10 @@ class ScreenLayerFreeLiveFinalConfirmation
     {
         // cmp w8, #1
         if (ArmCondition.NE) goto B10;
-        if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
-        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
-        if (x8 == 0) goto B7;
+        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
         if (x0 == 0) goto B7;
-        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
 
     B10:
         TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
@@ -855,16 +861,14 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private void OnConfirmedToDeckEdit()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
-        if (x8 == 0) goto B10;
+    B11:
         if (x0 == 0) goto B10;
-        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
-        if (x8 == 0) goto B10;
+        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
         if (x0 == 0) goto B10;
-        SoloLiveTransitionEffectContent.PlayButtonEffect(/* … */);
+        ScreenLayerFreeLiveCellPhone.PlayButtonEffect(/* … */);
         if (w8 != 0) goto B8;
         UnresolvedCall();
 
@@ -879,12 +883,10 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private void OnDownloadError()
     {
-        if (x8 == 0) goto B5;
         if (x0 == 0) goto B5;
-        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
-        if (x8 == 0) goto B5;
+        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
         if (x0 == 0) goto B5;
-        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
 
     B5:
         UnresolvedCall();
@@ -1105,12 +1107,10 @@ class ScreenLayerFreeLiveFinalConfirmation
         if (x8 == 0) goto B75;
         MusicCollaborationUtility.IsCollaborationMusicOutOfTermError(/* … */);
         if (w0 == 0) goto B113;
-        if (x8 == 0) goto B75;
         if (x0 == 0) goto B75;
-        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
-        if (x8 == 0) goto B75;
+        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
         if (x0 == 0) goto B75;
-        SoloLiveTransitionEffectContent.PlayButtonEffect(/* … */);
+        ScreenLayerFreeLiveCellPhone.PlayButtonEffect(/* … */);
         AutoLiveUtility.RemoveConsecutiveAutoLiveData(/* … */);
         AutoLiveUtility.RemoveConsecutiveAutoLiveFrontScreen(/* … */);
         if (w8 != 0) goto B87;
@@ -1519,16 +1519,14 @@ class ScreenLayerFreeLiveFinalConfirmation
         if (x1 == 0) goto B9;
         if (x8 == 0) goto B9;
         // cmp w8, #0x12
-        if (ArmCondition.NE) goto B4;
+        if (ArmCondition.NE) goto B13;
         TailCall(Sekai.ScreenLayerFreeLiveFinalConfirmation.StartLive);
 
-    B4:
-        if (x8 == 0) goto B9;
+    B13:
         if (x0 == 0) goto B9;
-        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
-        if (x8 == 0) goto B9;
+        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
         if (x0 == 0) goto B9;
-        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
 
     B9:
         UnresolvedCall();
@@ -1628,26 +1626,23 @@ class ScreenLayerFreeLiveFinalConfirmation
         ScreenManager.GetLayerComponent<object>(/* … */);
         UnresolvedCall();
         // cmp w8, #1
-        if (ArmCondition.NE) goto B78;
-        if (x21 == 0) goto B58;
-        if (x8 == 0) goto B58;
+        if (ArmCondition.NE) goto B91;
+        if (x0 == 0) goto B58;
+        ScreenLayerFreeLiveCellPhone.SuppressAwakeStopEffect(/* … */);
 
-    B78:
+    B91:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B58;
-        if (x0 == 0) goto B58;
-        UnresolvedCall();
-        UnresolvedCall();
-        CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B58;
-        if (x0 == 0) goto B58;
-        UnresolvedCall();
+        if (x20 == 0) goto B58;
+        ScreenLayerFreeLiveCellPhone.set_OnClickStart(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
-        if (x21 == 0) goto B58;
-        if (x0 == 0) goto B58;
+        if (x20 == 0) goto B58;
+        ScreenLayerFreeLiveCellPhone.set_OnClickSetting(/* … */);
         UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        if (x20 == 0) goto B58;
+        ScreenLayerFreeLiveCellPhone.set_OnClickChangeVocal(/* … */);
         if (x0 == 0) goto B84;
         System.Collections.Generic.CollectionExtensions.GetValueOrDefault<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         UnresolvedCall();
@@ -1664,12 +1659,10 @@ class ScreenLayerFreeLiveFinalConfirmation
         UnresolvedCall();
         if (x0 == 0) goto B58;
         ScreenLayerFreeLiveCellPhone.Setup(/* … */);
-        if (x8 == 0) goto B58;
         if (x0 == 0) goto B58;
-        SoloLiveTransitionEffectContent.StopAllEffect(/* … */);
-        if (x8 == 0) goto B58;
+        ScreenLayerFreeLiveCellPhone.StopAllEffect(/* … */);
         if (x0 == 0) goto B58;
-        SoloLiveTransitionEffectContent.PlayButtonEffect(/* … */);
+        ScreenLayerFreeLiveCellPhone.PlayButtonEffect(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
@@ -1976,15 +1969,17 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     protected override void SetupView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
 
-    B2:
+    B18:
         ScreenLayerDeckEditBase.SetupView(/* … */);
         ScreenLayerFreeLiveFinalConfirmation.InitializeFormation(/* … */);
-        if (x8 == 0) goto B15;
+        if (x9 == 0) goto B15;
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
+        _ = MasterMusicVocalModel.Id;
+        if (x20 == 0) goto B15;
         LiveModeButton.SetupLiveMode(/* … */);
         if (x0 == 0) goto B15;
         AutoLiveToggle.Setup(/* … */);
@@ -2368,15 +2363,16 @@ class ScreenLayerFreeLiveFinalConfirmation
 
     private void TransitionLiveLoading()
     {
-        // Async MoveNext: 1304 bytes, 76 blocks, 28 conditional branches.
+        // Async MoveNext: 1172 bytes, 74 blocks, 27 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskCancellationExtensions.GetCancellationTokenOnDestroy x1
+        // Async call: Sekai.ScreenLayerFreeLiveCellPhone.PlayTransitionEffect x1
         // Async call: Sekai.ScreenManager.AddScreen x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.GetLayerComponent<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x4
         // Async call: System.Action..ctor x1
-        // Generated implementations: 2, 1316 bytes total.
+        // Generated implementations: 2, 1184 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -2652,9 +2648,8 @@ class ScreenLayerFreeLiveFinalConfirmation
         ScreenLayerFreeLiveFinalConfirmation.SetupVocalBgm(/* … */);
         if (x0 == 0) goto B4;
         ScreenLayerFreeLiveCellPhone.Setup(/* … */);
-        if (x8 == 0) goto B4;
         if (x0 == 0) goto B4;
-        TailCall(Sekai.SoloLiveTransitionEffectContent.PlayButtonEffect);
+        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
 
     B4:
         UnresolvedCall();

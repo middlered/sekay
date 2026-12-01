@@ -141,6 +141,7 @@ class AnotherVocalShopCell
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -299,6 +300,24 @@ class AnotherVocalShopCell
     B67:
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
 
+    B96:
+        if (w9 == 0) goto B99;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B100;
+        goto B68;
+
+    B99:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B68;
+
+    B100:
+        if (x8 == 0) goto B70;
+        if (x0 == 0) goto B70;
+        _ = MasterMusicVocalModel.Id;
+        if (x20 == 0) goto B70;
+        UIPartsMVIconGroup.Setup(/* … */);
+
     B68:
         if (x0 == 0) goto B70;
         UI.UIPartsCommonBalloon.Initialize(/* … */);
@@ -332,7 +351,7 @@ class AnotherVocalShopCell
         UnresolvedCall();
         UnresolvedCall();
         System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose(/* … */);
-        if (x20 == 0) goto B68;
+        if (x20 == 0) goto B96;
         UnresolvedCall();
 
     B83:

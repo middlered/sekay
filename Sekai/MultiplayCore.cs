@@ -23,8 +23,9 @@ class MultiplayCore
 
     private void Authentication(MultiplayCore.ServerType serverType = (MultiplayCore.ServerType)1)
     {
-        // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 2, 104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -33,7 +34,11 @@ class MultiplayCore
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B8:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B4;
+        UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
         CallConstructor<GetUserDiarkisAuth>(/* … */);
@@ -100,13 +105,13 @@ class MultiplayCore
         return Result();
     }
 
-    private void OnFinishAuthentication(APICore<EmptyRequest, UserDiarkisAuthResponse> apiCore)
+    private void OnFinishAuthentication(MultiplayCore.ServerType serverType, APICore<EmptyRequest, UserDiarkisAuthResponse> apiCore)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B2:
-        if (x20 == 0) goto B15;
+    B17:
+        if (x21 == 0) goto B15;
         if (x8 == 0) goto B15;
         // cmp w8, #0x1d
         if (ArmCondition.NE) goto B7;
@@ -125,16 +130,16 @@ class MultiplayCore
         UnresolvedCall();
         UnresolvedCall();
         MultiplayCore.SetupProtocol(/* … */);
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B20;
         goto B13;
 
     B11:
-        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B20;
 
     B13:
         CallIndirect(x9);
 
-    B14:
+    B20:
         return;
 
     B15:
@@ -176,7 +181,7 @@ class MultiplayCore
         return Result();
     }
 
-    protected void SetupProtocol(UserDiarkisAuthResponse info)
+    protected void SetupProtocol(MultiplayCore.ServerType serverType, UserDiarkisAuthResponse info)
     {
         if ((w8 & (1UL << 0)) != 0) goto B108;
         UnresolvedCall();
@@ -201,8 +206,8 @@ class MultiplayCore
         UnresolvedCall();
 
     B108:
-        if ((w8 & (1UL << 0)) != 0) goto B30;
-        if (x20 == 0) goto B44;
+        if ((w8 & (1UL << 0)) != 0) goto B128;
+        if (x20 == 0) goto B129;
         _ = UserDiarkisAuthResponse.IsValidUDP;
         if ((w0 & (1UL << 0)) == 0) goto B18;
         if ((w8 & (1UL << 0)) != 0) goto B7;
@@ -221,36 +226,39 @@ class MultiplayCore
         CP.Realtime.MultiplayCore<object>.ConvertHexToBytes(/* … */);
         CP.Realtime.MultiplayCore<object>.ConvertHexToBytes(/* … */);
         CP.Realtime.MultiplayCore<object>.ConvertHexToBytes(/* … */);
-        if (x22 == 0) goto B47;
+        if (x23 == 0) goto B47;
         Diarkis.Udp.SetEncryptionKeys(/* … */);
         UnresolvedCall();
         CallConstructor<Diarkis.Udp.ResponseHandler>(/* … */);
-        if (x22 == 0) goto B48;
+        if (x23 == 0) goto B48;
         Diarkis.Udp.add_OnResponse(/* … */);
         UnresolvedCall();
         CallConstructor<Diarkis.Udp.PushHandler>(/* … */);
-        if (x22 == 0) goto B49;
+        if (x23 == 0) goto B49;
         Diarkis.Udp.add_OnPush(/* … */);
         UnresolvedCall();
         CallConstructor<Diarkis.Udp.ExceptionHandler>(/* … */);
-        if (x22 == 0) goto B50;
+        if (x23 == 0) goto B50;
         Diarkis.Udp.add_OnException(/* … */);
         UnresolvedCall();
         CallConstructor<Diarkis.Udp.ConnectHandler>(/* … */);
-        if (x22 == 0) goto B51;
+        if (x23 == 0) goto B51;
         Diarkis.Udp.add_OnConnect(/* … */);
         UnresolvedCall();
         CallConstructor<Diarkis.Udp.DisconnectHandler>(/* … */);
-        if (x22 == 0) goto B52;
+        if (x23 == 0) goto B52;
         Diarkis.Udp.add_OnDisconnect(/* … */);
         UnresolvedCall();
         CallConstructor<Diarkis.Udp.OfflineHandler>(/* … */);
-        if (x22 == 0) goto B53;
+        if (x23 == 0) goto B53;
         Diarkis.Udp.add_OnOffline(/* … */);
         if (x0 == 0) goto B54;
         Diarkis.Udp.ConnectDualMode(/* … */);
         UnresolvedCall();
-        goto B29;
+        // cmp w21, #2
+        if (ArmCondition.NE) goto B120;
+        _ = ClientConfig.CheerfulCarnival.CheerfulUdpOptionsEnabled;
+        goto B121;
 
     B18:
         _ = UserDiarkisAuthResponse.IsValidTCP;
@@ -294,19 +302,36 @@ class MultiplayCore
         if (x0 == 0) goto B63;
         Diarkis.Tcp.ConnectDualMode(/* … */);
         UnresolvedCall();
-
-    B29:
-        CP.Realtime.MultiplayCore<object>.SetupCommon(/* … */);
-        CP.Realtime.MultiplayCore<object>.SetupRoom(/* … */);
-        CP.Realtime.MultiplayCore<object>.SetupGroup(/* … */);
-
-    B30:
-        return;
+        goto B127;
 
     B31:
         if (x8 == 0) goto B34;
         if ((w8 & (1UL << 0)) == 0) goto B35;
         goto B36;
+
+    B120:
+
+    B121:
+        if (x20 == 0) goto B44;
+        Diarkis.Udp.EnableGracefulDisconnect(/* … */);
+        // cmp w21, #2
+        if (ArmCondition.NE) goto B124;
+        _ = ClientConfig.CheerfulCarnival.CheerfulUdpOptionsEnabled;
+        goto B125;
+
+    B124:
+
+    B125:
+        if (x20 == 0) goto B44;
+        Diarkis.Udp.EnableSplitPacketLegacyCode(/* … */);
+
+    B127:
+        CP.Realtime.MultiplayCore<object>.SetupCommon(/* … */);
+        CP.Realtime.MultiplayCore<object>.SetupRoom(/* … */);
+        CP.Realtime.MultiplayCore<object>.SetupGroup(/* … */);
+
+    B128:
+        return;
 
     B34:
         UnresolvedCall();
@@ -329,9 +354,13 @@ class MultiplayCore
 
     B42:
         CP.LogUtility.LogErrorNoPrefix(/* … */);
-        if (x8 == 0) goto B30;
+        if (x8 == 0) goto B128;
         CallIndirect(x9);
-        goto B30;
+        goto B128;
+
+    B129:
+        UnresolvedCall();
+        goto B106;
 
     B44:
         UnresolvedCall();
@@ -447,6 +476,8 @@ class MultiplayCore
         goto B99;
         goto B99;
         goto B99;
+        goto B99;
+        goto B99;
 
     B99:
         // cmp w1, #1
@@ -462,9 +493,9 @@ class MultiplayCore
 
     B103:
         CP.LogUtility.LogException(/* … */);
-        if (x8 == 0) goto B30;
+        if (x8 == 0) goto B128;
         CallIndirect(x9);
-        goto B30;
+        goto B128;
 
     B105:
         UnresolvedCall();

@@ -39,14 +39,14 @@ class ScreenLayerHeader
     public void ActiveCommunityReportButton(Action onClick, long userId)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHeader.<>c__DisplayClass163_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B9;
         UnresolvedCall();
         if (x8 == 0) goto B9;
@@ -70,14 +70,14 @@ class ScreenLayerHeader
     public void ActiveFriendButton(Action onClick)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B11:
+    B12:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHeader.<>c__DisplayClass157_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B9;
@@ -101,14 +101,14 @@ class ScreenLayerHeader
     public void ActiveIdCopyButton(Action onClick)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHeader.<>c__DisplayClass166_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B9;
         UnresolvedCall();
         if (x8 == 0) goto B9;
@@ -131,7 +131,7 @@ class ScreenLayerHeader
     private void AlphaCanvasGroup(CanvasGroup canvasGroup, float endValue, TweenCallback onComplete)
     {
         // Generated implementations: 2, 40 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -142,9 +142,9 @@ class ScreenLayerHeader
         UnresolvedCall();
         UnresolvedCall();
 
-    B9:
+    B10:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHeader.<>c__DisplayClass134_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B8;
         UnresolvedCall();
         _ = UnityEngine.Object.name;
@@ -174,7 +174,7 @@ class ScreenLayerHeader
     private void AlphaScreenName(float endValue, TweenCallback onComplete)
     {
         // Generated implementations: 2, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -186,9 +186,9 @@ class ScreenLayerHeader
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHeader.<>c__DisplayClass141_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B7;
         UnresolvedCall();
         _ = UnityEngine.Object.name;
@@ -264,19 +264,15 @@ class ScreenLayerHeader
 
     private IEnumerator CheckMenuDialog()
     {
-        // Generated implementations: 6, 380 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 6, 420 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHeader.<CheckMenuDialog>d__168>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     private IScreenInOutAnim CreateSlideInOutAnimation(Vector3 start, Vector3 target)
@@ -447,13 +443,14 @@ class ScreenLayerHeader
 
     public void FriendRequestProcessAsync(long userId, FriendRequestSentLocation openLocation)
     {
-        // Async MoveNext: 1004 bytes, 64 blocks, 24 conditional branches.
+        // Async MoveNext: 1048 bytes, 67 blocks, 26 conditional branches.
+        // Async call: Sekai.FriendButtonForEachStatus.Refresh x1
+        // Async call: Sekai.FriendButtonForEachStatus.set_Enable x1
         // Async call: Sekai.FriendUtility.ExecuteForApprovalStatus x1
-        // Async call: Sekai.FriendUtility.GetApprovalStatusTypeOf x1
-        // Async call: Sekai.ScreenLayerHeader.UpdateFriendButtonStatus x1
+        // Async call: Sekai.FriendUtility.GetApprovalStatusTypeOf x2
         // Async call: UnityEngine.Behaviour.set_enabled x2
         // Async call: UnityEngine.Events.UnityEvent<__Il2CppFullySharedGenericType>.Invoke x1
-        // Generated implementations: 2, 1016 bytes total.
+        // Generated implementations: 2, 1060 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -504,8 +501,8 @@ class ScreenLayerHeader
 
     public void HeaderSwap(HeaderCategory category)
     {
-        // Generated implementations: 2, 332 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B24;
+        // Generated implementations: 2, 328 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -515,9 +512,9 @@ class ScreenLayerHeader
         UnresolvedCall();
         UnresolvedCall();
 
-    B24:
+    B25:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHeader.<>c__DisplayClass148_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B23;
         UnresolvedCall();
         // cmp w8, w20
@@ -811,11 +808,11 @@ class ScreenLayerHeader
         if (x20 == 0) goto B4;
         // cmp x9, x8
         // cmp x9, x8
-        goto B7;
+        goto B8;
 
     B4:
 
-    B7:
+    B8:
         UnresolvedCall();
         ScreenLayer.ScreenBootDone(/* … */);
         UnresolvedCall();
@@ -851,7 +848,7 @@ class ScreenLayerHeader
     public void OnClickBlockListButton(BlockListButton.BlockStatus status)
     {
         // Generated implementations: 4, 152 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B26;
+        if ((w8 & (1UL << 0)) != 0) goto B27;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -869,9 +866,9 @@ class ScreenLayerHeader
         UnresolvedCall();
         UnresolvedCall();
 
-    B26:
+    B27:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHeader.<>c__DisplayClass162_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B25;
         UnresolvedCall();
         if (w19 == 0) goto B14;
@@ -967,18 +964,14 @@ class ScreenLayerHeader
 
     public void OnClickMenuButton()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B3:
+    B6:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHeader.<CheckMenuDialog>d__168>(/* … */);
-        if (x20 == 0) goto B5;
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
-
-    B5:
-        UnresolvedCall();
     }
 
     protected override void OnExitScene()
@@ -1391,7 +1384,7 @@ class ScreenLayerHeader
     private void SetupShowPlayerRankExpBalloonButton(int rank, int rankMax, int expNeedNextLv, int playerTotalExp, bool enabledPlayerRankExpButton)
     {
         // Generated implementations: 1, 56 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B14;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1400,9 +1393,9 @@ class ScreenLayerHeader
         UnresolvedCall();
         UnresolvedCall();
 
-    B14:
+    B15:
         UnresolvedCall();
-        CallConstructor<ScreenLayerHeader.<>c__DisplayClass122_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B13;
         UnresolvedCall();
         if (x0 == 0) goto B13;
@@ -2069,6 +2062,12 @@ class ScreenLayerHeader
 
     B5:
         UnresolvedCall();
+    }
+
+    public bool get_IsMenuButtonShown()
+    {
+        // cmp w8, #1
+        return Result();
     }
 
     public RectTransform get_JewelIconRectTransform()

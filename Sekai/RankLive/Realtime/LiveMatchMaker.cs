@@ -129,7 +129,7 @@ class LiveMatchMaker
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B47;
         _ = CP.Realtime.MultiplayCore<object>.InRoom;
-        if (x20 != 0) goto B52;
+        if (x20 != 0) goto B53;
         goto B28;
 
     B50:
@@ -148,7 +148,7 @@ class LiveMatchMaker
         goto B29;
 
     B27:
-        if (x20 != 0) goto B52;
+        if (x20 != 0) goto B53;
 
     B28:
 
@@ -164,7 +164,7 @@ class LiveMatchMaker
 
     B33:
 
-    B52:
+    B53:
         _ = RankLive.Realtime.RankMatchLiveRoom.OpponentPlayer;
         // cmp x0, #0
         _ = RankLive.Realtime.RankMatchLiveRoom.OpponentPlayer;

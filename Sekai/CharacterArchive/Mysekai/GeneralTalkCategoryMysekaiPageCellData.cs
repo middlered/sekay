@@ -22,27 +22,39 @@ class GeneralTalkCategoryMysekaiPageCellData
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B16;
         UnresolvedCall();
-        _ = CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkData.MainCharacterTalk;
+        if (x8 == 0) goto B29;
+        if (x9 == 0) goto B29;
+        if (w9 == 0) goto B35;
+        goto B30;
+
+    B29:
+
+    B30:
         UnresolvedCall();
         UnresolvedCall();
-        _ = CharacterArchive.Mysekai.CharacterArchiveMysekaiCharacterTalkData.MainCharacterTalk;
+        if (x8 == 0) goto B14;
+        if (x9 == 0) goto B14;
+        if (w9 == 0) goto B35;
         if (x0 == 0) goto B14;
         _ = ApiData.MasterMysekaiCharacterTalk.AppearanceCharacterUnitIds;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Select<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
-        if (x0 != 0) goto B23;
+        if (x0 != 0) goto B34;
 
     B14:
         UnresolvedCall();
 
-    B23:
+    B34:
         UnresolvedCall();
         UnresolvedCall();
         TailCall(Unresolved);
 
     B16:
+        UnresolvedCall();
+
+    B35:
         UnresolvedCall();
     }
 

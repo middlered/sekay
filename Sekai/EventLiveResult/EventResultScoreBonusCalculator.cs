@@ -200,6 +200,207 @@ class EventResultScoreBonusCalculator
         UnresolvedCall();
     }
 
+    public float CalcShuffleUnitBonusRate(IEnumerable<MasterCard> masterCards)
+    {
+        // Generated implementations: 1, 104 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x22 == 0) goto B57;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B63;
+        MasterDataManager.GetMasterEventShuffleUnitBonusList(/* … */);
+        if (x0 == 0) goto B57;
+        if (w8 == 0) goto B57;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x19 == 0) goto B63;
+        UnresolvedCall();
+        if (x9 == 0) goto B11;
+
+    B9:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B12;
+        if (ArmCondition.NE) goto B9;
+
+    B11:
+        UnresolvedCall();
+        goto B13;
+
+    B12:
+
+    B13:
+        CallIndirect(x8);
+        if (x0 == 0) goto B58;
+        goto B16;
+
+    B15:
+        if (x22 == 0) goto B58;
+
+    B16:
+        if (x9 == 0) goto B20;
+
+    B18:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B21;
+        if (ArmCondition.NE) goto B18;
+
+    B20:
+        UnresolvedCall();
+        goto B22;
+
+    B21:
+
+    B22:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B35;
+        if (x22 == 0) goto B59;
+        if (x9 == 0) goto B28;
+
+    B26:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B29;
+        if (ArmCondition.NE) goto B26;
+
+    B28:
+        UnresolvedCall();
+        goto B30;
+
+    B29:
+
+    B30:
+        CallIndirect(x8);
+        if (x0 == 0) goto B15;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B60;
+        MasterDataManager.GetMasterGameCharacter(/* … */);
+        if (x0 == 0) goto B15;
+        if (x8 == 0) goto B61;
+        System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>.Add(/* … */);
+        goto B15;
+
+    B35:
+        if (x22 == 0) goto B43;
+
+    B36:
+        if (x9 == 0) goto B40;
+
+    B38:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B41;
+        if (ArmCondition.NE) goto B38;
+
+    B40:
+        UnresolvedCall();
+        goto B42;
+
+    B41:
+
+    B42:
+        CallIndirect(x8);
+
+    B43:
+        if (x21 != 0) goto B64;
+        // cmp w23, #7
+        if (ArmCondition.EQ) goto B46;
+        if (w23 != 0) goto B57;
+
+    B46:
+        UnresolvedCall();
+        CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType>(/* … */);
+        if (x8 == 0) goto B48;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+
+    B48:
+        if ((w8 & (1UL << 0)) != 0) goto B50;
+        UnresolvedCall();
+
+    B50:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B57;
+        if ((w9 & (1UL << 0)) != 0) goto B54;
+        UnresolvedCall();
+        if ((w9 & (1UL << 0)) == 0) goto B55;
+        goto B56;
+
+    B54:
+        if ((w9 & (1UL << 0)) != 0) goto B56;
+
+    B55:
+        UnresolvedCall();
+
+    B56:
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B57:
+        return Result();
+
+    B58:
+        UnresolvedCall();
+        goto B62;
+
+    B59:
+        UnresolvedCall();
+        goto B62;
+
+    B60:
+        UnresolvedCall();
+        goto B62;
+
+    B61:
+        UnresolvedCall();
+
+    B62:
+
+    B63:
+        UnresolvedCall();
+
+    B64:
+        UnresolvedCall();
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+        goto B72;
+
+    B72:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B76;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x22 != 0) goto B36;
+        goto B43;
+
+    B76:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     public float GetHonorBonusRate(int eventId, MasterCard masterCard)
     {
         // Generated implementations: 1, 32 bytes total.

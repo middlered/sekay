@@ -17,15 +17,19 @@ class ScreenLayerMultiLiveMatchingRoom
 
     private IEnumerator AnnounceDecidedMember()
     {
-        // Generated implementations: 6, 656 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 592 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerMultiLiveMatchingRoom.<AnnounceDecidedMember>d__72>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void CloseDecideCurrentMemeberConfirmDialog()
@@ -113,7 +117,7 @@ class ScreenLayerMultiLiveMatchingRoom
     private MusicViewDataBase GetRandomReleasedMusic(IEnumerable<MusicDifficulty> musicDifficultyTypes)
     {
         // Generated implementations: 3, 1240 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B36;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -128,9 +132,9 @@ class ScreenLayerMultiLiveMatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B36:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerMultiLiveMatchingRoom.<>c__DisplayClass76_0>(/* … */);
         if (x20 == 0) goto B18;
         UnresolvedCall();
         if (w8 != 0) goto B28;
@@ -195,15 +199,19 @@ class ScreenLayerMultiLiveMatchingRoom
 
     private IEnumerator HandleMusicSelection()
     {
-        // Generated implementations: 6, 952 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 972 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerMultiLiveMatchingRoom.<HandleMusicSelection>d__73>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void OnBackUIScreenOverride(bool isWaitExitAnimation)
@@ -776,8 +784,8 @@ class ScreenLayerMultiLiveMatchingRoom
 
     public void OnClickPublishRoom()
     {
-        // Generated implementations: 1, 32 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 1, 36 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -787,9 +795,9 @@ class ScreenLayerMultiLiveMatchingRoom
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerMultiLiveMatchingRoom.<>c__DisplayClass56_0>(/* … */);
         if (x20 == 0) goto B10;
         UnresolvedCall();
         if (x8 == 0) goto B10;
@@ -1281,7 +1289,7 @@ class ScreenLayerMultiLiveMatchingRoom
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B59;
         ScreenLayerMultiLiveMatchingRoom.SetupView(/* … */);
         if (w8 == 0) goto B5;
 
@@ -1290,7 +1298,7 @@ class ScreenLayerMultiLiveMatchingRoom
         if (x0 != 0) goto B57;
         goto B55;
 
-    B4:
+    B59:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1439,12 +1447,13 @@ class ScreenLayerMultiLiveMatchingRoom
         UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
 
     B4:
-        if ((w8 & (1UL << 0)) != 0) goto B6;
+        if ((w8 & (1UL << 0)) != 0) goto B32;
         UnresolvedCall();
 
-    B6:
+    B32:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerMultiLiveMatchingRoom.<AnnounceDecidedMember>d__72>(/* … */);
+        if (x21 == 0) goto B28;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         UnresolvedCall();
@@ -1476,10 +1485,10 @@ class ScreenLayerMultiLiveMatchingRoom
     B16:
         if (x0 == 0) goto B28;
         ScreenLayerHeader.set_EnableBackUIScreen(/* … */);
-        if ((w8 & (1UL << 0)) == 0) goto B23;
-        if (w8 == 0) goto B24;
+        if ((w8 & (1UL << 0)) == 0) goto B36;
+        if (w9 == 0) goto B37;
 
-    B19:
+    B35:
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B31;
 
@@ -1496,11 +1505,11 @@ class ScreenLayerMultiLiveMatchingRoom
         ScreenLayerMultiLiveMatchingRoom.CloseDialog(/* … */);
         return;
 
-    B23:
+    B36:
         UnresolvedCall();
-        if (w8 != 0) goto B19;
+        if (w9 != 0) goto B35;
 
-    B24:
+    B37:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 == 0) goto B20;
@@ -1641,10 +1650,10 @@ class ScreenLayerMultiLiveMatchingRoom
 
     private void PublishRoom(int lobbyId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
 
-    B2:
+    B11:
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
         MultiLive.MatchingRoom.PublishRoom(/* … */);
@@ -1786,15 +1795,15 @@ class ScreenLayerMultiLiveMatchingRoom
     private void SetupCustomRoom()
     {
         // Generated implementations: 1, 164 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B20:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerMultiLiveMatchingRoom.<>c__DisplayClass40_0>(/* … */);
         if (x20 == 0) goto B19;
         UnresolvedCall();
         if (x8 == 0) goto B19;
@@ -1950,12 +1959,11 @@ class ScreenLayerMultiLiveMatchingRoom
         if (x8 == 0) goto B21;
         if (x0 == 0) goto B21;
         _ = MultiLive.MultiLiveRoomBase.IsMasterClient;
-        if ((w8 & (1UL << 0)) == 0) goto B19;
-        if (x0 == 0) goto B21;
-        UnityEngine.Behaviour.set_enabled(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B24;
+        ScreenLayerMultiLiveMatchingRoom.UpdatePublishRoomButton(/* … */);
         return;
 
-    B19:
+    B24:
         if (x0 == 0) goto B21;
         UnityEngine.Behaviour.set_enabled(/* … */);
         return;
@@ -2143,12 +2151,13 @@ class ScreenLayerMultiLiveMatchingRoom
         UnresolvedCall();
 
     B7:
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
-    B9:
+    B12:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerMultiLiveMatchingRoom.<UpdateDecideCurrentMemberButtonCoroutine>d__49>(/* … */);
+        if (x21 == 0) goto B11;
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         TailCall(Unresolved);
@@ -2278,15 +2287,19 @@ class ScreenLayerMultiLiveMatchingRoom
 
     private IEnumerator UpdateDecideCurrentMemberButtonCoroutine()
     {
-        // Generated implementations: 6, 408 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 6, 416 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerMultiLiveMatchingRoom.<UpdateDecideCurrentMemberButtonCoroutine>d__49>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void UpdateFriendInviteButtonView()
@@ -2339,9 +2352,18 @@ class ScreenLayerMultiLiveMatchingRoom
         if (x0 == 0) goto B10;
         _ = MultiLive.MultiLiveRoomBase.IsPrivateRoomPublished;
         if (x8 == 0) goto B10;
-        if (x0 == 0) goto B10;
-        _ = MultiLive.MultiLiveRoomBase.IsMasterClient;
         if (x8 == 0) goto B10;
+        _ = MultiLive.MultiLiveRoomBase.IsMasterClient;
+        // cmp w8, #1
+        // ccmp w0, #0, #4, eq
+        if (ArmCondition.NE) goto B16;
+        goto B17;
+
+    B16:
+        // cmp w8, #0
+
+    B17:
+        if (x0 == 0) goto B10;
         TailCall(UnityEngine.Behaviour.set_enabled);
 
     B10:

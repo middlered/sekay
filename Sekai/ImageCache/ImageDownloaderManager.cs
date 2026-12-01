@@ -617,20 +617,21 @@ class ImageDownloaderManager
 
     public UniTask SaveCacheAsync(CancellationToken token)
     {
-        // Async MoveNext: 2484 bytes, 138 blocks, 52 conditional branches.
+        // Async MoveNext: 2296 bytes, 130 blocks, 48 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x2
+        // Async call: Sekai.ImageCache.ImageCache..ctor x1
+        // Async call: Sekai.ImageCache.ImageCache.Save x1
+        // Async call: Sekai.ImageCache.ImageCacheMeta..ctor x1
         // Async call: Sekai.ImageCache.ImageCacheMetaInfos.AddCacheMeta x1
-        // Async call: Sekai.PersistentDataUtility.Save<__Il2CppFullySharedGenericType> x1
-        // Async call: Sekai.PersistentDataUtility.SaveIntoNewDirectory<__Il2CppFullySharedGenericType> x1
+        // Async call: Sekai.ImageCache.ImageCacheMetaInfos.Save x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.Dictionary.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.DateTime.AddDays x1
         // Async call: System.DateTime.get_Today x1
-        // Async call: System.Object..ctor x2
         // Async call: System.Threading.CancellationToken.ThrowIfCancellationRequested x2
         // Async call: UnityEngine.ImageConversion.EncodeToPNG x1
-        // Generated implementations: 2, 2496 bytes total.
+        // Generated implementations: 2, 2308 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

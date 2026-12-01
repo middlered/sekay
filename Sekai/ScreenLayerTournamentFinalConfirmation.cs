@@ -697,7 +697,11 @@ class ScreenLayerTournamentFinalConfirmation
         if (x0 == 0) goto B13;
         ScreenLayerFreeLiveCellPhone.Setup(/* … */);
         if (x0 == 0) goto B13;
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
+        ScreenLayerFreeLiveCellPhone.PlayButtonEffect(/* … */);
+        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B13;
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.LiveModeButton.SetupLiveMode);
 
     B13:
         UnresolvedCall();

@@ -130,7 +130,11 @@ class MusicVideoConfirmContent
         if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
         MasterDataManager.GetMasterMusicAll(/* … */);
+        if (x8 == 0) goto B15;
+        if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
+        _ = MasterMusicVocalModel.Id;
+        if (x21 == 0) goto B15;
         LiveModeButton.Setup(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B20;
         UnresolvedCall();
@@ -300,7 +304,11 @@ class MusicVideoConfirmContent
 
     B23:
         if (x20 == 0) goto B26;
+        if (x8 == 0) goto B26;
+        if (x8 == 0) goto B26;
         if (x0 == 0) goto B26;
+        _ = MasterMusicVocalModel.Id;
+        if (x19 == 0) goto B26;
         TailCall(Sekai.LiveModeButton.Setup);
 
     B26:
@@ -352,6 +360,28 @@ class MusicVideoConfirmContent
     public void OnEventSetDeck(DeckView.DeckData currentDeckData)
     {
         TailCall(Sekai.MusicVideoConfirmContent.UpdateFormation);
+    }
+
+    public void RefreshLiveMode()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        MasterDataManager.GetMasterMusicAll(/* … */);
+        if (x8 == 0) goto B10;
+        if (x8 == 0) goto B10;
+        if (x0 == 0) goto B10;
+        _ = MasterMusicVocalModel.Id;
+        if (x19 == 0) goto B10;
+        TailCall(Sekai.LiveModeButton.Setup);
+
+    B10:
+        UnresolvedCall();
     }
 
     public void SetCheckedTransitionLive(bool checkedTransitionLive)

@@ -5,12 +5,12 @@ class ScreenLayerBlockList
 {
     public ScreenLayerBlockList()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
     }
 
     protected override void OnExitScene()
@@ -170,7 +170,7 @@ class ScreenLayerBlockList
 
     public override void OnWillExit()
     {
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenWillExitDone);
     }
 
 }

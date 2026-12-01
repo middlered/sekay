@@ -39,11 +39,10 @@ class LiveBoostRecoverListCell
     {
         System.Int32.TryParse(/* … */);
         if (w0 == 0) goto B5;
-        if (x8 == 0) goto B7;
-        if (x8 == 0) goto B7;
-        // fcmp s0, s1
-        // cmp w9, w8
-        // cmp w9, #0
+        if (x0 == 0) goto B7;
+        _ = UI.UIPartsSelectCost.SliderMaxValue;
+        // cmp w20, w0
+        // cmp w20, #0
         if (x9 == 0) goto B7;
         goto B6;
 
@@ -82,13 +81,11 @@ class LiveBoostRecoverListCell
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<UI.UIPartsSelectCost.ViewData>(/* … */);
         if (x0 == 0) goto B8;
         UI.UIPartsSelectCost.Setup(/* … */);
-        if (x8 == 0) goto B8;
         if (x0 == 0) goto B8;
-        TailCall(UnityEngine.Behaviour.set_enabled);
+        TailCall(Sekai.UI.UIPartsSelectCost.SetEnabledIncrementButton);
 
     B7:
         return;

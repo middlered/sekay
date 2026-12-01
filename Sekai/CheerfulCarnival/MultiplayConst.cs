@@ -17,4 +17,11 @@ class MultiplayConst
         TailCall(System.Object..ctor);
     }
 
+    public static float get_LivePhaseTransitionTimeoutSec()
+    {
+        _ = ClientConfig.CheerfulCarnival.LivePhaseTransitionTimeout;
+        // fcmp s0, #0.0
+        return Result();
+    }
+
 }

@@ -14,7 +14,11 @@ class MasterSystemLive2DModel
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B4;
         UnresolvedCall();
-        _ = MasterSystemLive2D.UnitType;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
+        CP.TextUtility.StringToEnum<__Il2CppFullySharedGenericStructType>(/* … */);
         return Result();
 
     B4:
@@ -31,10 +35,10 @@ class MasterSystemLive2DModel
         UnresolvedCall();
 
     B9:
-        if (w8 != 0) goto B11;
+        if (w8 != 0) goto B20;
         UnresolvedCall();
 
-    B11:
+    B20:
         TailCall(CP.LogUtility.LogError);
 
     B12:

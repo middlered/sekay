@@ -150,6 +150,51 @@ class MusicSelectListCellHighLightContents
         UnresolvedCall();
     }
 
+    private void OnClickVocalLock()
+    {
+        // Generated implementations: 1, 16 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x8 == 0) goto B14;
+        if (x8 == 0) goto B14;
+        if (x20 == 0) goto B14;
+        if (w9 == 0) goto B11;
+        MusicUtility.TryGetRequiredAnotherVocalForMv(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B12;
+
+    B7:
+        if (x8 == 0) goto B14;
+        if (x0 == 0) goto B14;
+        _ = MusicViewDataBase.MusicId;
+        _ = MusicSelect.AnotherVocalShopTransitionDescription;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<UI.UIPartsReleaseConditionsBalloon.ViewData>(/* … */);
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.UI.UIPartsReleaseConditionsBalloon.Setup);
+
+    B11:
+        UnresolvedCall();
+        MusicUtility.TryGetRequiredAnotherVocalForMv(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B7;
+
+    B12:
+        if (x0 == 0) goto B14;
+        TailCall(Sekai.UI.UIPartsCommonBalloon.Hide);
+
+    B14:
+        UnresolvedCall();
+    }
+
     private void OnDisable()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
@@ -237,6 +282,8 @@ class MusicSelectListCellHighLightContents
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -304,7 +351,23 @@ class MusicSelectListCellHighLightContents
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        if (w8 == 0) goto B36;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B35;
+
+    B34:
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+
+    B35:
         TailCall(Sekai.UI.MusicSelectListCellHighLightContents.SetMysekaiSettingBGM);
+
+    B36:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B34;
+        goto B35;
 
     B30:
         UnresolvedCall();

@@ -55,18 +55,11 @@ class ScreenLayerMusicScoreMakerBookMark
 
     protected override void OnExitScene()
     {
-        if (x20 == 0) goto B7;
-        if (x8 == 0) goto B8;
-        if (x0 == 0) goto B8;
-        CallIndirect(x9);
-        if (x0 == 0) goto B8;
-        MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkView.Dispose(/* … */);
+        if (x8 == 0) goto B10;
+        MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.Dispose(/* … */);
 
-    B7:
+    B10:
         TailCall(Unresolved);
-
-    B8:
-        UnresolvedCall();
     }
 
     protected override void OnExitStart()
@@ -77,22 +70,15 @@ class ScreenLayerMusicScoreMakerBookMark
     protected override void OnExited()
     {
         // cmp w8, #1
-        if (ArmCondition.NE) goto B11;
-        if (x20 == 0) goto B10;
-        if (x8 == 0) goto B12;
-        if (x0 == 0) goto B12;
-        CallIndirect(x9);
-        if (x0 == 0) goto B12;
-        MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkView.Dispose(/* … */);
+        if (ArmCondition.NE) goto B16;
+        if (x8 == 0) goto B15;
+        MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.Dispose(/* … */);
 
-    B10:
+    B15:
         TailCall(Unresolved);
 
-    B11:
+    B16:
         return;
-
-    B12:
-        UnresolvedCall();
     }
 
     protected override void OnFinishStartAnimation()
@@ -182,17 +168,13 @@ class ScreenLayerMusicScoreMakerBookMark
         UnresolvedCall();
 
     B2:
-        if (w8 == 0) goto B26;
-        if (x21 != 0) goto B9;
+        if (w8 == 0) goto B33;
+        if (x0 != 0) goto B9;
         goto B7;
 
-    B26:
-        if (x21 == 0) goto B7;
-        if (x8 == 0) goto B31;
-        if (x0 == 0) goto B31;
-        CallIndirect(x9);
-        if (x0 == 0) goto B31;
-        MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkView.Dispose(/* … */);
+    B33:
+        if (x0 == 0) goto B7;
+        MusicScoreMaker.OutGame.BookMark.ScreenLayerMusicScoreMakerBookMarkPresenter.Dispose(/* … */);
 
     B7:
         UnresolvedCall();
@@ -204,10 +186,6 @@ class ScreenLayerMusicScoreMakerBookMark
     B9:
         ScreenLayer.ScreenBootDone(/* … */);
         return;
-
-    B31:
-        UnresolvedCall();
-        goto B22;
 
     B10:
         UnresolvedCall();

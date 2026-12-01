@@ -5,7 +5,7 @@ class ScreenLayerCharacterRankCharacterSelect
 {
     public ScreenLayerCharacterRankCharacterSelect()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(Sekai.ScreenLayerCharacterSelectBase..ctor);
     }
 
     private bool CheckCharacterReadHistory(int characterId)
@@ -329,7 +329,7 @@ class ScreenLayerCharacterRankCharacterSelect
 
     protected override void OnExitStart()
     {
-        return;
+        TailCall(Sekai.ScreenLayerCharacterSelectBase.OnExitStart);
     }
 
     protected override void OnExited()
@@ -375,7 +375,7 @@ class ScreenLayerCharacterRankCharacterSelect
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B11;
         goto B10;
 
     B4:
@@ -388,7 +388,7 @@ class ScreenLayerCharacterRankCharacterSelect
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B10;
 
-    B6:
+    B11:
         ScreenManager.ShowBackground(/* … */);
         ScreenLayerCharacterSelectBase.OnInitComponent(/* … */);
         TutorialUtility.ShowTutorialSlideByType(/* … */);
@@ -411,48 +411,17 @@ class ScreenLayerCharacterRankCharacterSelect
 
     protected override void OnScreenStart()
     {
-        return;
+        TailCall(Sekai.ScreenLayerCharacterSelectBase.OnScreenStart);
     }
 
     protected override void OnSelectedTab(UIPartsLeftTabListCellBase.ViewData tab)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-
-    B2:
-        if (x20 == 0) goto B8;
-
-    B3:
-        // cmp w11, w9
-        if (ArmCondition.HS) goto B9;
-        // cmp w11, w9
-        if (ArmCondition.LO) goto B10;
-
-    B5:
-        // cmp x9, x8
-        goto B11;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
 
-    B7:
-        UnresolvedCall();
-        if (x20 != 0) goto B3;
-
-    B8:
-        goto B11;
-
-    B9:
-        // cmp x10, x8
-        // cmp w11, w9
-        if (ArmCondition.HS) goto B5;
-
-    B10:
-
-    B11:
-        UnresolvedCall();
+    B14:
+        ScreenLayerCharacterSelectBase.OnSelectedTab(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         CallIndirect(x9);

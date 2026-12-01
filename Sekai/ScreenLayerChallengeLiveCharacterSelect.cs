@@ -5,19 +5,19 @@ class ScreenLayerChallengeLiveCharacterSelect
 {
     public ScreenLayerChallengeLiveCharacterSelect()
     {
-        TailCall(Sekai.ScreenLayer..ctor);
+        TailCall(Sekai.ScreenLayerCharacterSelectBase..ctor);
     }
 
     protected override void CreateScreen(UIPartsLeftTabListCellBase.ViewData tab, Action<CharacterSelectCellBase> onClickCell)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B52;
+        if ((w8 & (1UL << 0)) != 0) goto B56;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B52:
+    B56:
         ScreenLayerCharacterSelectBase.CreateScreen(/* … */);
         ChallengeLiveUtility.GetRemainingCount(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -275,7 +275,7 @@ class ScreenLayerChallengeLiveCharacterSelect
 
     protected override void OnExitStart()
     {
-        return;
+        TailCall(Sekai.ScreenLayerCharacterSelectBase.OnExitStart);
     }
 
     protected override void OnExited()
@@ -290,10 +290,10 @@ class ScreenLayerChallengeLiveCharacterSelect
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B2:
+    B6:
         ScreenLayerCharacterSelectBase.OnInitComponent(/* … */);
         if (x0 == 0) goto B5;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -307,48 +307,17 @@ class ScreenLayerChallengeLiveCharacterSelect
 
     protected override void OnScreenStart()
     {
-        return;
+        TailCall(Sekai.ScreenLayerCharacterSelectBase.OnScreenStart);
     }
 
     protected override void OnSelectedTab(UIPartsLeftTabListCellBase.ViewData tab)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B6;
-        if ((w8 & (1UL << 0)) == 0) goto B7;
-
-    B2:
-        if (x19 == 0) goto B8;
-
-    B3:
-        // cmp w11, w9
-        if (ArmCondition.HS) goto B9;
-        // cmp w11, w9
-        if (ArmCondition.LO) goto B10;
-
-    B5:
-        // cmp x9, x8
-        goto B11;
-
-    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B2;
 
-    B7:
-        UnresolvedCall();
-        if (x19 != 0) goto B3;
-
-    B8:
-        goto B11;
-
-    B9:
-        // cmp x10, x8
-        // cmp w11, w9
-        if (ArmCondition.HS) goto B5;
-
-    B10:
-
-    B11:
-        UnresolvedCall();
+    B14:
+        ScreenLayerCharacterSelectBase.OnSelectedTab(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailJumpIndirect(x4);

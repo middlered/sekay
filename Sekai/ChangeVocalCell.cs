@@ -36,6 +36,34 @@ class ChangeVocalCell
         UnresolvedCall();
     }
 
+    private Action CreateTransitionCallback()
+    {
+        // Generated implementations: 1, 64 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B8;
+        UnresolvedCall();
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        _ = MasterMusicVocalModel.Id;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        return Result();
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+    }
+
     private void OnClickLock(MasterReleaseCondition releaseCondition)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -47,6 +75,7 @@ class ChangeVocalCell
         if (x0 == 0) goto B7;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x20 == 0) goto B7;
+        ChangeVocalCell.CreateTransitionCallback(/* … */);
         UnresolvedCall();
         CallConstructor<UI.UIPartsReleaseConditionsBalloon.ViewData>(/* … */);
         if (x0 == 0) goto B7;
@@ -247,7 +276,7 @@ class ChangeVocalCell
         return Result();
     }
 
-    public Action get_OnTransition()
+    public Action<int> get_OnTransition()
     {
         return Result();
     }
@@ -266,7 +295,7 @@ class ChangeVocalCell
         TailCall(Unresolved);
     }
 
-    public void set_OnTransition(Action value)
+    public void set_OnTransition(Action<int> value)
     {
         TailCall(Unresolved);
     }

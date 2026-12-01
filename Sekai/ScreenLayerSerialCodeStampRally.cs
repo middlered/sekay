@@ -10,16 +10,16 @@ class ScreenLayerSerialCodeStampRally
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B25;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B25:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerSerialCodeStampRallyPresenter>(/* … */);
         UnresolvedCall();
         if (x20 == 0) goto B4;
         // cmp x9, x8
@@ -37,10 +37,10 @@ class ScreenLayerSerialCodeStampRally
         UnresolvedCall();
 
     B9:
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B26;
         UnresolvedCall();
 
-    B22:
+    B26:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -61,18 +61,10 @@ class ScreenLayerSerialCodeStampRally
         UnresolvedCall();
         if (x0 == 0) goto B20;
         ScreenLayerSerialCodeStampRallyPresenter.Setup(/* … */);
-        if (x20 == 0) goto B20;
-        if ((w8 & (1UL << 0)) != 0) goto B23;
-        UnresolvedCall();
-
-    B23:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
+        if (x0 == 0) goto B20;
+        ScreenLayerSerialCodeStampRallyPresenter.PrepareDisplay(/* … */);
         Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        ScreenLayer.ScreenBootDone(/* … */);
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
 
     B20:
         UnresolvedCall();
@@ -98,21 +90,13 @@ class ScreenLayerSerialCodeStampRally
 
     protected override void OnFinishStartAnimation()
     {
-        if (x8 == 0) goto B2;
+        if (x8 == 0) goto B9;
         CallIndirect(x9);
 
-    B2:
-        if (x19 == 0) goto B6;
-        if ((w8 & (1UL << 0)) != 0) goto B7;
-        UnresolvedCall();
-
-    B7:
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        UnresolvedCall();
-        Cysharp.Threading.Tasks.UniTaskExtensions.Forget(/* … */);
-        return;
+    B9:
+        if (x0 == 0) goto B6;
+        ScreenLayerSerialCodeStampRallyPresenter.ExecuteReceiveProcess(/* … */);
+        TailCall(Cysharp.Threading.Tasks.UniTaskExtensions.Forget);
 
     B6:
         UnresolvedCall();
@@ -129,11 +113,12 @@ class ScreenLayerSerialCodeStampRally
 
     public UniTask<ScreenLayerSerialCodeStampRallyResult> WaitFinish()
     {
-        // Async MoveNext: 1000 bytes, 56 blocks, 21 conditional branches.
+        // Async MoveNext: 992 bytes, 54 blocks, 20 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
+        // Async call: Sekai.ScreenLayerSerialCodeStampRallyPresenter.get_ShouldRefreshArea x1
+        // Async call: Sekai.ScreenLayerSerialCodeStampRallyResult..ctor x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1144 bytes total.
+        // Generated implementations: 3, 1136 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

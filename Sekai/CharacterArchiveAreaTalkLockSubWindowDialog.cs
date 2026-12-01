@@ -10,7 +10,7 @@ class CharacterArchiveAreaTalkLockSubWindowDialog
 
     public void Setup(CharacterArchiveAreaTalkCell.ViewData data)
     {
-        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if ((w8 & (1UL << 0)) == 0) goto B34;
         if (w8 == 0) goto B5;
 
     B2:
@@ -18,7 +18,8 @@ class CharacterArchiveAreaTalkLockSubWindowDialog
         if (x20 != 0) goto B30;
         goto B27;
 
-    B4:
+    B34:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,9 +55,13 @@ class CharacterArchiveAreaTalkLockSubWindowDialog
         if (x8 == 0) goto B27;
         // cmp w8, #0
         UnresolvedCall();
-        if (x23 == 0) goto B27;
-        if (x0 == 0) goto B27;
-        if (x23 == 0) goto B16;
+        if (w8 != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+        AreaUtility.GetAreaName(/* … */);
+        if (x22 == 0) goto B27;
+        if (x0 == 0) goto B16;
         UnresolvedCall();
         if (x0 == 0) goto B29;
 
@@ -71,7 +76,7 @@ class CharacterArchiveAreaTalkLockSubWindowDialog
         // cmp w26, #1
         if (ArmCondition.NE) goto B22;
         if (x0 == 0) goto B27;
-        TailJumpIndirect(x3);
+        goto B40;
 
     B22:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -81,6 +86,8 @@ class CharacterArchiveAreaTalkLockSubWindowDialog
         if (x0 == 0) goto B27;
         System.String.Concat(/* … */);
         if (x19 == 0) goto B27;
+
+    B40:
         TailJumpIndirect(x3);
 
     B27:

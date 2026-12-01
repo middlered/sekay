@@ -86,7 +86,7 @@ class ScreenLayerMission
 
     private void CheckData()
     {
-        // Generated implementations: 3, 280 bytes total.
+        // Generated implementations: 3, 232 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -161,7 +161,7 @@ class ScreenLayerMission
         System.Collections.Generic.Dictionary.ValueCollection.Enumerator<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.MoveNext(/* … */);
         if ((w0 & (1UL << 0)) == 0) goto B39;
         UnresolvedCall();
-        CallConstructor<ScreenLayerMission.<>c__DisplayClass57_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if ((w9 & (1UL << 0)) != 0) goto B165;
         UnresolvedCall();
         if ((w9 & (1UL << 0)) == 0) goto B17;
@@ -259,12 +259,12 @@ class ScreenLayerMission
         // cmp w0, #1
         if (ArmCondition.NE) goto B67;
         MissionUtility.GetIdByPageType(/* … */);
-        if (x20 == 0) goto B86;
+        if (x20 == 0) goto B88;
         // cmp w0, w8
-        if (ArmCondition.HS) goto B88;
-        if (x0 == 0) goto B90;
-        ScreenLayerMission.TabCellData.SetShowBadge(/* … */);
-        goto B67;
+        if (ArmCondition.HS) goto B90;
+        if (x8 == 0) goto B86;
+        if (x8 == 0) goto B86;
+        goto B186;
 
     B51:
         UnresolvedCall();
@@ -299,11 +299,13 @@ class ScreenLayerMission
 
     B61:
         MissionUtility.GetIdByPageType(/* … */);
-        if (x20 == 0) goto B87;
+        if (x20 == 0) goto B89;
         // cmp w0, w8
-        if (ArmCondition.HS) goto B89;
-        if (x0 == 0) goto B91;
-        ScreenLayerMission.TabCellData.SetShowBadge(/* … */);
+        if (ArmCondition.HS) goto B91;
+        if (x8 == 0) goto B87;
+        if (x8 == 0) goto B87;
+
+    B186:
 
     B67:
         return;
@@ -514,10 +516,10 @@ class ScreenLayerMission
 
     B2:
         // cmp w19, #1
-        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.EQ) goto B33;
         if (w19 != 0) goto B11;
         UnresolvedCall();
-        CallConstructor<ScreenLayerMission.TabCellData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B23;
         if (w8 != 0) goto B10;
 
@@ -531,9 +533,9 @@ class ScreenLayerMission
         UnresolvedCall();
         return Result();
 
-    B31:
+    B33:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMission.TabCellData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B23;
         if (w8 != 0) goto B10;
         goto B26;
@@ -716,16 +718,16 @@ class ScreenLayerMission
         if (x0 == 0) goto B29;
         _ = BeginnerMissionData.MissionDisplayType;
         // cmp w0, #2
-        if (ArmCondition.EQ) goto B38;
+        if (ArmCondition.EQ) goto B42;
         if (x0 == 0) goto B29;
         _ = BeginnerMissionData.MissionDisplayType;
         ScreenLayerMission.CreateBeginnerMissionTabCellData(/* … */);
         if (x20 == 0) goto B29;
         UnresolvedCall();
 
-    B38:
+    B42:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMission.TabCellData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B29;
         if (w8 != 0) goto B10;
         UnresolvedCall();
@@ -741,7 +743,7 @@ class ScreenLayerMission
         _ = UI.EventMissionView.HasMission;
         if (w0 == 0) goto B17;
         UnresolvedCall();
-        CallConstructor<ScreenLayerMission.TabCellData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B29;
         if (w8 != 0) goto B16;
         UnresolvedCall();
@@ -756,12 +758,12 @@ class ScreenLayerMission
     B17:
         if (x0 == 0) goto B29;
         _ = UI.NormalMissionView.HasMission;
-        if (w0 == 0) goto B41;
+        if (w0 == 0) goto B45;
         if (x8 == 0) goto B29;
         // cmp w8, #1
-        if (ArmCondition.EQ) goto B41;
+        if (ArmCondition.EQ) goto B45;
         UnresolvedCall();
-        CallConstructor<ScreenLayerMission.TabCellData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B29;
         if (w8 != 0) goto B24;
         UnresolvedCall();
@@ -773,9 +775,9 @@ class ScreenLayerMission
         UnresolvedCall();
         UnresolvedCall();
 
-    B41:
+    B45:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMission.TabCellData>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B29;
         if (w8 != 0) goto B28;
         UnresolvedCall();
@@ -813,7 +815,7 @@ class ScreenLayerMission
 
     private void ExecuteApi(int[] ids, MissionType missionType, int eventMissionSelectableRewardId = 0)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B10;
+        if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -821,9 +823,9 @@ class ScreenLayerMission
         UnresolvedCall();
         UnresolvedCall();
 
-    B10:
+    B11:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMission.<>c__DisplayClass51_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
@@ -2344,17 +2346,17 @@ class ScreenLayerMission
 
     private void ShowBonusMissionRewardSelectDialog(EventMissionCellViewData viewData)
     {
-        // Generated implementations: 1, 68 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+        // Generated implementations: 1, 64 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B12:
+    B13:
         UnresolvedCall();
-        CallConstructor<ScreenLayerMission.<>c__DisplayClass36_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();

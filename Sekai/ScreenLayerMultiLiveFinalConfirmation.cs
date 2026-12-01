@@ -1651,27 +1651,27 @@ class ScreenLayerMultiLiveFinalConfirmation
         UnresolvedCall();
 
     B2:
+        if (x8 == 0) goto B39;
         if (x8 == 0) goto B40;
-        if (x8 == 0) goto B41;
-        if (x0 == 0) goto B42;
+        if (x0 == 0) goto B41;
         CP.Realtime.SyncProperty.Get<__Il2CppFullySharedGenericType>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B43;
+        if (x0 == 0) goto B42;
         MasterDataManager.GetMasterMusicAll(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B43;
         _ = ChangeVocalSubWindowDialog.SelectVocalId;
-        if (x22 == 0) goto B45;
+        if (x22 == 0) goto B44;
         MasterDataManager.GetMasterMusicVocal(/* … */);
+        if (x0 == 0) goto B45;
         if (x0 == 0) goto B46;
-        if (x0 == 0) goto B47;
         MusicViewDataBase.SetMasterMusicVocal(/* … */);
-        if (x21 == 0) goto B48;
-        if (x8 == 0) goto B49;
-        if (x0 == 0) goto B50;
+        if (x20 == 0) goto B47;
+        if (x8 == 0) goto B48;
+        if (x0 == 0) goto B49;
         MusicSettingDataList.GetOrCreateSettingData(/* … */);
         UnresolvedCall();
-        if (x8 == 0) goto B51;
+        if (x8 == 0) goto B50;
         MusicSettingDataList.SaveToStorage(/* … */);
         if (w8 != 0) goto B16;
         UnresolvedCall();
@@ -1718,14 +1718,20 @@ class ScreenLayerMultiLiveFinalConfirmation
         OutGameBGMController.LoadAndPlayAsync(/* … */);
 
     B34:
-        if (x0 == 0) goto B52;
+        if (x0 == 0) goto B51;
         ScreenLayerMultiLiveCellPhone.UpdateJacket(/* … */);
-        if (x8 == 0) goto B39;
-        if (x0 == 0) goto B39;
+        if (x8 == 0) goto B104;
+        if (x0 == 0) goto B104;
         MusicInfoContent.SetMusicData(/* … */);
+        if (x0 == 0) goto B52;
+        LiveModeButton.SetupLiveMode(/* … */);
 
     B38:
         return;
+
+    B104:
+        UnresolvedCall();
+        goto B96;
 
     B39:
         UnresolvedCall();
@@ -1794,6 +1800,7 @@ class ScreenLayerMultiLiveFinalConfirmation
     B55:
         UnresolvedCall();
         goto B96;
+        goto B90;
         goto B90;
         goto B90;
         goto B90;
@@ -2068,7 +2075,7 @@ class ScreenLayerMultiLiveFinalConfirmation
 
     private void OnClickLiveSettingsButton()
     {
-        // Generated implementations: 1, 84 bytes total.
+        // Generated implementations: 1, 128 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -2399,14 +2406,17 @@ class ScreenLayerMultiLiveFinalConfirmation
 
     protected override void OnFinishStartAnimation()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B7:
+        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B5;
+        MultiLive.MultiLiveRoomBase.ClearMissedCountDownEnd(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Multiplay.MultiLiveUtility.StartCountDown(/* … */);
@@ -3549,12 +3559,15 @@ class ScreenLayerMultiLiveFinalConfirmation
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B78;
         _ = UnityEngine.GameObject.activeSelf;
-        if (w0 == 0) goto B67;
+        if (w0 == 0) goto B107;
         if (x0 == 0) goto B78;
         OriginalMemberButton.set_IsCheckOn(/* … */);
 
-    B67:
+    B107:
+        if (x8 == 0) goto B78;
         if (x0 == 0) goto B78;
+        _ = MasterMusicVocalModel.Id;
+        if (x21 == 0) goto B78;
         LiveModeButton.SetupLiveMode(/* … */);
         if (x0 == 0) goto B78;
         _ = CheerfulCarnival.MultiplayControllerBase<object>.InRoom;

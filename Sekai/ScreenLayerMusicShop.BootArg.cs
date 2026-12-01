@@ -5,10 +5,10 @@ class ScreenLayerMusicShop.BootArg
 {
     public BootArg(int musicId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         TailCall(Sekai.ScreenLayerMusicShopBase.MusicShopBaseBootArg<__Il2CppFullySharedGenericType>..ctor);
     }
 

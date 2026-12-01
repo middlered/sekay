@@ -167,7 +167,16 @@ class ChallengeLiveCharacterSelectCell
     B19:
         CharacterSelectCellBase.SetupCharacterInfo(/* … */);
         if (x20 == 0) goto B16;
+        if (x21 == 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
+        UserDataManager.GetCurrentChallengeLiveSoloStages(/* … */);
+        if (x0 == 0) goto B16;
+        // cmp w8, #1
         ChallengeLiveStageGauge.Setup(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B16;
@@ -183,10 +192,10 @@ class ChallengeLiveCharacterSelectCell
         if (x0 == 0) goto B16;
         UnityEngine.GameObject.SetActive(/* … */);
         // cmp w8, #1
-        if (ArmCondition.NE) goto B24;
+        if (ArmCondition.NE) goto B34;
         TailCall(Sekai.ChallengeLiveCharacterSelectCell.InitializeTween);
 
-    B24:
+    B34:
         return;
 
     B16:

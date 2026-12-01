@@ -35,152 +35,87 @@ class CharacterArchiveAreaTalkCell
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B39;
+        if (x21 == 0) goto B95;
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B95;
         CallIndirect(x9);
         CP.GameObjectUtility.DestroyInTransform(/* … */);
         if (x8 == 0) goto B38;
-        if (x0 == 0) goto B39;
+        if (x0 == 0) goto B95;
         UnityEngine.Behaviour.set_enabled(/* … */);
-        if (x8 == 0) goto B39;
-        if (x8 == 0) goto B39;
-        if (w9 != 0) goto B42;
+        if (x8 == 0) goto B95;
+        if (x8 == 0) goto B95;
+        if (w8 != 0) goto B87;
         UnresolvedCall();
 
-    B42:
+    B87:
         AssetBundleNames.GetActionSetName(/* … */);
-        if (x8 == 0) goto B39;
-        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B95;
+        if (x8 == 0) goto B95;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         AssetBundleNames.GetCharacterArchiveBGAreaSmallAssetBundleName(/* … */);
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x25 == 0) goto B39;
+        if (x25 == 0) goto B95;
         AssetManager.LoadAssetBundleAsync(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
-        if (x24 == 0) goto B39;
+        if (x24 == 0) goto B95;
         AssetManager.LoadAssetBundleAsync(/* … */);
-        if (x8 == 0) goto B39;
-        if (x8 == 0) goto B39;
-        if (x0 == 0) goto B39;
-        // cmp w21, #5
+        if (x8 == 0) goto B95;
+        if (x8 == 0) goto B95;
+        if (x0 == 0) goto B95;
+        // cmp w21, #6
         _ = UnityEngine.GameObject.activeSelf;
         // cmp w22, w0
         if (ArmCondition.EQ) goto B20;
-        if (x0 == 0) goto B39;
-        // cmp w21, #5
+        if (x0 == 0) goto B95;
+        // cmp w21, #6
         UnityEngine.GameObject.SetActive(/* … */);
 
     B20:
-        if (x8 == 0) goto B39;
-        if (x8 == 0) goto B39;
-        // cmp w9, #0
-        if (ArmCondition.LE) goto B31;
+        if (x8 == 0) goto B95;
+
+    B22:
+        if (x8 == 0) goto B95;
+        // cmp x27, #5
+        if (ArmCondition.HI) goto B31;
+        // cmp x27, x9
+        if (ArmCondition.GE) goto B31;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B39;
-        if (x0 == 0) goto B39;
+        if (x21 == 0) goto B95;
+        if (x0 == 0) goto B95;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x23 == 0) goto B39;
+        if (x23 == 0) goto B95;
         _ = MasterGameCharacter.SupportUnitType;
         _ = MasterCharacter2D.UnitType;
-        if (x22 == 0) goto B39;
+        if (x22 == 0) goto B95;
         UIPartsCharacterIcon.Setup(/* … */);
-        if (x8 == 0) goto B39;
-        if (x8 == 0) goto B39;
-        // cmp w9, #2
-        if (ArmCondition.LT) goto B31;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B39;
-        if (x0 == 0) goto B39;
-        MasterDataManager.GetMasterGameCharacter(/* … */);
-        CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x23 == 0) goto B39;
-        _ = MasterGameCharacter.SupportUnitType;
-        _ = MasterCharacter2D.UnitType;
-        if (x22 == 0) goto B39;
-        UIPartsCharacterIcon.Setup(/* … */);
-        if (x8 == 0) goto B39;
-        if (x8 == 0) goto B39;
-        // cmp w9, #3
-        if (ArmCondition.LT) goto B31;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B39;
-        if (x0 == 0) goto B39;
-        MasterDataManager.GetMasterGameCharacter(/* … */);
-        CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x23 == 0) goto B39;
-        _ = MasterGameCharacter.SupportUnitType;
-        _ = MasterCharacter2D.UnitType;
-        if (x22 == 0) goto B39;
-        UIPartsCharacterIcon.Setup(/* … */);
-        if (x8 == 0) goto B39;
-        if (x8 == 0) goto B39;
-        // cmp w9, #4
-        if (ArmCondition.LT) goto B31;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B39;
-        if (x0 == 0) goto B39;
-        MasterDataManager.GetMasterGameCharacter(/* … */);
-        CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x23 == 0) goto B39;
-        _ = MasterGameCharacter.SupportUnitType;
-        _ = MasterCharacter2D.UnitType;
-        if (x22 == 0) goto B39;
-        UIPartsCharacterIcon.Setup(/* … */);
-        if (x8 == 0) goto B39;
-        if (x8 == 0) goto B39;
-        // cmp w9, #5
-        if (ArmCondition.LT) goto B31;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B39;
-        if (x0 == 0) goto B39;
-        MasterDataManager.GetMasterGameCharacter(/* … */);
-        CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x23 == 0) goto B39;
-        _ = MasterGameCharacter.SupportUnitType;
-        _ = MasterCharacter2D.UnitType;
-        if (x22 == 0) goto B39;
-        UIPartsCharacterIcon.Setup(/* … */);
-        if (x8 == 0) goto B39;
-        if (x8 == 0) goto B39;
-        // cmp w9, #6
-        if (ArmCondition.LT) goto B31;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B39;
-        if (x0 == 0) goto B39;
-        MasterDataManager.GetMasterGameCharacter(/* … */);
-        CP.GameObjectUtility.Instantiate<object>(/* … */);
-        if (x23 == 0) goto B39;
-        _ = MasterGameCharacter.SupportUnitType;
-        _ = MasterCharacter2D.UnitType;
-        if (x22 == 0) goto B39;
-        UIPartsCharacterIcon.Setup(/* … */);
+        if (x8 != 0) goto B22;
+
+    B95:
+        UnresolvedCall();
 
     B31:
-        if (x8 == 0) goto B39;
-        if (x0 == 0) goto B39;
+        if (x8 == 0) goto B95;
+        if (x0 == 0) goto B95;
         UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
-        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B95;
         UnresolvedCall();
         CallConstructor<UnityEngine.Events.UnityAction>(/* … */);
-        if (x21 == 0) goto B39;
+        if (x21 == 0) goto B95;
         UnityEngine.Events.UnityEvent.AddListener(/* … */);
-        if (x8 == 0) goto B39;
-        if (x0 == 0) goto B39;
+        if (x8 == 0) goto B95;
+        if (x0 == 0) goto B95;
         // cmp w8, #0
         TailCall(UnityEngine.GameObject.SetActive);
 
     B38:
         return;
-
-    B39:
-        UnresolvedCall();
     }
 
     public CustomBookButton get_Button()

@@ -29,7 +29,8 @@ class ChallengeLiveFinalConfirmDeckView
         if (ArmCondition.LS) goto B13;
         if (x0 == 0) goto B12;
         if (x8 == 0) goto B12;
-        ChallengeLiveDeckCardThumbnail.ShowReleaseConditionsBalloon(/* … */);
+        if (x8 == 0) goto B12;
+        UI.UIPartsCommonBalloon.Setup(/* … */);
         return;
 
     B12:

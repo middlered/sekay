@@ -1256,7 +1256,7 @@ class ScreenLayerStamp
 
     public void RegisterRect(string userId, RectTransform rect)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B17;
+        if ((w8 & (1UL << 0)) != 0) goto B18;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1266,9 +1266,9 @@ class ScreenLayerStamp
         UnresolvedCall();
         UnresolvedCall();
 
-    B17:
+    B18:
         UnresolvedCall();
-        CallConstructor<ScreenLayerStamp.<>c__DisplayClass66_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B15;
         UnresolvedCall();
         if (x0 == 0) goto B14;
@@ -1425,7 +1425,7 @@ class ScreenLayerStamp
     private void SetupStamp(string userId, int stampId)
     {
         // Generated implementations: 1, 20 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B121;
+        if ((w8 & (1UL << 0)) != 0) goto B122;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1452,9 +1452,9 @@ class ScreenLayerStamp
         UnresolvedCall();
         UnresolvedCall();
 
-    B121:
+    B122:
         UnresolvedCall();
-        CallConstructor<ScreenLayerStamp.<>c__DisplayClass61_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x23 == 0) goto B94;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

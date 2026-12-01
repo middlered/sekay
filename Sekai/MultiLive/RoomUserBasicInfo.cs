@@ -98,6 +98,11 @@ class RoomUserBasicInfo
         return Result();
     }
 
+    public List<PlayerFramePartsLayoutItem> get_UserPlayerFramePartsLayout()
+    {
+        return Result();
+    }
+
     public FriendRequestStatus get_friendRequestStatus()
     {
         return Result();
@@ -191,6 +196,11 @@ class RoomUserBasicInfo
     public void set_UserPlayerFrameId(int value)
     {
         return;
+    }
+
+    public void set_UserPlayerFramePartsLayout(List<PlayerFramePartsLayoutItem> value)
+    {
+        TailCall(Unresolved);
     }
 
     public void set_friendRequestStatus(FriendRequestStatus value)

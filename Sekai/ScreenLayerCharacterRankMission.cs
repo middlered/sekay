@@ -11,7 +11,7 @@ class ScreenLayerCharacterRankMission
     private ValueTuple<int, int>[] CollectReceivableItemCount(int characterId, HashSet<CharacterMissionType> missionTypes)
     {
         // Generated implementations: 3, 120 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B109;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -35,9 +35,9 @@ class ScreenLayerCharacterRankMission
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B109:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerCharacterRankMission.<>c__DisplayClass36_0>(/* … */);
         if (x21 == 0) goto B67;
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -94,7 +94,7 @@ class ScreenLayerCharacterRankMission
         CallIndirect(x8);
         if ((w0 & (1UL << 0)) == 0) goto B45;
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerCharacterRankMission.<>c__DisplayClass36_1>(/* … */);
         if (x22 == 0) goto B62;
         if (x9 == 0) goto B26;
 
@@ -923,14 +923,14 @@ class ScreenLayerCharacterRankMission
 
     private UniTask CreateViewDataList(bool isAsync = true)
     {
-        // Async MoveNext: 1172 bytes, 71 blocks, 27 conditional branches.
+        // Async MoveNext: 1160 bytes, 69 blocks, 26 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Sekai.CharacterMissionCell.Setup x1
         // Async call: Sekai.ScreenLayerCharacterRankMission.CreateCellViewData x1
+        // Async call: Sekai.ScreenLayerCharacterRankMission.UpdateReceiveAllButton x1
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x1
-        // Async call: UnityEngine.Behaviour.set_enabled x1
         // Async call: UnityEngine.Debug.LogError x1
-        // Generated implementations: 2, 1184 bytes total.
+        // Generated implementations: 2, 1172 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1134,7 +1134,7 @@ class ScreenLayerCharacterRankMission
         if (x0 == 0) goto B16;
 
     B6:
-        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B18;
         if (w8 != 0) goto B9;
         UnresolvedCall();
 
@@ -1146,14 +1146,15 @@ class ScreenLayerCharacterRankMission
         if (ArmCondition.NE) goto B17;
         UnresolvedCall();
 
-    B13:
+    B18:
         ScreenLayer.ScreenBootDone(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B15:
+    B19:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerCharacterRankMission.<SetupLive2DAsync>d__46>(/* … */);
+        if (x20 == 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
         UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
@@ -1535,7 +1536,7 @@ class ScreenLayerCharacterRankMission
 
     private UniTask ReceivedProcess()
     {
-        // Async MoveNext: 2824 bytes, 194 blocks, 81 conditional branches.
+        // Async MoveNext: 2828 bytes, 194 blocks, 81 conditional branches.
         // Async call: CP.SystemUtility.WaitForSeconds x1
         // Async call: Cysharp.Threading.Tasks.EnumeratorAsyncExtensions.GetAwaiter<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.CharacterRankExpRewardDialog.ShowCharacterRankExpRewardDialog x1
@@ -1544,7 +1545,7 @@ class ScreenLayerCharacterRankMission
         // Async call: Sekai.ScreenLayerCharacterRankMission.RefreshScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x1
-        // Generated implementations: 2, 2836 bytes total.
+        // Generated implementations: 2, 2840 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1594,14 +1595,18 @@ class ScreenLayerCharacterRankMission
     private IEnumerator SetupLive2DAsync()
     {
         // Generated implementations: 7, 844 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
-    B2:
+    B3:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<ScreenLayerCharacterRankMission.<SetupLive2DAsync>d__46>(/* … */);
+        if (x20 == 0) goto B5;
         UnresolvedCall();
         return Result();
+
+    B5:
+        UnresolvedCall();
     }
 
     private void SetupUnit(UnitType unitType)

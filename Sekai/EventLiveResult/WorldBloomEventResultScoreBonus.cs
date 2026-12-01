@@ -11,7 +11,7 @@ class WorldBloomEventResultScoreBonus
     private ValueTuple<float, float> GetBonusRates(int gameCharacterId, int eventId, Dictionary<int, float> deckBonusRatesByCardIds, UserDeck deck)
     {
         // Generated implementations: 3, 260 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B44;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -28,19 +28,19 @@ class WorldBloomEventResultScoreBonus
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B44:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x22 == 0) goto B36;
-        if (w8 != 0) goto B5;
+        if (x23 == 0) goto B36;
+        if (w8 != 0) goto B45;
         UnresolvedCall();
 
-    B5:
-        if (x24 != 0) goto B9;
-        if (w9 != 0) goto B8;
+    B45:
+        if (x25 != 0) goto B9;
+        if (w9 != 0) goto B47;
         UnresolvedCall();
 
-    B8:
+    B47:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -48,26 +48,27 @@ class WorldBloomEventResultScoreBonus
     B9:
         System.Linq.Enumerable.GroupBy<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>(/* … */);
         System.Linq.Enumerable.Count<__Il2CppFullySharedGenericType>(/* … */);
-        if (w8 == 0) goto B12;
-        if (x24 != 0) goto B16;
-        goto B13;
+        if (w8 == 0) goto B49;
+        if (x25 != 0) goto B52;
+        goto B50;
 
-    B12:
+    B49:
         UnresolvedCall();
-        if (x24 != 0) goto B16;
+        if (x25 != 0) goto B52;
 
-    B13:
-        if (w9 != 0) goto B15;
+    B50:
+        if (w9 != 0) goto B51;
         UnresolvedCall();
 
-    B15:
+    B51:
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
 
-    B16:
+    B52:
         System.Linq.Enumerable.Sum<__Il2CppFullySharedGenericType>(/* … */);
         WorldBloomChapterUtility.GetDifferentTypeBonusRateByTypeCount(/* … */);
+        EventLiveResult.EventResultScoreBonusCalculator.CalcShuffleUnitBonusRate(/* … */);
         if (x20 == 0) goto B36;
         WorldBloomChapterUtility.CreateSupportDeckDataArray(/* … */);
         UnresolvedCall();

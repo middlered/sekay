@@ -423,14 +423,14 @@ class TitleContent
 
     private UniTask LoadMovie()
     {
-        // Async MoveNext: 2476 bytes, 162 blocks, 66 conditional branches.
+        // Async MoveNext: 2328 bytes, 141 blocks, 55 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 2536 bytes total.
+        // Generated implementations: 3, 2388 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

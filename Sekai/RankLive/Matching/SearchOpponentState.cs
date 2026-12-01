@@ -11,7 +11,7 @@ class SearchOpponentState
 
     private void JoinRoom()
     {
-        // Generated implementations: 1, 284 bytes total.
+        // Generated implementations: 1, 360 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B11;
         UnresolvedCall();
         UnresolvedCall();
@@ -46,7 +46,7 @@ class SearchOpponentState
 
     public void OnEnter()
     {
-        // Generated implementations: 1, 116 bytes total.
+        // Generated implementations: 1, 44 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

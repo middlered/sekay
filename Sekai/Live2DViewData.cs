@@ -109,22 +109,17 @@ class Live2DViewData
     B2:
         CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B9;
-        _ = MasterSystemLive2DModel.CharacterId;
-        _ = MasterSystemLive2DModel.Id;
-        _ = MasterSystemLive2DModel.Weight;
-        _ = MasterSystemLive2DModel.AssetBundleName;
+        if (x8 == 0) goto B9;
         UnresolvedCall();
-        _ = MasterSystemLive2DModel.ClosedAt;
-        _ = MasterSystemLive2DModel.Expression;
+        if (x8 == 0) goto B9;
         UnresolvedCall();
-        _ = MasterSystemLive2DModel.Motion;
+        if (x8 == 0) goto B9;
         UnresolvedCall();
-        _ = MasterSystemLive2DModel.PublishedAt;
-        _ = MasterSystemLive2DModel.Serif;
+        if (x8 == 0) goto B9;
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
-        _ = MasterSystemLive2DModel.VoiceCueName;
+        if (x8 == 0) goto B9;
         UnresolvedCall();
         return Result();
 

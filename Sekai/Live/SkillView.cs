@@ -24,11 +24,11 @@ class SkillView
 
     private void AddSkill(ActiveSkill activeSkill)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
 
-    B2:
-        if (x19 == 0) goto B11;
+    B19:
+        if (x0 == 0) goto B11;
         CallIndirect(x9);
         // cmp w0, #2
         if (ArmCondition.GT) goto B17;
@@ -37,7 +37,7 @@ class SkillView
         if (ArmCondition.EQ) goto B5;
         // cmp w0, #2
         if (ArmCondition.NE) goto B7;
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B21;
         goto B11;
 
     B17:
@@ -47,14 +47,14 @@ class SkillView
     B5:
         if (x0 == 0) goto B11;
 
-    B6:
+    B21:
         UnresolvedCall();
 
     B7:
         return;
 
     B8:
-        if (x0 != 0) goto B6;
+        if (x0 != 0) goto B21;
 
     B11:
         UnresolvedCall();

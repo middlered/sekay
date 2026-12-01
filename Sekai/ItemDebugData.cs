@@ -12,7 +12,8 @@ class ItemDebugData
         ItemDebugData.InitializeHonorTypeData(/* … */);
         ItemDebugData.InitializeHonorGroupData(/* … */);
         ItemDebugData.InitializeHonorData(/* … */);
-        TailCall(Sekai.ItemDebugData.UpdateHonorDataAll);
+        ItemDebugData.UpdateHonorDataAll(/* … */);
+        TailCall(Sekai.ItemDebugData.InitializeCombinationFrameData);
     }
 
     private Dictionary<string, int> GetBoostItemAll()
@@ -2554,46 +2555,38 @@ class ItemDebugData
         CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         if (x19 == 0) goto B22;
         // cmp w8, #1
-        if (x20 == 0) goto B14;
         if (ArmCondition.LT) goto B15;
 
-    B7:
+    B28:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x26 == 0) goto B22;
+        if (x27 == 0) goto B22;
         if (x0 == 0) goto B22;
         MasterDataManager.GetMasterPlayerFrameGroup(/* … */);
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B33;
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B22;
         MasterDataManager.GetMasterGameCharacter(/* … */);
         if (x21 == 0) goto B22;
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B35;
         _ = MasterGameCharacter.FullName;
+        goto B36;
+
+    B33:
+        if (x21 == 0) goto B22;
+
+    B35:
+
+    B36:
         UnresolvedCall();
         System.String.Format(/* … */);
+        if (x20 == 0) goto B22;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
         // cmp w25, w8
-        if (ArmCondition.LT) goto B7;
-        goto B15;
-
-    B14:
-        if (ArmCondition.GE) goto B16;
+        if (ArmCondition.LT) goto B28;
 
     B15:
         return Result();
-
-    B16:
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x21 == 0) goto B22;
-        if (x0 == 0) goto B22;
-        MasterDataManager.GetMasterPlayerFrameGroup(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B22;
-        MasterDataManager.GetMasterGameCharacter(/* … */);
-        if (x19 == 0) goto B22;
-        if (x0 == 0) goto B22;
-        _ = MasterGameCharacter.FullName;
-        UnresolvedCall();
-        System.String.Format(/* … */);
 
     B22:
         UnresolvedCall();
@@ -3160,6 +3153,76 @@ class ItemDebugData
     B36:
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private void InitializeCombinationFrameData()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B20;
+        MasterDataManager.GetMasterPlayerFrames(/* … */);
+        if (x0 == 0) goto B13;
+        // cmp w8, #1
+        if (ArmCondition.LT) goto B13;
+        goto B7;
+
+    B6:
+        // cmp w24, w8
+        if (ArmCondition.GE) goto B13;
+
+    B7:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x27 == 0) goto B20;
+        if (x0 == 0) goto B20;
+        MasterDataManager.GetMasterPlayerFrameGroup(/* … */);
+        if (x0 == 0) goto B6;
+        System.String.op_Inequality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        UnresolvedCall();
+        System.String.Format(/* … */);
+        if (x0 == 0) goto B20;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+        goto B6;
+
+    B13:
+        if (x0 == 0) goto B20;
+        _ = System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Keys;
+        System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType>(/* … */);
+        if (x0 == 0) goto B20;
+        if (x8 != 0) goto B19;
+        UnresolvedCall();
+        if (x0 == 0) goto B20;
+        if (w8 == 0) goto B21;
+        UnresolvedCall();
+
+    B19:
+        UnresolvedCall();
+        CallConstructor<SRDebugger.SRDropDownData>(/* … */);
+        UnresolvedCall();
+        return;
+
+    B20:
+        UnresolvedCall();
+
+    B21:
         UnresolvedCall();
     }
 
@@ -4388,6 +4451,25 @@ class ItemDebugData
         UnresolvedCall();
 
     B22:
+        UnresolvedCall();
+    }
+
+    public int get_CombinationFramePlayerFrameId()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B6;
+        SRDebugger.SRDropDownData.GetValue(/* … */);
+        if (x0 == 0) goto B6;
+        CallIndirect(x9);
+        if (x0 == 0) goto B6;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        // cmp w0, #0
+        return Result();
+
+    B6:
         UnresolvedCall();
     }
 

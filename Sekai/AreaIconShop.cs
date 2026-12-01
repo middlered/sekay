@@ -185,7 +185,7 @@ class AreaIconShop
 
     private void UpdateReadHistoryCore()
     {
-        // Async MoveNext: 1016 bytes, 55 blocks, 17 conditional branches.
+        // Async MoveNext: 1060 bytes, 58 blocks, 18 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_ExistsInstance x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.AreaIconResource.GetContentSprite x1
@@ -194,7 +194,7 @@ class AreaIconShop
         // Async call: UnityEngine.Component.get_gameObject x2
         // Async call: UnityEngine.GameObject.SetActive x2
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 2, 1028 bytes total.
+        // Generated implementations: 2, 1072 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

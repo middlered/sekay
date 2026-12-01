@@ -807,8 +807,8 @@ class ScreenLayerLiveResultBase
 
     protected void OnPushedOpenProfileButton(long userId)
     {
-        // Generated implementations: 4, 1208 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B47;
+        // Generated implementations: 4, 1204 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B48;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -821,9 +821,9 @@ class ScreenLayerLiveResultBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B47:
+    B48:
         UnresolvedCall();
-        CallConstructor<ScreenLayerLiveResultBase.<>c__DisplayClass67_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B33;
         UnresolvedCall();
         if (w8 != 0) goto B5;
@@ -1337,7 +1337,7 @@ class ScreenLayerLiveResultBase
     protected void ShowLiveAlreadyEndDialog(Action onClick)
     {
         // Generated implementations: 1, 28 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -1347,9 +1347,9 @@ class ScreenLayerLiveResultBase
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B10:
         UnresolvedCall();
-        CallConstructor<ScreenLayerLiveResultBase.<>c__DisplayClass87_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x20 == 0) goto B7;
         UnresolvedCall();
         if (w8 != 0) goto B9;
@@ -1369,7 +1369,7 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowMusicAchievementsDialog()
     {
-        // Async MoveNext: 1572 bytes, 93 blocks, 35 conditional branches.
+        // Async MoveNext: 1568 bytes, 93 blocks, 35 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.MusicAchievementsDialog.SetUp x1
@@ -1382,7 +1382,7 @@ class ScreenLayerLiveResultBase
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1780 bytes total.
+        // Generated implementations: 3, 1776 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1396,7 +1396,7 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowNewMusicAchievementsDialog()
     {
-        // Async MoveNext: 1368 bytes, 83 blocks, 32 conditional branches.
+        // Async MoveNext: 1356 bytes, 83 blocks, 32 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.ResultUtility.CheckNewUserAchievements x1
         // Async call: Sekai.ScreenLayerLiveResultBase.GetBootLiveMusicData x1
@@ -1406,7 +1406,7 @@ class ScreenLayerLiveResultBase
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.AddRange x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.ToArray x1
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
-        // Generated implementations: 2, 1380 bytes total.
+        // Generated implementations: 2, 1368 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1442,14 +1442,13 @@ class ScreenLayerLiveResultBase
 
     public UniTask ShowRankUpSubWindow()
     {
-        // Async MoveNext: 1856 bytes, 122 blocks, 49 conditional branches.
+        // Async MoveNext: 1964 bytes, 124 blocks, 50 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.ResultUtility.ShowRankUpDialog x1
-        // Async call: Sekai.ScreenLayerLiveResultBase.ShowPlayerRankUpRewardDialog x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1976 bytes total.
+        // Generated implementations: 3, 2084 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

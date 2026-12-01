@@ -19,6 +19,7 @@ class ActionSetController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         if (x21 == 0) goto B22;
@@ -26,7 +27,7 @@ class ActionSetController
         if (ArmCondition.LT) goto B22;
         goto B9;
 
-    B26:
+    B30:
         UnresolvedCall();
         System.String.Format(/* … */);
         if (w9 == 0) goto B28;
@@ -43,9 +44,18 @@ class ActionSetController
         if (x24 == 0) goto B20;
         if (x0 == 0) goto B20;
         MasterDataManager.GetMasterActionSet(/* … */);
-        if (x0 == 0) goto B26;
+        if (x0 == 0) goto B30;
+        if (w9 == 0) goto B33;
         AreaUtility.IsMatchAreaTimeType(/* … */);
         if (w0 == 0) goto B8;
+        goto B13;
+
+    B33:
+        UnresolvedCall();
+        AreaUtility.IsMatchAreaTimeType(/* … */);
+        if (w0 == 0) goto B8;
+
+    B13:
         ActionSetController.ExistsActionSetPlan(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();

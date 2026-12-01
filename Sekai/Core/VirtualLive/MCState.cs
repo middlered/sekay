@@ -1144,13 +1144,11 @@ class MCState
 
     public void Init(long timeMs, LivePerformanceManager livePerformanceManager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B58;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B72;
         UnresolvedCall();
         UnresolvedCall();
 
-    B58:
+    B72:
         if (x0 == 0) goto B42;
         CallIndirect(x9);
         if (x0 == 0) goto B42;
@@ -1184,31 +1182,13 @@ class MCState
 
     B51:
         UnresolvedCall();
-        goto B59;
+        goto B73;
 
     B52:
 
-    B59:
+    B73:
         CallIndirect(x9);
-        if (x8 == 0) goto B42;
-        if (x8 == 0) goto B42;
-        if ((w8 & (1UL << 0)) != 0) goto B63;
-        UnresolvedCall();
-
-    B63:
-        UnresolvedCall();
-        if (x20 == 0) goto B69;
-        if ((w8 & (1UL << 0)) == 0) goto B69;
-        if (x8 == 0) goto B42;
-        if (x8 == 0) goto B42;
-        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        Core.VirtualLive.LivePerformanceManager.GetLiveData(/* … */);
-        if (x0 == 0) goto B70;
-
-    B69:
         if (x0 == 0) goto B42;
-
-    B11:
         CallIndirect(x9);
         if (x8 == 0) goto B42;
         if (x0 == 0) goto B42;
@@ -1246,9 +1226,6 @@ class MCState
 
     B41:
         return;
-
-    B70:
-        if (x0 != 0) goto B11;
 
     B42:
         UnresolvedCall();

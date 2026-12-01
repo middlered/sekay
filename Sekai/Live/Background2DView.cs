@@ -348,7 +348,7 @@ class Background2DView
 
     private void SetupMovie(LiveMusicData musicData, MusicCategory category)
     {
-        // Async MoveNext: 1960 bytes, 134 blocks, 47 conditional branches.
+        // Async MoveNext: 1724 bytes, 112 blocks, 36 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.AssetBundleNames.Get2DModeOriginalMVAssetBundleName x1
         // Async call: Sekai.AssetBundleNames.Get2DModeSekaiMVAssetBundleNameByMusicData x1
@@ -360,7 +360,7 @@ class Background2DView
         // Async call: UnityEngine.Component.get_gameObject x4
         // Async call: UnityEngine.GameObject.SetActive x4
         // Async call: UnityEngine.Shader.Find x1
-        // Generated implementations: 2, 1972 bytes total.
+        // Generated implementations: 2, 1736 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

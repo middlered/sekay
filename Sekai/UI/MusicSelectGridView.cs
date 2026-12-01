@@ -260,13 +260,14 @@ class MusicSelectGridView
 
     public UniTask ExecuteShuffleAsync(int targetMusicId, float power = 100000, CancellationToken ct)
     {
-        // Async MoveNext: 3284 bytes, 203 blocks, 81 conditional branches.
+        // Async MoveNext: 3304 bytes, 204 blocks, 82 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ClientConfig.SoloLive.get_ShuffleTimeout x1
         // Async call: Sekai.UI.MusicSelectGridView.GetSelectedItemIndex x1
         // Async call: Sekai.UI.MusicSelectGridView.SelectCell x1
+        // Async call: Sekai.UI.UIPartsCommonBalloon.Hide x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x2
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.GetEnumerator x2
@@ -278,7 +279,7 @@ class MusicSelectGridView
         // Async call: UnityEngine.Object.op_Equality x1
         // Async call: UnityEngine.Time.get_deltaTime x2
         // Async call: UnityEngine.UI.LoopScrollRectBase.ScrollToCell x1
-        // Generated implementations: 4, 3416 bytes total.
+        // Generated implementations: 4, 3436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -536,6 +537,8 @@ class MusicSelectGridView
         if (x0 == 0) goto B24;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B4;
+        if (x0 == 0) goto B24;
+        UI.UIPartsCommonBalloon.Hide(/* … */);
         goto B4;
 
     B14:
@@ -827,7 +830,7 @@ class MusicSelectGridView
 
     B2:
         // cmp w8, #1
-        if (ArmCondition.LT) goto B39;
+        if (ArmCondition.LT) goto B23;
         // fcmp s0, s1
         // fcmp s0, #0.0
         // fcmp s0, s1
@@ -848,29 +851,34 @@ class MusicSelectGridView
         if (x20 == 0) goto B24;
         UnresolvedCall();
         CallIndirect(x9);
-        if (x8 == 0) goto B35;
-
-    B35:
-        // cmp w8, w9
-        if (x0 == 0) goto B24;
-        // cmp w8, w9
-        UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B38;
-
-    B38:
-        if (x0 == 0) goto B24;
-        UnresolvedCall();
-
-    B39:
-        return;
+        if (x8 == 0) goto B47;
+        // cmp w21, w22
+        if (x0 != 0) goto B48;
+        goto B24;
 
     B19:
         if (x20 == 0) goto B24;
+        UI.MusicSelectGridCell.SetupEmpty(/* … */);
+
+    B23:
+        return;
+
+    B47:
+        // cmp w21, w22
         if (x0 == 0) goto B24;
-        UI.CustomButton.SetActive(/* … */);
-        if (x0 == 0) goto B24;
+
+    B48:
+        // cmp w21, w22
         UnityEngine.GameObject.SetActive(/* … */);
-        if (x8 == 0) goto B39;
+        if (x8 == 0) goto B40;
+        // cmp w21, w22
+        if (ArmCondition.EQ) goto B40;
+        if (x0 == 0) goto B24;
+        UI.UIPartsCommonBalloon.Hide(/* … */);
+
+    B40:
+        if (x0 == 0) goto B24;
+        UnresolvedCall();
         return;
 
     B24:

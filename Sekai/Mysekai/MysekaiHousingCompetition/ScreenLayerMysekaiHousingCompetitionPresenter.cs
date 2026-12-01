@@ -328,12 +328,12 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
 
     B26:
         Extensions.CollectionExtensions.IsNullOrEmpty<__Il2CppFullySharedGenericType>(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
+        if ((w0 & (1UL << 0)) == 0) goto B28;
         if (w8 != 0) goto B17;
         UnresolvedCall();
 
     B17:
-        if (x21 != 0) goto B21;
+        if (x21 != 0) goto B27;
         if (w9 != 0) goto B20;
         UnresolvedCall();
 
@@ -342,12 +342,14 @@ class ScreenLayerMysekaiHousingCompetitionPresenter
         CallConstructor<System.Action>(/* … */);
         UnresolvedCall();
 
-    B21:
-        TailCall(Sekai.DialogUtility.ShowCommon1ButtonDialog);
+    B27:
+        goto B29;
 
-    B14:
+    B28:
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
+
+    B29:
         TailCall(Sekai.DialogUtility.ShowCommon1ButtonDialog);
 
     B22:

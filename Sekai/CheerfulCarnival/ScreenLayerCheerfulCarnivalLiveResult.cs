@@ -104,7 +104,7 @@ class ScreenLayerCheerfulCarnivalLiveResult
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        // Async MoveNext: 4300 bytes, 308 blocks, 107 conditional branches.
+        // Async MoveNext: 4376 bytes, 313 blocks, 108 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.LogUtility.LogException x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x3
@@ -113,6 +113,7 @@ class ScreenLayerCheerfulCarnivalLiveResult
         // Async call: Sekai.CheerfulCarnival.MatchingController.GetOrCreateInstance x1
         // Async call: Sekai.CheerfulCarnival.MatchingController.SetupFromLive x1
         // Async call: Sekai.CheerfulCarnival.MatchingRoom.ResultReady x1
+        // Async call: Sekai.CheerfulCarnival.MultiplayConst.get_LivePhaseTransitionTimeoutSec x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.DestroyObject x1
         // Async call: Sekai.CheerfulCarnival.MultiplayControllerBase<object>.get_InRoom x1
         // Async call: Sekai.CheerfulCarnival.ScreenLayerCheerfulCarnivalLiveResult.OnCatchErrorDisconnected x1
@@ -139,7 +140,8 @@ class ScreenLayerCheerfulCarnivalLiveResult
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x2
         // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 4516 bytes total.
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
+        // Generated implementations: 3, 4676 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

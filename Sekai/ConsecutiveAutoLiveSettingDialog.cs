@@ -274,7 +274,7 @@ class ConsecutiveAutoLiveSettingDialog
 
     public void Setup()
     {
-        // Generated implementations: 6, 456 bytes total.
+        // Generated implementations: 6, 452 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B89;
         UnresolvedCall();
         UnresolvedCall();

@@ -775,23 +775,30 @@ class BeginnerMissionView
     public BeginnerMissionCell.ViewData SetContentFirstIndex(int id)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B13;
+        if ((w8 & (1UL << 0)) != 0) goto B14;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B13:
+    B14:
         UnresolvedCall();
-        CallConstructor<UI.BeginnerMissionView.<>c__DisplayClass10_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B10;
         UnresolvedCall();
         CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
         if (x20 == 0) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex(/* … */);
-        if (x0 == 0) goto B10;
-        UI.ListView.SetContentFirstIndex(/* … */);
+        if (x21 == 0) goto B10;
+        UI.ListView.SetContentPosition(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B18;
+        UnresolvedCall();
+
+    B18:
+        if (x22 == 0) goto B10;
+        UI.ListView.SetLoopListView(/* … */);
+        UI.ListView.StartSnap(/* … */);
         if (x0 == 0) goto B10;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         return Result();

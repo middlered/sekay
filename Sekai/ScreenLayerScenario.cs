@@ -93,6 +93,35 @@ class ScreenLayerScenario
         UnresolvedCall();
     }
 
+    private IEnumerator CollectBackgroundMovieBundleNames(ScenarioSceneData scenario, List<string> movieBundleNames)
+    {
+        // Generated implementations: 9, 2868 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
+    private IEnumerator DownloadFileListWithLoadingScreen(List<string> downloadFiles)
+    {
+        // Generated implementations: 6, 1776 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        return Result();
+    }
+
     public void EnableConsecutivePlayScenario(bool enable)
     {
         if (x0 == 0) goto B5;
@@ -192,7 +221,7 @@ class ScreenLayerScenario
 
     private IEnumerator LoadScenarioSceneDataAsync()
     {
-        // Generated implementations: 9, 8684 bytes total.
+        // Generated implementations: 10, 8352 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

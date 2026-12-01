@@ -449,11 +449,11 @@ class GachaWishListSelect
         // cmp w8, w25
         if (ArmCondition.LE) goto B8;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        goto B9;
+        goto B18;
 
     B8:
 
-    B9:
+    B18:
         GachaWishListSelectCell.Setup(/* … */);
         if (x0 == 0) goto B17;
         UnresolvedCall();
@@ -507,25 +507,23 @@ class GachaWishListSelect
         if (ArmCondition.NE) goto B5;
         if (x0 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B16;
-        UnresolvedCall();
         if (x0 == 0) goto B16;
-        GachaSelectCellThumbnail.Clear(/* … */);
+        GachaWishListSelectCell.Clear(/* … */);
         if (x0 != 0) goto B37;
         goto B16;
 
     B17:
         goto B37;
 
-    B31:
-        GachaSelectCellThumbnail.Clear(/* … */);
+    B42:
+        GachaWishListSelectCell.Setup(/* … */);
         if (x0 == 0) goto B16;
 
     B37:
         // cmp w20, w8
         if (ArmCondition.GE) goto B35;
         // cmp w22, w8
-        if (ArmCondition.GE) goto B29;
+        if (ArmCondition.GE) goto B44;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B16;
         if (x8 == 0) goto B28;
@@ -534,19 +532,17 @@ class GachaWishListSelect
         if (x0 == 0) goto B16;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B16;
-        if (x23 == 0) goto B16;
-        GachaWishListSelectCell.Setup(/* … */);
-        if (x0 != 0) goto B37;
+        if (x23 != 0) goto B42;
         goto B16;
 
     B28:
         if (x0 == 0) goto B16;
 
-    B29:
+    B44:
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x22 == 0) goto B16;
-        UnresolvedCall();
-        if (x0 != 0) goto B31;
+        if (x0 == 0) goto B16;
+        GachaWishListSelectCell.Clear(/* … */);
+        if (x0 != 0) goto B37;
 
     B16:
         UnresolvedCall();
@@ -570,10 +566,8 @@ class GachaWishListSelect
         // cmp w20, w8
         if (ArmCondition.GE) goto B9;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x21 == 0) goto B8;
-        UnresolvedCall();
         if (x0 == 0) goto B8;
-        GachaSelectCellThumbnail.Clear(/* … */);
+        GachaWishListSelectCell.Clear(/* … */);
         if (x0 != 0) goto B4;
 
     B8:

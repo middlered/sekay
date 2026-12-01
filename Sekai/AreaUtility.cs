@@ -3,9 +3,23 @@ namespace Sekai;
 
 class AreaUtility
 {
+    static AreaUtility()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        TailCall(Unresolved);
+    }
+
     public static bool CanDisplayArea(int areaId, AreaTimeType areaTimeType)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
 
     B2:
@@ -13,14 +27,23 @@ class AreaUtility
         if (x0 == 0) goto B7;
         MasterDataManager.GetMasterArea(/* … */);
         if (x0 == 0) goto B6;
+        if (w8 == 0) goto B10;
         AreaUtility.IsValidPeriod(/* … */);
         if (w0 == 0) goto B6;
+
+    B5:
         _ = MasterArea.DisplayTimelineType;
         // cmp w19, #0
         // ccmp w0, #1, #0, ne
 
     B6:
         return Result();
+
+    B10:
+        UnresolvedCall();
+        AreaUtility.IsValidPeriod(/* … */);
+        if (w0 != 0) goto B5;
+        goto B6;
 
     B7:
         UnresolvedCall();
@@ -31,32 +54,54 @@ class AreaUtility
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
         MasterDataManager.GetMasterArea(/* … */);
-        if (x0 == 0) goto B9;
+        if (x0 == 0) goto B20;
+        if (w8 == 0) goto B21;
         AreaUtility.IsValidPeriod(/* … */);
-        if (w0 == 0) goto B9;
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B15;
-        UserDataManager.GetReleaseCondition(/* … */);
-        _ = CP.SingletonMonoBehaviour<object>.Instance;
-        if (x0 == 0) goto B15;
-        UserDataManager.GetReleaseCondition(/* … */);
-        if (x8 != 0) goto B10;
+        if (w0 != 0) goto B5;
 
-    B9:
+    B20:
         return Result();
 
-    B10:
-        if ((w8 & (1UL << 0)) != 0) goto B12;
+    B21:
         UnresolvedCall();
+        AreaUtility.IsValidPeriod(/* … */);
+        if (w0 == 0) goto B20;
 
-    B12:
+    B5:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B15;
+        UserDataManager.GetReleaseCondition(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B15;
+        UserDataManager.GetReleaseCondition(/* … */);
+        if (x8 != 0) goto B23;
+        return Result();
+
+    B23:
+        if (w8 == 0) goto B27;
+        if ((w8 & (1UL << 0)) == 0) goto B28;
+
+    B25:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 != 0) goto B13;
+        goto B15;
+
+    B27:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B25;
+
+    B28:
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B15;
+
+    B13:
         MasterDataManager.GetMasterArea(/* … */);
         if (x0 == 0) goto B15;
         _ = MasterArea.DisplayTimelineType;
@@ -65,6 +110,77 @@ class AreaUtility
         return Result();
 
     B15:
+        UnresolvedCall();
+    }
+
+    public static void CaptureAreaEvolvedSnapshot(int areaId, int displayedAreaId)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        if (x0 != 0) goto B6;
+        goto B25;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x0 == 0) goto B25;
+
+    B6:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (x0 == 0) goto B25;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        if (w21 == 0) goto B12;
+        if (w8 != 0) goto B10;
+        UnresolvedCall();
+
+    B10:
+        if (x0 == 0) goto B25;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+
+    B12:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B25;
+        MasterDataManager.GetMasterArea(/* … */);
+        if (x0 == 0) goto B23;
+        if (w8 == 0) goto B17;
+        if (w0 != 0) goto B18;
+        goto B19;
+
+    B17:
+        UnresolvedCall();
+        if (w0 == 0) goto B19;
+
+    B18:
+        ReleaseConditionUtility.IsClearOrReleasedByDate(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B21;
+
+    B19:
+        if (w0 == 0) goto B24;
+        ReleaseConditionUtility.IsClearOrReleasedByDate(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B24;
+
+    B21:
+        if (x20 == 0) goto B25;
+
+    B22:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+
+    B23:
+        return;
+
+    B24:
+        if (x20 != 0) goto B22;
+
+    B25:
         UnresolvedCall();
     }
 
@@ -87,17 +203,105 @@ class AreaUtility
         UnresolvedCall();
     }
 
-    public static string GetAssetBundleName(MasterArea area)
+    public static ValueTuple<string, string> GetAreaBgmInfo(int areaId, MasterAreaPlaylist playlist)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B7;
+        if (w8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+
+    B5:
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+        goto B15;
+
+    B7:
+        goto B17;
+
+    B8:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+
+    B9:
+        UnresolvedCall();
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B15;
+
+    B10:
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B15;
+        if (w8 == 0) goto B14;
+        AreaUtility.IsAreaEvolved(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B15;
+
+    B13:
+        goto B16;
+
+    B14:
+        UnresolvedCall();
+        AreaUtility.IsAreaEvolved(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B13;
+
+    B15:
+
+    B16:
+
+    B17:
+        CallConstructor<System.ValueTuple<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
+        return Result();
+    }
+
+    public static string GetAreaName(MasterArea area)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B6;
+        if (w8 == 0) goto B8;
+        AreaUtility.IsAreaEvolved(/* … */);
+        if (w0 != 0) goto B9;
+        goto B10;
+
+    B6:
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+        AreaUtility.IsAreaEvolved(/* … */);
+        if (w0 == 0) goto B10;
+
+    B9:
+        System.String.IsNullOrEmpty(/* … */);
+        if (w0 == 0) goto B7;
+
+    B10:
+        return Result();
+    }
+
+    public static string GetAssetBundleName(MasterArea area)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B17:
         UnresolvedCall();
         CallConstructor<MasterAreaModel>(/* … */);
+        if (w8 != 0) goto B19;
+        UnresolvedCall();
+
+    B19:
         if (x20 == 0) goto B10;
         _ = MasterAreaModel.AdditionalAreaType;
         // cmp w0, #2
@@ -240,18 +444,23 @@ class AreaUtility
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
         CallConstructor<System.Object>(/* … */);
-        if (x21 == 0) goto B4;
+        if (x21 == 0) goto B8;
+        if (w8 != 0) goto B7;
+        UnresolvedCall();
+
+    B7:
         AreaUtility.GetAvailableAreaOf(/* … */);
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
         System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType>(/* … */);
         TailCall(System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType>);
 
-    B4:
+    B8:
         UnresolvedCall();
     }
 
@@ -296,9 +505,130 @@ class AreaUtility
         UnresolvedCall();
     }
 
+    public static bool IsAreaEvolved(MasterArea area)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B17;
+        if (w8 != 0) goto B5;
+        UnresolvedCall();
+
+    B5:
+        if (x0 == 0) goto B18;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B8;
+        return Result();
+
+    B8:
+        if (w8 == 0) goto B11;
+        if (w0 != 0) goto B12;
+        goto B14;
+
+    B11:
+        UnresolvedCall();
+        if (w0 == 0) goto B14;
+
+    B12:
+        ReleaseConditionUtility.IsClearOrReleasedByDate(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B14;
+        return Result();
+
+    B14:
+        if (w0 == 0) goto B17;
+        ReleaseConditionUtility.IsClearOrReleasedByDate(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B17;
+        return Result();
+
+    B17:
+        return Result();
+
+    B18:
+        UnresolvedCall();
+    }
+
+    public static bool IsAreaEvolved(int areaId)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        if (x0 != 0) goto B6;
+        goto B19;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x0 == 0) goto B19;
+
+    B6:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w0 == 0) goto B8;
+        return Result();
+
+    B8:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B19;
+        MasterDataManager.GetMasterArea(/* … */);
+        if (x0 == 0) goto B18;
+        if (w8 == 0) goto B13;
+        if (w0 != 0) goto B14;
+        goto B15;
+
+    B13:
+        UnresolvedCall();
+        if (w0 == 0) goto B15;
+
+    B14:
+        ReleaseConditionUtility.IsClearOrReleasedByDate(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B17;
+
+    B15:
+        if (w0 == 0) goto B18;
+        ReleaseConditionUtility.IsClearOrReleasedByDate(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B18;
+
+    B17:
+        return Result();
+
+    B18:
+        return Result();
+
+    B19:
+        UnresolvedCall();
+    }
+
+    private static bool IsAreaEvolvedNow(MasterArea area)
+    {
+        if (x0 == 0) goto B8;
+        if (w0 == 0) goto B4;
+        ReleaseConditionUtility.IsClearOrReleasedByDate(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B4;
+        return Result();
+
+    B4:
+        if (w0 == 0) goto B7;
+        ReleaseConditionUtility.IsClearOrReleasedByDate(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B7;
+        return Result();
+
+    B7:
+        return Result();
+
+    B8:
+        UnresolvedCall();
+    }
+
     public static bool IsExistAvailableGroupArea(int areaGroupId, AreaTimeType areaTimeType)
     {
-        // Generated implementations: 2, 188 bytes total.
+        // Generated implementations: 2, 180 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -452,6 +782,7 @@ class AreaUtility
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -460,6 +791,10 @@ class AreaUtility
         if (x0 == 0) goto B7;
         UnresolvedCall();
         CallConstructor<MasterAreaModel>(/* … */);
+        if (w8 != 0) goto B13;
+        UnresolvedCall();
+
+    B13:
         if (x19 == 0) goto B9;
         _ = MasterAreaModel.AdditionalAreaType;
         // cmp w0, #2
@@ -552,14 +887,126 @@ class AreaUtility
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B4;
         MasterDataManager.GetMasterArea(/* … */);
+        if (w9 == 0) goto B8;
+        TailCall(Sekai.AreaUtility.IsValidPeriod);
+
+    B8:
+        UnresolvedCall();
         TailCall(Sekai.AreaUtility.IsValidPeriod);
 
     B4:
+        UnresolvedCall();
+    }
+
+    public static void PruneAreaEvolvedSnapshot(int areaId)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        if (x0 != 0) goto B6;
+        goto B30;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        if (x0 == 0) goto B30;
+
+    B6:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.TryGetValue(/* … */);
+        if (w8 == 0) goto B12;
+        if (w9 != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        if (x0 == 0) goto B30;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        if (x0 == 0) goto B30;
+        goto B28;
+
+    B12:
+        if (w9 != 0) goto B14;
+        UnresolvedCall();
+
+    B14:
+        if (x0 == 0) goto B30;
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Clear(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B30;
+        MasterDataManager.GetMasterArea(/* … */);
+        if (x0 == 0) goto B29;
+        if (w8 == 0) goto B20;
+        if (w0 != 0) goto B21;
+        goto B22;
+
+    B20:
+        UnresolvedCall();
+        if (w0 == 0) goto B22;
+
+    B21:
+        ReleaseConditionUtility.IsClearOrReleasedByDate(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B24;
+
+    B22:
+        if (w0 == 0) goto B25;
+        ReleaseConditionUtility.IsClearOrReleasedByDate(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B25;
+
+    B24:
+        goto B26;
+
+    B25:
+
+    B26:
+        if (x20 == 0) goto B30;
+
+    B28:
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.set_Item(/* … */);
+
+    B29:
+        return;
+
+    B30:
+        UnresolvedCall();
+    }
+
+    private static bool ShouldUseEvolvedAreaBgm(int areaId, MasterAreaPlaylist playlist)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B9;
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B5;
+        System.String.IsNullOrEmpty(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B5:
+        return Result();
+
+    B6:
+        if (w8 == 0) goto B8;
+        TailCall(Sekai.AreaUtility.IsAreaEvolved);
+
+    B8:
+        UnresolvedCall();
+        TailCall(Sekai.AreaUtility.IsAreaEvolved);
+
+    B9:
         UnresolvedCall();
     }
 

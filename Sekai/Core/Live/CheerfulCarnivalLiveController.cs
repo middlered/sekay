@@ -120,7 +120,20 @@ class CheerfulCarnivalLiveController
         LiveTransitioner.SafeFinish(/* … */);
         if (x8 == 0) goto B9;
         if (x0 == 0) goto B9;
-        TailCall(Sekai.CheerfulCarnival.LiveRoom.Ready);
+        CheerfulCarnival.LiveRoom.Ready(/* … */);
+        if (x1 == 0) goto B13;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
+
+    B13:
+        if ((w8 & (1UL << 0)) != 0) goto B15;
+        UnresolvedCall();
+
+    B15:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+        TailCall(Unresolved);
 
     B9:
         UnresolvedCall();
@@ -550,8 +563,13 @@ class CheerfulCarnivalLiveController
 
     private void OnMasterStartLive(int delayMSec)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
+        UnresolvedCall();
+
+    B7:
+        if (x1 == 0) goto B2;
+        UnityEngine.MonoBehaviour.StopCoroutine(/* … */);
         UnresolvedCall();
 
     B2:
@@ -851,6 +869,19 @@ class CheerfulCarnivalLiveController
 
     B14:
         UnresolvedCall();
+    }
+
+    private IEnumerator WatchLiveStartTimeout()
+    {
+        // Generated implementations: 6, 436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        return Result();
     }
 
 }

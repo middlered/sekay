@@ -805,7 +805,7 @@ class ScreenLayerMysekaiSiteMap
 
     private UniTask SetupAsync()
     {
-        // Async MoveNext: 1988 bytes, 124 blocks, 47 conditional branches.
+        // Async MoveNext: 1752 bytes, 120 blocks, 45 conditional branches.
         // Async call: CP.LogUtility.LogError x1
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x5
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
@@ -813,9 +813,11 @@ class ScreenLayerMysekaiSiteMap
         // Async call: Sekai.Mysekai.MysekaiTopicsManager.HasTopic x1
         // Async call: Sekai.Mysekai.SiteMapPhenomenaView.UpdatePhenomena x1
         // Async call: Sekai.ScreenLayerMysekaiSiteMap.ChangeSiteMapColor x1
+        // Async call: Sekai.ScreenLayerMysekaiSiteMap.PlaySiteOpenDirection x1
+        // Async call: Sekai.ScreenLayerMysekaiSiteMap.SiteMapInAnimation x1
         // Async call: System.String.Format x1
         // Async call: UnityEngine.Behaviour.set_enabled x3
-        // Generated implementations: 2, 2000 bytes total.
+        // Generated implementations: 2, 1764 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -834,6 +836,7 @@ class ScreenLayerMysekaiSiteMap
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: Sekai.MasterDataManager.get_MasterMysekaiRankReleases x1
         // Async call: Sekai.Mysekai.Site.SiteManager.get_Instance x1
+        // Async call: Sekai.ScreenLayerMysekaiSiteMap.<>c__DisplayClass22_0..ctor x1
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.Dispose x2
         // Async call: System.Collections.Generic.List.Enumerator<__Il2CppFullySharedGenericType>.MoveNext x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.FindIndex x1
@@ -847,7 +850,6 @@ class ScreenLayerMysekaiSiteMap
         // Async call: System.Linq.Enumerable.ToArray<__Il2CppFullySharedGenericType> x1
         // Async call: System.Linq.Enumerable.ToList<__Il2CppFullySharedGenericType> x2
         // Async call: System.Linq.Enumerable.Where<__Il2CppFullySharedGenericType> x1
-        // Async call: System.Object..ctor x1
         // Async call: System.Predicate<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: System.TimeSpan.FromSeconds x1

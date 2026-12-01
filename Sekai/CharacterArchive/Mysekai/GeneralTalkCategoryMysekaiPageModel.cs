@@ -28,7 +28,13 @@ class GeneralTalkCategoryMysekaiPageModel
         if ((w0 & (1UL << 0)) != 0) goto B9;
         if (x8 == 0) goto B10;
         UnresolvedCall();
-        CallConstructor<CharacterArchive.Mysekai.CharacterArchiveMysekaiSortFilterData>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+        UnresolvedCall();
+
+    B17:
+        CallConstructor<System.Object>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         if (x21 == 0) goto B10;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
@@ -127,10 +133,12 @@ class GeneralTalkCategoryMysekaiPageModel
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B11;
-        _ = CharacterArchive.Mysekai.CharacterArchiveMysekaiSortFilterData.IsEnabledFilter;
+        if (x8 == 0) goto B11;
+        if (w9 == 0) goto B23;
         CharacterArchive.SortFilterDisplayStatus.SetEnabledFiler(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B7;
+
+    B6:
         UnresolvedCall();
 
     B7:
@@ -140,6 +148,13 @@ class GeneralTalkCategoryMysekaiPageModel
         if (x8 == 0) goto B11;
         CharacterArchive.SortFilterDisplayStatus.SetSortOrder(/* … */);
         return Result();
+
+    B23:
+        if (x8 == 0) goto B11;
+        // cmp w8, #0
+        CharacterArchive.SortFilterDisplayStatus.SetEnabledFiler(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        goto B7;
 
     B11:
         UnresolvedCall();
@@ -660,7 +675,7 @@ class GeneralTalkCategoryMysekaiPageModel
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x0 == 0) goto B11;
-        CharacterArchive.Mysekai.CharacterArchiveMysekaiSortFilterData.SetFilterData(/* … */);
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
@@ -668,8 +683,15 @@ class GeneralTalkCategoryMysekaiPageModel
         if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x0 == 0) goto B11;
-        _ = CharacterArchive.Mysekai.CharacterArchiveMysekaiSortFilterData.IsEnabledFilter;
+        if (x8 == 0) goto B11;
+        if (w9 == 0) goto B26;
+        goto B28;
+
+    B26:
+        if (x8 == 0) goto B11;
+        // cmp w8, #0
+
+    B28:
         CharacterArchive.SortFilterDisplayStatus.SetEnabledFiler(/* … */);
         CharacterArchive.Mysekai.GeneralTalkCategoryMysekaiPageModel.CreateFilteredViewDataList(/* … */);
         CharacterArchive.Mysekai.GeneralTalkCategoryMysekaiPageModel.CreateSortedViewDataList(/* … */);

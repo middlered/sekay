@@ -48,25 +48,40 @@ class UIMovieRenderTexture
         UnresolvedCall();
     }
 
-    public override UniTask Load(string assetBundleName)
+    public override UniTask<MovieLoadResult> Load(string assetBundleName)
     {
-        // Async MoveNext: 2632 bytes, 164 blocks, 60 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async MoveNext: 4640 bytes, 289 blocks, 98 conditional branches.
+        // Async call: CP.LogUtility.LogError x5
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: CriWare.CriMana.Player.get_movieInfo x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AssetBundleNames.GetMovieAssetBundleName x1
+        // Async call: Sekai.Movie.MovieManager.Free x2
         // Async call: Sekai.Movie.MovieManager.PreLoad x1
         // Async call: Sekai.Movie.MovieManager.Prepare x1
+        // Async call: Sekai.UIMovieTextureBase.AcquireMovieRenderTarget x1
+        // Async call: Sekai.UIMovieTextureBase.GetMovieControllerFromRenderTarget x1
+        // Async call: Sekai.UIMovieTextureBase.get_MovieRenderTarget x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Async call: UnityEngine.Component.get_gameObject x2
-        // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
+        // Async call: System.String.Concat x2
+        // Async call: System.String.Format x3
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.Object.GetInstanceID x3
+        // Async call: UnityEngine.Object.op_Equality x5
         // Async call: UnityEngine.RenderTexture..ctor x1
-        // Generated implementations: 3, 2812 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 3, 4900 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -75,25 +90,40 @@ class UIMovieRenderTexture
         return Result();
     }
 
-    public override UniTask LoadFromBuildData(string assetBundleName, AssetBundleLoader loader, MovieBundleBuildData buildData)
+    public override UniTask<MovieLoadResult> LoadFromBuildData(string assetBundleName, AssetBundleLoader loader, MovieBundleBuildData buildData)
     {
-        // Async MoveNext: 2660 bytes, 164 blocks, 60 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async MoveNext: 4444 bytes, 272 blocks, 91 conditional branches.
+        // Async call: CP.LogUtility.LogError x4
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: CriWare.CriMana.Player.get_movieInfo x1
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitWhile x1
         // Async call: Sekai.AssetBundleNames.GetMovieAssetBundleName x1
+        // Async call: Sekai.Movie.MovieManager.Free x2
         // Async call: Sekai.Movie.MovieManager.PreLoadFromBuildData x1
         // Async call: Sekai.Movie.MovieManager.Prepare x1
+        // Async call: Sekai.UIMovieTextureBase.AcquireMovieRenderTarget x1
+        // Async call: Sekai.UIMovieTextureBase.GetMovieControllerFromRenderTarget x1
+        // Async call: Sekai.UIMovieTextureBase.get_MovieRenderTarget x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Async call: UnityEngine.Component.get_gameObject x2
-        // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
+        // Async call: System.String.Concat x1
+        // Async call: System.String.Format x3
+        // Async call: UnityEngine.Component.get_gameObject x1
+        // Async call: UnityEngine.Object.GetInstanceID x3
+        // Async call: UnityEngine.Object.op_Equality x5
         // Async call: UnityEngine.RenderTexture..ctor x1
-        // Generated implementations: 3, 2840 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Generated implementations: 3, 4704 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B7;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B7:
+        if ((w8 & (1UL << 0)) != 0) goto B9;
+        UnresolvedCall();
+
+    B9:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -126,10 +156,10 @@ class UIMovieRenderTexture
 
     public UniTask PrepareForRendering()
     {
-        // Async MoveNext: 996 bytes, 61 blocks, 25 conditional branches.
+        // Async MoveNext: 788 bytes, 39 blocks, 14 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x1
         // Async call: Sekai.Movie.MovieManager.PrepareForRendering x1
-        // Generated implementations: 2, 1008 bytes total.
+        // Generated implementations: 2, 800 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -162,14 +192,14 @@ class UIMovieRenderTexture
 
     public override UniTask Unload()
     {
-        // Async MoveNext: 612 bytes, 33 blocks, 13 conditional branches.
+        // Async MoveNext: 1152 bytes, 71 blocks, 29 conditional branches.
         // Async call: UnityEngine.Object.op_Inequality x1
         // Async call: UnityEngine.RenderTexture.Release x1
-        // Generated implementations: 2, 624 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Generated implementations: 2, 1164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

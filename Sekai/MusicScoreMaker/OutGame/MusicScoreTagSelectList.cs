@@ -174,13 +174,14 @@ class MusicScoreTagSelectList
         // cmp w8, #0
         UnresolvedCall();
         // cmp w23, #1
-        if (ArmCondition.LT) goto B10;
+        if (ArmCondition.LT) goto B11;
         System.Array.Copy(/* … */);
 
-    B10:
+    B11:
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);
-        MusicScoreMaker.OutGame.MusicScoreTagSelectListCell.Setup(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
         TailCall(Sekai.MusicScoreMaker.OutGame.MusicScoreTagSelectListCell.Refresh);
 
     B9:
@@ -190,7 +191,7 @@ class MusicScoreTagSelectList
     private void OnToggleChanged(int tagId, bool isOn)
     {
         // Generated implementations: 1, 36 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B16;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -199,9 +200,9 @@ class MusicScoreTagSelectList
         UnresolvedCall();
         UnresolvedCall();
 
-    B16:
+    B17:
         UnresolvedCall();
-        CallConstructor<MusicScoreMaker.OutGame.MusicScoreTagSelectList.<>c__DisplayClass14_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x21 == 0) goto B15;
         UnresolvedCall();
         CallConstructor<System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>>(/* … */);

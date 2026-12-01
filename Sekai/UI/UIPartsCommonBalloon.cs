@@ -88,13 +88,13 @@ class UIPartsCommonBalloon
     public void Hide(bool useAnimation = true)
     {
         // Generated implementations: 1, 184 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
-        if ((w20 & (1UL << 0)) == 0) goto B6;
+    B15:
+        if ((w21 & (1UL << 0)) == 0) goto B17;
         if (x0 == 0) goto B5;
         DG.Tweening.TweenExtensions.Kill(/* … */);
 
@@ -104,6 +104,10 @@ class UIPartsCommonBalloon
         CallConstructor<DG.Tweening.TweenCallback>(/* … */);
         DG.Tweening.TweenSettingsExtensions.OnComplete<object>(/* … */);
         TailCall(Unresolved);
+
+    B17:
+        if (x0 == 0) goto B6;
+        DG.Tweening.TweenExtensions.Kill(/* … */);
 
     B6:
         if (x0 == 0) goto B13;

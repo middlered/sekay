@@ -1105,11 +1105,11 @@ class MusicSelectSingleListCell
     B237:
         UI.MusicSelectSingleListCell.SetClearStatusImage(/* … */);
         if (x8 == 0) goto B91;
-        if (w8 != 0) goto B49;
+        if (w8 != 0) goto B242;
         UnresolvedCall();
 
-    B49:
-        MusicUtility.HasMusicCategoryOf(/* … */);
+    B242:
+        MusicUtility.HasAny2DMV(/* … */);
         if (x8 == 0) goto B92;
         MusicUtility.HasMusicCategoryOf(/* … */);
         if (x8 == 0) goto B93;

@@ -152,7 +152,7 @@ class PlayListWorldsController
 
     private UniTask CalcWorldPositions(int index, float t = 0, CancellationToken cancellationToken)
     {
-        // Async MoveNext: 2144 bytes, 135 blocks, 50 conditional branches.
+        // Async MoveNext: 2196 bytes, 138 blocks, 51 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Yield x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: ImprovedLinq.Count<__Il2CppFullySharedGenericType> x2
@@ -164,7 +164,7 @@ class PlayListWorldsController
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x2
         // Async call: System.Nullable<__Il2CppFullySharedGenericStructType>..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
-        // Generated implementations: 2, 2156 bytes total.
+        // Generated implementations: 2, 2208 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -1696,6 +1696,7 @@ class PlayListWorldsController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B469:
         UnresolvedCall();
@@ -1713,6 +1714,10 @@ class PlayListWorldsController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        if (w8 != 0) goto B528;
+        UnresolvedCall();
+
+    B528:
         AreaUtility.GetAvailableAreaOf(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
@@ -2588,6 +2593,7 @@ class PlayListWorldsController
         goto B454;
         goto B454;
         goto B454;
+        goto B454;
         goto B387;
         goto B387;
         goto B454;
@@ -2851,6 +2857,7 @@ class PlayListWorldsController
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -2961,6 +2968,10 @@ class PlayListWorldsController
         if (x8 == 0) goto B66;
         if (x0 == 0) goto B66;
         _ = MasterAreaModel.Id;
+        if (w9 != 0) goto B95;
+        UnresolvedCall();
+
+    B95:
         AreaUtility.GetGroupAreas(/* … */);
         if (x20 == 0) goto B66;
         if (x21 != 0) goto B83;
@@ -3384,7 +3395,7 @@ class PlayListWorldsController
 
     private UniTask WaitAndActivateAreaGroup(PlayListWorldCell cell, CancellationToken ct)
     {
-        // Async MoveNext: 1444 bytes, 97 blocks, 37 conditional branches.
+        // Async MoveNext: 1496 bytes, 100 blocks, 38 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Sekai.AreaUtility.IsExistAvailableGroupArea x1
         // Async call: Sekai.MasterAreaModel.get_GroupId x1
@@ -3393,7 +3404,7 @@ class PlayListWorldsController
         // Async call: System.Object..ctor x1
         // Async call: System.Threading.CancellationToken.get_IsCancellationRequested x1
         // Async call: UnityEngine.Object.op_Equality x1
-        // Generated implementations: 3, 1656 bytes total.
+        // Generated implementations: 3, 1708 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

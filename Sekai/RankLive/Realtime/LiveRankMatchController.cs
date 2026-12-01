@@ -35,20 +35,22 @@ class LiveRankMatchController
 
     private void CreateIConnections(IPlayerStatus playerStatusHandler, ILiveScoreSendable myScoreSendable)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<RankLive.Realtime.LiveMatchMaker>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.LivePlayerStatusHandler>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.LiveRoomHandler>(/* … */);
+        UnresolvedCall();
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
         TailCall(Unresolved);
     }
 

@@ -3,10 +3,10 @@ namespace Sekai.Core.Live;
 
 class ActiveSkill
 {
-    public ActiveSkill(BaseSkillEffect skillEffect, float time)
+    public ActiveSkill(BaseSkillEffect skillEffect, float time, int skillGroupId)
     {
         UnresolvedCall();
-        if (x20 == 0) goto B2;
+        if (x21 == 0) goto B2;
         return Result();
 
     B2:

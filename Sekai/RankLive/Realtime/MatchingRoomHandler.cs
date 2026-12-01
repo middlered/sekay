@@ -49,10 +49,10 @@ class MatchingRoomHandler
         UnresolvedCall();
 
     B11:
-        if (w8 != 0) goto B76;
+        if (w8 != 0) goto B85;
         UnresolvedCall();
 
-    B76:
+    B85:
         TailCall(CP.LogUtility.LogError);
 
     B14:
@@ -71,25 +71,23 @@ class MatchingRoomHandler
         UnresolvedCall();
 
     B20:
-        if (w8 != 0) goto B77;
+        if (w8 != 0) goto B86;
         UnresolvedCall();
 
-    B77:
+    B86:
         CP.LogUtility.LogError(/* … */);
-
-    B78:
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.LiveIdResponse>(/* … */);
-        if (x8 == 0) goto B79;
-        CallIndirect(x9);
+        if ((w8 & (1UL << 0)) != 0) goto B88;
+        UnresolvedCall();
+        UnresolvedCall();
 
-    B79:
-        return;
+    B88:
+        goto B93;
 
     B25:
-        if (x8 == 0) goto B78;
+        if (x8 == 0) goto B90;
         CallIndirect(x9);
-        if (x22 == 0) goto B78;
+        if (x22 == 0) goto B90;
         if (x9 == 0) goto B31;
 
     B29:
@@ -99,12 +97,12 @@ class MatchingRoomHandler
 
     B31:
         UnresolvedCall();
-        goto B82;
+        goto B96;
 
     B32:
         if (x8 == 0) goto B47;
         CallIndirect(x9);
-        if (x20 == 0) goto B47;
+        if (x19 == 0) goto B47;
         if (x9 == 0) goto B38;
 
     B36:
@@ -114,7 +112,7 @@ class MatchingRoomHandler
 
     B38:
         UnresolvedCall();
-        goto B83;
+        goto B97;
 
     B39:
         UnresolvedCall();
@@ -142,6 +140,23 @@ class MatchingRoomHandler
         if ((w8 & (1UL << 0)) == 0) goto B10;
         goto B11;
 
+    B90:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B92;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B92:
+
+    B93:
+        CallConstructor<RankLive.Realtime.Response<__Il2CppFullySharedGenericStructType>>(/* … */);
+        UnresolvedCall();
+        if (x8 == 0) goto B94;
+        CallIndirect(x9);
+
+    B94:
+        return;
+
     B47:
         if (x8 == 0) goto B61;
         if ((w8 & (1UL << 0)) == 0) goto B62;
@@ -156,10 +171,10 @@ class MatchingRoomHandler
         UnresolvedCall();
 
     B52:
-        if (w8 != 0) goto B81;
+        if (w8 != 0) goto B95;
         UnresolvedCall();
 
-    B81:
+    B95:
         CP.LogUtility.LogError(/* … */);
         return;
 
@@ -178,13 +193,13 @@ class MatchingRoomHandler
 
     B67:
 
-    B82:
+    B96:
         CallIndirect(x8);
         return;
 
     B65:
 
-    B83:
+    B97:
         CallIndirect(x8);
         return;
 

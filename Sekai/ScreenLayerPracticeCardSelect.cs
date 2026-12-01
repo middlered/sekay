@@ -688,7 +688,8 @@ class ScreenLayerPracticeCardSelect
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         if (x20 == 0) goto B10;
-        TailCall(Sekai.ScreenLayerNewSpecialTrainingAnimation.Setup);
+        UnresolvedCall();
+        TailCall(Unresolved);
 
     B10:
         UnresolvedCall();

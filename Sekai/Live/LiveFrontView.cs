@@ -24,7 +24,7 @@ class LiveFrontView
 
     public override void CreateNotePool(Dictionary<ValueTuple<NoteCategory, NoteType>, int> notePoolCount)
     {
-        if (x8 == 0) goto B5;
+        if (x0 == 0) goto B5;
         TailCall(Sekai.Live.NotesViewManager.CreateNotePool);
 
     B5:
@@ -584,7 +584,7 @@ class LiveFrontView
         UnityEngine.GameObject.SetActive(/* … */);
 
     B34:
-        if (x9 == 0) goto B41;
+        if (x9 == 0) goto B77;
         // cmp w12, w14
         if (ArmCondition.LO) goto B38;
         // cmp x14, x13
@@ -592,13 +592,13 @@ class LiveFrontView
 
     B38:
         // cmp w12, w13
-        if (ArmCondition.LO) goto B41;
+        if (ArmCondition.LO) goto B77;
         // cmp x11, x10
-        if (ArmCondition.NE) goto B41;
+        if (ArmCondition.NE) goto B77;
 
-    B41:
+    B77:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<Live.NotesViewManager>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B61;
         Live.NotesViewManager.Setup(/* … */);

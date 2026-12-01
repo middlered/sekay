@@ -159,7 +159,7 @@ class LifeConditionScoreSkillEffect
         UnresolvedCall();
     }
 
-    public override float CalculateScoreFactor(INote note, LiveScore score)
+    public override float CalculateRawScoreFactor(INote note, LiveScore score)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -167,9 +167,9 @@ class LifeConditionScoreSkillEffect
         UnresolvedCall();
 
     B2:
-        if (x19 == 0) goto B44;
+        if (x19 == 0) goto B48;
         // cmn w9, #1
-        if (x20 == 0) goto B44;
+        if (x20 == 0) goto B48;
         if (x9 == 0) goto B8;
 
     B6:
@@ -182,174 +182,186 @@ class LifeConditionScoreSkillEffect
         CallIndirect(x8);
         // cmp w0, #4
         if (ArmCondition.GE) goto B11;
-        goto B61;
+        goto B47;
 
     B10:
         CallIndirect(x8);
         // cmp w0, #4
-        if (ArmCondition.LT) goto B61;
+        if (ArmCondition.LT) goto B47;
 
     B11:
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B48;
         goto B14;
 
     B13:
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B48;
 
     B14:
         // cmp w20, w8
-        if (ArmCondition.GE) goto B61;
+        if (ArmCondition.GE) goto B47;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B44;
+        if (x8 == 0) goto B48;
         // cmp w8, #1
         if (ArmCondition.NE) goto B13;
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B48;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B44;
+        if (x8 == 0) goto B48;
         // cmp w8, #1
-        if (ArmCondition.LE) goto B53;
+        if (ArmCondition.LE) goto B27;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.EQ) goto B33;
         // cmp w8, #3
-        if (ArmCondition.EQ) goto B29;
+        if (ArmCondition.EQ) goto B37;
         // cmp w8, #4
         if (ArmCondition.NE) goto B13;
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B48;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B44;
+        if (x8 == 0) goto B48;
         // cmp w22, w8
         if (ArmCondition.NE) goto B13;
-        goto B40;
+        goto B44;
 
-    B53:
-        if (w8 == 0) goto B33;
+    B27:
+        if (w8 == 0) goto B41;
         // cmp w8, #1
         if (ArmCondition.NE) goto B13;
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B48;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B44;
+        if (x8 == 0) goto B48;
         // cmp w22, w8
         if (ArmCondition.LE) goto B13;
-        goto B40;
-
-    B25:
-        if (x0 == 0) goto B44;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B44;
-        // cmp w22, w8
-        if (ArmCondition.GT) goto B13;
-        goto B40;
-
-    B29:
-        if (x0 == 0) goto B44;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B44;
-        // cmp w22, w8
-        if (ArmCondition.GE) goto B13;
-        goto B40;
+        goto B44;
 
     B33:
-        if (x0 == 0) goto B44;
+        if (x0 == 0) goto B48;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B44;
+        if (x8 == 0) goto B48;
+        // cmp w22, w8
+        if (ArmCondition.GT) goto B13;
+        goto B44;
+
+    B37:
+        if (x0 == 0) goto B48;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B48;
+        // cmp w22, w8
+        if (ArmCondition.GE) goto B13;
+        goto B44;
+
+    B41:
+        if (x0 == 0) goto B48;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B48;
         // cmp w22, w8
         if (ArmCondition.LT) goto B13;
 
-    B40:
-        if (x0 == 0) goto B44;
+    B44:
+        if (x0 == 0) goto B48;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B44;
+        if (x8 == 0) goto B48;
 
-    B61:
+    B47:
         return Result();
 
-    B44:
+    B48:
         UnresolvedCall();
     }
 
-    public override float GetScoreFactor(LiveScore score)
+    public override float CalculateScoreFactor(INote note, LiveScore score)
+    {
+        CallIndirect(x9);
+        return Result();
+    }
+
+    public override float GetRawScoreFactor(LiveScore score)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B39;
         goto B5;
 
     B4:
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B39;
 
     B5:
-        // cmp w20, w8
-        if (ArmCondition.GE) goto B45;
+        // cmp w19, w8
+        if (ArmCondition.GE) goto B38;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B39;
         // cmp w8, #1
         if (ArmCondition.NE) goto B4;
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B39;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B39;
         // cmp w8, #1
-        if (ArmCondition.LE) goto B42;
+        if (ArmCondition.LE) goto B18;
         // cmp w8, #2
-        if (ArmCondition.EQ) goto B20;
-        // cmp w8, #3
         if (ArmCondition.EQ) goto B24;
+        // cmp w8, #3
+        if (ArmCondition.EQ) goto B28;
         // cmp w8, #4
         if (ArmCondition.NE) goto B4;
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B39;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B39;
         // cmp w21, w8
         if (ArmCondition.NE) goto B4;
-        goto B31;
+        goto B35;
 
-    B42:
-        if (w8 == 0) goto B28;
+    B18:
+        if (w8 == 0) goto B32;
         // cmp w8, #1
         if (ArmCondition.NE) goto B4;
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B39;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B39;
         // cmp w21, w8
         if (ArmCondition.LE) goto B4;
-        goto B31;
-
-    B20:
-        if (x0 == 0) goto B35;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B35;
-        // cmp w21, w8
-        if (ArmCondition.GT) goto B4;
-        goto B31;
+        goto B35;
 
     B24:
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B39;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B39;
         // cmp w21, w8
-        if (ArmCondition.GE) goto B4;
-        goto B31;
+        if (ArmCondition.GT) goto B4;
+        goto B35;
 
     B28:
-        if (x0 == 0) goto B35;
+        if (x0 == 0) goto B39;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B35;
+        if (x8 == 0) goto B39;
+        // cmp w21, w8
+        if (ArmCondition.GE) goto B4;
+        goto B35;
+
+    B32:
+        if (x0 == 0) goto B39;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B39;
         // cmp w21, w8
         if (ArmCondition.LT) goto B4;
 
-    B31:
-        if (x0 == 0) goto B35;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B35;
-        return Result();
-
-    B45:
-        return Result();
-
     B35:
+        if (x0 == 0) goto B39;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B39;
+        return Result();
+
+    B38:
+        return Result();
+
+    B39:
         UnresolvedCall();
+    }
+
+    public override float GetScoreFactor(LiveScore score)
+    {
+        CallIndirect(x9);
+        return Result();
     }
 
     public override SkillType get_Type()

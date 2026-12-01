@@ -539,6 +539,155 @@ class MusicUtility
         UnresolvedCall();
     }
 
+    public static bool CanSwitchToWatchableMvVocal(MasterMusicAllModel musicAll, int currentVocalId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B48;
+        _ = MasterMusicAllModel.MusicVocals;
+        if (x0 == 0) goto B48;
+        if (x9 == 0) goto B8;
+
+    B6:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B10;
+        if (ArmCondition.NE) goto B6;
+
+    B8:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 != 0) goto B11;
+        goto B44;
+
+    B10:
+        CallIndirect(x9);
+        if (x0 == 0) goto B44;
+
+    B11:
+        goto B13;
+
+    B12:
+        if (x21 == 0) goto B44;
+
+    B13:
+        if (x9 == 0) goto B17;
+
+    B15:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B18;
+        if (ArmCondition.NE) goto B15;
+
+    B17:
+        UnresolvedCall();
+        goto B19;
+
+    B18:
+
+    B19:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B34;
+        if (x22 == 0) goto B46;
+        if (x9 == 0) goto B25;
+
+    B23:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B26;
+        if (ArmCondition.NE) goto B23;
+
+    B25:
+        UnresolvedCall();
+        goto B27;
+
+    B26:
+
+    B27:
+        CallIndirect(x8);
+        if (x0 == 0) goto B45;
+        _ = MasterMusicVocalModel.Id;
+        // cmp w0, w19
+        if (ArmCondition.EQ) goto B12;
+        _ = MasterMusicAllModel.Id;
+        _ = MasterMusicVocalModel.Id;
+        if (w8 != 0) goto B31;
+        UnresolvedCall();
+
+    B31:
+        MusicUtility.HasAnyWatchableMv(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B12;
+        if (x20 != 0) goto B35;
+        goto B42;
+
+    B34:
+        if (x20 == 0) goto B42;
+
+    B35:
+        if (x9 == 0) goto B39;
+
+    B37:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B40;
+        if (ArmCondition.NE) goto B37;
+
+    B39:
+        UnresolvedCall();
+        goto B41;
+
+    B40:
+
+    B41:
+        CallIndirect(x8);
+
+    B42:
+        if (x19 != 0) goto B49;
+        return Result();
+
+    B44:
+        UnresolvedCall();
+        goto B47;
+
+    B45:
+        UnresolvedCall();
+        goto B47;
+
+    B46:
+        UnresolvedCall();
+
+    B47:
+
+    B48:
+        UnresolvedCall();
+
+    B49:
+        UnresolvedCall();
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+        goto B57;
+
+    B57:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B60;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 != 0) goto B35;
+        goto B42;
+
+    B60:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     public static bool CheckAnyUserMusicAllPerfect(UserMusicResult[] results)
     {
         if (x0 == 0) goto B8;
@@ -1154,11 +1303,6 @@ class MusicUtility
         if (ArmCondition.LT) goto B32;
         goto B9;
 
-    B29:
-        MusicUtility.ForceUpdateAprilFoolVocalIdIfNeeded(/* … */);
-        if (x21 == 0) goto B33;
-        UnresolvedCall();
-
     B8:
         // cmp x26, x8
         if (ArmCondition.GE) goto B32;
@@ -1168,36 +1312,14 @@ class MusicUtility
         if (w0 == 0) goto B8;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B33;
-        if (w8 == 0) goto B14;
-        MusicUtility.HasMusicCategoryOf(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B15;
-        goto B23;
-
-    B14:
-        UnresolvedCall();
-        MusicUtility.HasMusicCategoryOf(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B23;
-
-    B15:
-        if (w8 == 0) goto B18;
-        MusicUtility.HasMusicCategoryOf(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B19;
-        goto B23;
-
-    B18:
-        UnresolvedCall();
-        MusicUtility.HasMusicCategoryOf(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B23;
-
-    B19:
-        if (w8 == 0) goto B22;
-        MusicUtility.HasMusicCategoryOf(/* … */);
+        if (w8 == 0) goto B40;
+        MusicUtility.HasAnyMV(/* … */);
         if (w0 == 0) goto B8;
         goto B23;
 
-    B22:
+    B40:
         UnresolvedCall();
-        MusicUtility.HasMusicCategoryOf(/* … */);
+        MusicUtility.HasAnyMV(/* … */);
         if (w0 == 0) goto B8;
 
     B23:
@@ -1216,7 +1338,12 @@ class MusicUtility
         CallConstructor<MusicItemData>(/* … */);
         if (w8 != 0) goto B29;
         UnresolvedCall();
-        goto B29;
+
+    B29:
+        MusicUtility.ForceUpdateAprilFoolVocalIdIfNeeded(/* … */);
+        if (x21 == 0) goto B33;
+        UnresolvedCall();
+        goto B8;
 
     B31:
         if (ArmCondition.GE) goto B33;
@@ -1485,6 +1612,147 @@ class MusicUtility
 
     B6:
         return Result();
+    }
+
+    public static int FindFirstWatchableMvVocalId(MasterMusicAllModel musicAll)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B46;
+        _ = MasterMusicAllModel.MusicVocals;
+        if (x0 == 0) goto B46;
+        if (x9 == 0) goto B8;
+
+    B6:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B9;
+        if (ArmCondition.NE) goto B6;
+
+    B8:
+        UnresolvedCall();
+        goto B10;
+
+    B9:
+
+    B10:
+        CallIndirect(x9);
+
+    B11:
+        if (x20 == 0) goto B42;
+        if (x9 == 0) goto B16;
+
+    B14:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B17;
+        if (ArmCondition.NE) goto B14;
+
+    B16:
+        UnresolvedCall();
+        goto B18;
+
+    B17:
+
+    B18:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B32;
+        if (x20 == 0) goto B43;
+        if (x9 == 0) goto B24;
+
+    B22:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B25;
+        if (ArmCondition.NE) goto B22;
+
+    B24:
+        UnresolvedCall();
+        goto B26;
+
+    B25:
+
+    B26:
+        CallIndirect(x8);
+        _ = MasterMusicAllModel.Id;
+        if (x20 == 0) goto B44;
+        _ = MasterMusicVocalModel.Id;
+        if (w8 != 0) goto B29;
+        UnresolvedCall();
+
+    B29:
+        MusicUtility.HasAnyWatchableMv(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B11;
+        _ = MasterMusicVocalModel.Id;
+        if (x21 != 0) goto B33;
+        goto B40;
+
+    B32:
+        if (x21 == 0) goto B40;
+
+    B33:
+        if (x9 == 0) goto B37;
+
+    B35:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B38;
+        if (ArmCondition.NE) goto B35;
+
+    B37:
+        UnresolvedCall();
+        goto B39;
+
+    B38:
+
+    B39:
+        CallIndirect(x8);
+
+    B40:
+        if (x19 != 0) goto B47;
+        return Result();
+
+    B42:
+        UnresolvedCall();
+        goto B45;
+
+    B43:
+        UnresolvedCall();
+        goto B45;
+
+    B44:
+        UnresolvedCall();
+
+    B45:
+
+    B46:
+        UnresolvedCall();
+
+    B47:
+        UnresolvedCall();
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+        goto B55;
+
+    B55:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B58;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 != 0) goto B33;
+        goto B40;
+
+    B58:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
     }
 
     private static void ForceUpdateAprilFoolVocalIdIfNeeded(ref MusicItemData result)
@@ -3275,6 +3543,199 @@ class MusicUtility
         UnresolvedCall();
     }
 
+    public static MasterMusicAssetVariant GetPublishedVocalSpecificVariant(int musicId, int musicVocalId, MusicCategory category)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 == 0) goto B5;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w8 & (1UL << 0)) == 0) goto B6;
+        goto B55;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B55;
+
+    B6:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B61;
+        MasterDataManager.GetMusicCategoryEntries(/* … */);
+        if (x0 == 0) goto B61;
+        if (x9 == 0) goto B14;
+
+    B12:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.NE) goto B12;
+
+    B14:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 != 0) goto B17;
+        goto B56;
+
+    B16:
+        CallIndirect(x9);
+        if (x0 == 0) goto B56;
+
+    B17:
+        goto B19;
+
+    B18:
+        if (x22 == 0) goto B56;
+
+    B19:
+        if (x9 == 0) goto B23;
+
+    B21:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.NE) goto B21;
+
+    B23:
+        UnresolvedCall();
+        goto B25;
+
+    B24:
+
+    B25:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B46;
+        if (x22 == 0) goto B57;
+        if (x9 == 0) goto B31;
+
+    B29:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.NE) goto B29;
+
+    B31:
+        UnresolvedCall();
+        goto B33;
+
+    B32:
+
+    B33:
+        CallIndirect(x8);
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        if (x22 == 0) goto B58;
+        // cmp x8, #0
+        // ccmp x8, x21, #4, ne
+        if (ArmCondition.GT) goto B18;
+        if (w8 == 0) goto B18;
+        if (w8 != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
+        // cmp w8, w19
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        CallConstructor<System.Nullable<__Il2CppFullySharedGenericStructType>>(/* … */);
+        if (x23 == 0) goto B59;
+        MasterDataManager.GetMasterMusicAssetVariant(/* … */);
+        if (x0 == 0) goto B18;
+        // cmp w8, w20
+        if (ArmCondition.NE) goto B18;
+        if (x20 != 0) goto B47;
+        goto B54;
+
+    B46:
+        if (x20 == 0) goto B54;
+
+    B47:
+        if (x9 == 0) goto B51;
+
+    B49:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B52;
+        if (ArmCondition.NE) goto B49;
+
+    B51:
+        UnresolvedCall();
+        goto B53;
+
+    B52:
+
+    B53:
+        CallIndirect(x8);
+
+    B54:
+        if (x19 != 0) goto B62;
+
+    B55:
+        return Result();
+
+    B56:
+        UnresolvedCall();
+        goto B60;
+
+    B57:
+        UnresolvedCall();
+        goto B60;
+
+    B58:
+        UnresolvedCall();
+        goto B60;
+
+    B59:
+        UnresolvedCall();
+
+    B60:
+
+    B61:
+        UnresolvedCall();
+
+    B62:
+        UnresolvedCall();
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+        goto B73;
+
+    B73:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B77;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 != 0) goto B47;
+        goto B54;
+
+    B77:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     public static int GetScoreRankInt(int score, MasterPlayLevelScore masterPlayLevelScore)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
@@ -4148,6 +4609,784 @@ class MusicUtility
         UnresolvedCall();
     }
 
+    public static void GetWatchableMvCategories(int musicId, int musicVocalId, List<MusicCategory> result)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x19 == 0) goto B20;
+        UnresolvedCall();
+        if (w0 == 0) goto B13;
+        // cmp w2, #1
+        if (ArmCondition.LT) goto B6;
+        System.Array.Clear(/* … */);
+
+    B6:
+        if (w8 == 0) goto B14;
+
+    B7:
+        MusicUtility.HasCommonMusicCategory(/* … */);
+        if (w0 != 0) goto B15;
+
+    B8:
+        if (w8 == 0) goto B16;
+
+    B9:
+        MusicUtility.HasWatchable2DMv(/* … */);
+        if (w0 != 0) goto B17;
+
+    B10:
+        if (w8 == 0) goto B18;
+
+    B11:
+        MusicUtility.HasCommonMusicCategory(/* … */);
+        if (w0 != 0) goto B19;
+
+    B12:
+        return;
+
+    B13:
+        if (w8 != 0) goto B7;
+
+    B14:
+        UnresolvedCall();
+        MusicUtility.HasCommonMusicCategory(/* … */);
+        if (w0 == 0) goto B8;
+
+    B15:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B16:
+        UnresolvedCall();
+        MusicUtility.HasWatchable2DMv(/* … */);
+        if (w0 == 0) goto B10;
+
+    B17:
+        UnresolvedCall();
+        if (w8 != 0) goto B11;
+
+    B18:
+        UnresolvedCall();
+        MusicUtility.HasCommonMusicCategory(/* … */);
+        if (w0 == 0) goto B12;
+
+    B19:
+        UnresolvedCall();
+        return;
+
+    B20:
+        UnresolvedCall();
+    }
+
+    public static bool HasAny2DMV(MasterMusicAllModel musicAll)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        MusicUtility.HasMusicCategoryOf(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        MusicUtility.HasMusicCategoryOf(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x19 == 0) goto B11;
+        _ = MasterMusicAllModel.Music;
+        if (x0 == 0) goto B11;
+        _ = MasterMusicModel.Id;
+        if (w9 == 0) goto B10;
+        TailCall(Sekai.MusicUtility.HasAnyVocalSpecific2DMV);
+
+    B10:
+        UnresolvedCall();
+        TailCall(Sekai.MusicUtility.HasAnyVocalSpecific2DMV);
+
+    B11:
+        UnresolvedCall();
+    }
+
+    private static bool HasAnyCommonMv(int musicId)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        MusicUtility.HasCommonMusicCategory(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        MusicUtility.HasCommonMusicCategory(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B6:
+        if (w8 == 0) goto B9;
+        MusicUtility.HasCommonMusicCategory(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
+        MusicUtility.HasCommonMusicCategory(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B10:
+        if (w8 == 0) goto B12;
+        TailCall(Sekai.MusicUtility.HasCommonMusicCategory);
+
+    B12:
+        UnresolvedCall();
+        TailCall(Sekai.MusicUtility.HasCommonMusicCategory);
+    }
+
+    public static bool HasAnyMV(MasterMusicAllModel musicAll)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        MusicUtility.HasMusicCategoryOf(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+        goto B8;
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        MusicUtility.HasMusicCategoryOf(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B6:
+        if (w8 == 0) goto B9;
+        MusicUtility.HasMusicCategoryOf(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+
+    B8:
+        return Result();
+
+    B9:
+        UnresolvedCall();
+        MusicUtility.HasMusicCategoryOf(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B8;
+
+    B10:
+        if (w8 == 0) goto B12;
+        TailCall(Sekai.MusicUtility.HasAny2DMV);
+
+    B12:
+        UnresolvedCall();
+        TailCall(Sekai.MusicUtility.HasAny2DMV);
+    }
+
+    public static bool HasAnyVocalSpecific2DMV(int musicId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 == 0) goto B5;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B4:
+        goto B52;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B4;
+
+    B6:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B57;
+        MasterDataManager.GetMusicCategoryEntries(/* … */);
+        if (x0 == 0) goto B57;
+        if (x9 == 0) goto B14;
+
+    B12:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.NE) goto B12;
+
+    B14:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 != 0) goto B17;
+        goto B53;
+
+    B16:
+        CallIndirect(x9);
+        if (x0 == 0) goto B53;
+
+    B17:
+        goto B19;
+
+    B18:
+        if (x20 == 0) goto B53;
+
+    B19:
+        if (x9 == 0) goto B23;
+
+    B21:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.NE) goto B21;
+
+    B23:
+        UnresolvedCall();
+        goto B25;
+
+    B24:
+
+    B25:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B43;
+        if (x21 == 0) goto B55;
+        if (x9 == 0) goto B31;
+
+    B29:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.NE) goto B29;
+
+    B31:
+        UnresolvedCall();
+        goto B33;
+
+    B32:
+
+    B33:
+        CallIndirect(x8);
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        if (x21 == 0) goto B54;
+        // cmp x8, #0
+        // ccmp x8, x19, #4, ne
+        if (ArmCondition.GT) goto B18;
+        if (w8 == 0) goto B18;
+        if (w8 != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
+        // cmp w8, #1
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if (x21 != 0) goto B44;
+        goto B51;
+
+    B43:
+        if (x21 == 0) goto B51;
+
+    B44:
+        if (x9 == 0) goto B48;
+
+    B46:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B49;
+        if (ArmCondition.NE) goto B46;
+
+    B48:
+        UnresolvedCall();
+        goto B50;
+
+    B49:
+
+    B50:
+        CallIndirect(x8);
+
+    B51:
+        if (x19 != 0) goto B58;
+
+    B52:
+        return Result();
+
+    B53:
+        UnresolvedCall();
+        goto B56;
+
+    B54:
+        UnresolvedCall();
+        goto B56;
+
+    B55:
+        UnresolvedCall();
+
+    B56:
+
+    B57:
+        UnresolvedCall();
+
+    B58:
+        UnresolvedCall();
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+
+    B65:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B69;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 != 0) goto B44;
+        goto B51;
+
+    B69:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public static bool HasAnyVocalSpecificMusicCategoryRecord(int musicId, MusicCategory category)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 == 0) goto B5;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B4:
+        goto B47;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B4;
+
+    B6:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B52;
+        MasterDataManager.GetMusicCategoryEntries(/* … */);
+        if (x0 == 0) goto B52;
+        if (x9 == 0) goto B12;
+
+    B10:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B14;
+        if (ArmCondition.NE) goto B10;
+
+    B12:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 != 0) goto B15;
+        goto B48;
+
+    B14:
+        CallIndirect(x9);
+        if (x0 == 0) goto B48;
+
+    B15:
+        goto B17;
+
+    B16:
+        if (x20 == 0) goto B48;
+
+    B17:
+        if (x9 == 0) goto B21;
+
+    B19:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B22;
+        if (ArmCondition.NE) goto B19;
+
+    B21:
+        UnresolvedCall();
+        goto B23;
+
+    B22:
+
+    B23:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B38;
+        if (x21 == 0) goto B49;
+        if (x9 == 0) goto B29;
+
+    B27:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B30;
+        if (ArmCondition.NE) goto B27;
+
+    B29:
+        UnresolvedCall();
+        goto B31;
+
+    B30:
+
+    B31:
+        CallIndirect(x8);
+        if (x0 == 0) goto B50;
+        if (w8 == 0) goto B16;
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
+        // cmp w8, w19
+        if ((w8 & (1UL << 0)) == 0) goto B16;
+        if (x21 != 0) goto B39;
+        goto B46;
+
+    B38:
+        if (x21 == 0) goto B46;
+
+    B39:
+        if (x9 == 0) goto B43;
+
+    B41:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B44;
+        if (ArmCondition.NE) goto B41;
+
+    B43:
+        UnresolvedCall();
+        goto B45;
+
+    B44:
+
+    B45:
+        CallIndirect(x8);
+
+    B46:
+        if (x19 != 0) goto B53;
+
+    B47:
+        return Result();
+
+    B48:
+        UnresolvedCall();
+        goto B51;
+
+    B49:
+        UnresolvedCall();
+        goto B51;
+
+    B50:
+        UnresolvedCall();
+
+    B51:
+
+    B52:
+        UnresolvedCall();
+
+    B53:
+        UnresolvedCall();
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+        goto B59;
+
+    B59:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B63;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 != 0) goto B39;
+        goto B46;
+
+    B63:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    public static bool HasAnyWatchableMv(int musicId, int musicVocalId)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        MusicUtility.HasAnyCommonMv(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        MusicUtility.HasAnyCommonMv(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (w8 == 0) goto B13;
+        if ((w8 & (1UL << 0)) == 0) goto B14;
+
+    B8:
+        if (w8 == 0) goto B15;
+
+    B9:
+        MusicUtility.GetPublishedVocalSpecificVariant(/* … */);
+        if (x0 == 0) goto B16;
+
+    B10:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B18;
+        UserDataManager.GetUserMusicVocals(/* … */);
+        if (w9 == 0) goto B17;
+        TailCall(Sekai.MusicUtility.IsOwnedMusicVocal);
+
+    B13:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B14:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B15:
+        UnresolvedCall();
+        MusicUtility.GetPublishedVocalSpecificVariant(/* … */);
+        if (x0 != 0) goto B10;
+
+    B16:
+        return Result();
+
+    B17:
+        UnresolvedCall();
+        TailCall(Sekai.MusicUtility.IsOwnedMusicVocal);
+
+    B18:
+        UnresolvedCall();
+    }
+
+    public static bool HasCommonMusicCategory(int musicId, MusicCategory category)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 == 0) goto B5;
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B4:
+        goto B52;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B4;
+
+    B6:
+        if (w8 != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        TimeUtility.GetCurrentTimestamp(/* … */);
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B57;
+        MasterDataManager.GetMusicCategoryEntries(/* … */);
+        if (x0 == 0) goto B57;
+        if (x9 == 0) goto B14;
+
+    B12:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.NE) goto B12;
+
+    B14:
+        UnresolvedCall();
+        CallIndirect(x9);
+        if (x0 != 0) goto B17;
+        goto B53;
+
+    B16:
+        CallIndirect(x9);
+        if (x0 == 0) goto B53;
+
+    B17:
+        goto B19;
+
+    B18:
+        if (x21 == 0) goto B53;
+
+    B19:
+        if (x9 == 0) goto B23;
+
+    B21:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.NE) goto B21;
+
+    B23:
+        UnresolvedCall();
+        goto B25;
+
+    B24:
+
+    B25:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B43;
+        if (x22 == 0) goto B54;
+        if (x9 == 0) goto B31;
+
+    B29:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B32;
+        if (ArmCondition.NE) goto B29;
+
+    B31:
+        UnresolvedCall();
+        goto B33;
+
+    B32:
+
+    B33:
+        CallIndirect(x8);
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        if (x22 == 0) goto B55;
+        // cmp x8, #0
+        // ccmp x8, x20, #4, ne
+        if (ArmCondition.GT) goto B18;
+        if (w8 != 0) goto B18;
+        if (w8 != 0) goto B40;
+        UnresolvedCall();
+
+    B40:
+        System.Enum.TryParse<__Il2CppFullySharedGenericStructType>(/* … */);
+        // cmp w8, w19
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        if (x20 != 0) goto B44;
+        goto B51;
+
+    B43:
+        if (x20 == 0) goto B51;
+
+    B44:
+        if (x9 == 0) goto B48;
+
+    B46:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B49;
+        if (ArmCondition.NE) goto B46;
+
+    B48:
+        UnresolvedCall();
+        goto B50;
+
+    B49:
+
+    B50:
+        CallIndirect(x8);
+
+    B51:
+        if (x19 != 0) goto B58;
+
+    B52:
+        return Result();
+
+    B53:
+        UnresolvedCall();
+        goto B56;
+
+    B54:
+        UnresolvedCall();
+        goto B56;
+
+    B55:
+        UnresolvedCall();
+
+    B56:
+
+    B57:
+        UnresolvedCall();
+
+    B58:
+        UnresolvedCall();
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+        goto B65;
+
+    B65:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B69;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 != 0) goto B44;
+        goto B51;
+
+    B69:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
     public static bool HasMusicCategoryOf(MasterMusicAllModel master, MusicCategory category)
     {
         // Generated implementations: 1, 16 bytes total.
@@ -4227,6 +5466,67 @@ class MusicUtility
         UnresolvedCall();
     }
 
+    public static bool HasVocalSpecificMusicCategory(int musicId, int musicVocalId, MusicCategory category)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        MusicUtility.GetPublishedVocalSpecificVariant(/* … */);
+        // cmp x0, #0
+        return Result();
+    }
+
+    public static bool HasWatchable2DMv(int musicId, int musicVocalId)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        MusicUtility.HasCommonMusicCategory(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        MusicUtility.HasCommonMusicCategory(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (w8 == 0) goto B10;
+        if ((w8 & (1UL << 0)) == 0) goto B11;
+
+    B8:
+        if (w8 == 0) goto B12;
+
+    B9:
+        MusicUtility.GetPublishedVocalSpecificVariant(/* … */);
+        // cmp x0, #0
+        return Result();
+
+    B10:
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+
+    B11:
+        UnresolvedCall();
+        if (w8 != 0) goto B9;
+
+    B12:
+        UnresolvedCall();
+        goto B9;
+    }
+
     public static bool HaveTags(MasterMusicTag[] masterMusicTags, MasterMusicAllModel masterMusic)
     {
         // Generated implementations: 1, 60 bytes total.
@@ -4278,6 +5578,143 @@ class MusicUtility
         TailCall(ImprovedLinq.Any<__Il2CppFullySharedGenericType>);
 
     B6:
+        UnresolvedCall();
+    }
+
+    private static bool IsOwnedMusicVocal(IReadOnlyList<UserMusicVocal> userMusicVocals, int musicVocalId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B38;
+        if (x9 == 0) goto B7;
+
+    B5:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B8;
+        if (ArmCondition.NE) goto B5;
+
+    B7:
+        UnresolvedCall();
+        goto B9;
+
+    B8:
+
+    B9:
+        CallIndirect(x8);
+
+    B10:
+        if (x20 == 0) goto B39;
+        if (x9 == 0) goto B15;
+
+    B13:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B16;
+        if (ArmCondition.NE) goto B13;
+
+    B15:
+        UnresolvedCall();
+        goto B17;
+
+    B16:
+
+    B17:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B29;
+        if (x21 == 0) goto B40;
+        if (x9 == 0) goto B23;
+
+    B21:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B24;
+        if (ArmCondition.NE) goto B21;
+
+    B23:
+        UnresolvedCall();
+        goto B25;
+
+    B24:
+
+    B25:
+        CallIndirect(x8);
+        if (x0 == 0) goto B41;
+        // cmp w8, w19
+        if (ArmCondition.NE) goto B10;
+        if (x21 != 0) goto B30;
+        goto B37;
+
+    B29:
+        if (x21 == 0) goto B37;
+
+    B30:
+        if (x9 == 0) goto B34;
+
+    B32:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B35;
+        if (ArmCondition.NE) goto B32;
+
+    B34:
+        UnresolvedCall();
+        goto B36;
+
+    B35:
+
+    B36:
+        CallIndirect(x8);
+
+    B37:
+        if (x19 != 0) goto B43;
+
+    B38:
+        return Result();
+
+    B39:
+        UnresolvedCall();
+        goto B42;
+
+    B40:
+        UnresolvedCall();
+        goto B42;
+
+    B41:
+        UnresolvedCall();
+
+    B42:
+
+    B43:
+        UnresolvedCall();
+        goto B47;
+        goto B47;
+        goto B47;
+        goto B47;
+
+    B47:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B51;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x21 != 0) goto B30;
+        goto B37;
+
+    B51:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+    }
+
+    private static bool IsPublishedMusicCategory(MasterMusicCategory category, long currentTimestamp)
+    {
+        if (x0 == 0) goto B2;
+        // cmp x8, #0
+        // ccmp x8, x1, #4, ne
+        return Result();
+
+    B2:
         UnresolvedCall();
     }
 
@@ -4850,6 +6287,73 @@ class MusicUtility
 
     B8:
         return Result();
+    }
+
+    public static bool RequiresAnotherVocalPurchaseForMv(MasterMusicAllModel musicAll)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        if (w8 != 0) goto B4;
+        UnresolvedCall();
+
+    B4:
+        MusicUtility.TryGetRequiredAnotherVocalForMv(/* … */);
+        return Result();
+    }
+
+    public static MasterMusicAssetVariant ResolveMv2dVariant(int musicId, int musicVocalId)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w19 != 0) goto B6;
+        goto B12;
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (w9 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if (w19 == 0) goto B12;
+
+    B6:
+        if ((w0 & (1UL << 0)) != 0) goto B12;
+        if (w8 == 0) goto B13;
+        MusicUtility.HasAnyVocalSpecificMusicCategoryRecord(/* … */);
+        if (w0 == 0) goto B14;
+
+    B9:
+        if (w8 != 0) goto B11;
+        UnresolvedCall();
+
+    B11:
+        TailCall(Sekai.MusicUtility.GetPublishedVocalSpecificVariant);
+
+    B12:
+        return Result();
+
+    B13:
+        UnresolvedCall();
+        MusicUtility.HasAnyVocalSpecificMusicCategoryRecord(/* … */);
+        if (w0 != 0) goto B9;
+
+    B14:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B16;
+        TailCall(Sekai.MasterDataManager.GetMasterMusicAssetVariant);
+
+    B16:
+        UnresolvedCall();
     }
 
     public static void SafeAddScreenLayerMusicSelectBackground(MasterMusicAllModel musicAllModel, MasterMusicDifficulty musicDifficulty)
@@ -5504,6 +7008,197 @@ class MusicUtility
         return Result();
 
     B26:
+        UnresolvedCall();
+    }
+
+    public static bool TryGetRequiredAnotherVocalForMv(MasterMusicAllModel musicAll, out int musicVocalId)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x20 == 0) goto B66;
+        _ = MasterMusicAllModel.Music;
+        if (x0 == 0) goto B66;
+        _ = MasterMusicModel.Id;
+        if (w8 == 0) goto B7;
+        MusicUtility.HasAnyCommonMv(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B8;
+        goto B60;
+
+    B7:
+        UnresolvedCall();
+        MusicUtility.HasAnyCommonMv(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B60;
+
+    B8:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
+        if (x0 == 0) goto B66;
+        UserDataManager.GetUserMusicVocals(/* … */);
+        _ = MasterMusicAllModel.MusicVocals;
+        if (x0 == 0) goto B66;
+        if (x9 == 0) goto B14;
+
+    B12:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B15;
+        if (ArmCondition.NE) goto B12;
+
+    B14:
+        UnresolvedCall();
+        goto B16;
+
+    B15:
+
+    B16:
+        CallIndirect(x9);
+
+    B17:
+        if (x24 == 0) goto B62;
+        if (x9 == 0) goto B22;
+
+    B20:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B23;
+        if (ArmCondition.NE) goto B20;
+
+    B22:
+        UnresolvedCall();
+        goto B24;
+
+    B23:
+
+    B24:
+        CallIndirect(x8);
+        if ((w0 & (1UL << 0)) == 0) goto B45;
+        if (x24 == 0) goto B63;
+        if (x9 == 0) goto B30;
+
+    B28:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B31;
+        if (ArmCondition.NE) goto B28;
+
+    B30:
+        UnresolvedCall();
+        goto B32;
+
+    B31:
+
+    B32:
+        CallIndirect(x8);
+        if (x0 == 0) goto B64;
+        _ = MasterMusicVocalModel.Id;
+        if (w8 != 0) goto B35;
+        UnresolvedCall();
+
+    B35:
+        if ((w8 & (1UL << 0)) != 0) goto B37;
+        UnresolvedCall();
+
+    B37:
+        if (w8 != 0) goto B39;
+        UnresolvedCall();
+
+    B39:
+        MusicUtility.GetPublishedVocalSpecificVariant(/* … */);
+        if (x0 == 0) goto B17;
+        _ = MasterMusicVocalModel.Id;
+        if (w8 != 0) goto B42;
+        UnresolvedCall();
+
+    B42:
+        MusicUtility.IsOwnedMusicVocal(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B47;
+        if (w20 != 0) goto B17;
+        _ = MasterMusicVocalModel.Id;
+        goto B17;
+
+    B45:
+        if (x22 != 0) goto B48;
+        goto B55;
+
+    B47:
+        if (x22 == 0) goto B55;
+
+    B48:
+        if (x9 == 0) goto B52;
+
+    B50:
+        // cmp x11, x1
+        if (ArmCondition.EQ) goto B53;
+        if (ArmCondition.NE) goto B50;
+
+    B52:
+        UnresolvedCall();
+        goto B54;
+
+    B53:
+
+    B54:
+        CallIndirect(x8);
+
+    B55:
+        if (x21 != 0) goto B67;
+        // cmp w19, #7
+        if (ArmCondition.EQ) goto B58;
+        if (w19 != 0) goto B60;
+
+    B58:
+        if (w20 == 0) goto B60;
+        goto B61;
+
+    B60:
+
+    B61:
+        return Result();
+
+    B62:
+        UnresolvedCall();
+        goto B65;
+
+    B63:
+        UnresolvedCall();
+        goto B65;
+
+    B64:
+        UnresolvedCall();
+
+    B65:
+
+    B66:
+        UnresolvedCall();
+
+    B67:
+        UnresolvedCall();
+        goto B77;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+        goto B76;
+
+    B76:
+
+    B77:
+        // cmp w1, #1
+        if (ArmCondition.NE) goto B81;
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x22 != 0) goto B48;
+        goto B55;
+
+    B81:
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
     }
 

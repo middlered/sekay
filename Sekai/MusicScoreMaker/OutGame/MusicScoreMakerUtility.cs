@@ -33,7 +33,7 @@ class MusicScoreMakerUtility
 
     public static UserCustomMusicScorePublishedResponse ConvertToUserCustomMusicScorePublishedResponse(MusicScoreData musicScoreData)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -42,9 +42,9 @@ class MusicScoreMakerUtility
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B19:
         UnresolvedCall();
-        CallConstructor<ApiData.UserCustomMusicScorePublishedResponse>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x19 == 0) goto B17;
         if (x20 == 0) goto B17;
         UnresolvedCall();
@@ -61,12 +61,12 @@ class MusicScoreMakerUtility
         UnresolvedCall();
         System.Enum.ToString(/* … */);
         UnresolvedCall();
-        if (x1 != 0) goto B18;
+        if (x1 != 0) goto B20;
 
-    B18:
+    B20:
         UnresolvedCall();
         UnresolvedCall();
-        CallConstructor<ApiData.UserCustomMusicScoreInfo>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x1 != 0) goto B11;
 
     B11:

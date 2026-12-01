@@ -413,6 +413,7 @@ class GroupAreaButton
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -453,6 +454,10 @@ class GroupAreaButton
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        if (w8 != 0) goto B25;
+        UnresolvedCall();
+
+    B25:
         AreaUtility.CanExistArea(/* … */);
         if (x8 == 0) goto B19;
         UnityEngine.GameObject.SetActive(/* … */);
@@ -466,6 +471,7 @@ class GroupAreaButton
     private void SetupBalloon(UserArea userArea, AreaTimeType areaTImeType)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -524,8 +530,17 @@ class GroupAreaButton
     B17:
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
+        if (w8 == 0) goto B53;
         AreaUtility.IsMatchAreaTimeType(/* … */);
         if (w0 == 0) goto B8;
+        goto B45;
+
+    B53:
+        UnresolvedCall();
+        AreaUtility.IsMatchAreaTimeType(/* … */);
+        if (w0 == 0) goto B8;
+
+    B45:
         if (x0 == 0) goto B44;
         UnresolvedCall();
         System.String.op_Equality(/* … */);

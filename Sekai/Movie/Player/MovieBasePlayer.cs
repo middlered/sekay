@@ -42,22 +42,59 @@ class MovieBasePlayer
         UnresolvedCall();
     }
 
-    protected UniTask WaitStatus(Player.Status checkStatus)
+    protected UniTask<bool> WaitStatus(Player.Status checkStatus, float timeoutSeconds = 0)
     {
-        // Async MoveNext: 1076 bytes, 59 blocks, 24 conditional branches.
+        // Async MoveNext: 1176 bytes, 63 blocks, 23 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Object..ctor x1
-        // Generated implementations: 3, 1420 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Async call: UnityEngine.Time.get_realtimeSinceStartup x1
+        // Generated implementations: 3, 1868 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         return Result();
+    }
+
+    protected bool get_IsCriStatusUpdatable()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (w8 == 0) goto B5;
+
+    B2:
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) == 0) goto B6;
+
+    B3:
+        return Result();
+
+    B4:
+        UnresolvedCall();
+        if (w8 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        UnityEngine.Object.op_Equality(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B3;
+
+    B6:
+        if (x0 == 0) goto B8;
+        TailCall(UnityEngine.Behaviour.get_isActiveAndEnabled);
+
+    B8:
+        UnresolvedCall();
     }
 
 }

@@ -10,10 +10,10 @@ class MultiLiveMatchingRoomPlayerCell
 
     public void Empty(int index)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B15;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
 
-    B15:
+    B16:
         UnresolvedCall();
         if (x0 == 0) goto B11;
         MultiLivePlayerCellCommonInfo.Empty(/* … */);
@@ -24,9 +24,8 @@ class MultiLiveMatchingRoomPlayerCell
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B11;
         MultiLivePlayerDeckCardView.Setup(/* … */);
-        if (x8 == 0) goto B11;
         if (x0 == 0) goto B11;
-        UI.CustomImage.SetActive(/* … */);
+        UIPartsDifficultyReadyInfo.Hide(/* … */);
         if (x0 == 0) goto B11;
         UIPartsMultiLiveDifficulty.Hide(/* … */);
         if (x0 == 0) goto B11;
@@ -171,12 +170,12 @@ class MultiLiveMatchingRoomPlayerCell
     B44:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B8;
+        if (x8 == 0) goto B50;
         MultiLivePlayerCellBase.SetupFrame(/* … */);
         if (x0 != 0) goto B9;
         goto B42;
 
-    B8:
+    B50:
         MultiLivePlayerCellBase.SetupFrame(/* … */);
         if (x0 == 0) goto B42;
 
@@ -280,10 +279,10 @@ class MultiLiveMatchingRoomPlayerCell
     B30:
         UnresolvedCall();
         UnresolvedCall();
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B34;
         goto B31;
 
-    B7:
+    B34:
 
     B31:
         MultiLivePlayerCellBase.SetupFrame(/* … */);
@@ -307,7 +306,7 @@ class MultiLiveMatchingRoomPlayerCell
 
     B16:
         ColorUtility.GetMultiLivePlayerColor(/* … */);
-        if (x21 != 0) goto B25;
+        if (x21 != 0) goto B35;
         goto B24;
 
     B18:
@@ -319,11 +318,10 @@ class MultiLiveMatchingRoomPlayerCell
         ColorUtility.GetMultiLivePlayerColor(/* … */);
         if (x21 == 0) goto B24;
 
-    B25:
+    B35:
         CallIndirect(x9);
-        if (x8 == 0) goto B24;
         if (x0 == 0) goto B24;
-        UI.CustomImage.SetActive(/* … */);
+        UIPartsDifficultyReadyInfo.Hide(/* … */);
         if (x0 == 0) goto B24;
         UIPartsMultiLiveDifficulty.Hide(/* … */);
         if (x0 == 0) goto B24;
@@ -336,9 +334,8 @@ class MultiLiveMatchingRoomPlayerCell
 
     public override void SetupReady(bool isReady)
     {
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        UI.CustomImage.SetActive(/* … */);
+        UIPartsDifficultyReadyInfo.Show(/* … */);
         if (x0 == 0) goto B3;
         TailCall(Sekai.UIPartsDifficultyReadyInfo.Setup);
 
@@ -358,22 +355,20 @@ class MultiLiveMatchingRoomPlayerCell
 
     public override void ShowReady()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B9;
+        if ((w8 & (1UL << 0)) != 0) goto B17;
         UnresolvedCall();
 
-    B9:
+    B17:
         System.String.op_Inequality(/* … */);
-        if ((w0 & (1UL << 0)) == 0) goto B14;
-        if (x8 == 0) goto B8;
+        if ((w8 & (1UL << 0)) == 0) goto B21;
         if (x0 == 0) goto B8;
-        UI.CustomImage.SetActive(/* … */);
+        UIPartsDifficultyReadyInfo.Show(/* … */);
         if (x0 == 0) goto B8;
         TailCall(Sekai.UIPartsDifficultyReadyInfo.Setup);
 
-    B14:
-        if (x8 == 0) goto B8;
+    B21:
         if (x0 == 0) goto B8;
-        TailCall(Sekai.UI.CustomImage.SetActive);
+        TailCall(Sekai.UIPartsDifficultyReadyInfo.Hide);
 
     B8:
         UnresolvedCall();

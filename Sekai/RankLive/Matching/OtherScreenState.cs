@@ -47,7 +47,7 @@ class OtherScreenState
 
     B2:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B19;
+        if (x0 != 0) goto B26;
         goto B13;
 
     B4:
@@ -59,19 +59,14 @@ class OtherScreenState
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B13;
 
-    B19:
+    B26:
         ScreenManager.IsActiveScreen(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B24;
-        if (x20 == 0) goto B13;
-        if ((w8 & (1UL << 0)) != 0) goto B10;
-        UnresolvedCall();
+        if ((w0 & (1UL << 0)) == 0) goto B10;
+        return;
 
     B10:
         if (x0 == 0) goto B13;
-        FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
-
-    B24:
-        return;
+        TailCall(Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.ChangeStateTo);
 
     B13:
         UnresolvedCall();

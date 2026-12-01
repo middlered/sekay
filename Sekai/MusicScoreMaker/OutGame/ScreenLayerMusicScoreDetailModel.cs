@@ -19,8 +19,8 @@ class ScreenLayerMusicScoreDetailModel
     public void AddPreviewCurrentMusicTime(float time)
     {
         if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.AddCurrentMusicTime);
+        if (x8 == 0) goto B3;
+        return;
 
     B3:
         UnresolvedCall();

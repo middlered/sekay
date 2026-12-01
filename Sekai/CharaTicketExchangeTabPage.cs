@@ -869,12 +869,13 @@ class CharaTicketExchangeTabPage
 
     private UniTask OnConfirmExchangeOK()
     {
-        // Async MoveNext: 1308 bytes, 84 blocks, 33 conditional branches.
+        // Async MoveNext: 1184 bytes, 82 blocks, 32 conditional branches.
+        // Async call: Sekai.CharaTicketExchangeTabPage.ExecuteExchange x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
         // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 2, 1320 bytes total.
+        // Generated implementations: 2, 1196 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 

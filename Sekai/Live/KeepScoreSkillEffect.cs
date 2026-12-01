@@ -243,7 +243,7 @@ class KeepScoreSkillEffect
         UnresolvedCall();
     }
 
-    public override float CalculateScoreFactor(INote note, LiveScore score)
+    public override float CalculateRawScoreFactor(INote note, LiveScore score)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
@@ -251,7 +251,7 @@ class KeepScoreSkillEffect
         UnresolvedCall();
 
     B2:
-        if (x20 == 0) goto B69;
+        if (x20 == 0) goto B65;
         if (x9 == 0) goto B7;
 
     B5:
@@ -368,67 +368,79 @@ class KeepScoreSkillEffect
         CallIndirect(x8);
 
     B46:
-        if (x21 == 0) goto B69;
+        if (x21 == 0) goto B65;
 
     B48:
-        if (x0 == 0) goto B69;
-        goto B70;
+        if (x0 == 0) goto B65;
+        goto B52;
 
     B50:
         UnresolvedCall();
         CallIndirect(x8);
         // cmp w0, #4
-        if (ArmCondition.NE) goto B71;
-        goto B66;
+        if (ArmCondition.NE) goto B64;
+        goto B67;
 
-    B70:
+    B52:
         // cmp w21, w8
-        if (ArmCondition.GE) goto B65;
+        if (ArmCondition.GE) goto B66;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B69;
+        if (x8 == 0) goto B65;
         // cmp w8, #1
-        if (ArmCondition.NE) goto B71;
-        if (x0 == 0) goto B69;
+        if (ArmCondition.NE) goto B64;
+        if (x0 == 0) goto B65;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B69;
+        if (x8 == 0) goto B65;
         // cmp w8, w9
-        if (ArmCondition.LE) goto B66;
+        if (ArmCondition.LE) goto B67;
         if (x9 == 0) goto B50;
 
-    B59:
+    B60:
         // cmp x11, x1
-        if (ArmCondition.EQ) goto B62;
-        if (ArmCondition.NE) goto B59;
+        if (ArmCondition.EQ) goto B63;
+        if (ArmCondition.NE) goto B60;
         goto B50;
 
-    B62:
+    B63:
         CallIndirect(x8);
         // cmp w0, #4
-        if (ArmCondition.EQ) goto B66;
+        if (ArmCondition.EQ) goto B67;
 
-    B71:
-        if (x0 != 0) goto B70;
-
-    B69:
-        UnresolvedCall();
+    B64:
+        if (x0 != 0) goto B52;
 
     B65:
-        return Result();
+        UnresolvedCall();
 
     B66:
-        if (x0 == 0) goto B69;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        if (x8 == 0) goto B69;
         return Result();
+
+    B67:
+        if (x0 == 0) goto B65;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
+        if (x8 == 0) goto B65;
+        return Result();
+    }
+
+    public override float CalculateScoreFactor(INote note, LiveScore score)
+    {
+        CallIndirect(x9);
+        return Result();
+    }
+
+    public override float GetRawScoreFactor(LiveScore score)
+    {
+        if (x8 == 0) goto B2;
+        return Result();
+
+    B2:
+        UnresolvedCall();
     }
 
     public override float GetScoreFactor(LiveScore score)
     {
-        if (x8 == 0) goto B5;
+        CallIndirect(x9);
         return Result();
-
-    B5:
-        UnresolvedCall();
     }
 
     public override SkillType get_Type()

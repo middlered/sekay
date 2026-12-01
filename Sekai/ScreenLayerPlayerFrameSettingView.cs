@@ -14,7 +14,9 @@ class ScreenLayerPlayerFrameSettingView
         UnresolvedCall();
         if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(UnityEngine.Events.UnityEventBase.RemoveAllListeners);
+        UnityEngine.Events.UnityEventBase.RemoveAllListeners(/* … */);
+        if (x0 == 0) goto B3;
+        TailCall(Sekai.MultiLivePlayerCellBase.Dispose);
 
     B3:
         UnresolvedCall();
@@ -52,10 +54,33 @@ class ScreenLayerPlayerFrameSettingView
         UnresolvedCall();
     }
 
+    public void RefreshPlayerCellFrame(PlayerInfo playerCellData)
+    {
+        if (x8 == 0) goto B3;
+        if (x0 == 0) goto B4;
+
+    B2:
+        TailCall(Sekai.MultiLivePlayerCellBase.RefreshPlayerFrame);
+
+    B3:
+        if (x0 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+    }
+
     public void RefreshView(ScreenLayerPlayerFrameSettingModel model)
     {
         if (x1 == 0) goto B8;
-        ScreenLayerPlayerFrameSettingView.SetupPlayerCell(/* … */);
+        if (x8 == 0) goto B13;
+        if (x0 != 0) goto B14;
+        goto B8;
+
+    B13:
+        if (x0 == 0) goto B8;
+
+    B14:
+        MultiLivePlayerCellBase.RefreshPlayerFrame(/* … */);
         if (x0 == 0) goto B8;
         FixedSizeReuseScroller.Refresh(/* … */);
         ScreenLayerPlayerFrameSettingModel.HasPlayerFrame(/* … */);
@@ -110,7 +135,7 @@ class ScreenLayerPlayerFrameSettingView
         UnresolvedCall();
     }
 
-    public void SetupPlayerCell(PlayerInfo playerCellData)
+    private void SetupPlayerCell(PlayerInfo playerCellData)
     {
         if (x0 == 0) goto B5;
         MultiLiveMatchingRoomPlayerCell.Empty(/* … */);

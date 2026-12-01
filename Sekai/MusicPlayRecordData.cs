@@ -206,7 +206,7 @@ class MusicPlayRecordData
     private void SetupClearStatus(MasterMusicAll musicAll)
     {
         // Generated implementations: 1, 48 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B120;
+        if ((w8 & (1UL << 0)) != 0) goto B121;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -222,9 +222,9 @@ class MusicPlayRecordData
         UnresolvedCall();
         UnresolvedCall();
 
-    B120:
+    B121:
         UnresolvedCall();
-        CallConstructor<MusicPlayRecordData.<>c__DisplayClass26_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         if (x22 == 0) goto B20;
         UnresolvedCall();
         _ = CP.SingletonMonoBehaviour<object>.Instance;

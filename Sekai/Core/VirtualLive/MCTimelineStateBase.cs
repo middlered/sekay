@@ -111,13 +111,11 @@ class MCTimelineStateBase
 
     public virtual void Init(long timeMs, LivePerformanceManager livePerformanceManager)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B70;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B84;
         UnresolvedCall();
         UnresolvedCall();
 
-    B70:
+    B84:
         if (x9 == 0) goto B54;
         if (x8 == 0) goto B54;
         if (x0 == 0) goto B54;
@@ -155,31 +153,13 @@ class MCTimelineStateBase
 
     B63:
         UnresolvedCall();
-        goto B71;
+        goto B85;
 
     B64:
 
-    B71:
+    B85:
         CallIndirect(x9);
-        if (x8 == 0) goto B54;
-        if (x8 == 0) goto B54;
-        if ((w8 & (1UL << 0)) != 0) goto B75;
-        UnresolvedCall();
-
-    B75:
-        UnresolvedCall();
-        if (x21 == 0) goto B81;
-        if ((w8 & (1UL << 0)) == 0) goto B81;
-        if (x8 == 0) goto B54;
-        if (x8 == 0) goto B54;
-        _ = System.Nullable<__Il2CppFullySharedGenericStructType>.Value;
-        Core.VirtualLive.LivePerformanceManager.GetLiveData(/* … */);
-        if (x0 == 0) goto B82;
-
-    B81:
         if (x0 == 0) goto B54;
-
-    B14:
         CallIndirect(x9);
         if (x8 == 0) goto B54;
         if (x0 == 0) goto B54;
@@ -233,9 +213,6 @@ class MCTimelineStateBase
         if (x0 == 0) goto B54;
         Core.VirtualLive.MasterOfCeremonyTimelineManager.Play(/* … */);
         return;
-
-    B82:
-        if (x0 != 0) goto B14;
 
     B54:
         UnresolvedCall();

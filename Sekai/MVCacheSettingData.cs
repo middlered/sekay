@@ -8,44 +8,92 @@ class MVCacheSettingData
         TailCall(System.Object..ctor);
     }
 
-    public void AddCacheMVId(MusicCategory category, int id)
+    public void AddCache2DMVEntry(int musicId, int variantId)
+    {
+        // Generated implementations: 1, 60 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x19 == 0) goto B15;
+        if (w22 != 0) goto B6;
+        if (x0 == 0) goto B6;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Remove(/* … */);
+
+    B6:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B8:
+        if (x21 != 0) goto B10;
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+
+    B10:
+        UnresolvedCall();
+        CallConstructor<System.Predicate<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x21 == 0) goto B15;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Exists(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B14;
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x20 == 0) goto B15;
+        UnresolvedCall();
+
+    B14:
+        return;
+
+    B15:
+        UnresolvedCall();
+    }
+
+    public void AddCache3DMVId(int id)
     {
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
 
     B2:
-        // cmp w21, #4
-        if (ArmCondition.EQ) goto B13;
-        // cmp w21, #1
-        if (ArmCondition.EQ) goto B9;
-        if (w21 != 0) goto B17;
-        if (x0 == 0) goto B18;
+        if (x0 == 0) goto B7;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
-        if (x0 != 0) goto B16;
-        goto B18;
-
-    B9:
-        if (x0 == 0) goto B18;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
-        if (x0 != 0) goto B16;
-        goto B18;
-
-    B13:
-        if (x0 == 0) goto B18;
-        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B17;
-        if (x0 == 0) goto B18;
-
-    B16:
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if (x0 == 0) goto B7;
         UnresolvedCall();
 
-    B17:
+    B6:
         return;
 
-    B18:
+    B7:
+        UnresolvedCall();
+    }
+
+    public void AddCacheOriginalMVId(int id)
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        if (x0 == 0) goto B7;
+        System.Collections.Generic.List<__Il2CppFullySharedGenericType>.Contains(/* … */);
+        if ((w0 & (1UL << 0)) != 0) goto B6;
+        if (x0 == 0) goto B7;
+        UnresolvedCall();
+
+    B6:
+        return;
+
+    B7:
         UnresolvedCall();
     }
 
@@ -103,6 +151,51 @@ class MVCacheSettingData
         UnresolvedCall();
     }
 
+    public List<MVCacheEntry> GetOrCreateCache2DMVEntries()
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B3;
+        if (x0 == 0) goto B4;
+
+    B2:
+        return Result();
+
+    B3:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x0 != 0) goto B2;
+
+    B4:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
+        return Result();
+    }
+
+    public void SetCache2DMVEntries(List<MVCacheEntry> entries)
+    {
+        if ((w8 & (1UL << 0)) == 0) goto B4;
+        if (x20 == 0) goto B5;
+
+    B2:
+        if (x19 == 0) goto B6;
+
+    B3:
+        TailCall(Unresolved);
+
+    B4:
+        UnresolvedCall();
+        UnresolvedCall();
+        if (x20 != 0) goto B2;
+
+    B5:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        if (x19 != 0) goto B3;
+
+    B6:
+        UnresolvedCall();
+    }
+
     public void SetCacheMVIds(MusicCategory category, List<int> ids)
     {
         if (w1 == 0) goto B11;
@@ -120,6 +213,11 @@ class MVCacheSettingData
 
     B6:
         return;
+    }
+
+    public List<MVCacheEntry> get_Cache2DMVEntries()
+    {
+        return Result();
     }
 
     public List<int> get_Cache2DMVIds()
@@ -150,6 +248,11 @@ class MVCacheSettingData
     public int get_MVCacheSettingToggleIndexByOriginal()
     {
         return Result();
+    }
+
+    public void set_Cache2DMVEntries(List<MVCacheEntry> value)
+    {
+        TailCall(Unresolved);
     }
 
     public void set_Cache2DMVIds(List<int> value)

@@ -34,7 +34,7 @@ class RankLiveFrontView
 
     public override void CreateNotePool(Dictionary<ValueTuple<NoteCategory, NoteType>, int> notePoolCount)
     {
-        if (x0 == 0) goto B6;
+        if (x8 == 0) goto B6;
         TailCall(Sekai.Live.NotesViewManager.CreateNotePool);
 
     B6:
@@ -518,7 +518,7 @@ class RankLiveFrontView
         if (x0 == 0) goto B62;
         UnityEngine.Renderer.set_enabled(/* … */);
         UnresolvedCall();
-        CallConstructor<Live.NotesViewManager>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B62;
         Live.NotesViewManager.Setup(/* … */);

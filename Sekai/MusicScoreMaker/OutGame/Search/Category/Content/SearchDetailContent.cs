@@ -16,9 +16,8 @@ class SearchDetailContent
     {
         if (x0 == 0) goto B3;
         MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailModel.ApplyFilteredMusicElement(/* … */);
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterView.ApplyFilteredMusicElement);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailView.ApplyFilteredMusic);
 
     B3:
         UnresolvedCall();
@@ -28,9 +27,8 @@ class SearchDetailContent
     {
         if (x0 == 0) goto B3;
         MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailModel.ApplyMusicFilterFreeWord(/* … */);
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterView.ApplyFilteredMusicElements);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailView.ApplyFilteredMusics);
 
     B3:
         UnresolvedCall();
@@ -38,15 +36,10 @@ class SearchDetailContent
 
     private void OnClearMusicFilter()
     {
-        if (x20 == 0) goto B3;
         if (x0 == 0) goto B3;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterModel.Clear(/* … */);
-        if (x8 == 0) goto B3;
+        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailModel.ClearMusicFilter(/* … */);
         if (x0 == 0) goto B3;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterViewData.Clear(/* … */);
-        if (x8 == 0) goto B3;
-        if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterView.Clear);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailView.ClearMusicFilter);
 
     B3:
         UnresolvedCall();
@@ -54,13 +47,10 @@ class SearchDetailContent
 
     private void OnClearTagFilter()
     {
-        if (x8 == 0) goto B3;
-        if (x8 == 0) goto B3;
         if (x0 == 0) goto B3;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterViewData.Clear(/* … */);
-        if (x8 == 0) goto B3;
+        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailModel.ClearFilteredTag(/* … */);
         if (x0 == 0) goto B3;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterView.Refresh);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailView.RefreshTagFilter);
 
     B3:
         UnresolvedCall();
@@ -68,28 +58,16 @@ class SearchDetailContent
 
     private void OnDecidedSearch()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B7;
+        if ((w8 & (1UL << 0)) != 0) goto B16;
         UnresolvedCall();
         UnresolvedCall();
 
-    B7:
+    B16:
+        if (x0 == 0) goto B5;
+        _ = MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailModel.SelectedMusicId;
         if (x8 == 0) goto B5;
-        if (x10 == 0) goto B5;
-        if (x10 == 0) goto B11;
-        goto B12;
-
-    B11:
-
-    B12:
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B14;
-        UnresolvedCall();
-
-    B14:
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
-        UnresolvedCall();
+        CallConstructor<MusicScoreMaker.OutGame.Search.Category.Content.SearchResultMusicScoreListSelectBootData>(/* … */);
         TailCall(Sekai.MusicScoreMaker.OutGame.Common.Content.ContentPresenterBase<__Il2CppFullySharedGenericType, object, object, object>.PushContentWithTapGuard);
 
     B5:
@@ -98,7 +76,7 @@ class SearchDetailContent
 
     private void OnFilterTag()
     {
-        // Generated implementations: 1, 64 bytes total.
+        // Generated implementations: 1, 60 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -115,19 +93,14 @@ class SearchDetailContent
 
     private void OnFocusMusicFilter()
     {
-        if (x21 == 0) goto B6;
-        if (x8 == 0) goto B6;
-        if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterModel.Clear(/* … */);
         if (x8 == 0) goto B6;
-        if (x0 == 0) goto B6;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterViewData.Clear(/* … */);
+        if (x8 == 0) goto B6;
+        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailModel.ClearMusicFilter(/* … */);
         if (x0 == 0) goto B6;
         MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailModel.ApplyMusicFilterFreeWord(/* … */);
-        if (x8 == 0) goto B6;
         if (x0 == 0) goto B6;
-        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterView.ApplyFilteredMusicElements);
+        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailView.ApplyFilteredMusics);
 
     B6:
         UnresolvedCall();
@@ -164,17 +137,16 @@ class SearchDetailContent
 
     protected override UniTask OnPostSetupAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1940 bytes, 82 blocks, 31 conditional branches.
+        // Async MoveNext: 1896 bytes, 79 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.DifficultyBackgroundChangeEvent..ctor x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Common.PreviewBackgroundVisibilityChangeEvent..ctor x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterModel.Setup x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterViewData.Clear x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailModel.Setup x1
         // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailView.Setup x1
         // Async call: Sekai.OutGameEventDispatcher.Publish<__Il2CppFullySharedGenericType> x2
         // Async call: System.Action..ctor x6
         // Async call: System.Action<__Il2CppFullySharedGenericType>..ctor x5
-        // Generated implementations: 2, 1952 bytes total.
+        // Generated implementations: 2, 1908 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -203,8 +175,8 @@ class SearchDetailContent
 
     private void OnSelectedMusicDifficulty(int index)
     {
-        if (x8 == 0) goto B2;
-        return;
+        if (x0 == 0) goto B2;
+        TailCall(Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailModel.SetMusicDifficulty);
 
     B2:
         UnresolvedCall();
@@ -221,11 +193,11 @@ class SearchDetailContent
 
     protected override UniTask PlayBootAnimationAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1388 bytes, 87 blocks, 35 conditional branches.
+        // Async MoveNext: 1344 bytes, 85 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Content.ContentPresenterBase<__Il2CppFullySharedGenericType, object, object, object>.PlayBootAnimationAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailContent.<>n__0 x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1400 bytes total.
+        // Generated implementations: 2, 1356 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -240,11 +212,11 @@ class SearchDetailContent
 
     protected override UniTask PlayPostResumeAnimationAsync(CancellationToken ct)
     {
-        // Async MoveNext: 1388 bytes, 87 blocks, 35 conditional branches.
+        // Async MoveNext: 1344 bytes, 85 blocks, 34 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
-        // Async call: Sekai.MusicScoreMaker.OutGame.Common.Content.ContentPresenterBase<__Il2CppFullySharedGenericType, object, object, object>.PlayPostResumeAnimationAsync x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.Search.Category.Content.SearchDetailContent.<>n__1 x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 2, 1400 bytes total.
+        // Generated implementations: 2, 1356 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 

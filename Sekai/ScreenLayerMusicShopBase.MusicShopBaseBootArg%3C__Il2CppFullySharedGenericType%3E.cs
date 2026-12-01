@@ -3,7 +3,7 @@ namespace Sekai;
 
 class ScreenLayerMusicShopBase.MusicShopBaseBootArg<__Il2CppFullySharedGenericType>
 {
-    public MusicShopBaseBootArg(int musicId)
+    public MusicShopBaseBootArg(int musicId, int musicVocalId = 0)
     {
         CallConstructor<ScreenLayer.BootArgBase>(/* … */);
         return Result();

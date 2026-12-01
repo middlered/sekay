@@ -62,21 +62,35 @@ class UIMovieTexture
         UnresolvedCall();
     }
 
-    public override UniTask Load(string assetBundleName)
+    public override UniTask<MovieLoadResult> Load(string assetBundleName)
     {
-        // Async MoveNext: 1804 bytes, 114 blocks, 41 conditional branches.
-        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
+        // Async MoveNext: 4096 bytes, 272 blocks, 94 conditional branches.
+        // Async call: CP.LogUtility.LogError x3
+        // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x4
         // Async call: Sekai.AssetBundleNames.GetMovieAssetBundleName x1
+        // Async call: Sekai.Movie.MovieManager.Free x2
         // Async call: Sekai.Movie.MovieManager.PreLoad x1
         // Async call: Sekai.Movie.MovieManager.Prepare x1
-        // Async call: UnityEngine.Component.get_gameObject x3
-        // Async call: UnityEngine.GameObject.GetComponent<__Il2CppFullySharedGenericType> x1
-        // Async call: UnityEngine.GameObject.SetActive x1
-        // Generated implementations: 2, 1816 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        // Async call: Sekai.UIMovieTextureBase.AcquireMovieRenderTarget x1
+        // Async call: Sekai.UIMovieTextureBase.GetMovieControllerFromRenderTarget x1
+        // Async call: System.String.Format x3
+        // Async call: UnityEngine.Component.get_gameObject x7
+        // Async call: UnityEngine.GameObject.SetActive x5
+        // Async call: UnityEngine.Object.GetInstanceID x3
+        // Async call: UnityEngine.Object.op_Equality x5
+        // Async call: UnityEngine.Object.op_Inequality x6
+        // Generated implementations: 2, 4188 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B3;
+        UnresolvedCall();
+        UnresolvedCall();
         UnresolvedCall();
 
-    B4:
+    B3:
+        if ((w8 & (1UL << 0)) != 0) goto B8;
+        UnresolvedCall();
+
+    B8:
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -87,12 +101,12 @@ class UIMovieTexture
 
     public override UniTask Unload()
     {
-        // Async MoveNext: 492 bytes, 22 blocks, 9 conditional branches.
-        // Generated implementations: 2, 504 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        // Async MoveNext: 1048 bytes, 59 blocks, 25 conditional branches.
+        // Generated implementations: 2, 1060 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();

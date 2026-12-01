@@ -73,17 +73,13 @@ class CategoryView
         UnresolvedCall();
 
     B2:
-        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B10;
         return;
 
-    B7:
+    B10:
         _ = UnityEngine.Component.transform;
         UnresolvedCall();
-        if ((w8 & (1UL << 0)) != 0) goto B8;
-        UnresolvedCall();
-
-    B8:
-        CallConstructor<MusicScoreMaker.OutGame.Common.GameObjectPool<__Il2CppFullySharedGenericStructType>>(/* … */);
+        CallConstructor<MusicScoreMaker.OutGame.Common.Content.ContentPool>(/* … */);
         TailCall(Unresolved);
     }
 

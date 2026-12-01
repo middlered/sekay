@@ -62,7 +62,9 @@ class MusicScoreTagSelectListCell
         // cmp w9, w11
         if (ArmCondition.HS) goto B20;
         if (x20 == 0) goto B19;
-        MusicScoreMaker.OutGame.MusicScoreTagSelectCell.Show(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B19;
+        UnityEngine.GameObject.SetActive(/* … */);
         MusicScoreMaker.OutGame.MusicScoreTagSelectCell.Setup(/* … */);
         if (ArmCondition.NE) goto B4;
 
@@ -76,7 +78,9 @@ class MusicScoreTagSelectListCell
         // cmp w23, w9
         if (ArmCondition.HS) goto B20;
         if (x0 == 0) goto B19;
-        MusicScoreMaker.OutGame.MusicScoreTagSelectCell.Hide(/* … */);
+        _ = UnityEngine.Component.gameObject;
+        if (x0 == 0) goto B19;
+        UnityEngine.GameObject.SetActive(/* … */);
         // cmp w22, w23
         if (ArmCondition.NE) goto B13;
 

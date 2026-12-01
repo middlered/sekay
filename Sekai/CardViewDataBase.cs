@@ -29,19 +29,19 @@ class CardViewDataBase
 
     public CardViewDataBase(MultiLivePartyMember multiLivePartyMember)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B12:
         CallConstructor<System.Object>(/* … */);
         CardViewDataBase.SetupCardIdData(/* … */);
-        if ((w8 & (1UL << 0)) != 0) goto B4;
+        if ((w8 & (1UL << 0)) != 0) goto B13;
         UnresolvedCall();
 
-    B4:
+    B13:
         System.String.op_Equality(/* … */);
         CallIndirect(x9);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
@@ -637,10 +637,10 @@ class CardViewDataBase
 
     private void SetupMultiLivePartyMemberData(MultiLivePartyMember multiLivePartyMember)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
-    B3:
+    B4:
         System.String.op_Equality(/* … */);
         CallIndirect(x9);
         return;

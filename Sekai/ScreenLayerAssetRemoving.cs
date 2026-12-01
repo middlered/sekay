@@ -5,16 +5,16 @@ class ScreenLayerAssetRemoving
 {
     public ScreenLayerAssetRemoving()
     {
-        TailCall(UnityEngine.MonoBehaviour..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected override void Awake()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
         UnresolvedCall();
 
-    B5:
+    B6:
         ScreenLayer.Awake(/* … */);
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.HashSet<__Il2CppFullySharedGenericType>>(/* … */);
@@ -44,7 +44,7 @@ class ScreenLayerAssetRemoving
 
     protected override void OnBoot(ScreenLayer.BootArgBase bootArg)
     {
-        return;
+        TailCall(Sekai.ScreenLayer.ScreenBootDone);
     }
 
     public void Release(Object holdObj)

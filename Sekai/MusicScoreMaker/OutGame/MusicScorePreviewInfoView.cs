@@ -81,9 +81,10 @@ class MusicScorePreviewInfoView
     {
         if (x0 == 0) goto B7;
         UI.UITextureLoader.Unload(/* … */);
+        if (x0 == 0) goto B7;
+        _ = MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.ShowsMusicJacket;
+        if (w0 == 0) goto B6;
         if (x8 == 0) goto B7;
-        // cmp w9, #2
-        if (ArmCondition.NE) goto B6;
         if (x0 == 0) goto B7;
         TailCall(Sekai.UI.UITextureLoader.LoadSync);
 
@@ -201,21 +202,22 @@ class MusicScorePreviewInfoView
 
     private UniTask PlayRefreshAnimationAsync(string headerTitle)
     {
-        // Async MoveNext: 2544 bytes, 187 blocks, 71 conditional branches.
+        // Async MoveNext: 2512 bytes, 185 blocks, 69 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.DOTweenAnimation.DOTweenAnimationUtility.FadeInAsync x1
         // Async call: Sekai.DOTweenAnimation.DOTweenAnimationUtility.FadeOutAsync x1
         // Async call: Sekai.Extensions.CancellationTokenSourceExtensions.SafeCreate x1
+        // Async call: Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.OnFinishRefreshAnimation x1
         // Async call: Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.PlayMusicTitleAnimationAsync x1
         // Async call: Sekai.UI.UIPartsMarquee.set_EnableMarquee x1
         // Async call: System.Threading.CancellationTokenSource.CreateLinkedTokenSource x1
         // Async call: System.Threading.CancellationTokenSource.get_Token x3
-        // Async call: UnityEngine.CanvasGroup.set_alpha x3
+        // Async call: UnityEngine.CanvasGroup.set_alpha x2
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x1
         // Async call: UnityEngine.MonoBehaviour.get_destroyCancellationToken x1
-        // Generated implementations: 2, 2556 bytes total.
+        // Generated implementations: 2, 2524 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -275,16 +277,8 @@ class MusicScorePreviewInfoView
         if (x0 == 0) goto B24;
         MusicScoreMaker.OutGame.MusicScoreTagsView.Setup(/* … */);
         MusicScoreMaker.OutGame.MusicScorePreviewInfoView.RefreshContent(/* … */);
-        if (x20 == 0) goto B24;
-        if ((w8 & (1UL << 0)) != 0) goto B28;
-        UnresolvedCall();
-
-    B28:
-        System.String.IsNullOrEmpty(/* … */);
-        if ((w0 & (1UL << 0)) != 0) goto B30;
-        System.String.Concat(/* … */);
-
-    B30:
+        if (x0 == 0) goto B24;
+        _ = MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.HeaderMusicTitle;
         TailCall(Sekai.MusicScoreMaker.OutGame.MusicScorePreviewInfoView.PlayRefreshAnimation);
 
     B24:
@@ -295,46 +289,32 @@ class MusicScorePreviewInfoView
     {
         if (x0 == 0) goto B15;
         _ = UnityEngine.Component.gameObject;
-        if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
-        // cmp w8, #2
+        _ = MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.ShowsMusicJacket;
+        if (x20 == 0) goto B15;
         UnityEngine.GameObject.SetActive(/* … */);
+        MusicScoreMaker.OutGame.MusicScorePreviewInfoView.LoadJacket(/* … */);
         if (x0 == 0) goto B15;
-        UI.UITextureLoader.Unload(/* … */);
-        if (x8 == 0) goto B15;
-        // cmp w9, #2
-        if (ArmCondition.NE) goto B23;
-        if (x0 == 0) goto B15;
-        UI.UITextureLoader.LoadSync(/* … */);
-        if (x8 == 0) goto B15;
-
-    B23:
-        if (x0 == 0) goto B15;
-        // cmp w8, #2
+        _ = MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.ShowsMusicTitle;
+        if (x20 == 0) goto B15;
         UI.CustomTextMesh.SetActive(/* … */);
-        if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
-        // cmp w8, #2
+        _ = MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.ShowsMusicArtistName;
+        if (x20 == 0) goto B15;
         UI.CustomTextMesh.SetActive(/* … */);
-        if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
-        // cmp w8, #1
+        _ = MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.ShowsComment;
+        if (x20 == 0) goto B15;
         UI.CustomTextMesh.SetActive(/* … */);
-        if (x8 == 0) goto B15;
         if (x0 == 0) goto B15;
-        // cmp w8, #1
+        _ = MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.ShowTag;
+        if (x20 == 0) goto B15;
         MusicScoreMaker.OutGame.MusicScoreTagsView.SetActive(/* … */);
         if (x0 == 0) goto B15;
         _ = UnityEngine.Component.gameObject;
-        if (x8 == 0) goto B15;
-        // cmp w9, #1
-        if (ArmCondition.NE) goto B35;
-        goto B36;
-
-    B35:
-
-    B36:
         if (x0 == 0) goto B15;
+        _ = MusicScoreMaker.OutGame.MusicScorePreviewInfoViewData.ShowDetailButton;
+        if (x20 == 0) goto B15;
         TailCall(UnityEngine.GameObject.SetActive);
 
     B15:

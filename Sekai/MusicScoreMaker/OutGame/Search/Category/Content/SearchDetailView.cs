@@ -87,8 +87,10 @@ class SearchDetailView
         if (x0 == 0) goto B9;
         MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicFilterView.Setup(/* … */);
         if (x8 == 0) goto B9;
-        if (x0 == 0) goto B9;
-        MusicScoreMaker.OutGame.Search.Category.Content.SearchDetail.MusicScoreTagFilterView.Setup(/* … */);
+        if (x26 == 0) goto B9;
+        UnresolvedCall();
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
+        Extensions.ButtonExtensions.RemoveAllAndAddListener(/* … */);
         if (x0 == 0) goto B9;
         UnresolvedCall();
         if (x0 == 0) goto B9;

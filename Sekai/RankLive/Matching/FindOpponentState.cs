@@ -46,7 +46,12 @@ class FindOpponentState
         _ = RankLive.Realtime.RankMatchRoomMatchingController.Instance;
         if (x0 == 0) goto B27;
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.DecideMusicDifficultyRequest>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B61;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B61:
+        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x20 == 0) goto B27;
         if (x9 == 0) goto B10;
 
@@ -73,7 +78,11 @@ class FindOpponentState
         if (x8 == 0) goto B27;
         System.Int64.ToString(/* … */);
         UnresolvedCall();
-        CallConstructor<RankLive.Realtime.UpdatePlayerStatusRequest>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B64;
+        UnresolvedCall();
+
+    B64:
+        CallConstructor<RankLive.Realtime.Request<__Il2CppFullySharedGenericStructType>>(/* … */);
         if (x20 == 0) goto B27;
         if (x9 == 0) goto B23;
 
@@ -178,7 +187,7 @@ class FindOpponentState
     B105:
         if (x0 == 0) goto B67;
         FSM.StateMachine<__Il2CppFullySharedGenericType>.ChangeTo(/* … */);
-        goto B111;
+        return;
 
     B81:
 
@@ -272,37 +281,16 @@ class FindOpponentState
     B55:
         UnresolvedCall();
         CallIndirect(x8);
-        if (x8 != 0) goto B85;
+        if (x8 != 0) goto B62;
         goto B67;
 
     B57:
         CallIndirect(x8);
         if (x8 == 0) goto B67;
 
-    B85:
-        if (x20 == 0) goto B67;
-        if ((w8 & (1UL << 0)) == 0) goto B90;
-        if (w8 == 0) goto B91;
-
-    B88:
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B111;
-
     B62:
         if (x0 == 0) goto B67;
-        TailJumpIndirect(x2);
-
-    B90:
-        UnresolvedCall();
-        if (w8 != 0) goto B88;
-
-    B91:
-        UnresolvedCall();
-        UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 != 0) goto B62;
-
-    B111:
-        return;
+        TailCall(Sekai.RankLive.Matching.ScreenLayerRankLiveMatching.StopNotFixedOpponentNoticeView);
 
     B67:
         UnresolvedCall();

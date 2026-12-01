@@ -42,7 +42,7 @@ class SearchOpponentView
 
     public UniTask Show(float animationDurationInSec, CancellationToken ctx)
     {
-        // Async MoveNext: 2032 bytes, 114 blocks, 39 conditional branches.
+        // Async MoveNext: 1900 bytes, 112 blocks, 38 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.WaitUntil x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: DG.Tweening.DOTween.Sequence x1
@@ -53,6 +53,7 @@ class SearchOpponentView
         // Async call: DG.Tweening.TweenExtensions.Play<object> x1
         // Async call: DG.Tweening.TweenSettingsExtensions.Append x1
         // Async call: DG.Tweening.TweenSettingsExtensions.OnComplete<object> x1
+        // Async call: Sekai.RankLive.Matching.SearchOpponentView.StartFadeInOutLoop x1
         // Async call: System.Func<__Il2CppFullySharedGenericType>..ctor x1
         // Async call: System.Threading.CancellationTokenSource..ctor x1
         // Async call: System.Threading.CancellationTokenSource.Cancel x1
@@ -61,7 +62,7 @@ class SearchOpponentView
         // Async call: System.Threading.CancellationTokenSource.get_Token x1
         // Async call: UnityEngine.Component.get_gameObject x1
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 4, 2168 bytes total.
+        // Generated implementations: 4, 2036 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

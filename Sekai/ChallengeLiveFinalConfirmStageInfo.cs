@@ -39,7 +39,7 @@ class ChallengeLiveFinalConfirmStageInfo
 
     public void Setup(int characterId)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B63;
+        if ((w8 & (1UL << 0)) != 0) goto B77;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -54,8 +54,17 @@ class ChallengeLiveFinalConfirmStageInfo
         UnresolvedCall();
         UnresolvedCall();
 
-    B63:
+    B77:
+        if (x21 == 0) goto B55;
+        if ((w8 & (1UL << 0)) != 0) goto B80;
+        UnresolvedCall();
+
+    B80:
+        _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B55;
+        UserDataManager.GetCurrentChallengeLiveSoloStages(/* … */);
+        if (x0 == 0) goto B55;
+        // cmp w8, #1
         ChallengeLiveStageGauge.Setup(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x0 == 0) goto B55;

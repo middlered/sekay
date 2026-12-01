@@ -22,7 +22,7 @@ class UserCardModel
     B29:
         CallConstructor<System.Object>(/* … */);
         UnresolvedCall();
-        if (x20 == 0) goto B43;
+        if (x20 == 0) goto B46;
         if ((w8 & (1UL << 0)) != 0) goto B5;
         UnresolvedCall();
 
@@ -37,7 +37,7 @@ class UserCardModel
         if (x21 != 0) goto B16;
         goto B13;
 
-    B43:
+    B46:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
@@ -77,12 +77,12 @@ class UserCardModel
         if (x0 == 0) goto B27;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
         UnresolvedCall();
-        goto B44;
+        goto B47;
 
     B32:
         UnresolvedCall();
 
-    B44:
+    B47:
         CallConstructor<UserCardEpisodeModel>(/* … */);
         UnresolvedCall();
         ImprovedLinq.Count<__Il2CppFullySharedGenericType>(/* … */);
@@ -90,11 +90,11 @@ class UserCardModel
         if (ArmCondition.LT) goto B35;
         if (x0 == 0) goto B27;
         System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item(/* … */);
-        goto B45;
+        goto B48;
 
     B35:
 
-    B45:
+    B48:
         UnresolvedCall();
         CallConstructor<UserCardEpisodeModel>(/* … */);
         UnresolvedCall();

@@ -23,8 +23,22 @@ class BaseSkillEffect
         return Result();
     }
 
+    public virtual float CalculateRawScoreFactor(INote note, LiveScore score)
+    {
+        CallIndirect(x9);
+        // fcmp s1, #0.0
+        return Result();
+    }
+
     public virtual float CalculateScoreFactor(INote note, LiveScore score)
     {
+        return Result();
+    }
+
+    public virtual float GetRawScoreFactor(LiveScore score)
+    {
+        CallIndirect(x9);
+        // fcmp s1, #0.0
         return Result();
     }
 
@@ -58,6 +72,16 @@ class BaseSkillEffect
         return Result();
     }
 
+    public float get_ScoreFactorWeight()
+    {
+        return Result();
+    }
+
+    public int get_ScoreGroupIndex()
+    {
+        return Result();
+    }
+
     public virtual SkillType get_Type()
     {
         return Result();
@@ -79,6 +103,16 @@ class BaseSkillEffect
     }
 
     protected void set_Order(int value)
+    {
+        return;
+    }
+
+    protected void set_ScoreFactorWeight(float value)
+    {
+        return;
+    }
+
+    public void set_ScoreGroupIndex(int value)
     {
         return;
     }

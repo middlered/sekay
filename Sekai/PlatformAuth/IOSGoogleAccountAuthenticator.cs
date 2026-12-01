@@ -14,7 +14,7 @@ class IOSGoogleAccountAuthenticator
         UnresolvedCall();
 
     B16:
-        if (x8 != 0) goto B19;
+        if (x8 != 0) goto B20;
         if ((w8 & (1UL << 0)) != 0) goto B8;
         UnresolvedCall();
 
@@ -24,7 +24,7 @@ class IOSGoogleAccountAuthenticator
         if (x20 == 0) goto B11;
         Google.GoogleSignIn.set_Configuration(/* … */);
 
-    B19:
+    B20:
         UnresolvedCall();
         CallConstructor<PlatformAuth.FirebaseAuthenticator>(/* … */);
         TailCall(Unresolved);
@@ -59,13 +59,13 @@ class IOSGoogleAccountAuthenticator
 
     public UniTask<PlatformAccountAuthResult> SignInAccountAsync()
     {
-        // Async MoveNext: 1788 bytes, 82 blocks, 24 conditional branches.
+        // Async MoveNext: 1760 bytes, 82 blocks, 24 conditional branches.
         // Async call: Firebase.Auth.GoogleAuthProvider.GetCredential x1
         // Async call: Sekai.PlatformAuth.FirebaseAuthenticator.GetTokenAsync x1
         // Async call: Sekai.PlatformAuth.FirebaseAuthenticator.SignInFirebaseAsync x1
-        // Async call: Sekai.PlatformAuth.FirebaseGetTokenResult.get_IsSucceeded x1
         // Async call: Sekai.PlatformAuth.IOSGoogleAccountAuthenticator.SignInGoogleAccountAsync x1
-        // Generated implementations: 2, 1880 bytes total.
+        // Async call: System.String.IsNullOrEmpty x1
+        // Generated implementations: 2, 1852 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();
@@ -112,10 +112,11 @@ class IOSGoogleAccountAuthenticator
 
     public void SignOut()
     {
-        if (x0 == 0) goto B5;
-        TailCall(Sekai.PlatformAuth.FirebaseAuthenticator.SignOut);
+        if (x8 == 0) goto B8;
+        if (x0 == 0) goto B8;
+        TailCall(Firebase.Auth.FirebaseAuth.SignOut);
 
-    B5:
+    B8:
         UnresolvedCall();
     }
 

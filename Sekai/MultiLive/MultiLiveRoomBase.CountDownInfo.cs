@@ -14,7 +14,17 @@ class MultiLiveRoomBase.CountDownInfo
         return Result();
     }
 
+    public bool get_HasPendingFinish()
+    {
+        return Result();
+    }
+
     public bool get_IsRunning()
+    {
+        return Result();
+    }
+
+    public float get_PendingFinishRealtime()
     {
         return Result();
     }
@@ -24,7 +34,17 @@ class MultiLiveRoomBase.CountDownInfo
         return;
     }
 
+    public void set_HasPendingFinish(bool value)
+    {
+        return;
+    }
+
     public void set_IsRunning(bool value)
+    {
+        return;
+    }
+
+    public void set_PendingFinishRealtime(float value)
     {
         return;
     }

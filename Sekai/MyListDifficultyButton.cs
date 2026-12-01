@@ -216,32 +216,57 @@ class MyListDifficultyButton
         if (x8 == 0) goto B35;
         if (x0 == 0) goto B54;
         _ = UnityEngine.Component.gameObject;
+        if (x22 == 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B73;
+        UnresolvedCall();
+
+    B73:
         if (x0 == 0) goto B54;
-        MusicItemData.ExistsDifficulty(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (x20 == 0) goto B54;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B54;
         _ = UnityEngine.Component.gameObject;
+        if (x23 == 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B78;
+        UnresolvedCall();
+
+    B78:
         if (x0 == 0) goto B54;
-        MusicItemData.ExistsDifficulty(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (x20 == 0) goto B54;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B54;
         _ = UnityEngine.Component.gameObject;
+        if (x23 == 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B83;
+        UnresolvedCall();
+
+    B83:
         if (x0 == 0) goto B54;
-        MusicItemData.ExistsDifficulty(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (x20 == 0) goto B54;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B54;
         _ = UnityEngine.Component.gameObject;
+        if (x23 == 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B88;
+        UnresolvedCall();
+
+    B88:
         if (x0 == 0) goto B54;
-        MusicItemData.ExistsDifficulty(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (x20 == 0) goto B54;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B54;
         _ = UnityEngine.Component.gameObject;
+        if (x23 == 0) goto B54;
+        if ((w8 & (1UL << 0)) != 0) goto B93;
+        UnresolvedCall();
+
+    B93:
         if (x0 == 0) goto B54;
-        MusicItemData.ExistsDifficulty(/* … */);
+        System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.ContainsKey(/* … */);
         if (x20 == 0) goto B54;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B54;
@@ -292,7 +317,8 @@ class MyListDifficultyButton
         if (x0 == 0) goto B54;
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B54;
-        TailCall(UnityEngine.GameObject.SetActive);
+        UnityEngine.GameObject.SetActive(/* … */);
+        return;
 
     B54:
         UnresolvedCall();

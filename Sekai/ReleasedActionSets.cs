@@ -274,7 +274,7 @@ class ReleasedActionSets
     public string get_AreaName()
     {
         if (x0 == 0) goto B5;
-        TailCall(Sekai.MasterAreaModel.get_Name);
+        TailCall(Sekai.MasterAreaModel.get_DisplayName);
 
     B5:
         UnresolvedCall();

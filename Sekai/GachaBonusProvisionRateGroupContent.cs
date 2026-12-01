@@ -5,30 +5,30 @@ class GachaBonusProvisionRateGroupContent
 {
     public GachaBonusProvisionRateGroupContent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
         UnresolvedCall();
 
-    B3:
+    B4:
         UnresolvedCall();
         CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
         UnresolvedCall();
-        TailCall(Sekai.GachaContentBase..ctor);
+        TailCall(UnityEngine.MonoBehaviour..ctor);
     }
 
     private int GetInitialTabIndex(List<MasterGachaBonusItemReceivableRewardGroup> rewardGroups)
     {
         // Generated implementations: 1, 52 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B8;
+        if ((w8 & (1UL << 0)) != 0) goto B9;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B8:
+    B9:
         UnresolvedCall();
-        CallConstructor<GachaBonusProvisionRateGroupContent.<>c__DisplayClass12_0>(/* … */);
+        CallConstructor<System.Object>(/* … */);
         _ = CP.SingletonMonoBehaviour<object>.Instance;
         if (x8 == 0) goto B7;
         if (x0 == 0) goto B7;
@@ -270,11 +270,12 @@ class GachaBonusProvisionRateGroupContent
 
     public override UniTask Setup(MasterGacha master)
     {
-        // Async MoveNext: 1160 bytes, 75 blocks, 30 conditional branches.
+        // Async MoveNext: 1332 bytes, 90 blocks, 38 conditional branches.
         // Async call: Sekai.GachaBonusProvisionRateGroupContent.Initialize x1
-        // Async call: Sekai.GachaBonusProvisionRateGroupContent.SetCanvasGroupAlpha x2
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x1
-        // Generated implementations: 2, 1172 bytes total.
+        // Async call: UnityEngine.CanvasGroup.set_alpha x2
+        // Async call: UnityEngine.Object.op_Inequality x2
+        // Generated implementations: 2, 1344 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 

@@ -233,7 +233,7 @@ class ScreenLayerChallengeLiveFinalConfirm
         if (w0 != 0) goto B3;
 
     B9:
-        if (x8 != 0) goto B17;
+        if (x8 != 0) goto B21;
         goto B20;
 
     B11:
@@ -255,9 +255,11 @@ class ScreenLayerChallengeLiveFinalConfirm
         _ = ApplicationLocalSettings.DefaultMusicType;
         if (x8 == 0) goto B20;
 
-    B17:
-        if (x8 == 0) goto B20;
+    B21:
+        if (x9 == 0) goto B20;
         if (x0 == 0) goto B20;
+        _ = MasterMusicVocalModel.Id;
+        if (x19 == 0) goto B20;
         TailCall(Sekai.LiveModeButton.SetupLiveMode);
 
     B20:
@@ -315,7 +317,13 @@ class ScreenLayerChallengeLiveFinalConfirm
         if (x0 == 0) goto B14;
         ScreenLayerFreeLiveCellPhone.Setup(/* … */);
         if (x0 == 0) goto B14;
-        TailCall(Sekai.ScreenLayerFreeLiveCellPhone.PlayButtonEffect);
+        ScreenLayerFreeLiveCellPhone.PlayButtonEffect(/* … */);
+        if (x9 == 0) goto B14;
+        if (x8 == 0) goto B14;
+        if (x0 == 0) goto B14;
+        _ = MasterMusicVocalModel.Id;
+        if (x19 == 0) goto B14;
+        TailCall(Sekai.LiveModeButton.SetupLiveMode);
 
     B14:
         UnresolvedCall();
@@ -1263,16 +1271,18 @@ class ScreenLayerChallengeLiveFinalConfirm
 
     private void SetupView()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B15;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B15:
         ScreenLayerChallengeLiveFinalConfirm.CreateData(/* … */);
-        if (x8 == 0) goto B13;
+        if (x9 == 0) goto B13;
         if (x8 == 0) goto B13;
         if (x0 == 0) goto B13;
+        _ = MasterMusicVocalModel.Id;
+        if (x20 == 0) goto B13;
         LiveModeButton.SetupLiveMode(/* … */);
         if (x0 == 0) goto B13;
         ChallengeLiveFinalConfirmStageInfo.Setup(/* … */);

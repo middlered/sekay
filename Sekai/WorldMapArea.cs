@@ -609,7 +609,7 @@ class WorldMapArea
         // cmp w24, #2
         UnityEngine.GameObject.SetActive(/* … */);
         if (x0 == 0) goto B33;
-        _ = MasterAreaModel.Name;
+        _ = MasterAreaModel.DisplayName;
         if (x24 == 0) goto B33;
         CallIndirect(x9);
         if (x0 == 0) goto B33;
@@ -682,6 +682,7 @@ class WorldMapArea
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
+        UnresolvedCall();
 
     B2:
         UnresolvedCall();
@@ -697,7 +698,7 @@ class WorldMapArea
         if (ArmCondition.LT) goto B19;
         goto B9;
 
-    B7:
+    B56:
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.Add(/* … */);
 
     B8:
@@ -714,12 +715,21 @@ class WorldMapArea
         if (x8 == 0) goto B8;
         System.String.IsNullOrEmpty(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B8;
+        if (w8 == 0) goto B59;
         AreaUtility.IsMatchAreaTimeType(/* … */);
         if (w0 == 0) goto B8;
+        goto B16;
+
+    B59:
+        UnresolvedCall();
+        AreaUtility.IsMatchAreaTimeType(/* … */);
+        if (w0 == 0) goto B8;
+
+    B16:
         if (x0 == 0) goto B48;
         UnresolvedCall();
         System.String.op_Equality(/* … */);
-        if (x24 != 0) goto B7;
+        if (x24 != 0) goto B56;
         goto B48;
 
     B19:
@@ -820,6 +830,8 @@ class WorldMapArea
         MasterDataManager.GetMasterReleaseCondition(/* … */);
         UnresolvedCall();
         if (x0 == 0) goto B22;
+        _ = MasterAreaModel.DisplayName;
+        if (x23 == 0) goto B22;
         CallIndirect(x9);
         if (x0 == 0) goto B22;
         _ = UnityEngine.UI.Graphic.rectTransform;

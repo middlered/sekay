@@ -36,6 +36,7 @@ class MultiLivePartyMember
         UnresolvedCall();
         if (x8 == 0) goto B10;
         UnresolvedCall();
+        UnresolvedCall();
         return;
 
     B10:

@@ -150,15 +150,11 @@ class ScreenLayerCharacterArchive
     B11:
         UnresolvedCall();
         UnresolvedCall();
-        if (x0 == 0) goto B21;
+        if (x0 == 0) goto B20;
         UnityEngine.Component.GetComponent<__Il2CppFullySharedGenericType>(/* … */);
-        if (x9 == 0) goto B40;
-        if (x8 == 0) goto B40;
-        // cmp w10, w11
-        if (ArmCondition.HS) goto B20;
-        if (x0 == 0) goto B40;
+        if (x0 == 0) goto B21;
         // cmp w19, #0
-        UnityEngine.UI.Image.set_sprite(/* … */);
+        CharacterArchive.CharacterArchiveTabCategoryTab.SelectTab(/* … */);
         goto B5;
 
     B17:
@@ -166,10 +162,6 @@ class ScreenLayerCharacterArchive
 
     B18:
         return;
-
-    B40:
-        UnresolvedCall();
-        goto B22;
 
     B20:
         UnresolvedCall();
@@ -227,7 +219,7 @@ class ScreenLayerCharacterArchive
 
     private BaseCharacterArchivePageState CreateMysekaiState()
     {
-        // Generated implementations: 2, 48 bytes total.
+        // Generated implementations: 2, 56 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

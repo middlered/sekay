@@ -940,23 +940,21 @@ class BoostRecoveryDialog
         UnresolvedCall();
         CallConstructor<System.Action>(/* … */);
         System.Delegate.Combine(/* … */);
-        if (x0 == 0) goto B27;
+        if (x0 == 0) goto B30;
         // cmp x9, x1
         if (ArmCondition.NE) goto B22;
         // cmp x9, x1
         if (ArmCondition.NE) goto B22;
         UnresolvedCall();
-        if (x20 != 0) goto B28;
+        if (x0 != 0) goto B31;
         goto B21;
 
-    B27:
+    B30:
         UnresolvedCall();
-        if (x20 == 0) goto B21;
+        if (x0 == 0) goto B21;
 
-    B28:
-        UI.UIPartsTabGroup.SetCellViewData(/* … */);
-        UI.UIPartsTabGroup.SetCellCallback(/* … */);
-        UI.UIPartsTabGroup.SetupCell(/* … */);
+    B31:
+        UI.UIPartsTabGroup.Setup(/* … */);
         UI.BoostRecoveryDialog.OnLiveBoostUseContentTabChangeTab(/* … */);
         ApplicationLocalSettings.LoadFromStorage(/* … */);
         if (x0 == 0) goto B21;

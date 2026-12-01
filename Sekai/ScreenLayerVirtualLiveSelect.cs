@@ -613,14 +613,13 @@ class ScreenLayerVirtualLiveSelect
 
     private void OnClickCell(VirtualLiveSelectData.Setting setting)
     {
-        // Async MoveNext: 652 bytes, 32 blocks, 10 conditional branches.
+        // Async MoveNext: 780 bytes, 34 blocks, 11 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTaskVoid.Forget x1
         // Async call: Sekai.ScreenLayerVirtualLiveSelect.OnClickGroupingVirtualLiveCell x1
-        // Async call: Sekai.ScreenLayerVirtualLiveSelect.PreDownloadSpecificVirtualLive x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x1
         // Async call: Sekai.VirtualLive.LiveSelect.Data.VirtualLiveSelectData.Setting.get_IsGroupedVirtualLive x1
-        // Generated implementations: 2, 664 bytes total.
+        // Generated implementations: 2, 792 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -842,19 +841,18 @@ class ScreenLayerVirtualLiveSelect
 
     public UniTaskVoid OnClickPredownload()
     {
-        // Async MoveNext: 1388 bytes, 84 blocks, 31 conditional branches.
+        // Async MoveNext: 1288 bytes, 78 blocks, 28 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Cysharp.Threading.Tasks.UniTaskExtensions.Forget x1
         // Async call: Sekai.ScreenLayerVirtualLiveSelect.FilterPublishedLives x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
-        // Async call: Sekai.ScreenManager.EnableTapScreenCore x1
+        // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: Sekai.VirtualLive.VirtualLiveAssetLoader.Download x1
         // Async call: Sekai.VirtualLive.VirtualLiveAssetLoader.SetupBootData x1
         // Async call: System.Action..ctor x1
-        // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 3, 1508 bytes total.
+        // Generated implementations: 3, 1408 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -867,15 +865,15 @@ class ScreenLayerVirtualLiveSelect
 
     private UniTask OnDecideVirtualMessageCharacter(MasterGameCharacter gameCharacter, VirtualLiveSelectData.Setting setting)
     {
-        // Async MoveNext: 2256 bytes, 122 blocks, 48 conditional branches.
+        // Async MoveNext: 2252 bytes, 122 blocks, 48 conditional branches.
         // Async call: Cysharp.Threading.Tasks.UniTask.Delay x1
         // Async call: ImprovedLinq.FirstOrDefault<__Il2CppFullySharedGenericType> x1
         // Async call: Sekai.ScreenLayerVirtualLiveSelect.ExitCharacterSelectScreen x1
-        // Async call: Sekai.ScreenLayerVirtualLiveSelect.<>c__DisplayClass62_0..ctor x1
         // Async call: Sekai.Service.VirtualLiveMessageShopService.ExecuteAsyncIfNeeded x1
         // Async call: Sekai.VirtualLiveUtility.GoToVirtualLiveScene x1
         // Async call: System.Func<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>..ctor x1
-        // Generated implementations: 3, 2440 bytes total.
+        // Async call: System.Object..ctor x1
+        // Generated implementations: 3, 2436 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1384,16 +1382,15 @@ class ScreenLayerVirtualLiveSelect
 
     private UniTaskVoid PreDownloadSpecificVirtualLive(MasterVirtualLive master)
     {
-        // Async MoveNext: 1380 bytes, 85 blocks, 34 conditional branches.
+        // Async MoveNext: 1280 bytes, 79 blocks, 31 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.ScreenLayerVirtualLiveSelect.PreDownload x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
-        // Async call: Sekai.ScreenManager.EnableTapScreenCore x1
+        // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.get_Instance x2
         // Async call: Sekai.VirtualLive.VirtualLiveAssetLoader.SetupBootData x1
-        // Async call: UnityEngine.Object.op_Inequality x1
-        // Generated implementations: 2, 1392 bytes total.
+        // Generated implementations: 2, 1292 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B4;
         UnresolvedCall();
 
@@ -1589,7 +1586,7 @@ class ScreenLayerVirtualLiveSelect
 
     private UniTask WaitInitializeProcess()
     {
-        // Async MoveNext: 3216 bytes, 200 blocks, 79 conditional branches.
+        // Async MoveNext: 3216 bytes, 196 blocks, 77 conditional branches.
         // Async call: CP.SingletonMonoBehaviour<object>.get_Instance x2
         // Async call: Cysharp.Threading.Tasks.UniTask.WhenAll x1
         // Async call: Sekai.EventUtility.GetMasterEventInSession x1
@@ -1600,9 +1597,8 @@ class ScreenLayerVirtualLiveSelect
         // Async call: Sekai.ScreenLayerVirtualLiveSelect.ChangeContent x2
         // Async call: Sekai.ScreenLayerVirtualLiveSelect.CheckRuleSlide x1
         // Async call: Sekai.ScreenLayerVirtualLiveSelect.PlayLiveSelectStartAnime x1
-        // Async call: Sekai.ScreenLayerVirtualLiveSelect.Setup x1
         // Async call: Sekai.ScreenManager.DisableTapScreen x1
-        // Async call: Sekai.ScreenManager.EnableTapScreenCore x1
+        // Async call: Sekai.ScreenManager.EnableTapScreen x1
         // Async call: Sekai.ScreenManager.Show1ButtonDialog<object> x1
         // Async call: Sekai.ScreenManager.get_Instance x3
         // Async call: Sekai.UI.CustomTextMesh.SetWordingText x1
@@ -1610,7 +1606,6 @@ class ScreenLayerVirtualLiveSelect
         // Async call: Sekai.VirtualLive.VirtualLiveAssetLoader.SetupBootData x1
         // Async call: System.Action..ctor x3
         // Async call: UnityEngine.Behaviour.set_enabled x1
-        // Async call: UnityEngine.Object.op_Inequality x1
         // Generated implementations: 4, 3524 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();

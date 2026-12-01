@@ -353,7 +353,14 @@ class OneWordCategoryVoicePageModel
 
     private SortFilterDisplayStatus CreateSortFilterDisplayStatus(List<string> candidates)
     {
-        CallConstructor<CharacterArchive.SortFilterDisplayStatus>(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B29;
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B29:
+        UnresolvedCall();
+        CallConstructor<System.Collections.Generic.List<__Il2CppFullySharedGenericType>>(/* … */);
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
 
@@ -363,7 +370,6 @@ class OneWordCategoryVoicePageModel
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B16;
         // cmp w8, #0
-        CharacterArchive.SortFilterDisplayStatus.SetEnabledFiler(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
@@ -372,7 +378,7 @@ class OneWordCategoryVoicePageModel
         if (x0 == 0) goto B16;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B16;
-        CharacterArchive.SortFilterDisplayStatus.SetSortTypeCandidates(/* … */);
+        UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B12;
         UnresolvedCall();
 
@@ -382,7 +388,6 @@ class OneWordCategoryVoicePageModel
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B16;
         // cmp w8, #0
-        CharacterArchive.SortFilterDisplayStatus.SetSortOrder(/* … */);
         return Result();
 
     B16:
@@ -1019,7 +1024,6 @@ class OneWordCategoryVoicePageModel
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B11;
         // cmp w8, #0
-        CharacterArchive.SortFilterDisplayStatus.SetEnabledFiler(/* … */);
         CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.CreateSortFilteredViewDataList(/* … */);
         UnresolvedCall();
         CharacterArchive.Voice.OneWord.OneWordCategoryVoicePageModel.GetPageCount(/* … */);
@@ -1058,8 +1062,7 @@ class OneWordCategoryVoicePageModel
         if (x0 == 0) goto B16;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B16;
-        // cmp w20, #0
-        CharacterArchive.SortFilterDisplayStatus.SetSortOrder(/* … */);
+        // cmp w22, #0
         if ((w8 & (1UL << 0)) != 0) goto B7;
         UnresolvedCall();
 
@@ -1103,7 +1106,6 @@ class OneWordCategoryVoicePageModel
         if (x0 == 0) goto B30;
         System.Collections.Generic.Dictionary<__Il2CppFullySharedGenericType, __Il2CppFullySharedGenericType>.get_Item(/* … */);
         if (x8 == 0) goto B30;
-        CharacterArchive.SortFilterDisplayStatus.SetSortTypeDropdownIndex(/* … */);
         if ((w8 & (1UL << 0)) != 0) goto B10;
         UnresolvedCall();
 

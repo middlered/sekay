@@ -10,7 +10,7 @@ class MusicShopDetailVersionInfoCell
 
     public void SetLocked(bool locked, MasterReleaseCondition master, Action onTapReleaseConditionsBalloon)
     {
-        // Generated implementations: 2, 296 bytes total.
+        // Generated implementations: 2, 304 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

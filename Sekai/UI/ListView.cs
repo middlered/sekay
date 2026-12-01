@@ -335,16 +335,18 @@ class ListView
 
     public UniTask CreateViewItemAsync(int dataCount, int frameCount, CancellationToken ctx, bool isSnap = false)
     {
-        // Async MoveNext: 1780 bytes, 126 blocks, 45 conditional branches.
+        // Async MoveNext: 1796 bytes, 125 blocks, 44 conditional branches.
         // Async call: CP.GameObjectUtility.Instantiate<object> x1
         // Async call: Cysharp.Threading.Tasks.UniTask.DelayFrame x1
+        // Async call: Sekai.UI.ListView.GetOneViewItemSizeX x1
+        // Async call: Sekai.UI.ListView.GetOneViewItemSizeY x1
         // Async call: Sekai.UI.ListView.SetContentSize x1
         // Async call: Sekai.UI.ListView.SetListViewData x1
         // Async call: Sekai.UI.ListView.StartSnap x1
         // Async call: System.Collections.Generic.List<__Il2CppFullySharedGenericType>.get_Item x4
         // Async call: UnityEngine.Component.get_gameObject x3
         // Async call: UnityEngine.GameObject.SetActive x2
-        // Generated implementations: 2, 1792 bytes total.
+        // Generated implementations: 2, 1808 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B3;
         UnresolvedCall();
 
@@ -851,12 +853,13 @@ class ListView
         // cmp w8, #1
         if (ArmCondition.NE) goto B27;
         if (x20 == 0) goto B19;
-        if ((w8 & (1UL << 0)) != 0) goto B21;
+        if ((w8 & (1UL << 0)) != 0) goto B31;
         UnresolvedCall();
 
-    B21:
+    B31:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.ListView.<SnapListView>d__118>(/* … */);
+        if (x21 == 0) goto B19;
         UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B28;
@@ -1405,15 +1408,19 @@ class ListView
 
     private IEnumerator SnapListView(Vector2 dragDelta, bool skip = false)
     {
-        // Generated implementations: 6, 2256 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        // Generated implementations: 6, 2164 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.ListView.<SnapListView>d__118>(/* … */);
+        if (x21 == 0) goto B8;
         UnresolvedCall();
         return Result();
+
+    B8:
+        UnresolvedCall();
     }
 
     public void StartSnap(bool skip = false)
@@ -1440,12 +1447,13 @@ class ListView
         UnresolvedCall();
 
     B28:
-        if ((w8 & (1UL << 0)) != 0) goto B25;
+        if ((w8 & (1UL << 0)) != 0) goto B29;
         UnresolvedCall();
 
-    B25:
+    B29:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<UI.ListView.<SnapListView>d__118>(/* … */);
+        if (x23 == 0) goto B24;
         UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 0)) == 0) goto B21;

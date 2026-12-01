@@ -111,27 +111,27 @@ class MusicSelectListCellNeutralContents
         UnresolvedCall();
     }
 
-    private void Lock(bool isLock)
+    private void Lock(bool isLock, bool isVocalLock = false)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B19;
+        if ((w8 & (1UL << 0)) != 0) goto B23;
         UnresolvedCall();
 
-    B19:
-        // cmp w19, #0
-        if (w9 != 0) goto B9;
+    B23:
+        // cmp w21, #0
+        if (w9 != 0) goto B24;
         UnresolvedCall();
 
-    B9:
-        if (x21 == 0) goto B17;
+    B24:
+        if (x22 == 0) goto B17;
         CallIndirect(x9);
-        if (x21 == 0) goto B17;
+        if (x22 == 0) goto B17;
         // cmp w8, #1
         if (ArmCondition.LT) goto B15;
 
     B13:
         if (x0 == 0) goto B17;
         UnityEngine.GameObject.SetActive(/* … */);
-        // cmp w22, w8
+        // cmp w23, w8
         if (ArmCondition.LT) goto B13;
 
     B15:
@@ -213,24 +213,46 @@ class MusicSelectListCellNeutralContents
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
         _ = UnityEngine.GameObject.activeSelf;
-        if ((w0 & (1UL << 0)) != 0) goto B7;
+        if ((w0 & (1UL << 0)) != 0) goto B15;
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
         UnityEngine.GameObject.SetActive(/* … */);
 
-    B7:
+    B15:
         UI.MusicSelectListCellNeutralContents.LoadJacket(/* … */);
-        goto B11;
+        if ((w8 & (1UL << 0)) == 0) goto B18;
+        goto B19;
 
     B8:
         if (x0 == 0) goto B12;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B12;
         UnityEngine.GameObject.SetActive(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B19;
 
-    B11:
-        // cmp w8, #0
+    B18:
+        UnresolvedCall();
+
+    B19:
+        // cmp w20, #1
+        if (ArmCondition.NE) goto B27;
+        if (x8 == 0) goto B12;
+        if (x8 == 0) goto B12;
+        if (x0 == 0) goto B27;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B27;
+        if (w9 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        MusicUtility.RequiresAnotherVocalPurchaseForMv(/* … */);
+        goto B28;
+
+    B27:
+
+    B28:
+        // cmp w21, #0
         UI.MusicSelectListCellNeutralContents.Lock(/* … */);
         TailCall(Sekai.UI.MusicSelectListCellNeutralContents.SetMysekaiSettingBGM);
 

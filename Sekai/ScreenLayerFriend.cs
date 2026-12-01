@@ -465,18 +465,7 @@ class ScreenLayerFriend
 
     B17:
         if (x19 == 0) goto B24;
-        if ((w8 & (1UL << 0)) != 0) goto B30;
-        UnresolvedCall();
-        UnresolvedCall();
-
-    B30:
-        // cmp w8, #2
-        if (ArmCondition.EQ) goto B32;
-        UnresolvedCall();
-        CallConstructor<DG.Tweening.TweenCallback>(/* … */);
-        ScreenLayerHeader.AlphaScreenName(/* … */);
-
-    B32:
+        ScreenLayerHeader.HideScreenName(/* … */);
         TailCall(Sekai.ScreenLayerHeader.HideBackUIScreen);
 
     B19:

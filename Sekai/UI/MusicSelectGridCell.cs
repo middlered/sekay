@@ -21,14 +21,14 @@ class MusicSelectGridCell
         if (x0 == 0) goto B10;
         UnityEngine.CanvasGroup.set_alpha(/* … */);
         if (w21 == 0) goto B8;
-        if ((w20 & (1UL << 0)) == 0) goto B9;
+        if ((w20 & (1UL << 0)) == 0) goto B11;
         if (x0 == 0) goto B10;
         TailCall(UnityEngine.CanvasGroup.set_alpha);
 
     B8:
         return;
 
-    B9:
+    B11:
         DG.Tweening.TweenExtensions.Kill(/* … */);
         UnresolvedCall();
         CallConstructor<DG.Tweening.TweenCallback<__Il2CppFullySharedGenericType>>(/* … */);
@@ -86,14 +86,45 @@ class MusicSelectGridCell
     protected override void OnClick()
     {
         if (x8 == 0) goto B7;
+        if (x8 == 0) goto B14;
+        CallIndirect(x9);
+        if ((w20 & (1UL << 0)) != 0) goto B15;
+        goto B6;
+
+    B14:
+        if (w20 == 0) goto B6;
+
+    B15:
+        if ((w8 & (1UL << 0)) == 0) goto B19;
+        if ((w8 & (1UL << 0)) == 0) goto B20;
+
+    B17:
         // cmp w8, #1
-        if (ArmCondition.NE) goto B3;
-        if ((w8 & (1UL << 0)) != 0) goto B3;
+        if (ArmCondition.EQ) goto B3;
+        goto B6;
+
+    B19:
         UI.MusicSelectGridCell.ShowReleaseConditionsBalloon(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B17;
+
+    B20:
+        UnresolvedCall();
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
 
     B3:
-        if (x8 == 0) goto B6;
-        TailJumpIndirect(x3);
+        if (x8 == 0) goto B7;
+        if (x8 == 0) goto B7;
+        if (x20 == 0) goto B6;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B6;
+        if (w8 != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
+        MusicUtility.RequiresAnotherVocalPurchaseForMv(/* … */);
+        if (w0 == 0) goto B6;
+        TailCall(Sekai.UI.MusicSelectGridCell.ShowAnotherVocalShopBalloon);
 
     B6:
         return;
@@ -257,12 +288,13 @@ class MusicSelectGridCell
 
     public override void Setup(MusicSelectCellBase.ViewData viewData, MusicDifficulty difficulty, MusicSelect.CellViewMode cellViewMode, Action<bool, int> onCheckCellEvent)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        if ((w8 & (1UL << 0)) != 0) goto B67;
+        UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B67:
         UnresolvedCall();
         UnresolvedCall();
         if ((w8 & (1UL << 0)) != 0) goto B4;
@@ -298,11 +330,11 @@ class MusicSelectGridCell
         MusicViewDataBase.IsReleased(/* … */);
         if (x8 == 0) goto B60;
         if (x8 == 0) goto B60;
-        if (w8 != 0) goto B22;
+        if (w8 != 0) goto B68;
         UnresolvedCall();
 
-    B22:
-        MusicUtility.HasMusicCategoryOf(/* … */);
+    B68:
+        MusicUtility.HasAny2DMV(/* … */);
         if (x8 == 0) goto B60;
         if (x8 == 0) goto B60;
         MusicUtility.HasMusicCategoryOf(/* … */);
@@ -328,7 +360,7 @@ class MusicSelectGridCell
         if (x0 == 0) goto B60;
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B60;
-        goto B48;
+        goto B69;
 
     B37:
         return;
@@ -352,13 +384,52 @@ class MusicSelectGridCell
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B60;
 
-    B48:
+    B69:
         UnityEngine.GameObject.SetActive(/* … */);
         UI.MusicSelectGridCell.UpdatePlayLv(/* … */);
+        if ((w8 & (1UL << 0)) != 0) goto B71;
+        UnresolvedCall();
+
+    B71:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B80;
+        if (x8 == 0) goto B60;
+        if (x8 == 0) goto B60;
+        if (x22 == 0) goto B81;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B92;
+        if (w8 != 0) goto B78;
+        UnresolvedCall();
+
+    B78:
+        MusicUtility.RequiresAnotherVocalPurchaseForMv(/* … */);
+        if (x0 != 0) goto B49;
+        goto B60;
+
+    B80:
+
+    B81:
         if (x0 == 0) goto B60;
+
+    B49:
         _ = UnityEngine.GameObject.gameObject;
         if (x0 == 0) goto B60;
         UnityEngine.GameObject.SetActive(/* … */);
+        if (w8 == 0) goto B85;
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 != 0) goto B86;
+        goto B88;
+
+    B85:
+        UnresolvedCall();
+        UnityEngine.Object.op_Inequality(/* … */);
+        if (w0 == 0) goto B88;
+
+    B86:
+        if (x0 == 0) goto B60;
+        UnityEngine.GameObject.SetActive(/* … */);
+
+    B88:
         if (x0 == 0) goto B60;
         UI.UIPartsCommonBalloon.Initialize(/* … */);
         UI.MusicSelectGridCell.SetupCellViewMode(/* … */);
@@ -374,10 +445,16 @@ class MusicSelectGridCell
         if (x0 == 0) goto B60;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B59;
+        if ((w21 & (1UL << 0)) != 0) goto B59;
+        if (x0 == 0) goto B60;
+        UI.UIPartsCommonBalloon.Hide(/* … */);
 
     B59:
         UI.MusicSelectGridCell.SetJacketTitle(/* … */);
         TailCall(Sekai.UI.MusicSelectGridCell.SetMysekaiSettingBGM);
+
+    B92:
+        if (x0 != 0) goto B49;
 
     B60:
         UnresolvedCall();
@@ -480,6 +557,8 @@ class MusicSelectGridCell
         if (x0 == 0) goto B5;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B4;
+        if (x0 == 0) goto B5;
+        TailCall(Sekai.UI.UIPartsCommonBalloon.Hide);
 
     B4:
         return;
@@ -510,6 +589,77 @@ class MusicSelectGridCell
         TailCall(UnityEngine.GameObject.SetActive);
 
     B9:
+        UnresolvedCall();
+    }
+
+    private bool ShouldShowVocalLockObject()
+    {
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+
+    B2:
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
+        if (x8 == 0) goto B11;
+        if (x8 == 0) goto B11;
+        if (x20 == 0) goto B9;
+        // cmp w8, #1
+        if (ArmCondition.NE) goto B9;
+        if (w8 == 0) goto B10;
+        TailCall(Sekai.MusicUtility.RequiresAnotherVocalPurchaseForMv);
+
+    B9:
+        return Result();
+
+    B10:
+        UnresolvedCall();
+        TailCall(Sekai.MusicUtility.RequiresAnotherVocalPurchaseForMv);
+
+    B11:
+        UnresolvedCall();
+    }
+
+    private void ShowAnotherVocalShopBalloon()
+    {
+        // Generated implementations: 1, 16 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B2;
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+        UnresolvedCall();
+
+    B2:
+        UnresolvedCall();
+        CallConstructor<System.Object>(/* … */);
+        if (x8 == 0) goto B13;
+        if (x8 == 0) goto B13;
+        if (x20 == 0) goto B13;
+        if (w9 == 0) goto B11;
+        MusicUtility.TryGetRequiredAnotherVocalForMv(/* … */);
+        if (w0 == 0) goto B12;
+
+    B7:
+        if (x8 == 0) goto B13;
+        if (x0 == 0) goto B13;
+        _ = MusicViewDataBase.MusicId;
+        _ = MusicSelect.AnotherVocalShopTransitionDescription;
+        UnresolvedCall();
+        CallConstructor<System.Action>(/* … */);
+        UnresolvedCall();
+        CallConstructor<UI.UIPartsReleaseConditionsBalloon.ViewData>(/* … */);
+        if (x0 == 0) goto B13;
+        TailCall(Sekai.UI.UIPartsReleaseConditionsBalloon.Setup);
+
+    B11:
+        UnresolvedCall();
+        MusicUtility.TryGetRequiredAnotherVocalForMv(/* … */);
+        if (w0 != 0) goto B7;
+
+    B12:
+        return;
+
+    B13:
         UnresolvedCall();
     }
 
@@ -761,9 +911,14 @@ class MusicSelectGridCell
         if (x0 == 0) goto B4;
         UnityEngine.GameObject.SetActive(/* … */);
         if (x8 == 0) goto B3;
+        if ((w20 & (1UL << 0)) == 0) goto B6;
 
     B3:
         return;
+
+    B6:
+        if (x0 == 0) goto B4;
+        TailCall(Sekai.UI.UIPartsCommonBalloon.Hide);
 
     B4:
         UnresolvedCall();

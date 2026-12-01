@@ -628,51 +628,43 @@ class ScreenLayerVirtualLiveShop
     protected override void OnInitComponent()
     {
         if ((w8 & (1UL << 0)) == 0) goto B4;
-        if (w8 == 0) goto B27;
+        if (w8 == 0) goto B39;
 
-    B26:
+    B38:
         _ = ScreenManager.Instance;
-        if (x0 != 0) goto B28;
+        if (x0 != 0) goto B40;
         goto B21;
 
     B4:
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
-        if (w8 != 0) goto B26;
+        if (w8 != 0) goto B38;
 
-    B27:
+    B39:
         UnresolvedCall();
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B21;
 
-    B28:
+    B40:
         ScreenManager.IsActiveScreen(/* … */);
         if ((w0 & (1UL << 0)) != 0) goto B11;
-        if (w8 != 0) goto B29;
+        if (w8 != 0) goto B41;
         UnresolvedCall();
 
-    B29:
+    B41:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B21;
-        if ((w8 & (1UL << 0)) != 0) goto B32;
-        UnresolvedCall();
-
-    B32:
-        UnresolvedCall();
-        CallConstructor<ScreenManager.<AddScreenCore>d__139>(/* … */);
-        if (x21 == 0) goto B21;
-        UnresolvedCall();
-        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
+        ScreenManager.AddScreen(/* … */);
 
     B11:
         if (x0 == 0) goto B21;
         UnresolvedCall();
         ScreenLayerVirtualLiveShop.CreateTab(/* … */);
-        if (w8 != 0) goto B34;
+        if (w8 != 0) goto B43;
         UnresolvedCall();
 
-    B34:
+    B43:
         _ = ScreenManager.Instance;
         if (x0 == 0) goto B21;
         ScreenManager.GetLayerComponent<object>(/* … */);
@@ -681,13 +673,13 @@ class ScreenLayerVirtualLiveShop
         UnityEngine.Object.op_Inequality(/* … */);
         if (w0 != 0) goto B19;
 
-    B35:
+    B44:
         return;
 
     B24:
         UnresolvedCall();
         UnityEngine.Object.op_Inequality(/* … */);
-        if (w0 == 0) goto B35;
+        if (w0 == 0) goto B44;
 
     B19:
         if (x0 == 0) goto B21;

@@ -221,8 +221,8 @@ class GachaBonusItemReceivableSingleGauge
 
     public void SetupAnimation(int gachaId, int spinCount, float delay, bool isOnce)
     {
-        // Generated implementations: 4, 428 bytes total.
-        if ((w8 & (1UL << 0)) != 0) goto B2;
+        // Generated implementations: 4, 436 bytes total.
+        if ((w8 & (1UL << 0)) != 0) goto B28;
         UnresolvedCall();
         UnresolvedCall();
         UnresolvedCall();
@@ -243,9 +243,9 @@ class GachaBonusItemReceivableSingleGauge
         UnresolvedCall();
         UnresolvedCall();
 
-    B2:
+    B28:
         UnresolvedCall();
-        CallConstructor<System.Object>(/* … */);
+        CallConstructor<GachaBonusItemReceivableSingleGauge.<>c__DisplayClass17_0>(/* … */);
         if (x19 == 0) goto B22;
         UnresolvedCall();
         if (x0 == 0) goto B6;

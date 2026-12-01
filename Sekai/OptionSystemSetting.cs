@@ -803,7 +803,7 @@ class OptionSystemSetting
 
     private void OnClickMVBulkDownload()
     {
-        // Generated implementations: 2, 704 bytes total.
+        // Generated implementations: 2, 748 bytes total.
         if ((w8 & (1UL << 0)) != 0) goto B2;
         UnresolvedCall();
         UnresolvedCall();

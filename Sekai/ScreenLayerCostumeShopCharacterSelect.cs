@@ -5,7 +5,7 @@ class ScreenLayerCostumeShopCharacterSelect
 {
     public ScreenLayerCostumeShopCharacterSelect()
     {
-        TailCall(Sekai.ScreenLayerCharacterSelectBase..ctor);
+        TailCall(Sekai.ScreenLayer..ctor);
     }
 
     protected override void CreateScreen(UIPartsLeftTabListCellBase.ViewData tab, Action<CharacterSelectCellBase> onClickCell)
@@ -132,7 +132,7 @@ class ScreenLayerCostumeShopCharacterSelect
 
     protected override void OnExitStart()
     {
-        TailCall(Sekai.ScreenLayerCharacterSelectBase.OnExitStart);
+        return;
     }
 
     protected override void OnExited()
@@ -147,27 +147,58 @@ class ScreenLayerCostumeShopCharacterSelect
 
     protected override void OnInitComponent()
     {
-        if ((w8 & (1UL << 0)) != 0) goto B5;
+        if ((w8 & (1UL << 0)) != 0) goto B6;
         UnresolvedCall();
 
-    B5:
+    B6:
         ScreenLayerCharacterSelectBase.OnInitComponent(/* … */);
         TailCall(Sekai.TutorialUtility.ShowTutorialSlideByType);
     }
 
     protected override void OnScreenStart()
     {
-        TailCall(Sekai.ScreenLayerCharacterSelectBase.OnScreenStart);
+        return;
     }
 
     protected override void OnSelectedTab(UIPartsLeftTabListCellBase.ViewData tab)
     {
-        if ((w8 & (1UL << 0)) != 0) goto B2;
-        UnresolvedCall();
-        UnresolvedCall();
+        if ((w8 & (1UL << 0)) == 0) goto B9;
+        if ((w8 & (1UL << 0)) == 0) goto B10;
 
-    B2:
-        ScreenLayerCharacterSelectBase.OnSelectedTab(/* … */);
+    B5:
+        if (x19 == 0) goto B11;
+
+    B6:
+        // cmp w11, w9
+        if (ArmCondition.HS) goto B12;
+        // cmp w11, w9
+        if (ArmCondition.LO) goto B13;
+
+    B8:
+        // cmp x9, x8
+        goto B14;
+
+    B9:
+        UnresolvedCall();
+        UnresolvedCall();
+        if ((w8 & (1UL << 0)) != 0) goto B5;
+
+    B10:
+        UnresolvedCall();
+        if (x19 != 0) goto B6;
+
+    B11:
+        goto B14;
+
+    B12:
+        // cmp x10, x8
+        // cmp w11, w9
+        if (ArmCondition.HS) goto B8;
+
+    B13:
+
+    B14:
+        UnresolvedCall();
         UnresolvedCall();
         CallConstructor<System.Action<__Il2CppFullySharedGenericType>>(/* … */);
         TailJumpIndirect(x4);

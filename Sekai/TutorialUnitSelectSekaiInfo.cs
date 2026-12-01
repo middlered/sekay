@@ -132,11 +132,20 @@ class TutorialUnitSelectSekaiInfo
     B6:
         if (x20 == 0) goto B11;
         CallIndirect(x9);
+        if (x20 == 0) goto B11;
+        if ((w8 & (1UL << 0)) != 0) goto B26;
+        UnresolvedCall();
+
+    B26:
         if (x0 == 0) goto B11;
-        UITextTypingPlayer.Clear(/* … */);
-        if (x0 == 0) goto B11;
+        CallIndirect(x9);
+        if (x20 == 0) goto B11;
         if (x8 == 0) goto B11;
-        TailCall(Sekai.UITextTypingPlayer.Play);
+        UnresolvedCall();
+        CP.SystemUtility.StopCoroutine(/* … */);
+        UITextTypingPlayer.PlayCore(/* … */);
+        UnresolvedCall();
+        TailCall(UnityEngine.MonoBehaviour.StartCoroutine);
 
     B11:
         UnresolvedCall();
@@ -537,28 +546,37 @@ class TutorialUnitSelectSekaiInfo
         UnresolvedCall();
 
     B2:
-        if (x0 == 0) goto B22;
+        if (x0 == 0) goto B23;
         UnitLogoLoader.Load(/* … */);
-        if (x8 == 0) goto B23;
+        if (x8 == 0) goto B24;
         if (w8 != 0) goto B6;
         UnresolvedCall();
 
     B6:
-        if (x20 == 0) goto B24;
+        if (x20 == 0) goto B25;
         CallIndirect(x9);
-        if (x8 == 0) goto B25;
-        if (w8 != 0) goto B77;
+        if (x8 == 0) goto B26;
+        if (w8 != 0) goto B80;
         UnresolvedCall();
 
-    B77:
+    B80:
         UIUtility.BlinkImage(/* … */);
-        if (x0 == 0) goto B26;
-        UITextTypingPlayer.Clear(/* … */);
+        if (x20 == 0) goto B22;
+        if ((w8 & (1UL << 0)) != 0) goto B83;
+        UnresolvedCall();
+
+    B83:
+        if (x0 == 0) goto B22;
+        CallIndirect(x9);
         if (x20 == 0) goto B27;
         if (x8 == 0) goto B28;
         if (x0 == 0) goto B29;
         System.String.Replace(/* … */);
-        UITextTypingPlayer.Play(/* … */);
+        UnresolvedCall();
+        CP.SystemUtility.StopCoroutine(/* … */);
+        UITextTypingPlayer.PlayCore(/* … */);
+        UnresolvedCall();
+        UnityEngine.MonoBehaviour.StartCoroutine(/* … */);
         if (x0 == 0) goto B30;
         _ = UnityEngine.Component.gameObject;
         if (x0 == 0) goto B31;
